@@ -1,0 +1,114 @@
+{
+  "sources": {
+    "machado_2009": {
+      "doi": "10.1109/TVCG.2009.113",
+      "paper_url": "https://lume.ufrgs.br/bitstream/handle/10183/27630/000751721.pdf",
+      "scope_note": "Section 4 uses a spectral-shift approximation for tritanomaly and excludes physiological tritanopia. The requested severity-100 tritan endpoint is a modeling proxy."
+    },
+    "colorspacious": {
+      "tutorial_url": "https://colorspacious.readthedocs.io/en/latest/tutorial.html#simulating-colorblindness",
+      "reference_url": "https://colorspacious.readthedocs.io/en/latest/reference.html"
+    },
+    "sharma_2005": {
+      "doi": "10.1002/col.20070",
+      "reference_page": "https://www.hajim.rochester.edu/ece/sites/gsharma/ciede2000/",
+      "data_url": "https://www.hajim.rochester.edu/ece/sites/gsharma/ciede2000/dataNprograms/ciede2000testdata.txt",
+      "local_path": "data/raw/references/ciede2000testdata.txt",
+      "sha256": "44aebb39107128328add54fbef5ac8ee89909e50508f448a1580adea2058a4b8",
+      "cases": 34
+    },
+    "colour_science": {
+      "srgb_xyz_url": "https://colour.readthedocs.io/en/latest/generated/colour.sRGB_to_XYZ.html",
+      "xyz_lab_url": "https://colour.readthedocs.io/en/latest/generated/colour.XYZ_to_Lab.html",
+      "delta_e_url": "https://colour.readthedocs.io/en/latest/generated/colour.difference.delta_E_CIE2000.html"
+    },
+    "wcag_22": {
+      "recommendation_url": "https://www.w3.org/TR/2024/REC-WCAG22-20241212/",
+      "non_text_guidance_url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html"
+    }
+  },
+  "inputs": {
+    "experiments/dashboard.html": "287f06e2ac699ba735dad7ae9d6bd0e87324d0709b1d3734ca8a4dba8f0153ab",
+    "data/bootswatch-5.3.8.json": "61ba7515879bc51024c34f53dd6b7c6447817e76a104bf8f3c04037cbd309729",
+    "data/derived/phase1a/color_roles.csv": "41414f4dd496b6c9373374c9d05d03361d0cdbe879e03e5fa239259d74f7db5a",
+    "data/derived/phase1a/pixel_areas.csv": "852642eb919282cf21e5cc4b51756459172aa0ffb8b7da0614e96936772c945e",
+    "data/derived/phase1a/provenance.json": "f49f04ff6b95fbf17a47bf598815eadc0c9be408292b7a8df675629a343ca714"
+  },
+  "code": {
+    "experiments/build_phase1b.py": "fb0faa35592f04ee3e74e26e2cee625457101c84d1f3c45f80bc73d188d48f16",
+    "src/colorvisionopt/color_metrics.py": "4893a6723c7bb63f9f790d2f3695a7b791a6b27cfc8a5e870d6282d38a5ad469",
+    "src/colorvisionopt/dashboard_graph.py": "5e0a75f0be9a54af9222d1f12ec07bf4dfaf48a52016368aaf90ea94c5075f42",
+    "requirements-phase1a.lock": "174c2edf87c36372d9f01155c0a55f6fe4fc823433db207a566ad1d491e187e6"
+  },
+  "runtime": {
+    "python": "3.13.11",
+    "architecture": "arm64",
+    "packages": {
+      "numpy": "2.2.6",
+      "colorspacious": "1.1.2",
+      "colour-science": "0.4.7"
+    }
+  },
+  "vision": {
+    "scenarios_and_colorspacious_keys": {
+      "normal": null,
+      "protanopia": "protanomaly",
+      "deuteranopia": "deuteranomaly",
+      "tritanopia": "tritanomaly"
+    },
+    "severity_for_cvd": 100,
+    "transform": "encoded sRGB1+CVD to encoded sRGB1 via a linear-light Machado matrix",
+    "tritanopia_interpretation": "severity-100 tritanomaly proxy",
+    "clipping": "clip encoded channels to [0, 1] before CIELAB",
+    "clipping_report_tolerance": 1e-06
+  },
+  "metrics": {
+    "lab_illuminant": "D65, CIE 1931 2 degree",
+    "delta_e": "CIEDE2000, kL=kC=kH=1",
+    "contrast": "WCAG 2.2, opaque original sRGB, compared at full precision"
+  },
+  "experimental_parameters": {
+    "candidate_lightness_percent_anchors": {
+      "surface_or_text": [
+        0,
+        15,
+        30,
+        45,
+        60,
+        75,
+        100,
+        8,
+        23,
+        38,
+        53,
+        68,
+        83,
+        90,
+        95,
+        4
+      ],
+      "accent": [
+        12,
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        6,
+        18,
+        30,
+        42,
+        54,
+        66,
+        78,
+        90,
+        96
+      ]
+    },
+    "candidate_algorithm": "HSL lightness sweep at source hue and saturation, followed by byte rounding and stable deduplication",
+    "normalization_delta_e": 10.0,
+    "status_floor_delta_e": 5.0,
+    "uniform_fidelity_weight": 0.09090909090909091
+  }
+}

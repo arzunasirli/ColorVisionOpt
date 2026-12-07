@@ -1,0 +1,28 @@
+{
+  "machado_2009": {
+    "doi": "10.1109/TVCG.2009.113",
+    "paper_url": "https://lume.ufrgs.br/bitstream/handle/10183/27630/000751721.pdf",
+    "scope_note": "Section 4 uses a spectral-shift approximation for tritanomaly and excludes physiological tritanopia. The requested severity-100 tritan endpoint is a modeling proxy."
+  },
+  "colorspacious": {
+    "tutorial_url": "https://colorspacious.readthedocs.io/en/latest/tutorial.html#simulating-colorblindness",
+    "reference_url": "https://colorspacious.readthedocs.io/en/latest/reference.html"
+  },
+  "sharma_2005": {
+    "doi": "10.1002/col.20070",
+    "reference_page": "https://www.hajim.rochester.edu/ece/sites/gsharma/ciede2000/",
+    "data_url": "https://www.hajim.rochester.edu/ece/sites/gsharma/ciede2000/dataNprograms/ciede2000testdata.txt",
+    "local_path": "data/raw/references/ciede2000testdata.txt",
+    "sha256": "44aebb39107128328add54fbef5ac8ee89909e50508f448a1580adea2058a4b8",
+    "cases": 34
+  },
+  "colour_science": {
+    "srgb_xyz_url": "https://colour.readthedocs.io/en/latest/generated/colour.sRGB_to_XYZ.html",
+    "xyz_lab_url": "https://colour.readthedocs.io/en/latest/generated/colour.XYZ_to_Lab.html",
+    "delta_e_url": "https://colour.readthedocs.io/en/latest/generated/colour.difference.delta_E_CIE2000.html"
+  },
+  "wcag_22": {
+    "recommendation_url": "https://www.w3.org/TR/2024/REC-WCAG22-20241212/",
+    "non_text_guidance_url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html"
+  }
+}

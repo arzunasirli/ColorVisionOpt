@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "instances": [
+    {
+      "id": "flatly-8",
+      "theme": "flatly",
+      "candidate_count": 8,
+      "graph": "graphs/flatly.json",
+      "candidate_rows": 88,
+      "pairwise_distance_rows": 2816,
+      "contrast_conflict_rows": 303
+    },
+    {
+      "id": "flatly-16",
+      "theme": "flatly",
+      "candidate_count": 16,
+      "graph": "graphs/flatly.json",
+      "candidate_rows": 176,
+      "pairwise_distance_rows": 11264,
+      "contrast_conflict_rows": 1244
+    },
+    {
+      "id": "darkly-8",
+      "theme": "darkly",
+      "candidate_count": 8,
+      "graph": "graphs/darkly.json",
+      "candidate_rows": 88,
+      "pairwise_distance_rows": 2816,
+      "contrast_conflict_rows": 305
+    },
+    {
+      "id": "darkly-16",
+      "theme": "darkly",
+      "candidate_count": 16,
+      "graph": "graphs/darkly.json",
+      "candidate_rows": 176,
+      "pairwise_distance_rows": 11264,
+      "contrast_conflict_rows": 1251
+    },
+    {
+      "id": "lux-8",
+      "theme": "lux",
+      "candidate_count": 8,
+      "graph": "graphs/lux.json",
+      "candidate_rows": 88,
+      "pairwise_distance_rows": 2816,
+      "contrast_conflict_rows": 300
+    },
+    {
+      "id": "lux-16",
+      "theme": "lux",
+      "candidate_count": 16,
+      "graph": "graphs/lux.json",
+      "candidate_rows": 176,
+      "pairwise_distance_rows": 11264,
+      "contrast_conflict_rows": 1234
+    }
+  ],
+  "table_files": [
+    "candidates.csv",
+    "fidelity.csv",
+    "pairwise_distances.csv",
+    "contrast_incompatibilities.csv"
+  ],
+  "partition_by": [
+    "theme",
+    "candidate_count"
+  ],
+  "scenarios": [
+    "normal",
+    "protanopia",
+    "deuteranopia",
+    "tritanopia"
+  ],
+  "original_metrics": "original_metrics.json",
+  "gamut_clipping": "gamut_clipping.json",
+  "power_costs": {
+    "status": "unavailable",
+    "future_lookup_key": "srgb_hex",
+    "future_value": "power_cost_w_per_pixel",
+    "lookup_scope": "one panel and operating condition"
+  }
+}

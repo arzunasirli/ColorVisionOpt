@@ -1,0 +1,310 @@
+{
+  "theme": "lux",
+  "bootstrap_color_mode": "light",
+  "nodes": [
+    {
+      "role": "background",
+      "original_srgb_hex": "#ffffff",
+      "solid_pixels": 260643,
+      "viewport_fraction": 0.5027835648148148,
+      "fidelity_weight": 0.09090909090909091,
+      "candidate_policy": "surface_or_text"
+    },
+    {
+      "role": "panel",
+      "original_srgb_hex": "#f8f9fa",
+      "solid_pixels": 209332,
+      "viewport_fraction": 0.40380401234567903,
+      "fidelity_weight": 0.09090909090909091,
+      "candidate_policy": "surface_or_text"
+    },
+    {
+      "role": "text-primary",
+      "original_srgb_hex": "#55595c",
+      "solid_pixels": 4361,
+      "viewport_fraction": 0.008412422839506172,
+      "fidelity_weight": 0.09090909090909091,
+      "candidate_policy": "surface_or_text"
+    },
+    {
+      "role": "text-secondary",
+      "original_srgb_hex": "#919aa1",
+      "solid_pixels": 1328,
+      "viewport_fraction": 0.0025617283950617282,
+      "fidelity_weight": 0.09090909090909091,
+      "candidate_policy": "surface_or_text"
+    },
+    {
+      "role": "button-background",
+      "original_srgb_hex": "#1a1a1a",
+      "solid_pixels": 6901,
+      "viewport_fraction": 0.013312114197530865,
+      "fidelity_weight": 0.09090909090909091,
+      "candidate_policy": "surface_or_text"
+    },
+    {
+      "role": "button-text",
+      "original_srgb_hex": "#ffffff",
+      "solid_pixels": 340,
+      "viewport_fraction": 0.0006558641975308642,
+      "fidelity_weight": 0.09090909090909091,
+      "candidate_policy": "surface_or_text"
+    },
+    {
+      "role": "success",
+      "original_srgb_hex": "#4bbf73",
+      "solid_pixels": 88,
+      "viewport_fraction": 0.00016975308641975308,
+      "fidelity_weight": 0.09090909090909091,
+      "candidate_policy": "accent"
+    },
+    {
+      "role": "danger",
+      "original_srgb_hex": "#d9534f",
+      "solid_pixels": 88,
+      "viewport_fraction": 0.00016975308641975308,
+      "fidelity_weight": 0.09090909090909091,
+      "candidate_policy": "accent"
+    },
+    {
+      "role": "warning",
+      "original_srgb_hex": "#f0ad4e",
+      "solid_pixels": 88,
+      "viewport_fraction": 0.00016975308641975308,
+      "fidelity_weight": 0.09090909090909091,
+      "candidate_policy": "accent"
+    },
+    {
+      "role": "info",
+      "original_srgb_hex": "#1f9bcf",
+      "solid_pixels": 88,
+      "viewport_fraction": 0.00016975308641975308,
+      "fidelity_weight": 0.09090909090909091,
+      "candidate_policy": "accent"
+    },
+    {
+      "role": "chart-series",
+      "original_srgb_hex": "#1f9bcf",
+      "solid_pixels": 25838,
+      "viewport_fraction": 0.04984182098765432,
+      "fidelity_weight": 0.09090909090909091,
+      "candidate_policy": "accent"
+    }
+  ],
+  "separation_edges": [
+    {
+      "id": "status-success-danger",
+      "left": "success",
+      "right": "danger",
+      "selectors": [
+        ".status-dot.status-success",
+        ".status-dot.status-danger"
+      ],
+      "normalization_delta_e": 10.0,
+      "critical_floor_delta_e": 5.0
+    },
+    {
+      "id": "status-success-warning",
+      "left": "success",
+      "right": "warning",
+      "selectors": [
+        ".status-dot.status-success",
+        ".status-dot.status-warning"
+      ],
+      "normalization_delta_e": 10.0,
+      "critical_floor_delta_e": 5.0
+    },
+    {
+      "id": "status-success-info",
+      "left": "success",
+      "right": "info",
+      "selectors": [
+        ".status-dot.status-success",
+        ".status-dot.status-info"
+      ],
+      "normalization_delta_e": 10.0,
+      "critical_floor_delta_e": 5.0
+    },
+    {
+      "id": "status-danger-warning",
+      "left": "danger",
+      "right": "warning",
+      "selectors": [
+        ".status-dot.status-danger",
+        ".status-dot.status-warning"
+      ],
+      "normalization_delta_e": 10.0,
+      "critical_floor_delta_e": 5.0
+    },
+    {
+      "id": "status-danger-info",
+      "left": "danger",
+      "right": "info",
+      "selectors": [
+        ".status-dot.status-danger",
+        ".status-dot.status-info"
+      ],
+      "normalization_delta_e": 10.0,
+      "critical_floor_delta_e": 5.0
+    },
+    {
+      "id": "status-warning-info",
+      "left": "warning",
+      "right": "info",
+      "selectors": [
+        ".status-dot.status-warning",
+        ".status-dot.status-info"
+      ],
+      "normalization_delta_e": 10.0,
+      "critical_floor_delta_e": 5.0
+    },
+    {
+      "id": "success-on-panel",
+      "left": "success",
+      "right": "panel",
+      "selectors": [
+        ".status-dot.status-success",
+        ".fixture-panel"
+      ],
+      "normalization_delta_e": 10.0,
+      "critical_floor_delta_e": null
+    },
+    {
+      "id": "danger-on-panel",
+      "left": "danger",
+      "right": "panel",
+      "selectors": [
+        ".status-dot.status-danger",
+        ".fixture-panel"
+      ],
+      "normalization_delta_e": 10.0,
+      "critical_floor_delta_e": null
+    },
+    {
+      "id": "warning-on-panel",
+      "left": "warning",
+      "right": "panel",
+      "selectors": [
+        ".status-dot.status-warning",
+        ".fixture-panel"
+      ],
+      "normalization_delta_e": 10.0,
+      "critical_floor_delta_e": null
+    },
+    {
+      "id": "info-on-panel",
+      "left": "info",
+      "right": "panel",
+      "selectors": [
+        ".status-dot.status-info",
+        ".fixture-panel"
+      ],
+      "normalization_delta_e": 10.0,
+      "critical_floor_delta_e": null
+    },
+    {
+      "id": "chart-series-on-panel",
+      "left": "chart-series",
+      "right": "panel",
+      "selectors": [
+        ".chart-bar",
+        ".fixture-panel"
+      ],
+      "normalization_delta_e": 10.0,
+      "critical_floor_delta_e": null
+    }
+  ],
+  "contrast_contexts": [
+    {
+      "id": "page-heading",
+      "foreground": "text-primary",
+      "background": "background",
+      "selector": ".fixture-header h1",
+      "font_px": 30,
+      "bold": true,
+      "large_text": true,
+      "criterion": "1.4.3",
+      "minimum_ratio": 3.0
+    },
+    {
+      "id": "page-subtitle",
+      "foreground": "text-secondary",
+      "background": "background",
+      "selector": ".fixture-header .muted",
+      "font_px": 16,
+      "bold": false,
+      "large_text": false,
+      "criterion": "1.4.3",
+      "minimum_ratio": 4.5
+    },
+    {
+      "id": "panel-headings",
+      "foreground": "text-primary",
+      "background": "panel",
+      "selector": ".fixture-panel h2",
+      "font_px": 20,
+      "bold": true,
+      "large_text": true,
+      "criterion": "1.4.3",
+      "minimum_ratio": 3.0
+    },
+    {
+      "id": "service-names",
+      "foreground": "text-primary",
+      "background": "panel",
+      "selector": ".status-row strong",
+      "font_px": 16,
+      "bold": true,
+      "large_text": false,
+      "criterion": "1.4.3",
+      "minimum_ratio": 4.5
+    },
+    {
+      "id": "status-labels",
+      "foreground": "text-secondary",
+      "background": "panel",
+      "selector": ".status-row .muted",
+      "font_px": 16,
+      "bold": false,
+      "large_text": false,
+      "criterion": "1.4.3",
+      "minimum_ratio": 4.5
+    },
+    {
+      "id": "chart-ticks",
+      "foreground": "text-secondary",
+      "background": "panel",
+      "selector": ".chart-labels",
+      "font_px": 16,
+      "bold": false,
+      "large_text": false,
+      "criterion": "1.4.3",
+      "minimum_ratio": 4.5
+    },
+    {
+      "id": "button-labels",
+      "foreground": "button-text",
+      "background": "button-background",
+      "selector": ".fixture-action",
+      "font_px": 15,
+      "bold": true,
+      "large_text": false,
+      "criterion": "1.4.3",
+      "minimum_ratio": 4.5
+    },
+    {
+      "id": "chart-bars",
+      "foreground": "chart-series",
+      "background": "panel",
+      "selector": ".chart-bar",
+      "font_px": null,
+      "bold": null,
+      "large_text": null,
+      "criterion": "1.4.11",
+      "minimum_ratio": 3.0
+    }
+  ],
+  "viewport_pixels": 518400,
+  "blended_pixels": 9305,
+  "unmapped_pixels": 0
+}

@@ -1,0 +1,1295 @@
+{
+  "flatly": {
+    "minimum_delta_e2000_by_scenario": {
+      "normal": 30.702304529193412,
+      "protanopia": 19.99751435158167,
+      "deuteranopia": 13.858581356899911,
+      "tritanopia": 9.036138501086212
+    },
+    "worst_separation": {
+      "edge_id": "status-success-info",
+      "scenario": "tritanopia",
+      "delta_e2000": 9.036138501086212,
+      "normalized_delta_e": 0.9036138501086212,
+      "critical_floor_delta_e": 5.0,
+      "below_critical_floor": false
+    },
+    "normal_vision_weighted_fidelity_delta_e2000": 0.0,
+    "failed_contrast_contexts": 4,
+    "status_pairs_below_floor": [],
+    "separation": [
+      {
+        "edge_id": "status-success-danger",
+        "scenario": "normal",
+        "delta_e2000": 65.05666222789488,
+        "normalized_delta_e": 6.505666222789488,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-success-danger",
+        "scenario": "protanopia",
+        "delta_e2000": 24.90067120304436,
+        "normalized_delta_e": 2.490067120304436,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-success-danger",
+        "scenario": "deuteranopia",
+        "delta_e2000": 22.795107118181296,
+        "normalized_delta_e": 2.2795107118181295,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-success-danger",
+        "scenario": "tritanopia",
+        "delta_e2000": 69.22752031802148,
+        "normalized_delta_e": 6.922752031802148,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-success-warning",
+        "scenario": "normal",
+        "delta_e2000": 45.82112529360762,
+        "normalized_delta_e": 4.582112529360762,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-success-warning",
+        "scenario": "protanopia",
+        "delta_e2000": 21.030948481910055,
+        "normalized_delta_e": 2.1030948481910055,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-success-warning",
+        "scenario": "deuteranopia",
+        "delta_e2000": 27.42301632667116,
+        "normalized_delta_e": 2.742301632667116,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-success-warning",
+        "scenario": "tritanopia",
+        "delta_e2000": 58.2890739834799,
+        "normalized_delta_e": 5.82890739834799,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-success-info",
+        "scenario": "normal",
+        "delta_e2000": 33.09716914961472,
+        "normalized_delta_e": 3.3097169149614722,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-success-info",
+        "scenario": "protanopia",
+        "delta_e2000": 32.80989662015081,
+        "normalized_delta_e": 3.280989662015081,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-success-info",
+        "scenario": "deuteranopia",
+        "delta_e2000": 25.692799953796708,
+        "normalized_delta_e": 2.569279995379671,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-success-info",
+        "scenario": "tritanopia",
+        "delta_e2000": 9.036138501086212,
+        "normalized_delta_e": 0.9036138501086212,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-danger-warning",
+        "scenario": "normal",
+        "delta_e2000": 30.702304529193412,
+        "normalized_delta_e": 3.070230452919341,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-danger-warning",
+        "scenario": "protanopia",
+        "delta_e2000": 22.840515549934324,
+        "normalized_delta_e": 2.2840515549934324,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-danger-warning",
+        "scenario": "deuteranopia",
+        "delta_e2000": 13.858581356899911,
+        "normalized_delta_e": 1.385858135689991,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-danger-warning",
+        "scenario": "tritanopia",
+        "delta_e2000": 15.750520404204583,
+        "normalized_delta_e": 1.5750520404204582,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-danger-info",
+        "scenario": "normal",
+        "delta_e2000": 50.333317924149945,
+        "normalized_delta_e": 5.0333317924149945,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-danger-info",
+        "scenario": "protanopia",
+        "delta_e2000": 45.98744828199775,
+        "normalized_delta_e": 4.598744828199775,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-danger-info",
+        "scenario": "deuteranopia",
+        "delta_e2000": 51.52920695874798,
+        "normalized_delta_e": 5.152920695874798,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-danger-info",
+        "scenario": "tritanopia",
+        "delta_e2000": 61.142718586947794,
+        "normalized_delta_e": 6.11427185869478,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-warning-info",
+        "scenario": "normal",
+        "delta_e2000": 51.473066119835586,
+        "normalized_delta_e": 5.147306611983558,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-warning-info",
+        "scenario": "protanopia",
+        "delta_e2000": 53.594628619090756,
+        "normalized_delta_e": 5.359462861909075,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-warning-info",
+        "scenario": "deuteranopia",
+        "delta_e2000": 58.57419281963703,
+        "normalized_delta_e": 5.857419281963702,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-warning-info",
+        "scenario": "tritanopia",
+        "delta_e2000": 52.91216329972143,
+        "normalized_delta_e": 5.291216329972142,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "success-on-panel",
+        "scenario": "normal",
+        "delta_e2000": 31.572098796606035,
+        "normalized_delta_e": 3.1572098796606034,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "success-on-panel",
+        "scenario": "protanopia",
+        "delta_e2000": 19.99751435158167,
+        "normalized_delta_e": 1.9997514351581671,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "success-on-panel",
+        "scenario": "deuteranopia",
+        "delta_e2000": 21.515427282887952,
+        "normalized_delta_e": 2.151542728288795,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "success-on-panel",
+        "scenario": "tritanopia",
+        "delta_e2000": 30.226139425862385,
+        "normalized_delta_e": 3.0226139425862386,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "danger-on-panel",
+        "scenario": "normal",
+        "delta_e2000": 42.116656246019886,
+        "normalized_delta_e": 4.211665624601989,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "danger-on-panel",
+        "scenario": "protanopia",
+        "delta_e2000": 43.59315192437672,
+        "normalized_delta_e": 4.359315192437672,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "danger-on-panel",
+        "scenario": "deuteranopia",
+        "delta_e2000": 36.1850256377946,
+        "normalized_delta_e": 3.6185025637794603,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "danger-on-panel",
+        "scenario": "tritanopia",
+        "delta_e2000": 43.663222553395165,
+        "normalized_delta_e": 4.366322255339517,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "warning-on-panel",
+        "scenario": "normal",
+        "delta_e2000": 33.69852072153429,
+        "normalized_delta_e": 3.369852072153429,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "warning-on-panel",
+        "scenario": "protanopia",
+        "delta_e2000": 34.92603020785824,
+        "normalized_delta_e": 3.492603020785824,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "warning-on-panel",
+        "scenario": "deuteranopia",
+        "delta_e2000": 32.32573639487903,
+        "normalized_delta_e": 3.232573639487903,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "warning-on-panel",
+        "scenario": "tritanopia",
+        "delta_e2000": 31.972476318311124,
+        "normalized_delta_e": 3.1972476318311123,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "info-on-panel",
+        "scenario": "normal",
+        "delta_e2000": 33.85802548326251,
+        "normalized_delta_e": 3.385802548326251,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "info-on-panel",
+        "scenario": "protanopia",
+        "delta_e2000": 31.16203923514979,
+        "normalized_delta_e": 3.116203923514979,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "info-on-panel",
+        "scenario": "deuteranopia",
+        "delta_e2000": 35.91883746108797,
+        "normalized_delta_e": 3.5918837461087967,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "info-on-panel",
+        "scenario": "tritanopia",
+        "delta_e2000": 32.835569124297486,
+        "normalized_delta_e": 3.2835569124297486,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "chart-series-on-panel",
+        "scenario": "normal",
+        "delta_e2000": 33.85802548326251,
+        "normalized_delta_e": 3.385802548326251,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "chart-series-on-panel",
+        "scenario": "protanopia",
+        "delta_e2000": 31.16203923514979,
+        "normalized_delta_e": 3.116203923514979,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "chart-series-on-panel",
+        "scenario": "deuteranopia",
+        "delta_e2000": 35.91883746108797,
+        "normalized_delta_e": 3.5918837461087967,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "chart-series-on-panel",
+        "scenario": "tritanopia",
+        "delta_e2000": 32.835569124297486,
+        "normalized_delta_e": 3.2835569124297486,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      }
+    ],
+    "contrast": [
+      {
+        "context_id": "page-heading",
+        "ratio": 15.426285095510265,
+        "minimum_ratio": 3.0,
+        "margin": 12.426285095510265,
+        "passes": true
+      },
+      {
+        "context_id": "page-subtitle",
+        "ratio": 2.5576692353696373,
+        "minimum_ratio": 4.5,
+        "margin": -1.9423307646303627,
+        "passes": false
+      },
+      {
+        "context_id": "panel-headings",
+        "ratio": 14.634395071362922,
+        "minimum_ratio": 3.0,
+        "margin": 11.634395071362922,
+        "passes": true
+      },
+      {
+        "context_id": "service-names",
+        "ratio": 14.634395071362922,
+        "minimum_ratio": 4.5,
+        "margin": 10.134395071362922,
+        "passes": true
+      },
+      {
+        "context_id": "status-labels",
+        "ratio": 2.4263743228214922,
+        "minimum_ratio": 4.5,
+        "margin": -2.0736256771785078,
+        "passes": false
+      },
+      {
+        "context_id": "chart-ticks",
+        "ratio": 2.4263743228214922,
+        "minimum_ratio": 4.5,
+        "margin": -2.0736256771785078,
+        "passes": false
+      },
+      {
+        "context_id": "button-labels",
+        "ratio": 10.983368598577295,
+        "minimum_ratio": 4.5,
+        "margin": 6.483368598577295,
+        "passes": true
+      },
+      {
+        "context_id": "chart-bars",
+        "ratio": 2.991199038522391,
+        "minimum_ratio": 3.0,
+        "margin": -0.008800961477609004,
+        "passes": false
+      }
+    ]
+  },
+  "darkly": {
+    "minimum_delta_e2000_by_scenario": {
+      "normal": 30.702304529193412,
+      "protanopia": 16.856820586062355,
+      "deuteranopia": 13.858581356899911,
+      "tritanopia": 9.386929535485981
+    },
+    "worst_separation": {
+      "edge_id": "status-success-info",
+      "scenario": "tritanopia",
+      "delta_e2000": 9.386929535485981,
+      "normalized_delta_e": 0.9386929535485982,
+      "critical_floor_delta_e": 5.0,
+      "below_critical_floor": false
+    },
+    "normal_vision_weighted_fidelity_delta_e2000": 0.0,
+    "failed_contrast_contexts": 3,
+    "status_pairs_below_floor": [],
+    "separation": [
+      {
+        "edge_id": "status-success-danger",
+        "scenario": "normal",
+        "delta_e2000": 67.78566345086276,
+        "normalized_delta_e": 6.778566345086276,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-success-danger",
+        "scenario": "protanopia",
+        "delta_e2000": 22.988112950086983,
+        "normalized_delta_e": 2.298811295008698,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-success-danger",
+        "scenario": "deuteranopia",
+        "delta_e2000": 17.78232755989821,
+        "normalized_delta_e": 1.778232755989821,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-success-danger",
+        "scenario": "tritanopia",
+        "delta_e2000": 69.64833056366903,
+        "normalized_delta_e": 6.964833056366904,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-success-warning",
+        "scenario": "normal",
+        "delta_e2000": 46.199674060618364,
+        "normalized_delta_e": 4.6199674060618365,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-success-warning",
+        "scenario": "protanopia",
+        "delta_e2000": 16.856820586062355,
+        "normalized_delta_e": 1.6856820586062355,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-success-warning",
+        "scenario": "deuteranopia",
+        "delta_e2000": 23.29107196477501,
+        "normalized_delta_e": 2.329107196477501,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-success-warning",
+        "scenario": "tritanopia",
+        "delta_e2000": 58.655423982971875,
+        "normalized_delta_e": 5.865542398297188,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-success-info",
+        "scenario": "normal",
+        "delta_e2000": 37.46695415390916,
+        "normalized_delta_e": 3.7466954153909158,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-success-info",
+        "scenario": "protanopia",
+        "delta_e2000": 38.25241481805787,
+        "normalized_delta_e": 3.8252414818057874,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-success-info",
+        "scenario": "deuteranopia",
+        "delta_e2000": 33.328637471019746,
+        "normalized_delta_e": 3.3328637471019746,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-success-info",
+        "scenario": "tritanopia",
+        "delta_e2000": 9.386929535485981,
+        "normalized_delta_e": 0.9386929535485982,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-danger-warning",
+        "scenario": "normal",
+        "delta_e2000": 30.702304529193412,
+        "normalized_delta_e": 3.070230452919341,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-danger-warning",
+        "scenario": "protanopia",
+        "delta_e2000": 22.840515549934324,
+        "normalized_delta_e": 2.2840515549934324,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-danger-warning",
+        "scenario": "deuteranopia",
+        "delta_e2000": 13.858581356899911,
+        "normalized_delta_e": 1.385858135689991,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-danger-warning",
+        "scenario": "tritanopia",
+        "delta_e2000": 15.750520404204583,
+        "normalized_delta_e": 1.5750520404204582,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-danger-info",
+        "scenario": "normal",
+        "delta_e2000": 50.333317924149945,
+        "normalized_delta_e": 5.0333317924149945,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-danger-info",
+        "scenario": "protanopia",
+        "delta_e2000": 45.98744828199775,
+        "normalized_delta_e": 4.598744828199775,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-danger-info",
+        "scenario": "deuteranopia",
+        "delta_e2000": 51.52920695874798,
+        "normalized_delta_e": 5.152920695874798,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-danger-info",
+        "scenario": "tritanopia",
+        "delta_e2000": 61.142718586947794,
+        "normalized_delta_e": 6.11427185869478,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-warning-info",
+        "scenario": "normal",
+        "delta_e2000": 51.473066119835586,
+        "normalized_delta_e": 5.147306611983558,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-warning-info",
+        "scenario": "protanopia",
+        "delta_e2000": 53.594628619090756,
+        "normalized_delta_e": 5.359462861909075,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-warning-info",
+        "scenario": "deuteranopia",
+        "delta_e2000": 58.57419281963703,
+        "normalized_delta_e": 5.857419281963702,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-warning-info",
+        "scenario": "tritanopia",
+        "delta_e2000": 52.91216329972143,
+        "normalized_delta_e": 5.291216329972142,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "success-on-panel",
+        "scenario": "normal",
+        "delta_e2000": 53.05177101736687,
+        "normalized_delta_e": 5.305177101736687,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "success-on-panel",
+        "scenario": "protanopia",
+        "delta_e2000": 52.36329230824047,
+        "normalized_delta_e": 5.2363292308240466,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "success-on-panel",
+        "scenario": "deuteranopia",
+        "delta_e2000": 44.645604751805465,
+        "normalized_delta_e": 4.464560475180546,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "success-on-panel",
+        "scenario": "tritanopia",
+        "delta_e2000": 53.76378133181133,
+        "normalized_delta_e": 5.376378133181133,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "danger-on-panel",
+        "scenario": "normal",
+        "delta_e2000": 41.90718980225762,
+        "normalized_delta_e": 4.190718980225762,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "danger-on-panel",
+        "scenario": "protanopia",
+        "delta_e2000": 29.35028804585387,
+        "normalized_delta_e": 2.9350288045853867,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "danger-on-panel",
+        "scenario": "deuteranopia",
+        "delta_e2000": 43.117624348874735,
+        "normalized_delta_e": 4.3117624348874735,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "danger-on-panel",
+        "scenario": "tritanopia",
+        "delta_e2000": 42.94024998777726,
+        "normalized_delta_e": 4.294024998777726,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "warning-on-panel",
+        "scenario": "normal",
+        "delta_e2000": 58.47890988332105,
+        "normalized_delta_e": 5.8478909883321055,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "warning-on-panel",
+        "scenario": "protanopia",
+        "delta_e2000": 52.81179115744784,
+        "normalized_delta_e": 5.281179115744784,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "warning-on-panel",
+        "scenario": "deuteranopia",
+        "delta_e2000": 61.507186034771415,
+        "normalized_delta_e": 6.1507186034771415,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "warning-on-panel",
+        "scenario": "tritanopia",
+        "delta_e2000": 54.686370855983235,
+        "normalized_delta_e": 5.468637085598323,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "info-on-panel",
+        "scenario": "normal",
+        "delta_e2000": 43.37342172249135,
+        "normalized_delta_e": 4.337342172249135,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "info-on-panel",
+        "scenario": "protanopia",
+        "delta_e2000": 46.337451669077204,
+        "normalized_delta_e": 4.633745166907721,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "info-on-panel",
+        "scenario": "deuteranopia",
+        "delta_e2000": 41.6780087420688,
+        "normalized_delta_e": 4.16780087420688,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "info-on-panel",
+        "scenario": "tritanopia",
+        "delta_e2000": 46.4129171969876,
+        "normalized_delta_e": 4.64129171969876,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "chart-series-on-panel",
+        "scenario": "normal",
+        "delta_e2000": 43.37342172249135,
+        "normalized_delta_e": 4.337342172249135,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "chart-series-on-panel",
+        "scenario": "protanopia",
+        "delta_e2000": 46.337451669077204,
+        "normalized_delta_e": 4.633745166907721,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "chart-series-on-panel",
+        "scenario": "deuteranopia",
+        "delta_e2000": 41.6780087420688,
+        "normalized_delta_e": 4.16780087420688,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "chart-series-on-panel",
+        "scenario": "tritanopia",
+        "delta_e2000": 46.4129171969876,
+        "normalized_delta_e": 4.64129171969876,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      }
+    ],
+    "contrast": [
+      {
+        "context_id": "page-heading",
+        "ratio": 12.218183010872,
+        "minimum_ratio": 3.0,
+        "margin": 9.218183010872,
+        "passes": true
+      },
+      {
+        "context_id": "page-subtitle",
+        "ratio": 4.488150949135477,
+        "minimum_ratio": 4.5,
+        "margin": -0.011849050864523036,
+        "passes": false
+      },
+      {
+        "context_id": "panel-headings",
+        "ratio": 11.172390022891951,
+        "minimum_ratio": 3.0,
+        "margin": 8.172390022891951,
+        "passes": true
+      },
+      {
+        "context_id": "service-names",
+        "ratio": 11.172390022891951,
+        "minimum_ratio": 4.5,
+        "margin": 6.6723900228919515,
+        "passes": true
+      },
+      {
+        "context_id": "status-labels",
+        "ratio": 4.103995892084413,
+        "minimum_ratio": 4.5,
+        "margin": -0.39600410791558716,
+        "passes": false
+      },
+      {
+        "context_id": "chart-ticks",
+        "ratio": 4.103995892084413,
+        "minimum_ratio": 4.5,
+        "margin": -0.39600410791558716,
+        "passes": false
+      },
+      {
+        "context_id": "button-labels",
+        "ratio": 7.163881058134201,
+        "minimum_ratio": 4.5,
+        "margin": 2.6638810581342014,
+        "passes": true
+      },
+      {
+        "context_id": "chart-bars",
+        "ratio": 4.6139971957353945,
+        "minimum_ratio": 3.0,
+        "margin": 1.6139971957353945,
+        "passes": true
+      }
+    ]
+  },
+  "lux": {
+    "minimum_delta_e2000_by_scenario": {
+      "normal": 29.806083404923005,
+      "protanopia": 6.674134314855107,
+      "deuteranopia": 9.720745310675703,
+      "tritanopia": 8.900427938607894
+    },
+    "worst_separation": {
+      "edge_id": "status-success-warning",
+      "scenario": "protanopia",
+      "delta_e2000": 6.674134314855107,
+      "normalized_delta_e": 0.6674134314855107,
+      "critical_floor_delta_e": 5.0,
+      "below_critical_floor": false
+    },
+    "normal_vision_weighted_fidelity_delta_e2000": 0.0,
+    "failed_contrast_contexts": 4,
+    "status_pairs_below_floor": [],
+    "separation": [
+      {
+        "edge_id": "status-success-danger",
+        "scenario": "normal",
+        "delta_e2000": 67.39978586564764,
+        "normalized_delta_e": 6.739978586564765,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-success-danger",
+        "scenario": "protanopia",
+        "delta_e2000": 23.9476747386954,
+        "normalized_delta_e": 2.39476747386954,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-success-danger",
+        "scenario": "deuteranopia",
+        "delta_e2000": 9.720745310675703,
+        "normalized_delta_e": 0.9720745310675702,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-success-danger",
+        "scenario": "tritanopia",
+        "delta_e2000": 67.92775275078492,
+        "normalized_delta_e": 6.792775275078492,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-success-warning",
+        "scenario": "normal",
+        "delta_e2000": 39.36533045467573,
+        "normalized_delta_e": 3.9365330454675727,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-success-warning",
+        "scenario": "protanopia",
+        "delta_e2000": 6.674134314855107,
+        "normalized_delta_e": 0.6674134314855107,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-success-warning",
+        "scenario": "deuteranopia",
+        "delta_e2000": 13.508679325837546,
+        "normalized_delta_e": 1.3508679325837547,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-success-warning",
+        "scenario": "tritanopia",
+        "delta_e2000": 54.52470169239735,
+        "normalized_delta_e": 5.452470169239735,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-success-info",
+        "scenario": "normal",
+        "delta_e2000": 42.2682956171251,
+        "normalized_delta_e": 4.22682956171251,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-success-info",
+        "scenario": "protanopia",
+        "delta_e2000": 42.89923606017976,
+        "normalized_delta_e": 4.289923606017976,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-success-info",
+        "scenario": "deuteranopia",
+        "delta_e2000": 41.75410450067076,
+        "normalized_delta_e": 4.175410450067076,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-success-info",
+        "scenario": "tritanopia",
+        "delta_e2000": 8.900427938607894,
+        "normalized_delta_e": 0.8900427938607894,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-danger-warning",
+        "scenario": "normal",
+        "delta_e2000": 34.10614620556385,
+        "normalized_delta_e": 3.410614620556385,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-danger-warning",
+        "scenario": "protanopia",
+        "delta_e2000": 26.648599301685614,
+        "normalized_delta_e": 2.6648599301685616,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-danger-warning",
+        "scenario": "deuteranopia",
+        "delta_e2000": 17.501467248286577,
+        "normalized_delta_e": 1.7501467248286577,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-danger-warning",
+        "scenario": "tritanopia",
+        "delta_e2000": 20.02010844079321,
+        "normalized_delta_e": 2.002010844079321,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-danger-info",
+        "scenario": "normal",
+        "delta_e2000": 53.21001404161268,
+        "normalized_delta_e": 5.321001404161268,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-danger-info",
+        "scenario": "protanopia",
+        "delta_e2000": 38.47635999494219,
+        "normalized_delta_e": 3.8476359994942193,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-danger-info",
+        "scenario": "deuteranopia",
+        "delta_e2000": 45.25907536313676,
+        "normalized_delta_e": 4.525907536313676,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-danger-info",
+        "scenario": "tritanopia",
+        "delta_e2000": 60.933490438232525,
+        "normalized_delta_e": 6.0933490438232525,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-warning-info",
+        "scenario": "normal",
+        "delta_e2000": 51.697626423974036,
+        "normalized_delta_e": 5.169762642397403,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-warning-info",
+        "scenario": "protanopia",
+        "delta_e2000": 48.605705358008514,
+        "normalized_delta_e": 4.860570535800852,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-warning-info",
+        "scenario": "deuteranopia",
+        "delta_e2000": 54.124001070911,
+        "normalized_delta_e": 5.4124001070911,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "status-warning-info",
+        "scenario": "tritanopia",
+        "delta_e2000": 50.91793856640555,
+        "normalized_delta_e": 5.091793856640555,
+        "critical_floor_delta_e": 5.0,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "success-on-panel",
+        "scenario": "normal",
+        "delta_e2000": 32.16761872199586,
+        "normalized_delta_e": 3.216761872199586,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "success-on-panel",
+        "scenario": "protanopia",
+        "delta_e2000": 26.92482977086717,
+        "normalized_delta_e": 2.692482977086717,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "success-on-panel",
+        "scenario": "deuteranopia",
+        "delta_e2000": 26.397316287568614,
+        "normalized_delta_e": 2.6397316287568615,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "success-on-panel",
+        "scenario": "tritanopia",
+        "delta_e2000": 30.385152237087556,
+        "normalized_delta_e": 3.038515223708756,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "danger-on-panel",
+        "scenario": "normal",
+        "delta_e2000": 41.688008829321475,
+        "normalized_delta_e": 4.168800882932148,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "danger-on-panel",
+        "scenario": "protanopia",
+        "delta_e2000": 41.461084232459214,
+        "normalized_delta_e": 4.146108423245922,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "danger-on-panel",
+        "scenario": "deuteranopia",
+        "delta_e2000": 35.25237680811391,
+        "normalized_delta_e": 3.525237680811391,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "danger-on-panel",
+        "scenario": "tritanopia",
+        "delta_e2000": 39.633797273641726,
+        "normalized_delta_e": 3.9633797273641727,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "warning-on-panel",
+        "scenario": "normal",
+        "delta_e2000": 29.806083404923005,
+        "normalized_delta_e": 2.9806083404923003,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "warning-on-panel",
+        "scenario": "protanopia",
+        "delta_e2000": 30.866222791443477,
+        "normalized_delta_e": 3.086622279144348,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "warning-on-panel",
+        "scenario": "deuteranopia",
+        "delta_e2000": 28.9922179420712,
+        "normalized_delta_e": 2.89922179420712,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "warning-on-panel",
+        "scenario": "tritanopia",
+        "delta_e2000": 29.005988910550702,
+        "normalized_delta_e": 2.90059889105507,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "info-on-panel",
+        "scenario": "normal",
+        "delta_e2000": 33.54864312602535,
+        "normalized_delta_e": 3.3548643126025346,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "info-on-panel",
+        "scenario": "protanopia",
+        "delta_e2000": 29.798333312328694,
+        "normalized_delta_e": 2.9798333312328693,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "info-on-panel",
+        "scenario": "deuteranopia",
+        "delta_e2000": 35.01400280443563,
+        "normalized_delta_e": 3.501400280443563,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "info-on-panel",
+        "scenario": "tritanopia",
+        "delta_e2000": 32.95244117526738,
+        "normalized_delta_e": 3.295244117526738,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "chart-series-on-panel",
+        "scenario": "normal",
+        "delta_e2000": 33.54864312602535,
+        "normalized_delta_e": 3.3548643126025346,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "chart-series-on-panel",
+        "scenario": "protanopia",
+        "delta_e2000": 29.798333312328694,
+        "normalized_delta_e": 2.9798333312328693,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "chart-series-on-panel",
+        "scenario": "deuteranopia",
+        "delta_e2000": 35.01400280443563,
+        "normalized_delta_e": 3.501400280443563,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      },
+      {
+        "edge_id": "chart-series-on-panel",
+        "scenario": "tritanopia",
+        "delta_e2000": 32.95244117526738,
+        "normalized_delta_e": 3.295244117526738,
+        "critical_floor_delta_e": null,
+        "below_critical_floor": false
+      }
+    ],
+    "contrast": [
+      {
+        "context_id": "page-heading",
+        "ratio": 7.071298189571761,
+        "minimum_ratio": 3.0,
+        "margin": 4.071298189571761,
+        "passes": true
+      },
+      {
+        "context_id": "page-subtitle",
+        "ratio": 2.860711656972785,
+        "minimum_ratio": 4.5,
+        "margin": -1.6392883430272152,
+        "passes": false
+      },
+      {
+        "context_id": "panel-headings",
+        "ratio": 6.708301495330528,
+        "minimum_ratio": 3.0,
+        "margin": 3.708301495330528,
+        "passes": true
+      },
+      {
+        "context_id": "service-names",
+        "ratio": 6.708301495330528,
+        "minimum_ratio": 4.5,
+        "margin": 2.208301495330528,
+        "passes": true
+      },
+      {
+        "context_id": "status-labels",
+        "ratio": 2.713860421623966,
+        "minimum_ratio": 4.5,
+        "margin": -1.786139578376034,
+        "passes": false
+      },
+      {
+        "context_id": "chart-ticks",
+        "ratio": 2.713860421623966,
+        "minimum_ratio": 4.5,
+        "margin": -1.786139578376034,
+        "passes": false
+      },
+      {
+        "context_id": "button-labels",
+        "ratio": 17.40432753274219,
+        "minimum_ratio": 4.5,
+        "margin": 12.90432753274219,
+        "passes": true
+      },
+      {
+        "context_id": "chart-bars",
+        "ratio": 2.9967802885953376,
+        "minimum_ratio": 3.0,
+        "margin": -0.003219711404662373,
+        "passes": false
+      }
+    ]
+  }
+}

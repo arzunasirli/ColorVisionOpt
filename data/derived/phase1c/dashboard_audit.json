@@ -1,0 +1,535 @@
+{
+  "browser_version": "159.0.8154.6",
+  "themes": {
+    "flatly": {
+      "role_element_counts": {
+        "background": 1,
+        "panel": 2,
+        "text-primary": 7,
+        "text-secondary": 6,
+        "button-background": 2,
+        "button-text": 2,
+        "success": 1,
+        "danger": 1,
+        "warning": 1,
+        "info": 1,
+        "chart-series": 5
+      },
+      "contrast_context_element_counts": {
+        "page-heading": 1,
+        "page-subtitle": 1,
+        "panel-headings": 2,
+        "service-names": 4,
+        "status-labels": 4,
+        "chart-ticks": 1,
+        "button-labels": 2,
+        "chart-bars": 5
+      },
+      "contrast_context_observations": {
+        "page-heading": [
+          {
+            "foreground": "rgb(33, 37, 41)",
+            "background": "rgb(255, 255, 255)",
+            "font_px": 30,
+            "bold": true
+          }
+        ],
+        "page-subtitle": [
+          {
+            "foreground": "rgb(149, 165, 166)",
+            "background": "rgb(255, 255, 255)",
+            "font_px": 16,
+            "bold": false
+          }
+        ],
+        "panel-headings": [
+          {
+            "foreground": "rgb(33, 37, 41)",
+            "background": "rgb(248, 249, 250)",
+            "font_px": 20,
+            "bold": true
+          },
+          {
+            "foreground": "rgb(33, 37, 41)",
+            "background": "rgb(248, 249, 250)",
+            "font_px": 20,
+            "bold": true
+          }
+        ],
+        "service-names": [
+          {
+            "foreground": "rgb(33, 37, 41)",
+            "background": "rgb(248, 249, 250)",
+            "font_px": 16,
+            "bold": true
+          },
+          {
+            "foreground": "rgb(33, 37, 41)",
+            "background": "rgb(248, 249, 250)",
+            "font_px": 16,
+            "bold": true
+          },
+          {
+            "foreground": "rgb(33, 37, 41)",
+            "background": "rgb(248, 249, 250)",
+            "font_px": 16,
+            "bold": true
+          },
+          {
+            "foreground": "rgb(33, 37, 41)",
+            "background": "rgb(248, 249, 250)",
+            "font_px": 16,
+            "bold": true
+          }
+        ],
+        "status-labels": [
+          {
+            "foreground": "rgb(149, 165, 166)",
+            "background": "rgb(248, 249, 250)",
+            "font_px": 16,
+            "bold": false
+          },
+          {
+            "foreground": "rgb(149, 165, 166)",
+            "background": "rgb(248, 249, 250)",
+            "font_px": 16,
+            "bold": false
+          },
+          {
+            "foreground": "rgb(149, 165, 166)",
+            "background": "rgb(248, 249, 250)",
+            "font_px": 16,
+            "bold": false
+          },
+          {
+            "foreground": "rgb(149, 165, 166)",
+            "background": "rgb(248, 249, 250)",
+            "font_px": 16,
+            "bold": false
+          }
+        ],
+        "chart-ticks": [
+          {
+            "foreground": "rgb(149, 165, 166)",
+            "background": "rgb(248, 249, 250)",
+            "font_px": 16,
+            "bold": false
+          }
+        ],
+        "button-labels": [
+          {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(44, 62, 80)",
+            "font_px": 15,
+            "bold": true
+          },
+          {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(44, 62, 80)",
+            "font_px": 15,
+            "bold": true
+          }
+        ],
+        "chart-bars": [
+          {
+            "foreground": "rgb(52, 152, 219)",
+            "background": "rgb(248, 249, 250)",
+            "font_px": 16,
+            "bold": false
+          },
+          {
+            "foreground": "rgb(52, 152, 219)",
+            "background": "rgb(248, 249, 250)",
+            "font_px": 16,
+            "bold": false
+          },
+          {
+            "foreground": "rgb(52, 152, 219)",
+            "background": "rgb(248, 249, 250)",
+            "font_px": 16,
+            "bold": false
+          },
+          {
+            "foreground": "rgb(52, 152, 219)",
+            "background": "rgb(248, 249, 250)",
+            "font_px": 16,
+            "bold": false
+          },
+          {
+            "foreground": "rgb(52, 152, 219)",
+            "background": "rgb(248, 249, 250)",
+            "font_px": 16,
+            "bold": false
+          }
+        ]
+      },
+      "shared_original_rgb_groups": {
+        "#ffffff": [
+          "background",
+          "button-text"
+        ],
+        "#3498db": [
+          "info",
+          "chart-series"
+        ]
+      },
+      "solid_pixels_ambiguous_under_rgb_only": 286909,
+      "solid_role_pixels": 509095,
+      "blended_pixels": 9305,
+      "unmapped_pixels": 0,
+      "replayed_pngs_match_phase1a": true
+    },
+    "darkly": {
+      "role_element_counts": {
+        "background": 1,
+        "panel": 2,
+        "text-primary": 7,
+        "text-secondary": 6,
+        "button-background": 2,
+        "button-text": 2,
+        "success": 1,
+        "danger": 1,
+        "warning": 1,
+        "info": 1,
+        "chart-series": 5
+      },
+      "contrast_context_element_counts": {
+        "page-heading": 1,
+        "page-subtitle": 1,
+        "panel-headings": 2,
+        "service-names": 4,
+        "status-labels": 4,
+        "chart-ticks": 1,
+        "button-labels": 2,
+        "chart-bars": 5
+      },
+      "contrast_context_observations": {
+        "page-heading": [
+          {
+            "foreground": "rgb(222, 226, 230)",
+            "background": "rgb(34, 34, 34)",
+            "font_px": 30,
+            "bold": true
+          }
+        ],
+        "page-subtitle": [
+          {
+            "foreground": "rgb(136, 136, 136)",
+            "background": "rgb(34, 34, 34)",
+            "font_px": 16,
+            "bold": false
+          }
+        ],
+        "panel-headings": [
+          {
+            "foreground": "rgb(222, 226, 230)",
+            "background": "rgb(41, 41, 41)",
+            "font_px": 20,
+            "bold": true
+          },
+          {
+            "foreground": "rgb(222, 226, 230)",
+            "background": "rgb(41, 41, 41)",
+            "font_px": 20,
+            "bold": true
+          }
+        ],
+        "service-names": [
+          {
+            "foreground": "rgb(222, 226, 230)",
+            "background": "rgb(41, 41, 41)",
+            "font_px": 16,
+            "bold": true
+          },
+          {
+            "foreground": "rgb(222, 226, 230)",
+            "background": "rgb(41, 41, 41)",
+            "font_px": 16,
+            "bold": true
+          },
+          {
+            "foreground": "rgb(222, 226, 230)",
+            "background": "rgb(41, 41, 41)",
+            "font_px": 16,
+            "bold": true
+          },
+          {
+            "foreground": "rgb(222, 226, 230)",
+            "background": "rgb(41, 41, 41)",
+            "font_px": 16,
+            "bold": true
+          }
+        ],
+        "status-labels": [
+          {
+            "foreground": "rgb(136, 136, 136)",
+            "background": "rgb(41, 41, 41)",
+            "font_px": 16,
+            "bold": false
+          },
+          {
+            "foreground": "rgb(136, 136, 136)",
+            "background": "rgb(41, 41, 41)",
+            "font_px": 16,
+            "bold": false
+          },
+          {
+            "foreground": "rgb(136, 136, 136)",
+            "background": "rgb(41, 41, 41)",
+            "font_px": 16,
+            "bold": false
+          },
+          {
+            "foreground": "rgb(136, 136, 136)",
+            "background": "rgb(41, 41, 41)",
+            "font_px": 16,
+            "bold": false
+          }
+        ],
+        "chart-ticks": [
+          {
+            "foreground": "rgb(136, 136, 136)",
+            "background": "rgb(41, 41, 41)",
+            "font_px": 16,
+            "bold": false
+          }
+        ],
+        "button-labels": [
+          {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(55, 90, 127)",
+            "font_px": 15,
+            "bold": true
+          },
+          {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(55, 90, 127)",
+            "font_px": 15,
+            "bold": true
+          }
+        ],
+        "chart-bars": [
+          {
+            "foreground": "rgb(52, 152, 219)",
+            "background": "rgb(41, 41, 41)",
+            "font_px": 16,
+            "bold": false
+          },
+          {
+            "foreground": "rgb(52, 152, 219)",
+            "background": "rgb(41, 41, 41)",
+            "font_px": 16,
+            "bold": false
+          },
+          {
+            "foreground": "rgb(52, 152, 219)",
+            "background": "rgb(41, 41, 41)",
+            "font_px": 16,
+            "bold": false
+          },
+          {
+            "foreground": "rgb(52, 152, 219)",
+            "background": "rgb(41, 41, 41)",
+            "font_px": 16,
+            "bold": false
+          },
+          {
+            "foreground": "rgb(52, 152, 219)",
+            "background": "rgb(41, 41, 41)",
+            "font_px": 16,
+            "bold": false
+          }
+        ]
+      },
+      "shared_original_rgb_groups": {
+        "#3498db": [
+          "info",
+          "chart-series"
+        ]
+      },
+      "solid_pixels_ambiguous_under_rgb_only": 25926,
+      "solid_role_pixels": 509095,
+      "blended_pixels": 9305,
+      "unmapped_pixels": 0,
+      "replayed_pngs_match_phase1a": true
+    },
+    "lux": {
+      "role_element_counts": {
+        "background": 1,
+        "panel": 2,
+        "text-primary": 7,
+        "text-secondary": 6,
+        "button-background": 2,
+        "button-text": 2,
+        "success": 1,
+        "danger": 1,
+        "warning": 1,
+        "info": 1,
+        "chart-series": 5
+      },
+      "contrast_context_element_counts": {
+        "page-heading": 1,
+        "page-subtitle": 1,
+        "panel-headings": 2,
+        "service-names": 4,
+        "status-labels": 4,
+        "chart-ticks": 1,
+        "button-labels": 2,
+        "chart-bars": 5
+      },
+      "contrast_context_observations": {
+        "page-heading": [
+          {
+            "foreground": "rgb(85, 89, 92)",
+            "background": "rgb(255, 255, 255)",
+            "font_px": 30,
+            "bold": true
+          }
+        ],
+        "page-subtitle": [
+          {
+            "foreground": "rgb(145, 154, 161)",
+            "background": "rgb(255, 255, 255)",
+            "font_px": 16,
+            "bold": false
+          }
+        ],
+        "panel-headings": [
+          {
+            "foreground": "rgb(85, 89, 92)",
+            "background": "rgb(248, 249, 250)",
+            "font_px": 20,
+            "bold": true
+          },
+          {
+            "foreground": "rgb(85, 89, 92)",
+            "background": "rgb(248, 249, 250)",
+            "font_px": 20,
+            "bold": true
+          }
+        ],
+        "service-names": [
+          {
+            "foreground": "rgb(85, 89, 92)",
+            "background": "rgb(248, 249, 250)",
+            "font_px": 16,
+            "bold": true
+          },
+          {
+            "foreground": "rgb(85, 89, 92)",
+            "background": "rgb(248, 249, 250)",
+            "font_px": 16,
+            "bold": true
+          },
+          {
+            "foreground": "rgb(85, 89, 92)",
+            "background": "rgb(248, 249, 250)",
+            "font_px": 16,
+            "bold": true
+          },
+          {
+            "foreground": "rgb(85, 89, 92)",
+            "background": "rgb(248, 249, 250)",
+            "font_px": 16,
+            "bold": true
+          }
+        ],
+        "status-labels": [
+          {
+            "foreground": "rgb(145, 154, 161)",
+            "background": "rgb(248, 249, 250)",
+            "font_px": 16,
+            "bold": false
+          },
+          {
+            "foreground": "rgb(145, 154, 161)",
+            "background": "rgb(248, 249, 250)",
+            "font_px": 16,
+            "bold": false
+          },
+          {
+            "foreground": "rgb(145, 154, 161)",
+            "background": "rgb(248, 249, 250)",
+            "font_px": 16,
+            "bold": false
+          },
+          {
+            "foreground": "rgb(145, 154, 161)",
+            "background": "rgb(248, 249, 250)",
+            "font_px": 16,
+            "bold": false
+          }
+        ],
+        "chart-ticks": [
+          {
+            "foreground": "rgb(145, 154, 161)",
+            "background": "rgb(248, 249, 250)",
+            "font_px": 16,
+            "bold": false
+          }
+        ],
+        "button-labels": [
+          {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(26, 26, 26)",
+            "font_px": 15,
+            "bold": true
+          },
+          {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(26, 26, 26)",
+            "font_px": 15,
+            "bold": true
+          }
+        ],
+        "chart-bars": [
+          {
+            "foreground": "rgb(31, 155, 207)",
+            "background": "rgb(248, 249, 250)",
+            "font_px": 16,
+            "bold": false
+          },
+          {
+            "foreground": "rgb(31, 155, 207)",
+            "background": "rgb(248, 249, 250)",
+            "font_px": 16,
+            "bold": false
+          },
+          {
+            "foreground": "rgb(31, 155, 207)",
+            "background": "rgb(248, 249, 250)",
+            "font_px": 16,
+            "bold": false
+          },
+          {
+            "foreground": "rgb(31, 155, 207)",
+            "background": "rgb(248, 249, 250)",
+            "font_px": 16,
+            "bold": false
+          },
+          {
+            "foreground": "rgb(31, 155, 207)",
+            "background": "rgb(248, 249, 250)",
+            "font_px": 16,
+            "bold": false
+          }
+        ]
+      },
+      "shared_original_rgb_groups": {
+        "#ffffff": [
+          "background",
+          "button-text"
+        ],
+        "#1f9bcf": [
+          "info",
+          "chart-series"
+        ]
+      },
+      "solid_pixels_ambiguous_under_rgb_only": 286909,
+      "solid_role_pixels": 509095,
+      "blended_pixels": 9305,
+      "unmapped_pixels": 0,
+      "replayed_pngs_match_phase1a": true
+    }
+  }
+}

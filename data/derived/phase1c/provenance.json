@@ -1,0 +1,25 @@
+{
+  "brettel_paper": "https://doi.org/10.1364/JOSAA.14.002647",
+  "daltonlens_revision": "1a01fc1bf8d8dd419af8343b80b05e98ba50a75d",
+  "daltonlens_url": "https://github.com/DaltonLens/libDaltonLens/tree/1a01fc1bf8d8dd419af8343b80b05e98ba50a75d",
+  "license": "Unlicense",
+  "daltonlens_method": "two half-plane projection, Smith\u2013Pokorny LMS, sRGB white neutral, severity 1",
+  "encoding": "normalized sRGB decoded to linear, projected as float, clipped to display gamut before CIELAB",
+  "machado_severity": 100,
+  "scipy": "1.15.3",
+  "files_sha256": {
+    "vendor/libDaltonLens/libDaltonLens.c": "6503e903876280e66e3fbaae983c0f647da502d1c555ac200e32cb04e2905999",
+    "vendor/libDaltonLens/libDaltonLens.h": "9e6668897e9cbabbc339cef0de7158dcf4676a006a48a554b45fd7625360c59d",
+    "vendor/libDaltonLens/LICENSE": "6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e",
+    "src/colorvisionopt/brettel.py": "00458dcebaf8a00b209f82a05e303938da9bf67ef632f4e76af1a45ee8bdb2de",
+    "src/colorvisionopt/brettel_adapter.c": "e48a5dfb8b43f57464763263edc92741434ee8aefdeefe219e863d4bb74dc127",
+    "experiments/run_phase1c.py": "6683afca001206c25c50374256e45308baf667679d53524a4982b02a14db79b5",
+    "solver_prototype/milp_prototype.py": "c77a43edcd8ac6669848bfcf4e26b530847b4f24c369650dc463b2c97b89ba7f",
+    "verification/enumeration_oracle.py": "4ee85e63c9532ff3da4a826c4888d793333fe25eaa9d040a815d8f7881360959",
+    "data/derived/phase1b/candidates.csv": "7e38775f73b827ae37b992d54a81dd7cd89bf44a49d13188d6758ebaca4fdcb1",
+    "data/derived/phase1b/provenance.json": "0cc50ee5000ebab7ce4dede674d0859aa7e1dc3c74066fa0c94b24a24f0c127d",
+    "data/derived/phase1b/graphs/flatly.json": "cd788b559b59d8d0cb231c0fe404fb86bf84637cd6138a0a4d32ce34b57044df",
+    "data/derived/phase1b/graphs/darkly.json": "ff57ea48bfcd63da00ae4b13ce84f8108e2ffb019468e4c2660386ac12699030",
+    "data/derived/phase1b/graphs/lux.json": "40036c88e8f63f264f323ebf8edf0a4b3c94827f8bbd0a626af3c205411678e8"
+  }
+}

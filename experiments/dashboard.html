@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>System monitoring</title>
+  <!-- bootswatch-css -->
+  <style>
+    body {
+      background: var(--paint-background, white);
+      color: var(--paint-text-primary, black);
+      font: 16px/1.5 Arial, sans-serif;
+      letter-spacing: normal;
+      margin: 0;
+    }
+    .fixture { width: 848px; margin: 48px auto 0; }
+    .fixture-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; }
+    .fixture h1 { font: bold 30px/1.2 Arial, sans-serif; margin: 0 0 6px; }
+    .fixture h2 { font: bold 20px/1.3 Arial, sans-serif; margin: 0 0 16px; }
+    .fixture p { margin: 0; }
+    .fixture h1, .fixture h2, .fixture strong { color: inherit; }
+    .fixture h1, .fixture h2 { letter-spacing: normal; text-transform: none; }
+    .muted { color: var(--paint-text-secondary, black); }
+    .fixture-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .fixture-panel { background: var(--paint-panel, white); border-radius: 12px; padding: 24px; }
+    .fixture-actions { display: flex; gap: 8px; }
+    .fixture-action {
+      background: var(--paint-button-background, black);
+      color: var(--paint-button-text, white);
+      border: 0;
+      border-radius: 6px;
+      padding: 9px 16px;
+      font: bold 15px/24px Arial, sans-serif;
+    }
+    .status-row { display: grid; grid-template-columns: 16px 1fr auto; gap: 12px; align-items: center; padding: 11px 0; }
+    .status-dot { background: var(--status-paint); width: 12px; height: 12px; border-radius: 50%; }
+    .status-success { --status-paint: var(--paint-success); }
+    .status-danger { --status-paint: var(--paint-danger); }
+    .status-warning { --status-paint: var(--paint-warning); }
+    .status-info { --status-paint: var(--paint-info); }
+    .chart { display: flex; align-items: end; gap: 14px; height: 174px; padding: 0 12px; margin: 12px 0 8px; }
+    .chart-bar { background: var(--paint-chart-series); flex: 1; }
+    .chart-labels { display: grid; grid-template-columns: repeat(5, 1fr); text-align: center; }
+    .theme-probes { position: fixed; visibility: hidden; pointer-events: none; }
+  </style>
+</head>
+<body>
+  <div class="theme-probes" aria-hidden="true">
+    <span id="probe-background" class="bg-body"></span>
+    <span id="probe-panel" class="bg-body-tertiary"></span>
+    <span id="probe-text-primary" class="text-body"></span>
+    <span id="probe-text-secondary" style="color: var(--bs-gray-600)"></span>
+    <button id="probe-button" class="btn btn-primary" type="button"></button>
+    <span id="probe-success" class="bg-success"></span>
+    <span id="probe-danger" class="bg-danger"></span>
+    <span id="probe-warning" class="bg-warning"></span>
+    <span id="probe-info" class="bg-info"></span>
+  </div>
+  <main class="fixture">
+    <header class="fixture-header">
+      <div>
+        <h1>System monitoring</h1>
+        <p class="muted">Service health and request traffic</p>
+      </div>
+      <div class="fixture-actions">
+        <button class="fixture-action" type="button">View logs</button>
+        <button class="fixture-action" type="button">Refresh</button>
+      </div>
+    </header>
+    <div class="fixture-grid">
+      <section class="fixture-panel">
+        <h2>Service health</h2>
+        <div class="status-row"><span class="status-dot status-success"></span><strong>API gateway</strong><span class="muted">Operational</span></div>
+        <div class="status-row"><span class="status-dot status-danger"></span><strong>Job queue</strong><span class="muted">Offline</span></div>
+        <div class="status-row"><span class="status-dot status-warning"></span><strong>Search</strong><span class="muted">Degraded</span></div>
+        <div class="status-row"><span class="status-dot status-info"></span><strong>Reporting</strong><span class="muted">Maintenance</span></div>
+      </section>
+      <section class="fixture-panel">
+        <h2>Requests per minute</h2>
+        <div class="chart" role="img" aria-label="Constructed request traffic: 60, 92, 74, 124, and 102 requests per minute">
+          <span class="chart-bar" style="height: 60px"></span>
+          <span class="chart-bar" style="height: 92px"></span>
+          <span class="chart-bar" style="height: 74px"></span>
+          <span class="chart-bar" style="height: 124px"></span>
+          <span class="chart-bar" style="height: 102px"></span>
+        </div>
+        <div class="chart-labels muted" aria-hidden="true">
+          <span>09:00</span><span>09:05</span><span>09:10</span><span>09:15</span><span>09:20</span>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

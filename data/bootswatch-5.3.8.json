@@ -1,0 +1,33 @@
+{
+  "package": "bootswatch",
+  "version": "5.3.8",
+  "license": "MIT",
+  "registry_url": "https://registry.npmjs.org/bootswatch/5.3.8",
+  "repository_url": "https://github.com/thomaspark/bootswatch",
+  "upstream_revision": "bcf464aa10ff5914c2d61608022e9c017328c313",
+  "archive_url": "https://registry.npmjs.org/bootswatch/-/bootswatch-5.3.8.tgz",
+  "archive_integrity": "sha512-88mnH9tv+x6DV+scBxYFOpM4YSDVhyfEgbhqaEfvkHNctKI9qRcACxIP9nmBZ5mSeLXtsgax1VsRkUs1eWjlAQ==",
+  "archive_sha256": "e50499c1e9cf6ec0db45d80e0f486dd84d2d479d4f82745c18dde919df9a9678",
+  "license_file": {
+    "archive_path": "package/LICENSE",
+    "local_path": "LICENSE",
+    "sha256": "af0520cd61f5231a8e158cbbeb79c837f8d65d0b288c14fae8d648f9e6204ce1"
+  },
+  "themes": {
+    "flatly": {
+      "archive_path": "package/dist/flatly/bootstrap.min.css",
+      "local_path": "flatly/bootstrap.min.css",
+      "sha256": "86d5cf565a9767acd314482ee14b8d91afaa7b44cd0d4c7cb72873ed4551496d"
+    },
+    "darkly": {
+      "archive_path": "package/dist/darkly/bootstrap.min.css",
+      "local_path": "darkly/bootstrap.min.css",
+      "sha256": "a8ad973473c2d1dd38be99901c46f4e7474311eaf3d6d3ed104662c331fd3c50"
+    },
+    "lux": {
+      "archive_path": "package/dist/lux/bootstrap.min.css",
+      "local_path": "lux/bootstrap.min.css",
+      "sha256": "a19ccfd691b34f63ff755126537d95ceeb48f92e7658757dd5fd71741da0e82b"
+    }
+  }
+}

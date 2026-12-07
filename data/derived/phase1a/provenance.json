@@ -1,0 +1,157 @@
+{
+  "source": {
+    "kind": "official Bootswatch CSS",
+    "manifest": "data/bootswatch-5.3.8.json",
+    "package": "bootswatch",
+    "version": "5.3.8",
+    "license": "MIT",
+    "registry_url": "https://registry.npmjs.org/bootswatch/5.3.8",
+    "repository_url": "https://github.com/thomaspark/bootswatch",
+    "upstream_revision": "bcf464aa10ff5914c2d61608022e9c017328c313",
+    "archive_url": "https://registry.npmjs.org/bootswatch/-/bootswatch-5.3.8.tgz",
+    "archive_integrity": "sha512-88mnH9tv+x6DV+scBxYFOpM4YSDVhyfEgbhqaEfvkHNctKI9qRcACxIP9nmBZ5mSeLXtsgax1VsRkUs1eWjlAQ==",
+    "archive_sha256": "e50499c1e9cf6ec0db45d80e0f486dd84d2d479d4f82745c18dde919df9a9678",
+    "license_file": {
+      "archive_path": "package/LICENSE",
+      "local_path": "LICENSE",
+      "sha256": "af0520cd61f5231a8e158cbbeb79c837f8d65d0b288c14fae8d648f9e6204ce1"
+    },
+    "themes": {
+      "flatly": {
+        "archive_path": "package/dist/flatly/bootstrap.min.css",
+        "local_path": "flatly/bootstrap.min.css",
+        "sha256": "86d5cf565a9767acd314482ee14b8d91afaa7b44cd0d4c7cb72873ed4551496d"
+      },
+      "darkly": {
+        "archive_path": "package/dist/darkly/bootstrap.min.css",
+        "local_path": "darkly/bootstrap.min.css",
+        "sha256": "a8ad973473c2d1dd38be99901c46f4e7474311eaf3d6d3ed104662c331fd3c50"
+      },
+      "lux": {
+        "archive_path": "package/dist/lux/bootstrap.min.css",
+        "local_path": "lux/bootstrap.min.css",
+        "sha256": "a19ccfd691b34f63ff755126537d95ceeb48f92e7658757dd5fd71741da0e82b"
+      }
+    }
+  },
+  "fixture": {
+    "kind": "constructed static dashboard",
+    "path": "experiments/dashboard.html",
+    "sha256": "287f06e2ac699ba735dad7ae9d6bd0e87324d0709b1d3734ca8a4dba8f0153ab"
+  },
+  "outputs": {
+    "kind": "computed observations",
+    "roles": "color_roles.csv",
+    "areas": "pixel_areas.csv"
+  },
+  "themes": {
+    "flatly": {
+      "asset": {
+        "archive_path": "package/dist/flatly/bootstrap.min.css",
+        "local_path": "flatly/bootstrap.min.css",
+        "sha256": "86d5cf565a9767acd314482ee14b8d91afaa7b44cd0d4c7cb72873ed4551496d"
+      },
+      "bootstrap_color_mode": "light",
+      "images": {
+        "dashboard": {
+          "path": "flatly-dashboard.png",
+          "sha256": "1c5418a8a3abe74871bc7f1f4dfc86b28bf5bcfbadf9263bf2f95562830c3196"
+        },
+        "mask-a": {
+          "path": "flatly-mask-a.png",
+          "sha256": "f19406c5d7be1a637f84d4933c428c2f3f42ad8184fe5db13e0f3679998486d9"
+        },
+        "mask-b": {
+          "path": "flatly-mask-b.png",
+          "sha256": "7c3787ad074a49b461680eb6c163a664853895977d5662d46552f2d67155a778"
+        }
+      }
+    },
+    "darkly": {
+      "asset": {
+        "archive_path": "package/dist/darkly/bootstrap.min.css",
+        "local_path": "darkly/bootstrap.min.css",
+        "sha256": "a8ad973473c2d1dd38be99901c46f4e7474311eaf3d6d3ed104662c331fd3c50"
+      },
+      "bootstrap_color_mode": "dark",
+      "images": {
+        "dashboard": {
+          "path": "darkly-dashboard.png",
+          "sha256": "6bd14e09fb0a183372ae76f6b0b835235b2730df279d05a0b800a7389ac5e22b"
+        },
+        "mask-a": {
+          "path": "darkly-mask-a.png",
+          "sha256": "f19406c5d7be1a637f84d4933c428c2f3f42ad8184fe5db13e0f3679998486d9"
+        },
+        "mask-b": {
+          "path": "darkly-mask-b.png",
+          "sha256": "7c3787ad074a49b461680eb6c163a664853895977d5662d46552f2d67155a778"
+        }
+      }
+    },
+    "lux": {
+      "asset": {
+        "archive_path": "package/dist/lux/bootstrap.min.css",
+        "local_path": "lux/bootstrap.min.css",
+        "sha256": "a19ccfd691b34f63ff755126537d95ceeb48f92e7658757dd5fd71741da0e82b"
+      },
+      "bootstrap_color_mode": "light",
+      "images": {
+        "dashboard": {
+          "path": "lux-dashboard.png",
+          "sha256": "ab3b8490176a7440815c6e7a87a2eb2c3f1b3ff5c9cab80cb63e6f7212c91f46"
+        },
+        "mask-a": {
+          "path": "lux-mask-a.png",
+          "sha256": "f19406c5d7be1a637f84d4933c428c2f3f42ad8184fe5db13e0f3679998486d9"
+        },
+        "mask-b": {
+          "path": "lux-mask-b.png",
+          "sha256": "7c3787ad074a49b461680eb6c163a664853895977d5662d46552f2d67155a778"
+        }
+      }
+    }
+  },
+  "browser": {
+    "name": "Chromium headless shell",
+    "version": "159.0.8154.6",
+    "revision": "1255",
+    "playwright": "1.65.3",
+    "playwright_driver": "1.65.2",
+    "args": [
+      "--disable-gpu",
+      "--force-color-profile=srgb"
+    ],
+    "context": {
+      "viewport": {
+        "width": 960,
+        "height": 540
+      },
+      "device_scale_factor": 1,
+      "color_scheme": "light",
+      "reduced_motion": "reduce",
+      "locale": "en-US",
+      "timezone_id": "UTC",
+      "service_workers": "block"
+    },
+    "external_requests": "aborted",
+    "font": "Arial, sans-serif",
+    "screenshot": {
+      "animations": "disabled",
+      "caret": "hide",
+      "scale": "css"
+    }
+  },
+  "environment": {
+    "python": "3.13.11",
+    "platform": "Darwin",
+    "os_release": "24.1.0",
+    "architecture": "arm64"
+  },
+  "analysis_code": {
+    "experiments/render_themes.py": "b084afabbb25d219d84ab7d392c46e08e0da9c65340c5beab8e4816ba453cc27",
+    "experiments/pixel_areas.py": "d3a4046814aae23afd9113d3facc588e1ea45cd4f0e78ae5b627dd72bd6993cc",
+    "requirements-phase1a.lock": "174c2edf87c36372d9f01155c0a55f6fe4fc823433db207a566ad1d491e187e6"
+  },
+  "command": ".venv/bin/python experiments/render_themes.py"
+}

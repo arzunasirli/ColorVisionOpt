@@ -1,0 +1,56 @@
+{
+  "status": "Coefficients and equation read from pinned PowerTutor source; reimplemented independently (no source code copied)",
+  "repository": "https://github.com/msg555/PowerTutor",
+  "commit": "6ba2d63f97bfdc9abf4b9ff54d6ae3fea7f6ef68",
+  "commit_date": "2013-04-23T22:40:12Z",
+  "retrieved": "2026-12-07",
+  "license": "GNU General Public License v3 or later (file headers: 'Copyright (C) 2011 The University of Michigan'); also stated in the pinned top-level LICENCE file",
+  "license_handling": "Only numerical constants and the mathematical form are used, with attribution. No source text is reproduced in this project.",
+  "files_sha256": {
+    "README": "8f8382188fc26646c4f1293653ebf4e5f9096f6c60f6ce9ad048276d3abd0220",
+    "jni/Android.mk": "2134c7a782a5a58c395bf6c098b975a3ea09dd9f287ad85cafc5e14302392914",
+    "jni/bindings.cpp": "a067071568bef7fdc8311e529616905aa405a462c5a738d1c68823d39e339c44",
+    "src/edu/umich/PowerTutor/components/OLED.java": "ae0a8ae2c98692579b3ee58032b50bea500824e3b49a2ce7f5b0efc284974c9c",
+    "src/edu/umich/PowerTutor/phone/PassionConstants.java": "73c62e94a5947117a47e4495d45ba9ca016926d23f4c60beb0ab3ce1a9e24b59",
+    "src/edu/umich/PowerTutor/phone/PassionPowerCalculator.java": "0c25c879ca36556f10358ae9b302bce450b8218d243388db6d4eb9c1f93f2a45"
+  },
+  "device": "HTC Nexus One ('Passion'), AMOLED, 480 x 800 pixels (the dissertation uses N = 800 x 480)",
+  "constants": {
+    "channel_power_R": {"value": 3.0647e-6, "source": "PassionConstants.java:61-62"},
+    "channel_power_G": {"value": 4.4799e-6, "source": "PassionConstants.java:61-62"},
+    "channel_power_B": {"value": 6.4045e-6, "source": "PassionConstants.java:61-62"},
+    "modulation": {"value": 1.7582e-6, "source": "PassionConstants.java:67-68"},
+    "base_power_mW": {"value": 365, "source": "PassionConstants.java:57-58 ('incorporates all the constant component in the model')"},
+    "fallback_brightness_coefficient": {"value": 1.2217, "source": "PassionConstants.java:48-50; used only when the framebuffer cannot be read (PassionPowerCalculator.java:51)"}
+  },
+  "equation_as_implemented": {
+    "per_pixel_coefficients": "rcoef = C_R/255/255, gcoef = C_G/255/255, bcoef = C_B/255/255, modul_coef = M/255/255/3/3 (OLED.java:202-205)",
+    "per_pixel_term": "rcoef*r^2 + gcoef*g^2 + bcoef*b^2 - modul_coef*(r+g+b)^2 with 8-bit framebuffer values r, g, b (OLED.java:267; bindings.cpp:77)",
+    "screen_power": "P = base + pixPower * brightness, pixPower = mean sampled per-pixel term * screenWidth * screenHeight (PassionPowerCalculator.java:53; OLED.java:278)",
+    "max_power": "base + 255 * W * H * (C_R + C_G + C_B - M) (PassionConstants.java:153-156)",
+    "brightness": "integer 0-255 read from the backlight sysfs file or Settings.System.SCREEN_BRIGHTNESS; values outside 0-255 are rejected (OLED.java)",
+    "units": "mW (base 365; maxPower 2800 in the same file)"
+  },
+  "framebuffer": {
+    "java": "reads 32-bit words at offset 4*x with readInt (big-endian): r = bits 24-31, g = 16-23, b = 8-15, i.e. bytes R, G, B, X (OLED.java:255-259)",
+    "native": "mmap of /dev/graphics/fb0 or /dev/fb0; r = buf[4x], g = buf[4x+1], b = buf[4x+2] (bindings.cpp:67-69)",
+    "encoding": "raw 8-bit framebuffer codes (sRGB-encoded values); no gamma decoding is applied"
+  },
+  "java_native_consistency": {
+    "formula": "identical per-pixel expression and channel byte order",
+    "differences": [
+      "Java samples 500 pixels uniformly over screenWidth*screenHeight with an unseeded java.util.Random; native samples 500 pixels over smem_len/12 pixels with srand(555), which covers one third of the mapped framebuffer memory (with double buffering, about two thirds of one 480x800 frame)",
+      "Both are sampling estimators; this project evaluates every pixel exactly, so sampling error is absent here"
+    ]
+  },
+  "publication": {
+    "citation": "Lide Zhang, 'Power, Performance Modeling and Optimization for Mobile System and Applications', PhD dissertation, University of Michigan, 2013, Section 2.2.4 and Section 2.5.1",
+    "url": "https://robertdick.org/publications/zhang13jan.pdf",
+    "sha256": "8189f1000985f7ad797722955560b1f6d2c32a9a963c6e39d99597f53815042f",
+    "model_form": "P_pixel = Rcoef*R^2 + Gcoef*G^2 + Bcoef*B^2 - modcoef*(R+G+B)^2 (Eqs. 2.4-2.5); P_screen = B_const + sum of P_pixel (Eq. 2.6); power linear in brightness; black-screen power subtracted during characterization",
+    "coefficients_in_text": "not stated numerically; the numbers come from the source code",
+    "measurement": "Monsoon FTA22D meter supplying the phone (whole-device measurement), sampled at 5 kHz; black-screen power subtracted to isolate display-content power",
+    "validation": "5 default Android wallpapers and 3 application screenshots at 10%, 50% and 100% brightness, each shown for 2 min; maximum error < 8%, average error < 4% (Figure 2.11a); an independent-subpixel model gave 19% error on the N1",
+    "sampling_check": "worst-case standard deviation 'approximately 298mW' for a half-white, half-black screen and 13.4 mW with 500 samples"
+  }
+}

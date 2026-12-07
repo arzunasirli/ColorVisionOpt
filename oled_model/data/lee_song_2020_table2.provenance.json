@@ -1,0 +1,56 @@
+{
+  "dataset": "lee_song_2020_table2.csv",
+  "status": "published measurements, transcribed; not measured by this project",
+  "source": {
+    "authors": ["Yeongju Lee", "Minseok Song"],
+    "title": "Adaptive Color Selection to Limit Power Consumption for Multi-Object GUI Applications in OLED-Based Mobile Devices",
+    "journal": "Energies",
+    "year": 2020,
+    "volume": 13,
+    "issue": 10,
+    "article": 2425,
+    "doi": "10.3390/en13102425",
+    "url": "https://www.mdpi.com/1996-1073/13/10/2425/htm",
+    "location": "Section 3.3 and Table 2",
+    "license": "CC BY 4.0 (as stated on the article page)",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "table_caption": "Table 2. Color name, color intensity ratio from original color, RGB code, and power consumption per pixel.",
+  "columns": {
+    "index": "Index as printed",
+    "label_as_printed": "Color (Color Intensity Ratio) as printed, including the typo 'While (25%)' in row 28",
+    "intensity_ratio_percent": "Parsed from the label; empty for row 25, which is printed as 'White' without a ratio",
+    "R,G,B": "8-bit RGB code as printed; the paper describes colors as sRGB with 0 <= R, G, B <= 255",
+    "power_uW_per_pixel": "Value as printed under the header 'Power (μW)'; the text calls it power consumption per pixel"
+  },
+  "measurement_conditions_stated": {
+    "device": "Samsung Galaxy Note Edge smartphone with an OLED display",
+    "instrument": "Monsoon power measurement tool (model not stated)",
+    "measured_quantity": "power consumed by the entire smartphone, with the entire display filled with one color",
+    "per_pixel_derivation": "full-screen power divided by the total number of screen pixels (pixel count not stated)",
+    "black": "one of the 29 full-screen colors; no separate display-off or idle baseline is reported"
+  },
+  "measurement_conditions_not_stated": [
+    "supply voltage", "brightness setting", "display mode or adaptive display settings",
+    "sampling rate", "duration", "number of repetitions", "whether values are averages",
+    "uncertainty", "total pixel count", "raw full-screen power values"
+  ],
+  "transcription": {
+    "retrieved": "2026-12-07",
+    "method": "Two independent transcriptions of the verbatim article HTML (offset read containing Table 2) agreed on every row and value",
+    "residual_risk": "Not yet checked against the typeset PDF by a person",
+    "pdf_verification_math4b": {
+      "date": "2026-12-07",
+      "pdf_url": "https://www.mdpi.com/1996-1073/13/10/2425/pdf",
+      "method": "Text extracted from the typeset PDF content streams with a standard-library parser; each CSV row checked as the exact string 'index label (R, G, B) value' followed by the next row index",
+      "result": "29/29 rows match digit for digit, including the label 'While (25%)'",
+      "unit_glyph": "The header reads 'Power (' + glyph + 'W)'; the glyph is character code 'm' set in the math font PazoMath-Italic rather than the text font, which is how that font set typesets the Greek mu. This agrees with the HTML 'μW'.",
+      "residual_risk": "The PDF was checked by machine text extraction, not visually by a person"
+    }
+  },
+  "consistency_notes": [
+    "The text states white requires 2.6 times the power of green; Table 2 gives 0.26389 / 0.104766 = 2.52.",
+    "Green (25%) is printed higher than Green (50%).",
+    "Grays are far below the sum of their single-channel increments (see oled_model/README.md)."
+  ]
+}

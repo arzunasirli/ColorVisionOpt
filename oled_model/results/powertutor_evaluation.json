@@ -1,0 +1,624 @@
+{
+  "model": "PowerTutor Nexus One (commit 6ba2d63f), reimplemented",
+  "brightness": 255,
+  "units": "modeled content-dependent power, mW per pixel at brightness setting 255",
+  "input_sha256": {
+    "pixel_areas": "852642eb919282cf21e5cc4b51756459172aa0ffb8b7da0614e96936772c945e",
+    "color_roles": "41414f4dd496b6c9373374c9d05d03361d0cdbe879e03e5fa239259d74f7db5a",
+    "candidates": "7e38775f73b827ae37b992d54a81dd7cd89bf44a49d13188d6758ebaca4fdcb1",
+    "phase2a_analysis": "22f17acbe31b2b1bcedf1678de7d3e7df0b1d0afed77c3e894fb067ff05cdb86",
+    "phase2a_renders": "727504725cf24aa05427ced5faa62727515df7b86111b9ab653c62a32da2cb78"
+  },
+  "white_mW_per_pixel": 0.0031086795000000006,
+  "themes": {
+    "flatly": {
+      "render_pixels": 518400,
+      "held_fraction": 0.01794945987654321,
+      "original_colors_mW_per_pixel": {
+        "background": 0.0031086795000000006,
+        "panel": 0.0029706693352941176,
+        "text-primary": 6.991933372549021e-05,
+        "text-secondary": 0.0012606947615686277,
+        "button-background": 0.000225036368627451,
+        "button-text": 0.0031086795000000006,
+        "success": 0.0011353213099782138,
+        "danger": 0.0007300208418736385,
+        "warning": 0.0010121380098039214,
+        "info": 0.001505890230196078,
+        "chart-series": 0.001505890230196078
+      },
+      "original_role_term": 0.002847213889745786,
+      "original_full_render": 0.002877629353329059,
+      "held_term_observed": 3.0415463583273114e-05,
+      "held_term_bound": 5.579911795428242e-05,
+      "held_term_within_model_range": true,
+      "phase2a_renders": [
+        {
+          "palette": "original",
+          "exact_full_render": 0.002877629353329059,
+          "area_weighted_approximation": 0.0028776293533290596,
+          "error": 4.336808689942018e-19,
+          "within_bound": true,
+          "nexus_one_screen_mW": 1470.0096716783587,
+          "integer_cost": 92567
+        },
+        {
+          "palette": "minimum_deviation",
+          "exact_full_render": 0.0029290987677230242,
+          "area_weighted_approximation": 0.0029313902805142332,
+          "error": 2.2915127912089862e-06,
+          "within_bound": true,
+          "nexus_one_screen_mW": 1489.7739268056414,
+          "integer_cost": 94296
+        },
+        {
+          "palette": "balanced",
+          "exact_full_render": 0.0029287816454733415,
+          "area_weighted_approximation": 0.002931157943007608,
+          "error": 2.376297534266436e-06,
+          "within_bound": true,
+          "nexus_one_screen_mW": 1489.652151861763,
+          "integer_cost": 94288
+        },
+        {
+          "palette": "maximum_separation",
+          "exact_full_render": 0.0007971463479940276,
+          "area_weighted_approximation": 0.0007928409568308955,
+          "error": -4.305391163132071e-06,
+          "within_bound": true,
+          "nexus_one_screen_mW": 671.1041976297065,
+          "integer_cost": 25504
+        }
+      ],
+      "candidates": {
+        "rows": 264,
+        "per_count_role": {
+          "8:background": {
+            "min": 0.0,
+            "max": 0.0031086795000000006,
+            "original": 0.0031086795000000006,
+            "n": 8
+          },
+          "8:panel": {
+            "min": 0.0,
+            "max": 0.0031086795000000006,
+            "original": 0.0029706693352941176,
+            "n": 8
+          },
+          "8:text-primary": {
+            "min": 0.0,
+            "max": 0.0031086795000000006,
+            "original": 6.991933372549021e-05,
+            "n": 8
+          },
+          "8:text-secondary": {
+            "min": 0.0,
+            "max": 0.0031086795000000006,
+            "original": 0.0012606947615686277,
+            "n": 8
+          },
+          "8:button-background": {
+            "min": 0.0,
+            "max": 0.0031086795000000006,
+            "original": 0.000225036368627451,
+            "n": 8
+          },
+          "8:button-text": {
+            "min": 0.0,
+            "max": 0.0031086795000000006,
+            "original": 0.0031086795000000006,
+            "n": 8
+          },
+          "8:success": {
+            "min": 9.406923991285405e-05,
+            "max": 0.0024934112435729848,
+            "original": 0.0011353213099782138,
+            "n": 8
+          },
+          "8:danger": {
+            "min": 3.4430707450980393e-05,
+            "max": 0.001889469769063181,
+            "original": 0.0007300208418736385,
+            "n": 8
+          },
+          "8:warning": {
+            "min": 5.734933193899783e-05,
+            "max": 0.002092999264705882,
+            "original": 0.0010121380098039214,
+            "n": 8
+          },
+          "8:info": {
+            "min": 8.334701725490198e-05,
+            "max": 0.0024264662209586055,
+            "original": 0.001505890230196078,
+            "n": 8
+          },
+          "8:chart-series": {
+            "min": 8.334701725490198e-05,
+            "max": 0.0024264662209586055,
+            "original": 0.001505890230196078,
+            "n": 8
+          },
+          "16:background": {
+            "min": 0.0,
+            "max": 0.0031086795000000006,
+            "original": 0.0031086795000000006,
+            "n": 16
+          },
+          "16:panel": {
+            "min": 0.0,
+            "max": 0.0031086795000000006,
+            "original": 0.0029706693352941176,
+            "n": 16
+          },
+          "16:text-primary": {
+            "min": 0.0,
+            "max": 0.0031086795000000006,
+            "original": 6.991933372549021e-05,
+            "n": 16
+          },
+          "16:text-secondary": {
+            "min": 0.0,
+            "max": 0.0031086795000000006,
+            "original": 0.0012606947615686277,
+            "n": 16
+          },
+          "16:button-background": {
+            "min": 0.0,
+            "max": 0.0031086795000000006,
+            "original": 0.000225036368627451,
+            "n": 16
+          },
+          "16:button-text": {
+            "min": 0.0,
+            "max": 0.0031086795000000006,
+            "original": 0.0031086795000000006,
+            "n": 16
+          },
+          "16:success": {
+            "min": 2.404963193899782e-05,
+            "max": 0.0027136736178213503,
+            "original": 0.0011353213099782138,
+            "n": 16
+          },
+          "16:danger": {
+            "min": 8.627068235294116e-06,
+            "max": 0.002303851194509804,
+            "original": 0.0007300208418736385,
+            "n": 16
+          },
+          "16:warning": {
+            "min": 1.4059629803921568e-05,
+            "max": 0.0024363213860566454,
+            "original": 0.0010121380098039214,
+            "n": 16
+          },
+          "16:info": {
+            "min": 2.0590789803921568e-05,
+            "max": 0.0026593433946840955,
+            "original": 0.001505890230196078,
+            "n": 16
+          },
+          "16:chart-series": {
+            "min": 2.0590789803921568e-05,
+            "max": 0.0026593433946840955,
+            "original": 0.001505890230196078,
+            "n": 16
+          }
+        }
+      },
+      "integer_scaling": {
+        "Q": 100000,
+        "p_ref_mW_per_pixel": 0.0031086795000000006,
+        "terms": 12,
+        "rounding_bound_mW_per_pixel": 1.8652077000000002e-07
+      }
+    },
+    "darkly": {
+      "render_pixels": 518400,
+      "held_fraction": 0.01794945987654321,
+      "original_colors_mW_per_pixel": {
+        "background": 5.5265413333333326e-05,
+        "panel": 8.036432509803923e-05,
+        "text-primary": 0.002466087349019608,
+        "text-secondary": 0.0008842466133333332,
+        "button-background": 0.0005270702061873639,
+        "button-text": 0.0031086795000000006,
+        "success": 0.0010307790333769064,
+        "danger": 0.0007300208418736385,
+        "warning": 0.0010121380098039214,
+        "info": 0.001505890230196078,
+        "chart-series": 0.001505890230196078
+      },
+      "original_role_term": 0.00016808689356730561,
+      "original_full_render": 0.00018463566746775055,
+      "held_term_observed": 1.654877390044494e-05,
+      "held_term_bound": 5.579911795428242e-05,
+      "held_term_within_model_range": true,
+      "phase2a_renders": [
+        {
+          "palette": "original",
+          "exact_full_render": 0.00018463566746775055,
+          "area_weighted_approximation": 0.00018463566746775055,
+          "error": 0.0,
+          "within_bound": true,
+          "nexus_one_screen_mW": 435.9000963076162,
+          "integer_cost": 5940
+        },
+        {
+          "palette": "minimum_deviation",
+          "exact_full_render": 0.00018603223017965825,
+          "area_weighted_approximation": 0.00018523736112680407,
+          "error": -7.948690528541817e-07,
+          "within_bound": true,
+          "nexus_one_screen_mW": 436.4363763889888,
+          "integer_cost": 5959
+        },
+        {
+          "palette": "balanced",
+          "exact_full_render": 0.00013276783055608002,
+          "area_weighted_approximation": 0.00013427784725977428,
+          "error": 1.5100167036942588e-06,
+          "within_bound": true,
+          "nexus_one_screen_mW": 415.98284693353474,
+          "integer_cost": 4318
+        },
+        {
+          "palette": "maximum_separation",
+          "exact_full_render": 0.0008184059904094181,
+          "area_weighted_approximation": 0.0008258003819851443,
+          "error": 7.39439157572614e-06,
+          "within_bound": true,
+          "nexus_one_screen_mW": 679.2679003172166,
+          "integer_cost": 26565
+        }
+      ],
+      "candidates": {
+        "rows": 264,
+        "per_count_role": {
+          "8:background": {
+            "min": 0.0,
+            "max": 0.0031086795000000006,
+            "original": 5.5265413333333326e-05,
+            "n": 8
+          },
+          "8:panel": {
+            "min": 0.0,
+            "max": 0.0031086795000000006,
+            "original": 8.036432509803923e-05,
+            "n": 8
+          },
+          "8:text-primary": {
+            "min": 0.0,
+            "max": 0.0031086795000000006,
+            "original": 0.002466087349019608,
+            "n": 8
+          },
+          "8:text-secondary": {
+            "min": 0.0,
+            "max": 0.0031086795000000006,
+            "original": 0.0008842466133333332,
+            "n": 8
+          },
+          "8:button-background": {
+            "min": 0.0,
+            "max": 0.0031086795000000006,
+            "original": 0.0005270702061873639,
+            "n": 8
+          },
+          "8:button-text": {
+            "min": 0.0,
+            "max": 0.0031086795000000006,
+            "original": 0.0031086795000000006,
+            "n": 8
+          },
+          "8:success": {
+            "min": 0.000109745114291939,
+            "max": 0.002541569826318083,
+            "original": 0.0010307790333769064,
+            "n": 8
+          },
+          "8:danger": {
+            "min": 3.4430707450980393e-05,
+            "max": 0.001889469769063181,
+            "original": 0.0007300208418736385,
+            "n": 8
+          },
+          "8:warning": {
+            "min": 5.734933193899783e-05,
+            "max": 0.002092999264705882,
+            "original": 0.0010121380098039214,
+            "n": 8
+          },
+          "8:info": {
+            "min": 8.334701725490198e-05,
+            "max": 0.0024264662209586055,
+            "original": 0.001505890230196078,
+            "n": 8
+          },
+          "8:chart-series": {
+            "min": 8.334701725490198e-05,
+            "max": 0.0024264662209586055,
+            "original": 0.001505890230196078,
+            "n": 8
+          },
+          "16:background": {
+            "min": 0.0,
+            "max": 0.0031086795000000006,
+            "original": 5.5265413333333326e-05,
+            "n": 16
+          },
+          "16:panel": {
+            "min": 0.0,
+            "max": 0.0031086795000000006,
+            "original": 8.036432509803923e-05,
+            "n": 16
+          },
+          "16:text-primary": {
+            "min": 0.0,
+            "max": 0.0031086795000000006,
+            "original": 0.002466087349019608,
+            "n": 16
+          },
+          "16:text-secondary": {
+            "min": 0.0,
+            "max": 0.0031086795000000006,
+            "original": 0.0008842466133333332,
+            "n": 16
+          },
+          "16:button-background": {
+            "min": 0.0,
+            "max": 0.0031086795000000006,
+            "original": 0.0005270702061873639,
+            "n": 16
+          },
+          "16:button-text": {
+            "min": 0.0,
+            "max": 0.0031086795000000006,
+            "original": 0.0031086795000000006,
+            "n": 16
+          },
+          "16:success": {
+            "min": 2.7935323921568627e-05,
+            "max": 0.00273694617782135,
+            "original": 0.0010307790333769064,
+            "n": 16
+          },
+          "16:danger": {
+            "min": 8.627068235294116e-06,
+            "max": 0.002303851194509804,
+            "original": 0.0007300208418736385,
+            "n": 16
+          },
+          "16:warning": {
+            "min": 1.4059629803921568e-05,
+            "max": 0.0024363213860566454,
+            "original": 0.0010121380098039214,
+            "n": 16
+          },
+          "16:info": {
+            "min": 2.0590789803921568e-05,
+            "max": 0.0026593433946840955,
+            "original": 0.001505890230196078,
+            "n": 16
+          },
+          "16:chart-series": {
+            "min": 2.0590789803921568e-05,
+            "max": 0.0026593433946840955,
+            "original": 0.001505890230196078,
+            "n": 16
+          }
+        }
+      },
+      "integer_scaling": {
+        "Q": 100000,
+        "p_ref_mW_per_pixel": 0.0031086795000000006,
+        "terms": 12,
+        "rounding_bound_mW_per_pixel": 1.8652077000000002e-07
+      }
+    },
+    "lux": {
+      "render_pixels": 518400,
+      "held_fraction": 0.01794945987654321,
+      "original_colors_mW_per_pixel": {
+        "background": 0.0031086795000000006,
+        "panel": 0.0029706693352941176,
+        "text-primary": 0.0003843641400435729,
+        "text-secondary": 0.0011582526856644879,
+        "button-background": 3.23178368627451e-05,
+        "button-text": 0.0031086795000000006,
+        "success": 0.000929457545490196,
+        "danger": 0.0007336670844880175,
+        "warning": 0.0011861729898474944,
+        "info": 0.001391485194117647,
+        "chart-series": 0.001391485194117647
+      },
+      "original_role_term": 0.0028413048525289535,
+      "original_full_render": 0.0028723289580038563,
+      "held_term_observed": 3.102410547490284e-05,
+      "held_term_bound": 5.579911795428242e-05,
+      "held_term_within_model_range": true,
+      "phase2a_renders": [
+        {
+          "palette": "original",
+          "exact_full_render": 0.0028723289580038563,
+          "area_weighted_approximation": 0.002872328958003856,
+          "error": -4.336808689942018e-19,
+          "within_bound": true,
+          "nexus_one_screen_mW": 1467.974319873481,
+          "integer_cost": 92397
+        },
+        {
+          "palette": "minimum_deviation",
+          "exact_full_render": 0.002925897324473422,
+          "area_weighted_approximation": 0.0029267967465192923,
+          "error": 8.994220458704259e-07,
+          "within_bound": true,
+          "nexus_one_screen_mW": 1488.544572597794,
+          "integer_cost": 94149
+        },
+        {
+          "palette": "balanced",
+          "exact_full_render": 0.0029256507064757097,
+          "area_weighted_approximation": 0.002926621251179715,
+          "error": 9.705447040053022e-07,
+          "within_bound": true,
+          "nexus_one_screen_mW": 1488.4498712866725,
+          "integer_cost": 94144
+        },
+        {
+          "palette": "maximum_separation",
+          "exact_full_render": 0.001977304571359047,
+          "area_weighted_approximation": 0.0019941678909957982,
+          "error": 1.6863319636751303e-05,
+          "within_bound": true,
+          "nexus_one_screen_mW": 1124.284955401874,
+          "integer_cost": 64149
+        }
+      ],
+      "candidates": {
+        "rows": 264,
+        "per_count_role": {
+          "8:background": {
+            "min": 0.0,
+            "max": 0.0031086795000000006,
+            "original": 0.0031086795000000006,
+            "n": 8
+          },
+          "8:panel": {
+            "min": 0.0,
+            "max": 0.0031086795000000006,
+            "original": 0.0029706693352941176,
+            "n": 8
+          },
+          "8:text-primary": {
+            "min": 0.0,
+            "max": 0.0031086795000000006,
+            "original": 0.0003843641400435729,
+            "n": 8
+          },
+          "8:text-secondary": {
+            "min": 0.0,
+            "max": 0.0031086795000000006,
+            "original": 0.0011582526856644879,
+            "n": 8
+          },
+          "8:button-background": {
+            "min": 0.0,
+            "max": 0.0031086795000000006,
+            "original": 3.23178368627451e-05,
+            "n": 8
+          },
+          "8:button-text": {
+            "min": 0.0,
+            "max": 0.0031086795000000006,
+            "original": 0.0031086795000000006,
+            "n": 8
+          },
+          "8:success": {
+            "min": 4.983198627450981e-05,
+            "max": 0.0021947124763834424,
+            "original": 0.000929457545490196,
+            "n": 8
+          },
+          "8:danger": {
+            "min": 3.1532354291938996e-05,
+            "max": 0.0019206942015686276,
+            "original": 0.0007336670844880175,
+            "n": 8
+          },
+          "8:warning": {
+            "min": 5.277840156862745e-05,
+            "max": 0.0020865234091939,
+            "original": 0.0011861729898474944,
+            "n": 8
+          },
+          "8:info": {
+            "min": 9.161333050108934e-05,
+            "max": 0.0024787809610893248,
+            "original": 0.001391485194117647,
+            "n": 8
+          },
+          "8:chart-series": {
+            "min": 9.161333050108934e-05,
+            "max": 0.0024787809610893248,
+            "original": 0.001391485194117647,
+            "n": 8
+          },
+          "16:background": {
+            "min": 0.0,
+            "max": 0.0031086795000000006,
+            "original": 0.0031086795000000006,
+            "n": 16
+          },
+          "16:panel": {
+            "min": 0.0,
+            "max": 0.0031086795000000006,
+            "original": 0.0029706693352941176,
+            "n": 16
+          },
+          "16:text-primary": {
+            "min": 0.0,
+            "max": 0.0031086795000000006,
+            "original": 0.0003843641400435729,
+            "n": 16
+          },
+          "16:text-secondary": {
+            "min": 0.0,
+            "max": 0.0031086795000000006,
+            "original": 0.0011582526856644879,
+            "n": 16
+          },
+          "16:button-background": {
+            "min": 0.0,
+            "max": 0.0031086795000000006,
+            "original": 3.23178368627451e-05,
+            "n": 16
+          },
+          "16:button-text": {
+            "min": 0.0,
+            "max": 0.0031086795000000006,
+            "original": 0.0031086795000000006,
+            "n": 16
+          },
+          "16:success": {
+            "min": 1.2824157037037036e-05,
+            "max": 0.0025181374640958604,
+            "original": 0.000929457545490196,
+            "n": 16
+          },
+          "16:danger": {
+            "min": 7.779002352941177e-06,
+            "max": 0.0023243468614814818,
+            "original": 0.0007336670844880175,
+            "n": 16
+          },
+          "16:warning": {
+            "min": 1.3449926274509801e-05,
+            "max": 0.002430682357037037,
+            "original": 0.0011861729898474944,
+            "n": 16
+          },
+          "16:info": {
+            "min": 2.3536297647058828e-05,
+            "max": 0.0026954667568627453,
+            "original": 0.001391485194117647,
+            "n": 16
+          },
+          "16:chart-series": {
+            "min": 2.3536297647058828e-05,
+            "max": 0.0026954667568627453,
+            "original": 0.001391485194117647,
+            "n": 16
+          }
+        }
+      },
+      "integer_scaling": {
+        "Q": 100000,
+        "p_ref_mW_per_pixel": 0.0031086795000000006,
+        "terms": 12,
+        "rounding_bound_mW_per_pixel": 1.8652077000000002e-07
+      }
+    }
+  }
+}

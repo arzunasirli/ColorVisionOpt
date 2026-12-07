@@ -1,0 +1,27 @@
+{
+  "source": "Lee and Song 2020, Table 2 (whole-phone, Samsung Galaxy Note Edge)",
+  "metric": "fraction of the 378 color pairs (28 non-black colors) ranked as in the published values",
+  "proxies": {
+    "uniform_linear_rgb": {
+      "status": "parameter-free",
+      "pairwise_order_agreement": 0.7380952380952381
+    },
+    "raw_channel_sum": {
+      "status": "parameter-free",
+      "pairwise_order_agreement": 0.7328042328042328
+    },
+    "relative_luminance_Y": {
+      "status": "parameter-free",
+      "pairwise_order_agreement": 0.6798941798941799
+    },
+    "lut_anchored_linear_rgb": {
+      "status": "in-sample (weights from the Math 4 linear_rgb fit)",
+      "pairwise_order_agreement": 0.7962962962962963
+    }
+  },
+  "anchored_weights": [
+    0.20385704086203338,
+    0.26930714840177006,
+    0.5268358107361966
+  ]
+}

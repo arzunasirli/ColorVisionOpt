@@ -1,0 +1,539 @@
+{
+  "scope": "checks on accepted artifacts and reported values, no new experiment solves",
+  "accepted_output_files": 70,
+  "checks": [
+    {
+      "check": "phase1a provenance hash experiments/render_themes.py",
+      "status": "pass"
+    },
+    {
+      "check": "phase1a provenance hash experiments/pixel_areas.py",
+      "status": "pass"
+    },
+    {
+      "check": "phase1a provenance hash requirements-phase1a.lock",
+      "status": "pass"
+    },
+    {
+      "check": "phase1b provenance hash experiments/dashboard.html",
+      "status": "pass"
+    },
+    {
+      "check": "phase1b provenance hash data/bootswatch-5.3.8.json",
+      "status": "pass"
+    },
+    {
+      "check": "phase1b provenance hash data/derived/phase1a/color_roles.csv",
+      "status": "pass"
+    },
+    {
+      "check": "phase1b provenance hash data/derived/phase1a/pixel_areas.csv",
+      "status": "pass"
+    },
+    {
+      "check": "phase1b provenance hash data/derived/phase1a/provenance.json",
+      "status": "pass"
+    },
+    {
+      "check": "phase1b provenance hash experiments/build_phase1b.py",
+      "status": "pass"
+    },
+    {
+      "check": "phase1b provenance hash src/colorvisionopt/color_metrics.py",
+      "status": "pass"
+    },
+    {
+      "check": "phase1b provenance hash src/colorvisionopt/dashboard_graph.py",
+      "status": "pass"
+    },
+    {
+      "check": "phase1b provenance hash requirements-phase1a.lock",
+      "status": "pass"
+    },
+    {
+      "check": "phase1c provenance hash vendor/libDaltonLens/libDaltonLens.c",
+      "status": "pass"
+    },
+    {
+      "check": "phase1c provenance hash vendor/libDaltonLens/libDaltonLens.h",
+      "status": "pass"
+    },
+    {
+      "check": "phase1c provenance hash vendor/libDaltonLens/LICENSE",
+      "status": "pass"
+    },
+    {
+      "check": "phase1c provenance hash src/colorvisionopt/brettel.py",
+      "status": "pass"
+    },
+    {
+      "check": "phase1c provenance hash src/colorvisionopt/brettel_adapter.c",
+      "status": "pass"
+    },
+    {
+      "check": "phase1c provenance hash experiments/run_phase1c.py",
+      "status": "pass"
+    },
+    {
+      "check": "phase1c provenance hash solver_prototype/milp_prototype.py",
+      "status": "pass"
+    },
+    {
+      "check": "phase1c provenance hash verification/enumeration_oracle.py",
+      "status": "pass"
+    },
+    {
+      "check": "phase1c provenance hash data/derived/phase1b/candidates.csv",
+      "status": "pass"
+    },
+    {
+      "check": "phase1c provenance hash data/derived/phase1b/provenance.json",
+      "status": "pass"
+    },
+    {
+      "check": "phase1c provenance hash data/derived/phase1b/graphs/flatly.json",
+      "status": "pass"
+    },
+    {
+      "check": "phase1c provenance hash data/derived/phase1b/graphs/darkly.json",
+      "status": "pass"
+    },
+    {
+      "check": "phase1c provenance hash data/derived/phase1b/graphs/lux.json",
+      "status": "pass"
+    },
+    {
+      "check": "phase2a provenance hash data/derived/phase1c/instances.json",
+      "status": "pass"
+    },
+    {
+      "check": "phase2a provenance hash data/derived/phase1c/candidates.csv",
+      "status": "pass"
+    },
+    {
+      "check": "phase2a provenance hash data/derived/phase1c/pairwise_distances.csv",
+      "status": "pass"
+    },
+    {
+      "check": "phase2a provenance hash data/derived/phase1c/provenance.json",
+      "status": "pass"
+    },
+    {
+      "check": "phase2a provenance hash data/derived/phase1c/solver_inputs/flatly-8.json",
+      "status": "pass"
+    },
+    {
+      "check": "phase2a provenance hash data/derived/phase1c/solver_inputs/flatly-16.json",
+      "status": "pass"
+    },
+    {
+      "check": "phase2a provenance hash data/derived/phase1c/solver_inputs/darkly-8.json",
+      "status": "pass"
+    },
+    {
+      "check": "phase2a provenance hash data/derived/phase1c/solver_inputs/darkly-16.json",
+      "status": "pass"
+    },
+    {
+      "check": "phase2a provenance hash data/derived/phase1c/solver_inputs/lux-8.json",
+      "status": "pass"
+    },
+    {
+      "check": "phase2a provenance hash data/derived/phase1c/solver_inputs/lux-16.json",
+      "status": "pass"
+    },
+    {
+      "check": "phase2a provenance hash data/derived/phase1c/graphs/flatly.json",
+      "status": "pass"
+    },
+    {
+      "check": "phase2a provenance hash data/derived/phase1c/graphs/darkly.json",
+      "status": "pass"
+    },
+    {
+      "check": "phase2a provenance hash data/derived/phase1c/graphs/lux.json",
+      "status": "pass"
+    },
+    {
+      "check": "phase2a provenance hash experiments/run_phase2a.py",
+      "status": "pass"
+    },
+    {
+      "check": "phase2a provenance hash experiments/run_phase1c.py",
+      "status": "pass"
+    },
+    {
+      "check": "phase2a provenance hash src/colorvisionopt/color_metrics.py",
+      "status": "pass"
+    },
+    {
+      "check": "phase2a provenance hash src/colorvisionopt/brettel.py",
+      "status": "pass"
+    },
+    {
+      "check": "phase2a provenance hash src/colorvisionopt/brettel_adapter.c",
+      "status": "pass"
+    },
+    {
+      "check": "phase2a provenance hash vendor/libDaltonLens/libDaltonLens.c",
+      "status": "pass"
+    },
+    {
+      "check": "phase2a provenance hash solver_prototype/milp_prototype.py",
+      "status": "pass"
+    },
+    {
+      "check": "phase2a provenance hash verification/enumeration_oracle.py",
+      "status": "pass"
+    },
+    {
+      "check": "phase2a provenance hash requirements-phase1a.lock",
+      "status": "pass"
+    },
+    {
+      "check": "phase2b provenance hash experiments/run_phase2b.py",
+      "status": "pass"
+    },
+    {
+      "check": "phase2b provenance hash experiments/diagnose_phase2b.py",
+      "status": "pass"
+    },
+    {
+      "check": "phase2b provenance hash experiments/run_phase1c.py",
+      "status": "pass"
+    },
+    {
+      "check": "phase2b provenance hash experiments/run_phase2a.py",
+      "status": "pass"
+    },
+    {
+      "check": "phase2b provenance hash solver_prototype/milp_prototype.py",
+      "status": "pass"
+    },
+    {
+      "check": "phase2b provenance hash requirements-phase1a.lock",
+      "status": "pass"
+    },
+    {
+      "check": "phase2b provenance hash data/derived/phase1c/instances.json",
+      "status": "pass"
+    },
+    {
+      "check": "phase2b provenance hash data/derived/phase1c/candidates.csv",
+      "status": "pass"
+    },
+    {
+      "check": "phase2b provenance hash data/derived/phase1c/pairwise_distances.csv",
+      "status": "pass"
+    },
+    {
+      "check": "phase2b provenance hash data/derived/phase1c/provenance.json",
+      "status": "pass"
+    },
+    {
+      "check": "phase2b provenance hash data/derived/phase1c/graphs/darkly.json",
+      "status": "pass"
+    },
+    {
+      "check": "phase2b provenance hash data/derived/phase1c/graphs/flatly.json",
+      "status": "pass"
+    },
+    {
+      "check": "phase2b provenance hash data/derived/phase1c/graphs/lux.json",
+      "status": "pass"
+    },
+    {
+      "check": "phase2b provenance hash data/derived/phase1c/solver_inputs/darkly-16.json",
+      "status": "pass"
+    },
+    {
+      "check": "phase2b provenance hash data/derived/phase1c/solver_inputs/darkly-8.json",
+      "status": "pass"
+    },
+    {
+      "check": "phase2b provenance hash data/derived/phase1c/solver_inputs/flatly-16.json",
+      "status": "pass"
+    },
+    {
+      "check": "phase2b provenance hash data/derived/phase1c/solver_inputs/flatly-8.json",
+      "status": "pass"
+    },
+    {
+      "check": "phase2b provenance hash data/derived/phase1c/solver_inputs/lux-16.json",
+      "status": "pass"
+    },
+    {
+      "check": "phase2b provenance hash data/derived/phase1c/solver_inputs/lux-8.json",
+      "status": "pass"
+    },
+    {
+      "check": "official Bootswatch file LICENSE",
+      "status": "pass"
+    },
+    {
+      "check": "official Bootswatch file flatly/bootstrap.min.css",
+      "status": "pass"
+    },
+    {
+      "check": "official Bootswatch file darkly/bootstrap.min.css",
+      "status": "pass"
+    },
+    {
+      "check": "official Bootswatch file lux/bootstrap.min.css",
+      "status": "pass"
+    },
+    {
+      "check": "flatly Phase 1A pixel totals and graph coverage",
+      "status": "pass"
+    },
+    {
+      "check": "Phase 1A raster flatly-dashboard.png",
+      "status": "pass"
+    },
+    {
+      "check": "Phase 1A raster flatly-mask-a.png",
+      "status": "pass"
+    },
+    {
+      "check": "Phase 1A raster flatly-mask-b.png",
+      "status": "pass"
+    },
+    {
+      "check": "flatly original sRGB, shared CVD scenarios and contrast",
+      "status": "pass"
+    },
+    {
+      "check": "darkly Phase 1A pixel totals and graph coverage",
+      "status": "pass"
+    },
+    {
+      "check": "Phase 1A raster darkly-dashboard.png",
+      "status": "pass"
+    },
+    {
+      "check": "Phase 1A raster darkly-mask-a.png",
+      "status": "pass"
+    },
+    {
+      "check": "Phase 1A raster darkly-mask-b.png",
+      "status": "pass"
+    },
+    {
+      "check": "darkly original sRGB, shared CVD scenarios and contrast",
+      "status": "pass"
+    },
+    {
+      "check": "lux Phase 1A pixel totals and graph coverage",
+      "status": "pass"
+    },
+    {
+      "check": "Phase 1A raster lux-dashboard.png",
+      "status": "pass"
+    },
+    {
+      "check": "Phase 1A raster lux-mask-a.png",
+      "status": "pass"
+    },
+    {
+      "check": "Phase 1A raster lux-mask-b.png",
+      "status": "pass"
+    },
+    {
+      "check": "lux original sRGB, shared CVD scenarios and contrast",
+      "status": "pass"
+    },
+    {
+      "check": "candidate domains equal the requested 8 and 16 nested sizes",
+      "status": "pass"
+    },
+    {
+      "check": "candidates.csv identical across the Phase 1C vision correction",
+      "status": "pass"
+    },
+    {
+      "check": "fidelity.csv identical across the Phase 1C vision correction",
+      "status": "pass"
+    },
+    {
+      "check": "contrast_incompatibilities.csv identical across the Phase 1C vision correction",
+      "status": "pass"
+    },
+    {
+      "check": "phase1b/pairwise_distances.csv row count",
+      "status": "pass"
+    },
+    {
+      "check": "phase1c/pairwise_distances.csv row count",
+      "status": "pass"
+    },
+    {
+      "check": "phase1c/sensitivity_distances.csv row count",
+      "status": "pass"
+    },
+    {
+      "check": "Phase 2A solver_runs.csv matches JSON",
+      "status": "pass"
+    },
+    {
+      "check": "Phase 2A sampled_front.csv matches JSON",
+      "status": "pass"
+    },
+    {
+      "check": "Phase 2A encoded_front.csv matches JSON",
+      "status": "pass"
+    },
+    {
+      "check": "Phase 2A paired runs share budgets and requested limits",
+      "status": "pass"
+    },
+    {
+      "check": "Phase 2A stored full-precision hard checks and budget",
+      "status": "pass"
+    },
+    {
+      "check": "Phase 2A certification totals",
+      "status": "pass"
+    },
+    {
+      "check": "flatly-8 sampled endpoints agree in objective values with Phase 1C",
+      "status": "pass"
+    },
+    {
+      "check": "flatly-8 phase 2A front strictly increases in both coordinates",
+      "status": "pass"
+    },
+    {
+      "check": "flatly-16 sampled endpoints agree in objective values with Phase 1C",
+      "status": "pass"
+    },
+    {
+      "check": "flatly-16 phase 2A front strictly increases in both coordinates",
+      "status": "pass"
+    },
+    {
+      "check": "darkly-8 sampled endpoints agree in objective values with Phase 1C",
+      "status": "pass"
+    },
+    {
+      "check": "darkly-8 phase 2A front strictly increases in both coordinates",
+      "status": "pass"
+    },
+    {
+      "check": "darkly-16 sampled endpoints agree in objective values with Phase 1C",
+      "status": "pass"
+    },
+    {
+      "check": "darkly-16 phase 2A front strictly increases in both coordinates",
+      "status": "pass"
+    },
+    {
+      "check": "lux-8 sampled endpoints agree in objective values with Phase 1C",
+      "status": "pass"
+    },
+    {
+      "check": "lux-8 phase 2A front strictly increases in both coordinates",
+      "status": "pass"
+    },
+    {
+      "check": "lux-16 sampled endpoints agree in objective values with Phase 1C",
+      "status": "pass"
+    },
+    {
+      "check": "lux-16 phase 2A front strictly increases in both coordinates",
+      "status": "pass"
+    },
+    {
+      "check": "Phase 2A raster and contrast renders/flatly-original.png",
+      "status": "pass"
+    },
+    {
+      "check": "Phase 2A raster and contrast renders/flatly-minimum-deviation.png",
+      "status": "pass"
+    },
+    {
+      "check": "Phase 2A raster and contrast renders/flatly-balanced.png",
+      "status": "pass"
+    },
+    {
+      "check": "Phase 2A raster and contrast renders/flatly-maximum-separation.png",
+      "status": "pass"
+    },
+    {
+      "check": "Phase 2A raster and contrast renders/darkly-original.png",
+      "status": "pass"
+    },
+    {
+      "check": "Phase 2A raster and contrast renders/darkly-minimum-deviation.png",
+      "status": "pass"
+    },
+    {
+      "check": "Phase 2A raster and contrast renders/darkly-balanced.png",
+      "status": "pass"
+    },
+    {
+      "check": "Phase 2A raster and contrast renders/darkly-maximum-separation.png",
+      "status": "pass"
+    },
+    {
+      "check": "Phase 2A raster and contrast renders/lux-original.png",
+      "status": "pass"
+    },
+    {
+      "check": "Phase 2A raster and contrast renders/lux-minimum-deviation.png",
+      "status": "pass"
+    },
+    {
+      "check": "Phase 2A raster and contrast renders/lux-balanced.png",
+      "status": "pass"
+    },
+    {
+      "check": "Phase 2A raster and contrast renders/lux-maximum-separation.png",
+      "status": "pass"
+    },
+    {
+      "check": "Phase 2B sensitivity CSV matches JSON and reports zero active violations",
+      "status": "pass"
+    },
+    {
+      "check": "diagnostic matches accepted Phase 2A failure flatly-8 budget 1",
+      "status": "pass"
+    },
+    {
+      "check": "diagnostic matches accepted Phase 2A failure flatly-8 budget 5",
+      "status": "pass"
+    },
+    {
+      "check": "diagnostic matches accepted Phase 2A failure flatly-8 budget 6",
+      "status": "pass"
+    },
+    {
+      "check": "diagnostic matches accepted Phase 2A failure flatly-8 budget 7",
+      "status": "pass"
+    },
+    {
+      "check": "diagnostic matches accepted Phase 2A failure flatly-8 budget 8",
+      "status": "pass"
+    },
+    {
+      "check": "diagnostic matches accepted Phase 2A failure flatly-16 budget 2",
+      "status": "pass"
+    },
+    {
+      "check": "recorded diagnostics refer to the accepted Phase 2A archive",
+      "status": "pass"
+    },
+    {
+      "check": "Sharma data checksum, case count, and published rounding tolerance",
+      "status": "pass"
+    }
+  ],
+  "discrepancies": [],
+  "phase2a_max_observed_fidelity_encoding_error": 1.5114006153282844e-06,
+  "sharma_max_absolute_delta_e2000_error": 4.9498977271467126e-05,
+  "phase2b_epsilon_attempt_runtime_s": 10.296621924077044,
+  "phase1c_rgb_only_ambiguous_solid_pixels": {
+    "flatly": 286909,
+    "darkly": 25926,
+    "lux": 286909
+  }
+}

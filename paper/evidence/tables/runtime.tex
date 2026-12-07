@@ -1,0 +1,20 @@
+% Requires booktabs. Place inside an IEEEtran document.
+\begin{table*}[t]
+\centering
+\small
+\caption{Paired epsilon-constraint calls with a common requested three-second limit. Runtime is the median of all attempts in seconds.}
+\label{tab:runtime}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Theme / size & Paired caps & Threshold cert. & Threshold (s) & Marginal cert. & Marginal (s) \\
+\midrule
+Flatly / 8 & 12 & 7 & 0.036 & 12 & 0.615 \\
+Flatly / 16 & 12 & 11 & 0.215 & 4 & 3.017 \\
+Darkly / 8 & 12 & 12 & 0.035 & 12 & 0.400 \\
+Darkly / 16 & 12 & 12 & 0.215 & 4 & 3.017 \\
+Lux / 8 & 12 & 12 & 0.047 & 11 & 0.594 \\
+Lux / 16 & 12 & 12 & 0.221 & 5 & 3.018 \\
+All instances & 72 & 66 & 0.074 & 48 & 1.127 \\
+\bottomrule
+\end{tabular}
+\end{table*}

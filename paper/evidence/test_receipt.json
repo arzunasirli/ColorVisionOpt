@@ -1,0 +1,98 @@
+[
+  {
+    "suite": "project",
+    "command": [
+      ".venv/bin/python",
+      "-B",
+      "-m",
+      "pytest",
+      "-q",
+      "tests"
+    ],
+    "exit_code": 0,
+    "reported_count": 49,
+    "skipped": 0,
+    "elapsed_s": 14.786308624999947,
+    "output": ".................................................                        [100%]\n=============================== warnings summary ===============================\n.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:64\n  .venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:64: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'\n    prop = Group((name + Suppress(\"=\") + comma_separated(value)) | oneOf(_CONSTANTS))\n\n.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:85\n.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:85\n.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:85\n.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:85\n.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:85\n.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:85\n  .venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:85: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'\n    parse = parser.parseString(pattern)\n\n.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89\n.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89\n.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89\n.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89\n.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89\n.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89\n  .venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'\n    parser.resetCache()\n\n.venv/lib/python3.13/site-packages/matplotlib/_mathtext.py:45\n  .venv/lib/python3.13/site-packages/matplotlib/_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'\n    ParserElement.enablePackrat()\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n49 passed, 14 warnings in 14.21s\n"
+  },
+  {
+    "suite": "enumeration_oracle",
+    "command": [
+      ".venv/bin/python",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "verification",
+      "-p",
+      "oracle_tests.py",
+      "-v"
+    ],
+    "exit_code": 0,
+    "reported_count": 32,
+    "skipped": 0,
+    "elapsed_s": 0.5283018329937477,
+    "output": "test_both_budgets_at_equality (oracle_tests.Budgets.test_both_budgets_at_equality) ... ok\ntest_budget_equality_is_admissible (oracle_tests.Budgets.test_budget_equality_is_admissible) ... ok\ntest_budget_one_below_is_infeasible (oracle_tests.Budgets.test_budget_one_below_is_infeasible) ... ok\ntest_budgeted_front (oracle_tests.Budgets.test_budgeted_front) ... ok\ntest_invalid_budget_and_weight_types (oracle_tests.Budgets.test_invalid_budget_and_weight_types) ... ok\ntest_cli_on_fixture (oracle_tests.CommandLine.test_cli_on_fixture) ... ok\ntest_cli_rejects_invalid_instance (oracle_tests.CommandLine.test_cli_rejects_invalid_instance) ... ok\ntest_cap_cannot_be_raised (oracle_tests.EnumerationCap.test_cap_cannot_be_raised) ... ok\ntest_exactly_at_cap_is_allowed (oracle_tests.EnumerationCap.test_exactly_at_cap_is_allowed) ... ok\ntest_over_cap_raises_before_enumeration (oracle_tests.EnumerationCap.test_over_cap_raises_before_enumeration) ... ok\ntest_budget_violation_is_separate (oracle_tests.Evaluation.test_budget_violation_is_separate) ... ok\ntest_conflict_reported_with_objectives (oracle_tests.Evaluation.test_conflict_reported_with_objectives) ... ok\ntest_missing_and_unknown_roles (oracle_tests.Evaluation.test_missing_and_unknown_roles) ... ok\ntest_original_palette_outside_domain (oracle_tests.Evaluation.test_original_palette_outside_domain) ... ok\ntest_pair_power_term (oracle_tests.Evaluation.test_pair_power_term) ... ok\ntest_all_assignments_conflicted (oracle_tests.Infeasibility.test_all_assignments_conflicted) ... ok\ntest_ternary_conflict_removes_only_that_tuple (oracle_tests.Infeasibility.test_ternary_conflict_removes_only_that_tuple) ... ok\ntest_budgeted_solutions_are_pareto_optimal (oracle_tests.RandomizedCrossCheck.test_budgeted_solutions_are_pareto_optimal) ... ok\ntest_front_matches_naive_reference (oracle_tests.RandomizedCrossCheck.test_front_matches_naive_reference) ... ok\ntest_full_epsilon_grid_recovers_exact_front (oracle_tests.RandomizedCrossCheck.test_full_epsilon_grid_recovers_exact_front) ... ok\ntest_dominance_semantics (oracle_tests.TiesAndDominance.test_dominance_semantics) ... ok\ntest_edge_orientation_does_not_change_results (oracle_tests.TiesAndDominance.test_edge_orientation_does_not_change_results) ... ok\ntest_front_excludes_dominated_assignment (oracle_tests.TiesAndDominance.test_front_excludes_dominated_assignment) ... ok\ntest_objectives_match_hand_computation (oracle_tests.TiesAndDominance.test_objectives_match_hand_computation) ... ok\ntest_payoff_table_and_range_weights (oracle_tests.TiesAndDominance.test_payoff_table_and_range_weights) ... ok\ntest_stage1_alone_can_return_dominated_solution (oracle_tests.TiesAndDominance.test_stage1_alone_can_return_dominated_solution) ... ok\ntest_stage2_tie_returns_every_tied_vector (oracle_tests.TiesAndDominance.test_stage2_tie_returns_every_tied_vector) ... ok\ntest_stage2_unique_with_unequal_weights (oracle_tests.TiesAndDominance.test_stage2_unique_with_unequal_weights) ... ok\ntest_duplicate_json_keys (oracle_tests.Validation.test_duplicate_json_keys) ... ok\ntest_missing_or_extra_table_entries (oracle_tests.Validation.test_missing_or_extra_table_entries) ... ok\ntest_non_integer_values (oracle_tests.Validation.test_non_integer_values) ... ok\ntest_structural_errors (oracle_tests.Validation.test_structural_errors) ... ok\n\n----------------------------------------------------------------------\nRan 32 tests in 0.455s\n\nOK\n"
+  },
+  {
+    "suite": "milp_prototype",
+    "command": [
+      ".venv/bin/python",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "solver_prototype",
+      "-p",
+      "prototype_tests.py",
+      "-v"
+    ],
+    "exit_code": 0,
+    "reported_count": 36,
+    "skipped": 0,
+    "elapsed_s": 11.359765707995393,
+    "output": "test_marginals_force_y_for_every_binary_x (prototype_tests.FormulationExactness.test_marginals_force_y_for_every_binary_x) ... ok\ntest_model_rows_match_oracle_at_every_assignment (prototype_tests.FormulationExactness.test_model_rows_match_oracle_at_every_assignment) ... ok\ntest_shared_conventions_with_oracle (prototype_tests.FormulationExactness.test_shared_conventions_with_oracle) ... ok\ntest_static_bounds_are_valid (prototype_tests.FormulationExactness.test_static_bounds_are_valid) ... ok\ntest_z_cannot_exceed_f1 (prototype_tests.FormulationExactness.test_z_cannot_exceed_f1) ... ok\ntest_binary_search_on_fixture (prototype_tests.Orchestration.test_binary_search_on_fixture) ... ok\ntest_infeasible_budgets (prototype_tests.Orchestration.test_infeasible_budgets) ... ok\ntest_infeasible_level_lowers_upper_bound (prototype_tests.Orchestration.test_infeasible_level_lowers_upper_bound) ... ok\ntest_payoff_table_against_oracle (prototype_tests.Orchestration.test_payoff_table_against_oracle) ... ok\ntest_randomized_against_oracle (prototype_tests.Orchestration.test_randomized_against_oracle) ... ok\ntest_unknown_level_stops_search_with_bounds (prototype_tests.Orchestration.test_unknown_level_stops_search_with_bounds) ... ok\ntest_contradictory_threshold_results_do_not_produce_negative_gaps (prototype_tests.Regressions.test_contradictory_threshold_results_do_not_produce_negative_gaps) ... ok\ntest_highs_model_error_is_not_an_infeasibility_proof (prototype_tests.Regressions.test_highs_model_error_is_not_an_infeasibility_proof) ... ok\ntest_honest_search_on_contradiction_instance (prototype_tests.Regressions.test_honest_search_on_contradiction_instance) ... ok\ntest_later_infeasible_step_is_not_reported_as_infeasible (prototype_tests.Regressions.test_later_infeasible_step_is_not_reported_as_infeasible) ... ok\ntest_non_finite_bounds_and_objectives_are_ignored (prototype_tests.Regressions.test_non_finite_bounds_and_objectives_are_ignored) ... ok\ntest_non_finite_solution_values_are_rejected (prototype_tests.Regressions.test_non_finite_solution_values_are_rejected) ... ok\ntest_front_points_recovered_exactly (prototype_tests.SciPyCrossCheck.test_front_points_recovered_exactly) ... ok\ntest_hand_fixture (prototype_tests.SciPyCrossCheck.test_hand_fixture) ... ok\ntest_highs_options_and_status_codes (prototype_tests.SciPyCrossCheck.test_highs_options_and_status_codes) ... ok\ntest_larger_instance_runtime (prototype_tests.SciPyCrossCheck.test_larger_instance_runtime) ... ok\ntest_payoff_tables (prototype_tests.SciPyCrossCheck.test_payoff_tables) ... ok\ntest_randomized_against_oracle (prototype_tests.SciPyCrossCheck.test_randomized_against_oracle) ... ok\ntest_time_limited_results_are_consistent (prototype_tests.SciPyCrossCheck.test_time_limited_results_are_consistent) ... ok\ntest_bound_rounding_guard (prototype_tests.StatusHandling.test_bound_rounding_guard) ... ok\ntest_cost_bounds_and_gaps (prototype_tests.StatusHandling.test_cost_bounds_and_gaps) ... ok\ntest_inconsistent_bound_is_ignored (prototype_tests.StatusHandling.test_inconsistent_bound_is_ignored) ... ok\ntest_infeasible_error_and_exception (prototype_tests.StatusHandling.test_infeasible_error_and_exception) ... ok\ntest_invalid_arguments (prototype_tests.StatusHandling.test_invalid_arguments) ... ok\ntest_near_binary_values_are_accepted (prototype_tests.StatusHandling.test_near_binary_values_are_accepted) ... ok\ntest_objective_mismatch_is_noted (prototype_tests.StatusHandling.test_objective_mismatch_is_noted) ... ok\ntest_optimal (prototype_tests.StatusHandling.test_optimal) ... ok\ntest_rejected_solutions (prototype_tests.StatusHandling.test_rejected_solutions) ... ok\ntest_time_limit_exhausted_skips_solver (prototype_tests.StatusHandling.test_time_limit_exhausted_skips_solver) ... ok\ntest_time_limit_with_incumbent_reports_gap (prototype_tests.StatusHandling.test_time_limit_with_incumbent_reports_gap) ... ok\ntest_time_limit_without_incumbent_is_unknown_not_infeasible (prototype_tests.StatusHandling.test_time_limit_without_incumbent_is_unknown_not_infeasible) ... ok\n\n----------------------------------------------------------------------\nRan 36 tests in 10.944s\n\nOK\n\n[runtime] threshold: 0.025s (5 solves); oracle: 5.248s; assignments: 1000000\n\n[runtime] marginal: 1.251s (2 solves); oracle: 5.248s; assignments: 1000000\n"
+  },
+  {
+    "suite": "oled_evidence",
+    "command": [
+      ".venv/bin/python",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "oled_model",
+      "-p",
+      "oled_tests.py",
+      "-v"
+    ],
+    "exit_code": 0,
+    "reported_count": 19,
+    "skipped": 0,
+    "elapsed_s": 0.47726470899942797,
+    "output": "test_input_validation (oled_tests.ColorTransforms.test_input_validation) ... ok\ntest_srgb_eotf (oled_tests.ColorTransforms.test_srgb_eotf) ... ok\ntest_emission_proxy (oled_tests.Math4B.test_emission_proxy) ... ok\ntest_lut_held_bound_requires_explicit_assumption (oled_tests.Math4B.test_lut_held_bound_requires_explicit_assumption) ... ok\ntest_math4_results_preserved (oled_tests.Math4B.test_math4_results_preserved) ... ok\ntest_proxy_check_reproduces (oled_tests.Math4B.test_proxy_check_reproduces) ... ok\ntest_regression_held_bound_valid_for_all_srgb (oled_tests.Math4B.test_regression_held_bound_valid_for_all_srgb) ... ok\ntest_restricted_lut_domain (oled_tests.Math4B.test_restricted_lut_domain) ... ok\ntest_held_pixel_bound (oled_tests.ObjectiveAndScaling.test_held_pixel_bound) ... ok\ntest_interface_power_hand_example (oled_tests.ObjectiveAndScaling.test_interface_power_hand_example) ... ok\ntest_rounding_bound_holds (oled_tests.ObjectiveAndScaling.test_rounding_bound_holds) ... ok\ntest_csv_matches_independent_transcription (oled_tests.PublishedData.test_csv_matches_independent_transcription) ... ok\ntest_lookup_table_exact_colors_only (oled_tests.PublishedData.test_lookup_table_exact_colors_only) ... ok\ntest_provenance_record (oled_tests.PublishedData.test_provenance_record) ... ok\ntest_all_regressions_reported_with_metrics (oled_tests.SelectedModel.test_all_regressions_reported_with_metrics) ... ok\ntest_metric_definitions (oled_tests.SelectedModel.test_metric_definitions) ... ok\ntest_physical_constraints (oled_tests.SelectedModel.test_physical_constraints) ... ok\ntest_results_reproduce_from_published_data (oled_tests.SelectedModel.test_results_reproduce_from_published_data) ... ok\ntest_selection_follows_the_fixed_rule (oled_tests.SelectedModel.test_selection_follows_the_fixed_rule) ... ok\n\n----------------------------------------------------------------------\nRan 19 tests in 0.388s\n\nOK\n"
+  },
+  {
+    "suite": "powertutor",
+    "command": [
+      ".venv/bin/python",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "oled_model",
+      "-p",
+      "powertutor_tests.py",
+      "-v"
+    ],
+    "exit_code": 0,
+    "reported_count": 14,
+    "skipped": 0,
+    "elapsed_s": 0.5969641249976121,
+    "output": "test_against_exact_rational_values (powertutor_tests.KnownAnswers.test_against_exact_rational_values) ... ok\ntest_dissertation_sampling_figures_are_reproduced (powertutor_tests.KnownAnswers.test_dissertation_sampling_figures_are_reproduced) ... ok\ntest_framebuffer_byte_order (powertutor_tests.KnownAnswers.test_framebuffer_byte_order) ... ok\ntest_hand_values (powertutor_tests.KnownAnswers.test_hand_values) ... ok\ntest_java_and_native_expression_equivalence (powertutor_tests.KnownAnswers.test_java_and_native_expression_equivalence) ... ok\ntest_max_power_formula_consistency (powertutor_tests.KnownAnswers.test_max_power_formula_consistency) ... ok\ntest_brightness_scaling_and_validation (powertutor_tests.ModelProperties.test_brightness_scaling_and_validation) ... ok\ntest_documented_non_monotonicity (powertutor_tests.ModelProperties.test_documented_non_monotonicity) ... ok\ntest_held_pixel_bound_covers_any_color (powertutor_tests.ModelProperties.test_held_pixel_bound_covers_any_color) ... ok\ntest_interface_power_hand_example (powertutor_tests.ModelProperties.test_interface_power_hand_example) ... ok\ntest_nonnegative_and_bounded_by_white (powertutor_tests.ModelProperties.test_nonnegative_and_bounded_by_white) ... ok\ntest_white_is_the_largest_cube_vertex (powertutor_tests.ModelProperties.test_white_is_the_largest_cube_vertex) ... ok\ntest_constants_match_pinned_source_record (powertutor_tests.Provenance.test_constants_match_pinned_source_record) ... ok\ntest_results_reproduce_and_bounds_hold (powertutor_tests.RenderEvaluation.test_results_reproduce_and_bounds_hold) ... ok\n\n----------------------------------------------------------------------\nRan 14 tests in 0.536s\n\nOK\n"
+  }
+]

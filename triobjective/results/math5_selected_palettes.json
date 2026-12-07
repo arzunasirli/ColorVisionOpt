@@ -1,0 +1,911 @@
+{
+ "meta": {
+  "label": "MODELED historical HTC Nexus One content-dependent display power (PowerTutor, commit 6ba2d63f); not measured",
+  "Q": 100000,
+  "brightness": 255,
+  "resolution_note": "Unrendered palettes: modeled f3 differences below 2 * (held bound + rounding bound) are not resolvably ordered.",
+  "balanced_rule": "certified front point minimizing the Euclidean distance to the ideal point in unrounded (normalized separation, weighted Delta E, modeled mW/pixel), each scaled by its range over certified front points; ties broken by encoded vector"
+ },
+ "palettes": {
+  "flatly-8": {
+   "maximum_separation": {
+    "candidate_ids": {
+     "background": "c04",
+     "panel": "c04",
+     "text-primary": "c07",
+     "text-secondary": "c07",
+     "button-background": "c00",
+     "button-text": "c00",
+     "success": "c05",
+     "danger": "c03",
+     "warning": "c04",
+     "info": "c01",
+     "chart-series": "c07"
+    },
+    "assignment_hex": {
+     "background": "#737373",
+     "panel": "#607386",
+     "text-primary": "#ffffff",
+     "text-secondary": "#ffffff",
+     "button-background": "#2c3e50",
+     "button-text": "#ffffff",
+     "success": "#4ae8c9",
+     "danger": "#a32214",
+     "warning": "#e9930c",
+     "info": "#092334",
+     "chart-series": "#badcf3"
+    },
+    "encoded": [
+     243,
+     24886284,
+     25500
+    ],
+    "separation_normalized": 2.699652877853574,
+    "fidelity_weighted_delta_e2000": 24.886283637965587,
+    "power_mW_per_pixel_area_weighted": 0.0007927564724273231,
+    "full_render_power": "pending render by Phase 2B"
+   },
+   "minimum_deviation": {
+    "candidate_ids": {
+     "background": "c00",
+     "panel": "c07",
+     "text-primary": "c00",
+     "text-secondary": "c03",
+     "button-background": "c00",
+     "button-text": "c00",
+     "success": "c00",
+     "danger": "c00",
+     "warning": "c00",
+     "info": "c00",
+     "chart-series": "c00"
+    },
+    "assignment_hex": {
+     "background": "#ffffff",
+     "panel": "#ffffff",
+     "text-primary": "#212529",
+     "text-secondary": "#465253",
+     "button-background": "#2c3e50",
+     "button-text": "#ffffff",
+     "success": "#18bc9c",
+     "danger": "#e74c3c",
+     "warning": "#f39c12",
+     "info": "#3498db",
+     "chart-series": "#3498db"
+    },
+    "encoded": [
+     27,
+     3095214,
+     94280
+    ],
+    "separation_normalized": 0.6626767055208064,
+    "fidelity_weighted_delta_e2000": 3.0952135692176017,
+    "power_mW_per_pixel_area_weighted": 0.0029309171829056263,
+    "full_render_power": "pending render by Phase 2B"
+   },
+   "minimum_power": {
+    "candidate_ids": {
+     "background": "c01",
+     "panel": "c01",
+     "text-primary": "c05",
+     "text-secondary": "c04",
+     "button-background": "c01",
+     "button-text": "c05",
+     "success": "c02",
+     "danger": "c01",
+     "warning": "c01",
+     "info": "c01",
+     "chart-series": "c03"
+    },
+    "assignment_hex": {
+     "background": "#000000",
+     "panel": "#000000",
+     "text-primary": "#8e99a4",
+     "text-secondary": "#697c7d",
+     "button-background": "#000000",
+     "button-text": "#999999",
+     "success": "#0e6d5a",
+     "danger": "#360b07",
+     "warning": "#3a2503",
+     "info": "#092334",
+     "chart-series": "#1c689c"
+    },
+    "encoded": [
+     28,
+     43421838,
+     2576
+    ],
+    "separation_normalized": 0.6763264279871741,
+    "fidelity_weighted_delta_e2000": 43.42183860881697,
+    "power_mW_per_pixel_area_weighted": 8.009511060862421e-05,
+    "full_render_power": "pending render by Phase 2B"
+   },
+   "balanced": {
+    "candidate_ids": {
+     "background": "c02",
+     "panel": "c02",
+     "text-primary": "c05",
+     "text-secondary": "c00",
+     "button-background": "c00",
+     "button-text": "c00",
+     "success": "c07",
+     "danger": "c03",
+     "warning": "c00",
+     "info": "c04",
+     "chart-series": "c00"
+    },
+    "assignment_hex": {
+     "background": "#262626",
+     "panel": "#20262d",
+     "text-primary": "#8e99a4",
+     "text-secondary": "#95a5a6",
+     "button-background": "#2c3e50",
+     "button-text": "#ffffff",
+     "success": "#b7f6e9",
+     "danger": "#a32214",
+     "warning": "#f39c12",
+     "info": "#258bd0",
+     "chart-series": "#3498db"
+    },
+    "encoded": [
+     227,
+     21608818,
+     6138
+    ],
+    "separation_normalized": 2.5583922900987326,
+    "fidelity_weighted_delta_e2000": 21.60881755431515,
+    "power_mW_per_pixel_area_weighted": 0.00019080171451145154,
+    "full_render_power": "pending render by Phase 2B"
+   }
+  },
+  "flatly-16": {
+   "maximum_separation": {
+    "candidate_ids": {
+     "background": "c04",
+     "panel": "c04",
+     "text-primary": "c07",
+     "text-secondary": "c07",
+     "button-background": "c00",
+     "button-text": "c00",
+     "success": "c14",
+     "danger": "c03",
+     "warning": "c00",
+     "info": "c08",
+     "chart-series": "c07"
+    },
+    "assignment_hex": {
+     "background": "#737373",
+     "panel": "#607386",
+     "text-primary": "#ffffff",
+     "text-secondary": "#ffffff",
+     "button-background": "#2c3e50",
+     "button-text": "#ffffff",
+     "success": "#9cf2e1",
+     "danger": "#a32214",
+     "warning": "#f39c12",
+     "info": "#05111a",
+     "chart-series": "#badcf3"
+    },
+    "encoded": [
+     1090,
+     25648997,
+     25504
+    ],
+    "separation_normalized": 2.9591826837332333,
+    "fidelity_weighted_delta_e2000": 25.648996649512906,
+    "power_mW_per_pixel_area_weighted": 0.0007928409568308955,
+    "full_render_power": "pending render by Phase 2B"
+   },
+   "minimum_deviation": {
+    "candidate_ids": {
+     "background": "c00",
+     "panel": "c07",
+     "text-primary": "c00",
+     "text-secondary": "c10",
+     "button-background": "c00",
+     "button-text": "c00",
+     "success": "c00",
+     "danger": "c00",
+     "warning": "c00",
+     "info": "c00",
+     "chart-series": "c00"
+    },
+    "assignment_hex": {
+     "background": "#ffffff",
+     "panel": "#ffffff",
+     "text-primary": "#212529",
+     "text-secondary": "#586869",
+     "button-background": "#2c3e50",
+     "button-text": "#ffffff",
+     "success": "#18bc9c",
+     "danger": "#e74c3c",
+     "warning": "#f39c12",
+     "info": "#3498db",
+     "chart-series": "#3498db"
+    },
+    "encoded": [
+     130,
+     2185849,
+     94296
+    ],
+    "separation_normalized": 0.6626767055208064,
+    "fidelity_weighted_delta_e2000": 2.1858488092010915,
+    "power_mW_per_pixel_area_weighted": 0.0029313902805142332,
+    "full_render_power": "pending render by Phase 2B"
+   },
+   "minimum_power": {
+    "candidate_ids": {
+     "background": "c01",
+     "panel": "c01",
+     "text-primary": "c11",
+     "text-secondary": "c04",
+     "button-background": "c01",
+     "button-text": "c10",
+     "success": "c09",
+     "danger": "c01",
+     "warning": "c01",
+     "info": "c01",
+     "chart-series": "c03"
+    },
+    "assignment_hex": {
+     "background": "#000000",
+     "panel": "#000000",
+     "text-primary": "#7a8794",
+     "text-secondary": "#697c7d",
+     "button-background": "#000000",
+     "button-text": "#878787",
+     "success": "#0a5144",
+     "danger": "#360b07",
+     "warning": "#3a2503",
+     "info": "#092334",
+     "chart-series": "#1c689c"
+    },
+    "encoded": [
+     136,
+     44372764,
+     2503
+    ],
+    "separation_normalized": 0.6763264279871741,
+    "fidelity_weighted_delta_e2000": 44.37276511256123,
+    "power_mW_per_pixel_area_weighted": 7.785027393212942e-05,
+    "full_render_power": "pending render by Phase 2B"
+   },
+   "balanced": {
+    "candidate_ids": {
+     "background": "c08",
+     "panel": "c02",
+     "text-primary": "c05",
+     "text-secondary": "c12",
+     "button-background": "c00",
+     "button-text": "c00",
+     "success": "c15",
+     "danger": "c11",
+     "warning": "c13",
+     "info": "c04",
+     "chart-series": "c00"
+    },
+    "assignment_hex": {
+     "background": "#3b3b3b",
+     "panel": "#20262d",
+     "text-primary": "#8e99a4",
+     "text-secondary": "#a6b4b5",
+     "button-background": "#2c3e50",
+     "button-text": "#ffffff",
+     "success": "#d2f9f2",
+     "danger": "#bf2717",
+     "warning": "#f7ba5a",
+     "info": "#258bd0",
+     "chart-series": "#3498db"
+    },
+    "encoded": [
+     988,
+     21453390,
+     7735
+    ],
+    "separation_normalized": 2.727861663240747,
+    "fidelity_weighted_delta_e2000": 21.453389221489406,
+    "power_mW_per_pixel_area_weighted": 0.00024051629229159184,
+    "full_render_power": "pending render by Phase 2B"
+   }
+  },
+  "darkly-8": {
+   "maximum_separation": {
+    "candidate_ids": {
+     "background": "c00",
+     "panel": "c04",
+     "text-primary": "c07",
+     "text-secondary": "c07",
+     "button-background": "c00",
+     "button-text": "c00",
+     "success": "c06",
+     "danger": "c02",
+     "warning": "c00",
+     "info": "c01",
+     "chart-series": "c07"
+    },
+    "assignment_hex": {
+     "background": "#222222",
+     "panel": "#737373",
+     "text-primary": "#ffffff",
+     "text-secondary": "#ffffff",
+     "button-background": "#375a7f",
+     "button-text": "#ffffff",
+     "success": "#70ffdb",
+     "danger": "#6d160d",
+     "warning": "#f39c12",
+     "info": "#092334",
+     "chart-series": "#badcf3"
+    },
+    "encoded": [
+     257,
+     15541022,
+     14937
+    ],
+    "separation_normalized": 2.6080523783022236,
+    "fidelity_weighted_delta_e2000": 15.541022127548246,
+    "power_mW_per_pixel_area_weighted": 0.0004643407397495812,
+    "full_render_power": "pending render by Phase 2B"
+   },
+   "minimum_deviation": {
+    "candidate_ids": {
+     "background": "c00",
+     "panel": "c00",
+     "text-primary": "c00",
+     "text-secondary": "c05",
+     "button-background": "c00",
+     "button-text": "c00",
+     "success": "c00",
+     "danger": "c00",
+     "warning": "c00",
+     "info": "c00",
+     "chart-series": "c00"
+    },
+    "assignment_hex": {
+     "background": "#222222",
+     "panel": "#292929",
+     "text-primary": "#dee2e6",
+     "text-secondary": "#999999",
+     "button-background": "#375a7f",
+     "button-text": "#ffffff",
+     "success": "#00bc8c",
+     "danger": "#e74c3c",
+     "warning": "#f39c12",
+     "info": "#3498db",
+     "chart-series": "#3498db"
+    },
+    "encoded": [
+     21,
+     521546,
+     5959
+    ],
+    "separation_normalized": 0.6214579554183318,
+    "fidelity_weighted_delta_e2000": 0.5215457759209464,
+    "power_mW_per_pixel_area_weighted": 0.00018523736112680407,
+    "full_render_power": "pending render by Phase 2B"
+   },
+   "minimum_power": {
+    "candidate_ids": {
+     "background": "c01",
+     "panel": "c01",
+     "text-primary": "c05",
+     "text-secondary": "c00",
+     "button-background": "c01",
+     "button-text": "c05",
+     "success": "c01",
+     "danger": "c01",
+     "warning": "c01",
+     "info": "c01",
+     "chart-series": "c03"
+    },
+    "assignment_hex": {
+     "background": "#000000",
+     "panel": "#000000",
+     "text-primary": "#8b99a7",
+     "text-secondary": "#888888",
+     "button-background": "#000000",
+     "button-text": "#999999",
+     "success": "#003d2e",
+     "danger": "#360b07",
+     "warning": "#3a2503",
+     "info": "#092334",
+     "chart-series": "#1c689c"
+    },
+    "encoded": [
+     24,
+     26463157,
+     2148
+    ],
+    "separation_normalized": 0.6536280751902754,
+    "fidelity_weighted_delta_e2000": 26.463157849441355,
+    "power_mW_per_pixel_area_weighted": 6.678155529497353e-05,
+    "full_render_power": "pending render by Phase 2B"
+   },
+   "balanced": {
+    "candidate_ids": {
+     "background": "c01",
+     "panel": "c01",
+     "text-primary": "c00",
+     "text-secondary": "c00",
+     "button-background": "c00",
+     "button-text": "c00",
+     "success": "c06",
+     "danger": "c03",
+     "warning": "c00",
+     "info": "c04",
+     "chart-series": "c03"
+    },
+    "assignment_hex": {
+     "background": "#000000",
+     "panel": "#000000",
+     "text-primary": "#dee2e6",
+     "text-secondary": "#888888",
+     "button-background": "#375a7f",
+     "button-text": "#ffffff",
+     "success": "#70ffdb",
+     "danger": "#a32214",
+     "warning": "#f39c12",
+     "info": "#258bd0",
+     "chart-series": "#1c689c"
+    },
+    "encoded": [
+     255,
+     6898013,
+     2789
+    ],
+    "separation_normalized": 2.580153000533019,
+    "fidelity_weighted_delta_e2000": 6.898012685739847,
+    "power_mW_per_pixel_area_weighted": 8.668255119034045e-05,
+    "full_render_power": "pending render by Phase 2B"
+   }
+  },
+  "darkly-16": {
+   "maximum_separation": {
+    "candidate_ids": {
+     "background": "c11",
+     "panel": "c11",
+     "text-primary": "c08",
+     "text-secondary": "c08",
+     "button-background": "c00",
+     "button-text": "c00",
+     "success": "c15",
+     "danger": "c10",
+     "warning": "c05",
+     "info": "c02",
+     "chart-series": "c09"
+    },
+    "assignment_hex": {
+     "background": "#878787",
+     "panel": "#878787",
+     "text-primary": "#121417",
+     "text-secondary": "#141414",
+     "button-background": "#375a7f",
+     "button-text": "#ffffff",
+     "success": "#ccfff2",
+     "danger": "#881c11",
+     "warning": "#f5ae3d",
+     "info": "#124668",
+     "chart-series": "#0e344e"
+    },
+    "encoded": [
+     1105,
+     28145790,
+     26565
+    ],
+    "separation_normalized": 2.7921550409670526,
+    "fidelity_weighted_delta_e2000": 28.145790397160635,
+    "power_mW_per_pixel_area_weighted": 0.0008258003819851443,
+    "full_render_power": "pending render by Phase 2B"
+   },
+   "minimum_deviation": {
+    "candidate_ids": {
+     "background": "c00",
+     "panel": "c00",
+     "text-primary": "c00",
+     "text-secondary": "c05",
+     "button-background": "c00",
+     "button-text": "c00",
+     "success": "c00",
+     "danger": "c00",
+     "warning": "c00",
+     "info": "c00",
+     "chart-series": "c00"
+    },
+    "assignment_hex": {
+     "background": "#222222",
+     "panel": "#292929",
+     "text-primary": "#dee2e6",
+     "text-secondary": "#999999",
+     "button-background": "#375a7f",
+     "button-text": "#ffffff",
+     "success": "#00bc8c",
+     "danger": "#e74c3c",
+     "warning": "#f39c12",
+     "info": "#3498db",
+     "chart-series": "#3498db"
+    },
+    "encoded": [
+     121,
+     521546,
+     5959
+    ],
+    "separation_normalized": 0.6214579554183318,
+    "fidelity_weighted_delta_e2000": 0.5215457759209464,
+    "power_mW_per_pixel_area_weighted": 0.00018523736112680407,
+    "full_render_power": "pending render by Phase 2B"
+   },
+   "minimum_power": {
+    "candidate_ids": {
+     "background": "c01",
+     "panel": "c01",
+     "text-primary": "c11",
+     "text-secondary": "c11",
+     "button-background": "c01",
+     "button-text": "c10",
+     "success": "c09",
+     "danger": "c01",
+     "warning": "c01",
+     "info": "c01",
+     "chart-series": "c03"
+    },
+    "assignment_hex": {
+     "background": "#000000",
+     "panel": "#000000",
+     "text-primary": "#778798",
+     "text-secondary": "#878787",
+     "button-background": "#000000",
+     "button-text": "#878787",
+     "success": "#005c44",
+     "danger": "#360b07",
+     "warning": "#3a2503",
+     "info": "#092334",
+     "chart-series": "#1c689c"
+    },
+    "encoded": [
+     140,
+     26638802,
+     2077
+    ],
+    "separation_normalized": 0.6763264279871741,
+    "fidelity_weighted_delta_e2000": 26.63880258063314,
+    "power_mW_per_pixel_area_weighted": 6.460543709212052e-05,
+    "full_render_power": "pending render by Phase 2B"
+   },
+   "balanced": {
+    "candidate_ids": {
+     "background": "c01",
+     "panel": "c01",
+     "text-primary": "c00",
+     "text-secondary": "c00",
+     "button-background": "c00",
+     "button-text": "c00",
+     "success": "c15",
+     "danger": "c11",
+     "warning": "c05",
+     "info": "c00",
+     "chart-series": "c00"
+    },
+    "assignment_hex": {
+     "background": "#000000",
+     "panel": "#000000",
+     "text-primary": "#dee2e6",
+     "text-secondary": "#888888",
+     "button-background": "#375a7f",
+     "button-text": "#ffffff",
+     "success": "#ccfff2",
+     "danger": "#bf2717",
+     "warning": "#f5ae3d",
+     "info": "#3498db",
+     "chart-series": "#3498db"
+    },
+    "encoded": [
+     1073,
+     5416095,
+     4009
+    ],
+    "separation_normalized": 2.709307779759691,
+    "fidelity_weighted_delta_e2000": 5.416094810789443,
+    "power_mW_per_pixel_area_weighted": 0.00012466312700832186,
+    "full_render_power": "pending render by Phase 2B"
+   }
+  },
+  "lux-8": {
+   "maximum_separation": {
+    "candidate_ids": {
+     "background": "c04",
+     "panel": "c04",
+     "text-primary": "c07",
+     "text-secondary": "c06",
+     "button-background": "c00",
+     "button-text": "c00",
+     "success": "c07",
+     "danger": "c03",
+     "warning": "c04",
+     "info": "c01",
+     "chart-series": "c07"
+    },
+    "assignment_hex": {
+     "background": "#737373",
+     "panel": "#607386",
+     "text-primary": "#ffffff",
+     "text-secondary": "#ffffff",
+     "button-background": "#1a1a1a",
+     "button-text": "#ffffff",
+     "success": "#c3ead0",
+     "danger": "#972421",
+     "warning": "#e28c13",
+     "info": "#082835",
+     "chart-series": "#b8e3f4"
+    },
+    "encoded": [
+     249,
+     23799705,
+     25525
+    ],
+    "separation_normalized": 2.5404584614006214,
+    "fidelity_weighted_delta_e2000": 23.799705221946503,
+    "power_mW_per_pixel_area_weighted": 0.0007934551220589588,
+    "full_render_power": "pending render by Phase 2B"
+   },
+   "minimum_deviation": {
+    "candidate_ids": {
+     "background": "c00",
+     "panel": "c07",
+     "text-primary": "c00",
+     "text-secondary": "c04",
+     "button-background": "c00",
+     "button-text": "c00",
+     "success": "c00",
+     "danger": "c00",
+     "warning": "c00",
+     "info": "c00",
+     "chart-series": "c00"
+    },
+    "assignment_hex": {
+     "background": "#ffffff",
+     "panel": "#ffffff",
+     "text-primary": "#55595c",
+     "text-secondary": "#6a747c",
+     "button-background": "#1a1a1a",
+     "button-text": "#ffffff",
+     "success": "#4bbf73",
+     "danger": "#d9534f",
+     "warning": "#f0ad4e",
+     "info": "#1f9bcf",
+     "chart-series": "#1f9bcf"
+    },
+    "encoded": [
+     41,
+     1390185,
+     94149
+    ],
+    "separation_normalized": 0.6674134314855107,
+    "fidelity_weighted_delta_e2000": 1.390184383056897,
+    "power_mW_per_pixel_area_weighted": 0.0029267967465192923,
+    "full_render_power": "pending render by Phase 2B"
+   },
+   "minimum_power": {
+    "candidate_ids": {
+     "background": "c01",
+     "panel": "c01",
+     "text-primary": "c05",
+     "text-secondary": "c00",
+     "button-background": "c01",
+     "button-text": "c05",
+     "success": "c02",
+     "danger": "c01",
+     "warning": "c01",
+     "info": "c01",
+     "chart-series": "c03"
+    },
+    "assignment_hex": {
+     "background": "#000000",
+     "panel": "#000000",
+     "text-primary": "#959a9d",
+     "text-secondary": "#919aa1",
+     "button-background": "#000000",
+     "button-text": "#999999",
+     "success": "#205a34",
+     "danger": "#320c0b",
+     "warning": "#382305",
+     "info": "#082835",
+     "chart-series": "#1878a0"
+    },
+    "encoded": [
+     31,
+     39956130,
+     2762
+    ],
+    "separation_normalized": 0.5794285908813502,
+    "fidelity_weighted_delta_e2000": 39.956130897668956,
+    "power_mW_per_pixel_area_weighted": 8.58545123369113e-05,
+    "full_render_power": "pending render by Phase 2B"
+   },
+   "balanced": {
+    "candidate_ids": {
+     "background": "c03",
+     "panel": "c03",
+     "text-primary": "c06",
+     "text-secondary": "c05",
+     "button-background": "c00",
+     "button-text": "c00",
+     "success": "c07",
+     "danger": "c03",
+     "warning": "c04",
+     "info": "c00",
+     "chart-series": "c05"
+    },
+    "assignment_hex": {
+     "background": "#4c4c4c",
+     "panel": "#404c59",
+     "text-primary": "#bdc0c2",
+     "text-secondary": "#bac0c4",
+     "button-background": "#1a1a1a",
+     "button-text": "#ffffff",
+     "success": "#c3ead0",
+     "danger": "#972421",
+     "warning": "#e28c13",
+     "info": "#1f9bcf",
+     "chart-series": "#4eb8e4"
+    },
+    "encoded": [
+     227,
+     19398194,
+     13085
+    ],
+    "separation_normalized": 2.3244383444284766,
+    "fidelity_weighted_delta_e2000": 19.39819470052589,
+    "power_mW_per_pixel_area_weighted": 0.0004067227244954932,
+    "full_render_power": "pending render by Phase 2B"
+   }
+  },
+  "lux-16": {
+   "maximum_separation": {
+    "candidate_ids": {
+     "background": "c00",
+     "panel": "c11",
+     "text-primary": "c08",
+     "text-secondary": "c07",
+     "button-background": "c00",
+     "button-text": "c00",
+     "success": "c15",
+     "danger": "c11",
+     "warning": "c12",
+     "info": "c09",
+     "chart-series": "c09"
+    },
+    "assignment_hex": {
+     "background": "#ffffff",
+     "panel": "#73879b",
+     "text-primary": "#141515",
+     "text-secondary": "#131516",
+     "button-background": "#1a1a1a",
+     "button-text": "#ffffff",
+     "success": "#d9f2e2",
+     "danger": "#b02a26",
+     "warning": "#ed9b27",
+     "info": "#0c3c50",
+     "chart-series": "#0c3c50"
+    },
+    "encoded": [
+     1112,
+     19279581,
+     64149
+    ],
+    "separation_normalized": 2.7568914439438172,
+    "fidelity_weighted_delta_e2000": 19.27958230047609,
+    "power_mW_per_pixel_area_weighted": 0.0019941678909957982,
+    "full_render_power": "pending render by Phase 2B"
+   },
+   "minimum_deviation": {
+    "candidate_ids": {
+     "background": "c00",
+     "panel": "c07",
+     "text-primary": "c00",
+     "text-secondary": "c04",
+     "button-background": "c00",
+     "button-text": "c00",
+     "success": "c00",
+     "danger": "c00",
+     "warning": "c00",
+     "info": "c00",
+     "chart-series": "c00"
+    },
+    "assignment_hex": {
+     "background": "#ffffff",
+     "panel": "#ffffff",
+     "text-primary": "#55595c",
+     "text-secondary": "#6a747c",
+     "button-background": "#1a1a1a",
+     "button-text": "#ffffff",
+     "success": "#4bbf73",
+     "danger": "#d9534f",
+     "warning": "#f0ad4e",
+     "info": "#1f9bcf",
+     "chart-series": "#1f9bcf"
+    },
+    "encoded": [
+     160,
+     1390185,
+     94149
+    ],
+    "separation_normalized": 0.6674134314855107,
+    "fidelity_weighted_delta_e2000": 1.390184383056897,
+    "power_mW_per_pixel_area_weighted": 0.0029267967465192923,
+    "full_render_power": "pending render by Phase 2B"
+   },
+   "minimum_power": {
+    "candidate_ids": {
+     "background": "c01",
+     "panel": "c01",
+     "text-primary": "c11",
+     "text-secondary": "c10",
+     "button-background": "c01",
+     "button-text": "c10",
+     "success": "c01",
+     "danger": "c08",
+     "warning": "c01",
+     "info": "c08",
+     "chart-series": "c10"
+    },
+    "assignment_hex": {
+     "background": "#000000",
+     "panel": "#000000",
+     "text-primary": "#82888c",
+     "text-secondary": "#7e8891",
+     "button-background": "#000000",
+     "button-text": "#878787",
+     "success": "#102d1a",
+     "danger": "#190605",
+     "warning": "#382305",
+     "info": "#04141b",
+     "chart-series": "#146485"
+    },
+    "encoded": [
+     15,
+     43555907,
+     2257
+    ],
+    "separation_normalized": 0.21435848191921175,
+    "fidelity_weighted_delta_e2000": 43.55590767634696,
+    "power_mW_per_pixel_area_weighted": 7.018330336622808e-05,
+    "full_render_power": "pending render by Phase 2B"
+   },
+   "balanced": {
+    "candidate_ids": {
+     "background": "c02",
+     "panel": "c01",
+     "text-primary": "c11",
+     "text-secondary": "c00",
+     "button-background": "c00",
+     "button-text": "c00",
+     "success": "c15",
+     "danger": "c11",
+     "warning": "c12",
+     "info": "c00",
+     "chart-series": "c00"
+    },
+    "assignment_hex": {
+     "background": "#262626",
+     "panel": "#000000",
+     "text-primary": "#82888c",
+     "text-secondary": "#919aa1",
+     "button-background": "#1a1a1a",
+     "button-text": "#ffffff",
+     "success": "#d9f2e2",
+     "danger": "#b02a26",
+     "warning": "#ed9b27",
+     "info": "#1f9bcf",
+     "chart-series": "#1f9bcf"
+    },
+    "encoded": [
+     1053,
+     21468242,
+     4792
+    ],
+    "separation_normalized": 2.6286875453067795,
+    "fidelity_weighted_delta_e2000": 21.46824244043618,
+    "power_mW_per_pixel_area_weighted": 0.00014894299507704702,
+    "full_render_power": "pending render by Phase 2B"
+   }
+  }
+ }
+}

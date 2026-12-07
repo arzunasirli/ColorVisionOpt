@@ -1,0 +1,25 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+.DS_Store
+/.cache/phase1a/
+
+# Local inputs and regenerated outputs
+/data/raw/
+/data/derived/
+/data/simulated/
+/results/generated/
+/figures/generated/
+
+# LaTeX build files
+/paper/*.aux
+/paper/*.bbl
+/paper/*.blg
+/paper/*.log
+/paper/*.out
+/paper/*.synctex.gz

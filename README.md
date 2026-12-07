@@ -1,0 +1,101 @@
+# ColorVisionOpt
+
+Robust Graph-Based Multi-Objective Color Assignment Optimization for Color Vision Deficiency and OLED Energy Efficiency
+
+University Optimization Theory and Applications term project. Submission deadline is **December 13, 2026**. See [PROJECT_SPEC.md](PROJECT_SPEC.md) for the research design and [ROADMAP.md](ROADMAP.md) for phase acceptance criteria.
+
+## Reproduce Phase 1A
+
+Run from the repository root with CPython 3.13 on your `PATH`. The reference host runs CPython 3.13.11 on macOS 15.1.1 arm64. Installation needs access to PyPI, Chromium downloads, and the npm registry. The render and tests run offline after setup.
+
+```sh
+python3.13 -m venv .venv
+.venv/bin/python -m pip --disable-pip-version-check install --require-hashes --only-binary=:all: -r requirements-phase1a.lock
+.venv/bin/python -m pip --disable-pip-version-check check
+PLAYWRIGHT_BROWSERS_PATH="$PWD/.cache/phase1a/chromium" .venv/bin/python -m playwright install --only-shell chromium
+.venv/bin/python experiments/acquire_themes.py
+.venv/bin/python experiments/render_themes.py
+PYTHONPATH=src MPLCONFIGDIR="$PWD/.cache/phase1a/matplotlib" .venv/bin/python -m pytest -q
+```
+
+The lock records the resolved direct and transitive dependencies with wheel hashes for the reference environment. The MILP test maximizes a three-item conflict problem and checks the unique solution and objective against enumeration. The image test uses a constructed 4 × 2 PNG case with known solid, blended, and unmapped counts. The integration test renders all three official themes.
+
+To use an already downloaded npm archive, pass `--archive /path/to/bootswatch-5.3.8.tgz` to `experiments/acquire_themes.py`. The same integrity checks apply. To rerender independently on the same host, pass `--output /path/to/second-run` to `experiments/render_themes.py` and compare files with `diff -rq`. See [data/README.md](data/README.md) for output paths and measurement limits.
+
+On the reference macOS host, the managed command sandbox denies Chromium's Mach service registration. Run the renderer and its integration test from a regular terminal or a command session with browser launch access.
+
+## Reproduce Phase 1B
+
+Use the existing Phase 1A environment and rendered exports. Fetch the published reference data once for the regression tests, which check its SHA-256 against the source manifest.
+
+```sh
+mkdir -p data/raw/references
+curl -fL https://www.hajim.rochester.edu/ece/sites/gsharma/ciede2000/dataNprograms/ciede2000testdata.txt -o data/raw/references/ciede2000testdata.txt
+PYTHONPATH=src MPLCONFIGDIR="$PWD/.cache/phase1a/matplotlib" .venv/bin/python experiments/build_phase1b.py
+PYTHONPATH=src MPLCONFIGDIR="$PWD/.cache/phase1a/matplotlib" .venv/bin/python -m pytest -q tests
+```
+
+[The data guide](data/README.md#phase-1b-graph-instances) describes the Phase 1B tables and assumptions. The builder reads the existing Phase 1A exports and writes a separate `data/derived/phase1b/` directory. Use `--output` to compare a repeat run.
+
+## Reproduce Phase 1C
+
+Use the existing environment, the accepted Phase 1A and 1B artifacts, and `clang`. The Brettel adapter builds against the vendored Unlicense DaltonLens source on first use. Run the dashboard audit and full test suite with Chromium launch access.
+
+```sh
+PYTHONPATH=src MPLCONFIGDIR="$PWD/.cache/phase1a/matplotlib" .venv/bin/python -B -m experiments.run_phase1c
+PYTHONPATH=src MPLCONFIGDIR="$PWD/.cache/phase1a/matplotlib" .venv/bin/python -B experiments/audit_phase1c.py
+PYTHONPATH=src MPLCONFIGDIR="$PWD/.cache/phase1a/matplotlib" .venv/bin/python -B -m pytest -q tests
+```
+
+`data/derived/phase1c/instances.json` reports the originals and both optimized endpoints, solver status, and combined feasibility. The primary scenarios are normal vision, Machado protanopia and deuteranopia at severity 100, and Brettel tritanopia at full dichromacy. The old Machado tritan endpoint appears in `sensitivity_distances.csv` and sensitivity summaries only. The Brettel adapter uses DaltonLens's two projection half-planes, Smith–Pokorny LMS and sRGB white. It keeps floating-point output before gamut clipping and CIELAB conversion. [Brettel et al.](https://doi.org/10.1364/JOSAA.14.002647) · [Pinned DaltonLens source](https://github.com/DaltonLens/libDaltonLens/tree/1a01fc1bf8d8dd419af8343b80b05e98ba50a75d)
+
+The existing solver receives full-precision contrast and critical-floor failures as incompatibilities. Integer separation ranks preserve the full-precision ordering. Fidelity costs are rounded per role to units of `1e-6` weighted ΔE00 for the prototype, then reevaluated at full precision. The exported zero power fields are disabled interface placeholders for this two-objective diagnostic. `dashboard_audit.json` records DOM paint and contrast-context checks, shared RGB groups, and screenshot/mask replay verification.
+
+## Reproduce Phase 2A
+
+Use the accepted Phase 1C exports and existing lock. Run the renderer and full test suite in a terminal with Chromium launch access.
+
+```sh
+PYTHONPATH=src MPLCONFIGDIR="$PWD/.cache/phase1a/matplotlib" .venv/bin/python -B -m experiments.run_phase2a
+PYTHONPATH=src MPLCONFIGDIR="$PWD/.cache/phase1a/matplotlib" .venv/bin/python -B experiments/render_phase2a.py
+MPLCONFIGDIR="$PWD/.cache/phase1a/matplotlib" .venv/bin/python -B experiments/plot_phase2a.py
+PYTHONPATH=src MPLCONFIGDIR="$PWD/.cache/phase1a/matplotlib" .venv/bin/python -B -m pytest -q tests
+```
+
+Each instance uses 12 equally spaced integer fidelity caps between its accepted endpoint costs, inclusive. Both formulations receive the same cap and a requested three-second total limit per ε-constraint call. Run order alternates within each instance. Reported wall time includes model setup. The best verified lexicographic result at each cap enters the sample, with certification preferred on encoded ties. The analysis filters duplicates and dominated points separately in encoded and unrounded objective space. The front is sampled. Power is disabled throughout.
+
+Solver certificates concern exact separation ranks and integer fidelity costs. The analysis rebuilds each returned stage and final palette from its candidate hex colors and independently recomputes distance, fidelity and hard constraints. The 11 rounded role contributions bound the fidelity encoding error by `5.5e-6` weighted ΔE00 per assignment. The render comparison uses the 16-candidate fronts and picks the balanced sample closest to the ideal point after scaling each objective by its endpoint range. Browser checks use live foreground and background paints and test each visible chart tick.
+
+Results are in `results/generated/phase2a/`, including raw paired runs, sampled fronts, selected palettes, screenshots and browser contrast checks. Vector PDFs and 300 dpi PNG plots are in `figures/generated/phase2a/`.
+
+## Reproduce Phase 2B
+
+Use the accepted Phase 1C and 2A outputs, the existing lock, and the pinned compiler-backed Brettel adapter.
+
+```sh
+PYTHONPATH=src MPLCONFIGDIR="$PWD/.cache/phase1a/matplotlib" .venv/bin/python -B -m experiments.diagnose_phase2b
+PYTHONPATH=src MPLCONFIGDIR="$PWD/.cache/phase1a/matplotlib" .venv/bin/python -B -m experiments.run_phase2b
+MPLCONFIGDIR="$PWD/.cache/phase1a/matplotlib" .venv/bin/python -B -m experiments.plot_phase2b.py
+PYTHONPATH=src MPLCONFIGDIR="$PWD/.cache/phase1a/matplotlib" .venv/bin/python -B -m pytest -q tests/test_phase2b.py
+```
+
+`threshold_diagnostics.json` reconstructs each recorded rank and fidelity cap using the accepted matrices. It records original Phase 2A states, replay options, raw SciPy statuses and vectors, row residuals, and prototype decisions. A presolve-disabled replay changes only that option. The targeted subproblems have a zero feasibility objective, so their raw objective and dual bound do not measure separation. The full-budget recovery is listed separately and checked against the accepted marginal objectives. These observations isolate a presolve-dependent symptom in the locked environment. The internal HiGHS root cause remains open.
+
+The sensitivity study uses both candidate counts for each of the three themes. The baseline uses a 5 ΔE00 critical floor, equal fidelity weights, and Brettel tritanopia. Four variants change one factor each: floor 3, floor 10, solid-pixel area weighting, or Machado tritanomaly as the tritan proxy. Area weights normalize the assigned solid pixels across roles, leaving blended pixels outside the weighting denominator. The WCAG contexts and thresholds match Phase 1C. Power is disabled.
+
+For each configuration, solve the minimum-deviation endpoint, the maximum-separation endpoint, and an intermediate cap halfway between their encoded fidelity costs. Each cap applies to that configuration's cost scale. A threshold search with rejected vectors is retried with presolve off, followed by the marginal method if certification is still open. Each attempt receives three seconds. Certificates apply to encoded costs and separation ranks. Full-precision checks recompute all returned palettes, including both tritan models and both weightings for cross-comparisons. The figures show sampled points and the matched endpoint comparisons. The weighting and tritan panels and the trade-off plot use 16 candidates for readability.
+
+Machine-readable outputs are in `results/generated/phase2b/`. Vector PDFs and 300 dpi PNGs are in `figures/generated/phase2b/`.
+
+## Repository layout
+
+| Path | Purpose |
+| --- | --- |
+| `src/colorvisionopt/` | Importable research code |
+| `data/` | Data provenance, acquisition, and generated inputs |
+| `tests/` | Smoke test and later regression tests |
+| `experiments/` | Experiment configurations and entry points |
+| `results/` | Run manifests and reproducible result tables |
+| `figures/` | Paper figures and graphical abstract |
+| `paper/` | IEEE manuscript sources |
+| `references/` | Verified bibliography and model provenance |

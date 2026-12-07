@@ -1,0 +1,21 @@
+[project]
+name = "colorvisionopt"
+version = "0.1.0"
+description = "Research code for graph-based palette optimization under color vision deficiency and OLED power objectives"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
+
+[project.optional-dependencies]
+phase1a = [
+    "numpy==2.2.6",
+    "scipy==1.15.3",
+    "pandas==2.2.3",
+    "colorspacious==1.1.2",
+    "colour-science==0.4.7",
+    "networkx==3.4.2",
+    "matplotlib==3.10.3",
+    "playwright==1.65.3",
+    "pillow==12.1.1",
+    "pytest==8.4.2",
+]

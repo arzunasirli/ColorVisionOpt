@@ -1,0 +1,732 @@
+{
+  "browser_version": "159.0.8154.6",
+  "settings": {
+    "viewport": {
+      "width": 960,
+      "height": 540
+    },
+    "device_scale_factor": 1,
+    "color_scheme": "light",
+    "reduced_motion": "reduce",
+    "locale": "en-US",
+    "timezone_id": "UTC",
+    "service_workers": "block"
+  },
+  "chromium_args": [
+    "--disable-gpu",
+    "--force-color-profile=srgb"
+  ],
+  "fixture_sha256": "287f06e2ac699ba735dad7ae9d6bd0e87324d0709b1d3734ca8a4dba8f0153ab",
+  "renders": [
+    {
+      "theme": "flatly",
+      "instance": "flatly-16",
+      "palette": "original",
+      "file": "renders/flatly-original.png",
+      "sha256": "1c5418a8a3abe74871bc7f1f4dfc86b28bf5bcfbadf9263bf2f95562830c3196",
+      "failed_contexts": [
+        "page-subtitle",
+        "status-labels",
+        "chart-ticks",
+        "chart-bars"
+      ],
+      "contrast": {
+        "page-heading": {
+          "elements": 1,
+          "minimum_observed_ratio": 15.426285095510265,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "page-subtitle": {
+          "elements": 1,
+          "minimum_observed_ratio": 2.5576692353696373,
+          "required_ratio": 4.5,
+          "passes": false
+        },
+        "panel-headings": {
+          "elements": 2,
+          "minimum_observed_ratio": 14.634395071362922,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "service-names": {
+          "elements": 4,
+          "minimum_observed_ratio": 14.634395071362922,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "status-labels": {
+          "elements": 4,
+          "minimum_observed_ratio": 2.4263743228214922,
+          "required_ratio": 4.5,
+          "passes": false
+        },
+        "chart-ticks": {
+          "elements": 5,
+          "minimum_observed_ratio": 2.4263743228214922,
+          "required_ratio": 4.5,
+          "passes": false
+        },
+        "button-labels": {
+          "elements": 2,
+          "minimum_observed_ratio": 10.983368598577295,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-bars": {
+          "elements": 5,
+          "minimum_observed_ratio": 2.991199038522391,
+          "required_ratio": 3.0,
+          "passes": false
+        }
+      }
+    },
+    {
+      "theme": "flatly",
+      "instance": "flatly-16",
+      "palette": "minimum_deviation",
+      "file": "renders/flatly-minimum-deviation.png",
+      "sha256": "457abea1577692adcc237ba7556c7135f2b545b6491c2183b3430556820d9dbe",
+      "failed_contexts": [],
+      "contrast": {
+        "page-heading": {
+          "elements": 1,
+          "minimum_observed_ratio": 15.426285095510265,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "page-subtitle": {
+          "elements": 1,
+          "minimum_observed_ratio": 5.834870799295616,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "panel-headings": {
+          "elements": 2,
+          "minimum_observed_ratio": 15.426285095510265,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "service-names": {
+          "elements": 4,
+          "minimum_observed_ratio": 15.426285095510265,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "status-labels": {
+          "elements": 4,
+          "minimum_observed_ratio": 5.834870799295616,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-ticks": {
+          "elements": 5,
+          "minimum_observed_ratio": 5.834870799295616,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "button-labels": {
+          "elements": 2,
+          "minimum_observed_ratio": 10.983368598577295,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-bars": {
+          "elements": 5,
+          "minimum_observed_ratio": 3.153057500542468,
+          "required_ratio": 3.0,
+          "passes": true
+        }
+      }
+    },
+    {
+      "theme": "flatly",
+      "instance": "flatly-16",
+      "palette": "balanced",
+      "file": "renders/flatly-balanced.png",
+      "sha256": "072ab564001a16bbbcdb05e60b98da87dcd87a2479a9eebddd65b9b062d001ba",
+      "failed_contexts": [],
+      "contrast": {
+        "page-heading": {
+          "elements": 1,
+          "minimum_observed_ratio": 15.426285095510265,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "page-subtitle": {
+          "elements": 1,
+          "minimum_observed_ratio": 5.834870799295616,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "panel-headings": {
+          "elements": 2,
+          "minimum_observed_ratio": 15.426285095510265,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "service-names": {
+          "elements": 4,
+          "minimum_observed_ratio": 15.426285095510265,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "status-labels": {
+          "elements": 4,
+          "minimum_observed_ratio": 5.834870799295616,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-ticks": {
+          "elements": 5,
+          "minimum_observed_ratio": 5.834870799295616,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "button-labels": {
+          "elements": 2,
+          "minimum_observed_ratio": 10.983368598577295,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-bars": {
+          "elements": 5,
+          "minimum_observed_ratio": 3.153057500542468,
+          "required_ratio": 3.0,
+          "passes": true
+        }
+      }
+    },
+    {
+      "theme": "flatly",
+      "instance": "flatly-16",
+      "palette": "maximum_separation",
+      "file": "renders/flatly-maximum-separation.png",
+      "sha256": "332a78927326eadc22f7e6fffcfa643ba18b4122d92ec196c633f214bda11d51",
+      "failed_contexts": [],
+      "contrast": {
+        "page-heading": {
+          "elements": 1,
+          "minimum_observed_ratio": 4.741667181590045,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "page-subtitle": {
+          "elements": 1,
+          "minimum_observed_ratio": 4.741667181590045,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "panel-headings": {
+          "elements": 2,
+          "minimum_observed_ratio": 4.890660116384224,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "service-names": {
+          "elements": 4,
+          "minimum_observed_ratio": 4.890660116384224,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "status-labels": {
+          "elements": 4,
+          "minimum_observed_ratio": 4.890660116384224,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-ticks": {
+          "elements": 5,
+          "minimum_observed_ratio": 4.890660116384224,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "button-labels": {
+          "elements": 2,
+          "minimum_observed_ratio": 10.983368598577295,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-bars": {
+          "elements": 5,
+          "minimum_observed_ratio": 3.4046711012502344,
+          "required_ratio": 3.0,
+          "passes": true
+        }
+      }
+    },
+    {
+      "theme": "darkly",
+      "instance": "darkly-16",
+      "palette": "original",
+      "file": "renders/darkly-original.png",
+      "sha256": "6bd14e09fb0a183372ae76f6b0b835235b2730df279d05a0b800a7389ac5e22b",
+      "failed_contexts": [
+        "page-subtitle",
+        "status-labels",
+        "chart-ticks"
+      ],
+      "contrast": {
+        "page-heading": {
+          "elements": 1,
+          "minimum_observed_ratio": 12.218183010872,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "page-subtitle": {
+          "elements": 1,
+          "minimum_observed_ratio": 4.488150949135477,
+          "required_ratio": 4.5,
+          "passes": false
+        },
+        "panel-headings": {
+          "elements": 2,
+          "minimum_observed_ratio": 11.172390022891951,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "service-names": {
+          "elements": 4,
+          "minimum_observed_ratio": 11.172390022891951,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "status-labels": {
+          "elements": 4,
+          "minimum_observed_ratio": 4.103995892084413,
+          "required_ratio": 4.5,
+          "passes": false
+        },
+        "chart-ticks": {
+          "elements": 5,
+          "minimum_observed_ratio": 4.103995892084413,
+          "required_ratio": 4.5,
+          "passes": false
+        },
+        "button-labels": {
+          "elements": 2,
+          "minimum_observed_ratio": 7.163881058134201,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-bars": {
+          "elements": 5,
+          "minimum_observed_ratio": 4.6139971957353945,
+          "required_ratio": 3.0,
+          "passes": true
+        }
+      }
+    },
+    {
+      "theme": "darkly",
+      "instance": "darkly-16",
+      "palette": "minimum_deviation",
+      "file": "renders/darkly-minimum-deviation.png",
+      "sha256": "624cd28ec46b11f99f17a9856c3797562d91389e72522b299119acdbc732a1fb",
+      "failed_contexts": [],
+      "contrast": {
+        "page-heading": {
+          "elements": 1,
+          "minimum_observed_ratio": 12.218183010872,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "page-subtitle": {
+          "elements": 1,
+          "minimum_observed_ratio": 5.5843557165241995,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "panel-headings": {
+          "elements": 2,
+          "minimum_observed_ratio": 11.172390022891951,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "service-names": {
+          "elements": 4,
+          "minimum_observed_ratio": 11.172390022891951,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "status-labels": {
+          "elements": 4,
+          "minimum_observed_ratio": 5.106373020935938,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-ticks": {
+          "elements": 5,
+          "minimum_observed_ratio": 5.106373020935938,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "button-labels": {
+          "elements": 2,
+          "minimum_observed_ratio": 7.163881058134201,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-bars": {
+          "elements": 5,
+          "minimum_observed_ratio": 4.6139971957353945,
+          "required_ratio": 3.0,
+          "passes": true
+        }
+      }
+    },
+    {
+      "theme": "darkly",
+      "instance": "darkly-16",
+      "palette": "balanced",
+      "file": "renders/darkly-balanced.png",
+      "sha256": "5c8fe0798161680824d1aadd71e2a1178a9ad4f02fa4c1972e3a39f1416f331e",
+      "failed_contexts": [],
+      "contrast": {
+        "page-heading": {
+          "elements": 1,
+          "minimum_observed_ratio": 14.147714486651067,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "page-subtitle": {
+          "elements": 1,
+          "minimum_observed_ratio": 5.1969329764384495,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "panel-headings": {
+          "elements": 2,
+          "minimum_observed_ratio": 16.127095807579884,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "service-names": {
+          "elements": 4,
+          "minimum_observed_ratio": 16.127095807579884,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "status-labels": {
+          "elements": 4,
+          "minimum_observed_ratio": 5.924026534156709,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-ticks": {
+          "elements": 5,
+          "minimum_observed_ratio": 5.924026534156709,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "button-labels": {
+          "elements": 2,
+          "minimum_observed_ratio": 7.163881058134201,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-bars": {
+          "elements": 5,
+          "minimum_observed_ratio": 6.6602020408403755,
+          "required_ratio": 3.0,
+          "passes": true
+        }
+      }
+    },
+    {
+      "theme": "darkly",
+      "instance": "darkly-16",
+      "palette": "maximum_separation",
+      "file": "renders/darkly-maximum-separation.png",
+      "sha256": "8c64b95380f2fe5ff49152b165315202c8e5d28ee3b501cb11d3470d970bf9db",
+      "failed_contexts": [],
+      "contrast": {
+        "page-heading": {
+          "elements": 1,
+          "minimum_observed_ratio": 5.136054177979018,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "page-subtitle": {
+          "elements": 1,
+          "minimum_observed_ratio": 5.128151924957281,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "panel-headings": {
+          "elements": 2,
+          "minimum_observed_ratio": 5.136054177979018,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "service-names": {
+          "elements": 4,
+          "minimum_observed_ratio": 5.136054177979018,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "status-labels": {
+          "elements": 4,
+          "minimum_observed_ratio": 5.128151924957281,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-ticks": {
+          "elements": 5,
+          "minimum_observed_ratio": 5.128151924957281,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "button-labels": {
+          "elements": 2,
+          "minimum_observed_ratio": 7.163881058134201,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-bars": {
+          "elements": 5,
+          "minimum_observed_ratio": 3.608674671501023,
+          "required_ratio": 3.0,
+          "passes": true
+        }
+      }
+    },
+    {
+      "theme": "lux",
+      "instance": "lux-16",
+      "palette": "original",
+      "file": "renders/lux-original.png",
+      "sha256": "ab3b8490176a7440815c6e7a87a2eb2c3f1b3ff5c9cab80cb63e6f7212c91f46",
+      "failed_contexts": [
+        "page-subtitle",
+        "status-labels",
+        "chart-ticks",
+        "chart-bars"
+      ],
+      "contrast": {
+        "page-heading": {
+          "elements": 1,
+          "minimum_observed_ratio": 7.071298189571761,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "page-subtitle": {
+          "elements": 1,
+          "minimum_observed_ratio": 2.860711656972785,
+          "required_ratio": 4.5,
+          "passes": false
+        },
+        "panel-headings": {
+          "elements": 2,
+          "minimum_observed_ratio": 6.708301495330528,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "service-names": {
+          "elements": 4,
+          "minimum_observed_ratio": 6.708301495330528,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "status-labels": {
+          "elements": 4,
+          "minimum_observed_ratio": 2.713860421623966,
+          "required_ratio": 4.5,
+          "passes": false
+        },
+        "chart-ticks": {
+          "elements": 5,
+          "minimum_observed_ratio": 2.713860421623966,
+          "required_ratio": 4.5,
+          "passes": false
+        },
+        "button-labels": {
+          "elements": 2,
+          "minimum_observed_ratio": 17.40432753274219,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-bars": {
+          "elements": 5,
+          "minimum_observed_ratio": 2.9967802885953376,
+          "required_ratio": 3.0,
+          "passes": false
+        }
+      }
+    },
+    {
+      "theme": "lux",
+      "instance": "lux-16",
+      "palette": "minimum_deviation",
+      "file": "renders/lux-minimum-deviation.png",
+      "sha256": "30cf0d5defdbf90201ca7b6271b4f1951f0057b488e7d6bf9e8f837d39da6107",
+      "failed_contexts": [],
+      "contrast": {
+        "page-heading": {
+          "elements": 1,
+          "minimum_observed_ratio": 7.071298189571761,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "page-subtitle": {
+          "elements": 1,
+          "minimum_observed_ratio": 4.770517709375857,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "panel-headings": {
+          "elements": 2,
+          "minimum_observed_ratio": 7.071298189571761,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "service-names": {
+          "elements": 4,
+          "minimum_observed_ratio": 7.071298189571761,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "status-labels": {
+          "elements": 4,
+          "minimum_observed_ratio": 4.770517709375857,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-ticks": {
+          "elements": 5,
+          "minimum_observed_ratio": 4.770517709375857,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "button-labels": {
+          "elements": 2,
+          "minimum_observed_ratio": 17.40432753274219,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-bars": {
+          "elements": 5,
+          "minimum_observed_ratio": 3.1589407607930466,
+          "required_ratio": 3.0,
+          "passes": true
+        }
+      }
+    },
+    {
+      "theme": "lux",
+      "instance": "lux-16",
+      "palette": "balanced",
+      "file": "renders/lux-balanced.png",
+      "sha256": "eab85b4edaeb55ca8f1f32e9f0d7d11f216aef2611c066786e5ddc641df27580",
+      "failed_contexts": [],
+      "contrast": {
+        "page-heading": {
+          "elements": 1,
+          "minimum_observed_ratio": 7.071298189571761,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "page-subtitle": {
+          "elements": 1,
+          "minimum_observed_ratio": 4.770517709375857,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "panel-headings": {
+          "elements": 2,
+          "minimum_observed_ratio": 7.071298189571761,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "service-names": {
+          "elements": 4,
+          "minimum_observed_ratio": 7.071298189571761,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "status-labels": {
+          "elements": 4,
+          "minimum_observed_ratio": 4.770517709375857,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-ticks": {
+          "elements": 5,
+          "minimum_observed_ratio": 4.770517709375857,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "button-labels": {
+          "elements": 2,
+          "minimum_observed_ratio": 17.40432753274219,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-bars": {
+          "elements": 5,
+          "minimum_observed_ratio": 3.1589407607930466,
+          "required_ratio": 3.0,
+          "passes": true
+        }
+      }
+    },
+    {
+      "theme": "lux",
+      "instance": "lux-16",
+      "palette": "maximum_separation",
+      "file": "renders/lux-maximum-separation.png",
+      "sha256": "75851f7f12e62e615bc0037ee9d6e2757b93d4d89c12c65b2236db239fb16307",
+      "failed_contexts": [],
+      "contrast": {
+        "page-heading": {
+          "elements": 1,
+          "minimum_observed_ratio": 18.295244886897216,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "page-subtitle": {
+          "elements": 1,
+          "minimum_observed_ratio": 18.3159599101901,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "panel-headings": {
+          "elements": 2,
+          "minimum_observed_ratio": 4.937858986278917,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "service-names": {
+          "elements": 4,
+          "minimum_observed_ratio": 4.937858986278917,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "status-labels": {
+          "elements": 4,
+          "minimum_observed_ratio": 4.9434499398053715,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-ticks": {
+          "elements": 5,
+          "minimum_observed_ratio": 4.9434499398053715,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "button-labels": {
+          "elements": 2,
+          "minimum_observed_ratio": 17.40432753274219,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-bars": {
+          "elements": 5,
+          "minimum_observed_ratio": 3.1881120473926328,
+          "required_ratio": 3.0,
+          "passes": true
+        }
+      }
+    }
+  ]
+}

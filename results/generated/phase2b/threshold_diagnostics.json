@@ -1,0 +1,4244 @@
+{
+  "scipy_version": "1.15.3",
+  "phase2a_analysis_sha256": "22f17acbe31b2b1bcedf1678de7d3e7df0b1d0afed77c3e894fb067ff05cdb86",
+  "integrality_decoder_tolerance": 1e-06,
+  "bound_rounding_guard": 1e-06,
+  "replay_note": "Each replay reconstructs the recorded failing rank and budget. Presolve is the single option varied.",
+  "cases": [
+    {
+      "instance": "flatly-8",
+      "budget_index": 1,
+      "budget_encoded": 5076220,
+      "threshold_rank": 112,
+      "threshold_normalized": 1.556173377615535,
+      "accepted_threshold_search": {
+        "status": "FEASIBLE",
+        "notes": [
+          "search stopped at level 112 after a NUMERICAL_FAILURE solve",
+          "role 'warning' has 0 selected candidates"
+        ],
+        "raw_statuses": [
+          0,
+          2,
+          2,
+          0,
+          2,
+          2,
+          2,
+          2,
+          0
+        ],
+        "incumbent": 110,
+        "bound": 113
+      },
+      "accepted_marginal": {
+        "certified": true,
+        "separation_rank_upper_bound": 110,
+        "proves_target_infeasible": true
+      },
+      "column_roles_and_candidates": [
+        [
+          "background",
+          "c00"
+        ],
+        [
+          "background",
+          "c01"
+        ],
+        [
+          "background",
+          "c02"
+        ],
+        [
+          "background",
+          "c03"
+        ],
+        [
+          "background",
+          "c04"
+        ],
+        [
+          "background",
+          "c05"
+        ],
+        [
+          "background",
+          "c06"
+        ],
+        [
+          "background",
+          "c07"
+        ],
+        [
+          "panel",
+          "c00"
+        ],
+        [
+          "panel",
+          "c01"
+        ],
+        [
+          "panel",
+          "c02"
+        ],
+        [
+          "panel",
+          "c03"
+        ],
+        [
+          "panel",
+          "c04"
+        ],
+        [
+          "panel",
+          "c05"
+        ],
+        [
+          "panel",
+          "c06"
+        ],
+        [
+          "panel",
+          "c07"
+        ],
+        [
+          "text-primary",
+          "c00"
+        ],
+        [
+          "text-primary",
+          "c01"
+        ],
+        [
+          "text-primary",
+          "c02"
+        ],
+        [
+          "text-primary",
+          "c03"
+        ],
+        [
+          "text-primary",
+          "c04"
+        ],
+        [
+          "text-primary",
+          "c05"
+        ],
+        [
+          "text-primary",
+          "c06"
+        ],
+        [
+          "text-primary",
+          "c07"
+        ],
+        [
+          "text-secondary",
+          "c00"
+        ],
+        [
+          "text-secondary",
+          "c01"
+        ],
+        [
+          "text-secondary",
+          "c02"
+        ],
+        [
+          "text-secondary",
+          "c03"
+        ],
+        [
+          "text-secondary",
+          "c04"
+        ],
+        [
+          "text-secondary",
+          "c05"
+        ],
+        [
+          "text-secondary",
+          "c06"
+        ],
+        [
+          "text-secondary",
+          "c07"
+        ],
+        [
+          "button-background",
+          "c00"
+        ],
+        [
+          "button-background",
+          "c01"
+        ],
+        [
+          "button-background",
+          "c02"
+        ],
+        [
+          "button-background",
+          "c03"
+        ],
+        [
+          "button-background",
+          "c04"
+        ],
+        [
+          "button-background",
+          "c05"
+        ],
+        [
+          "button-background",
+          "c06"
+        ],
+        [
+          "button-background",
+          "c07"
+        ],
+        [
+          "button-text",
+          "c00"
+        ],
+        [
+          "button-text",
+          "c01"
+        ],
+        [
+          "button-text",
+          "c02"
+        ],
+        [
+          "button-text",
+          "c03"
+        ],
+        [
+          "button-text",
+          "c04"
+        ],
+        [
+          "button-text",
+          "c05"
+        ],
+        [
+          "button-text",
+          "c06"
+        ],
+        [
+          "button-text",
+          "c07"
+        ],
+        [
+          "success",
+          "c00"
+        ],
+        [
+          "success",
+          "c01"
+        ],
+        [
+          "success",
+          "c02"
+        ],
+        [
+          "success",
+          "c03"
+        ],
+        [
+          "success",
+          "c04"
+        ],
+        [
+          "success",
+          "c05"
+        ],
+        [
+          "success",
+          "c06"
+        ],
+        [
+          "success",
+          "c07"
+        ],
+        [
+          "danger",
+          "c00"
+        ],
+        [
+          "danger",
+          "c01"
+        ],
+        [
+          "danger",
+          "c02"
+        ],
+        [
+          "danger",
+          "c03"
+        ],
+        [
+          "danger",
+          "c04"
+        ],
+        [
+          "danger",
+          "c05"
+        ],
+        [
+          "danger",
+          "c06"
+        ],
+        [
+          "danger",
+          "c07"
+        ],
+        [
+          "warning",
+          "c00"
+        ],
+        [
+          "warning",
+          "c01"
+        ],
+        [
+          "warning",
+          "c02"
+        ],
+        [
+          "warning",
+          "c03"
+        ],
+        [
+          "warning",
+          "c04"
+        ],
+        [
+          "warning",
+          "c05"
+        ],
+        [
+          "warning",
+          "c06"
+        ],
+        [
+          "warning",
+          "c07"
+        ],
+        [
+          "info",
+          "c00"
+        ],
+        [
+          "info",
+          "c01"
+        ],
+        [
+          "info",
+          "c02"
+        ],
+        [
+          "info",
+          "c03"
+        ],
+        [
+          "info",
+          "c04"
+        ],
+        [
+          "info",
+          "c05"
+        ],
+        [
+          "info",
+          "c06"
+        ],
+        [
+          "info",
+          "c07"
+        ],
+        [
+          "chart-series",
+          "c00"
+        ],
+        [
+          "chart-series",
+          "c01"
+        ],
+        [
+          "chart-series",
+          "c02"
+        ],
+        [
+          "chart-series",
+          "c03"
+        ],
+        [
+          "chart-series",
+          "c04"
+        ],
+        [
+          "chart-series",
+          "c05"
+        ],
+        [
+          "chart-series",
+          "c06"
+        ],
+        [
+          "chart-series",
+          "c07"
+        ]
+      ],
+      "variables": 88,
+      "constraints": 383,
+      "presolve_on": {
+        "scipy_status": 0,
+        "scipy_success": true,
+        "scipy_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "objective": 0.0,
+        "mip_dual_bound": 0.0,
+        "mip_gap": 0.0,
+        "mip_node_count": 0.0,
+        "options": {
+          "presolve": true,
+          "mip_rel_gap": 0.0,
+          "mip_abs_gap": 0.0,
+          "mip_feasibility_tolerance": 1e-06,
+          "primal_feasibility_tolerance": 1e-07,
+          "time_limit": 3.0
+        },
+        "vector_audit": {
+          "vector": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "auditable": true,
+          "role_sums": {
+            "background": 1.0,
+            "panel": 1.0,
+            "text-primary": 1.0,
+            "text-secondary": 1.0,
+            "button-background": 1.0,
+            "button-text": 1.0,
+            "success": 1.0,
+            "danger": 1.0,
+            "warning": 0.0,
+            "info": 1.0,
+            "chart-series": 1.0
+          },
+          "violated_rows": [
+            {
+              "row": 8,
+              "family": "one_color_per_role",
+              "activity": 0.0,
+              "lower": 1.0,
+              "upper": 1.0,
+              "violation": 1.0,
+              "beyond_primal_tolerance": true,
+              "coefficients": [
+                [
+                  64,
+                  1
+                ],
+                [
+                  65,
+                  1
+                ],
+                [
+                  66,
+                  1
+                ],
+                [
+                  67,
+                  1
+                ],
+                [
+                  68,
+                  1
+                ],
+                [
+                  69,
+                  1
+                ],
+                [
+                  70,
+                  1
+                ],
+                [
+                  71,
+                  1
+                ]
+              ]
+            }
+          ],
+          "max_row_violation": 1.0,
+          "bound_violations": [],
+          "max_distance_to_integer": 0.0
+        },
+        "backend_status_code": 0,
+        "prototype_status": "NUMERICAL_FAILURE",
+        "prototype_notes": [
+          "role 'warning' has 0 selected candidates"
+        ],
+        "runtime_s": 0.007754707999993116
+      },
+      "presolve_off": {
+        "scipy_status": 2,
+        "scipy_success": false,
+        "scipy_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+        "objective": null,
+        "mip_dual_bound": null,
+        "mip_gap": null,
+        "mip_node_count": null,
+        "options": {
+          "presolve": false,
+          "mip_rel_gap": 0.0,
+          "mip_abs_gap": 0.0,
+          "mip_feasibility_tolerance": 1e-06,
+          "primal_feasibility_tolerance": 1e-07,
+          "time_limit": 3.0
+        },
+        "vector_audit": null,
+        "backend_status_code": 2,
+        "prototype_status": "INFEASIBLE",
+        "prototype_notes": [],
+        "runtime_s": 0.010027541007730179
+      },
+      "full_budget_presolve_off": {
+        "status": "OPTIMAL",
+        "encoded_certified": true,
+        "runtime_s": 0.09383529200567864,
+        "rank": 110,
+        "rank_bound": 110,
+        "verified_palette": {
+          "background": "#ffffff",
+          "panel": "#ffffff",
+          "text-primary": "#212529",
+          "text-secondary": "#465253",
+          "button-background": "#2c3e50",
+          "button-text": "#ffffff",
+          "success": "#1cd9b4",
+          "danger": "#e74c3c",
+          "warning": "#f5ae3d",
+          "info": "#258bd0",
+          "chart-series": "#3498db"
+        },
+        "matches_accepted_marginal_objectives": true
+      }
+    },
+    {
+      "instance": "flatly-8",
+      "budget_index": 5,
+      "budget_encoded": 13000246,
+      "threshold_rank": 320,
+      "threshold_normalized": 3.3062763945315523,
+      "accepted_threshold_search": {
+        "status": "FEASIBLE",
+        "notes": [
+          "search stopped at level 320 after a NUMERICAL_FAILURE solve",
+          "role 'panel' has 0 selected candidates"
+        ],
+        "raw_statuses": [
+          0,
+          0
+        ],
+        "incumbent": 22,
+        "bound": 617
+      },
+      "accepted_marginal": {
+        "certified": true,
+        "separation_rank_upper_bound": 201,
+        "proves_target_infeasible": true
+      },
+      "column_roles_and_candidates": [
+        [
+          "background",
+          "c00"
+        ],
+        [
+          "background",
+          "c01"
+        ],
+        [
+          "background",
+          "c02"
+        ],
+        [
+          "background",
+          "c03"
+        ],
+        [
+          "background",
+          "c04"
+        ],
+        [
+          "background",
+          "c05"
+        ],
+        [
+          "background",
+          "c06"
+        ],
+        [
+          "background",
+          "c07"
+        ],
+        [
+          "panel",
+          "c00"
+        ],
+        [
+          "panel",
+          "c01"
+        ],
+        [
+          "panel",
+          "c02"
+        ],
+        [
+          "panel",
+          "c03"
+        ],
+        [
+          "panel",
+          "c04"
+        ],
+        [
+          "panel",
+          "c05"
+        ],
+        [
+          "panel",
+          "c06"
+        ],
+        [
+          "panel",
+          "c07"
+        ],
+        [
+          "text-primary",
+          "c00"
+        ],
+        [
+          "text-primary",
+          "c01"
+        ],
+        [
+          "text-primary",
+          "c02"
+        ],
+        [
+          "text-primary",
+          "c03"
+        ],
+        [
+          "text-primary",
+          "c04"
+        ],
+        [
+          "text-primary",
+          "c05"
+        ],
+        [
+          "text-primary",
+          "c06"
+        ],
+        [
+          "text-primary",
+          "c07"
+        ],
+        [
+          "text-secondary",
+          "c00"
+        ],
+        [
+          "text-secondary",
+          "c01"
+        ],
+        [
+          "text-secondary",
+          "c02"
+        ],
+        [
+          "text-secondary",
+          "c03"
+        ],
+        [
+          "text-secondary",
+          "c04"
+        ],
+        [
+          "text-secondary",
+          "c05"
+        ],
+        [
+          "text-secondary",
+          "c06"
+        ],
+        [
+          "text-secondary",
+          "c07"
+        ],
+        [
+          "button-background",
+          "c00"
+        ],
+        [
+          "button-background",
+          "c01"
+        ],
+        [
+          "button-background",
+          "c02"
+        ],
+        [
+          "button-background",
+          "c03"
+        ],
+        [
+          "button-background",
+          "c04"
+        ],
+        [
+          "button-background",
+          "c05"
+        ],
+        [
+          "button-background",
+          "c06"
+        ],
+        [
+          "button-background",
+          "c07"
+        ],
+        [
+          "button-text",
+          "c00"
+        ],
+        [
+          "button-text",
+          "c01"
+        ],
+        [
+          "button-text",
+          "c02"
+        ],
+        [
+          "button-text",
+          "c03"
+        ],
+        [
+          "button-text",
+          "c04"
+        ],
+        [
+          "button-text",
+          "c05"
+        ],
+        [
+          "button-text",
+          "c06"
+        ],
+        [
+          "button-text",
+          "c07"
+        ],
+        [
+          "success",
+          "c00"
+        ],
+        [
+          "success",
+          "c01"
+        ],
+        [
+          "success",
+          "c02"
+        ],
+        [
+          "success",
+          "c03"
+        ],
+        [
+          "success",
+          "c04"
+        ],
+        [
+          "success",
+          "c05"
+        ],
+        [
+          "success",
+          "c06"
+        ],
+        [
+          "success",
+          "c07"
+        ],
+        [
+          "danger",
+          "c00"
+        ],
+        [
+          "danger",
+          "c01"
+        ],
+        [
+          "danger",
+          "c02"
+        ],
+        [
+          "danger",
+          "c03"
+        ],
+        [
+          "danger",
+          "c04"
+        ],
+        [
+          "danger",
+          "c05"
+        ],
+        [
+          "danger",
+          "c06"
+        ],
+        [
+          "danger",
+          "c07"
+        ],
+        [
+          "warning",
+          "c00"
+        ],
+        [
+          "warning",
+          "c01"
+        ],
+        [
+          "warning",
+          "c02"
+        ],
+        [
+          "warning",
+          "c03"
+        ],
+        [
+          "warning",
+          "c04"
+        ],
+        [
+          "warning",
+          "c05"
+        ],
+        [
+          "warning",
+          "c06"
+        ],
+        [
+          "warning",
+          "c07"
+        ],
+        [
+          "info",
+          "c00"
+        ],
+        [
+          "info",
+          "c01"
+        ],
+        [
+          "info",
+          "c02"
+        ],
+        [
+          "info",
+          "c03"
+        ],
+        [
+          "info",
+          "c04"
+        ],
+        [
+          "info",
+          "c05"
+        ],
+        [
+          "info",
+          "c06"
+        ],
+        [
+          "info",
+          "c07"
+        ],
+        [
+          "chart-series",
+          "c00"
+        ],
+        [
+          "chart-series",
+          "c01"
+        ],
+        [
+          "chart-series",
+          "c02"
+        ],
+        [
+          "chart-series",
+          "c03"
+        ],
+        [
+          "chart-series",
+          "c04"
+        ],
+        [
+          "chart-series",
+          "c05"
+        ],
+        [
+          "chart-series",
+          "c06"
+        ],
+        [
+          "chart-series",
+          "c07"
+        ]
+      ],
+      "variables": 88,
+      "constraints": 614,
+      "presolve_on": {
+        "scipy_status": 0,
+        "scipy_success": true,
+        "scipy_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "objective": 0.0,
+        "mip_dual_bound": 0.0,
+        "mip_gap": 0.0,
+        "mip_node_count": 0.0,
+        "options": {
+          "presolve": true,
+          "mip_rel_gap": 0.0,
+          "mip_abs_gap": 0.0,
+          "mip_feasibility_tolerance": 1e-06,
+          "primal_feasibility_tolerance": 1e-07,
+          "time_limit": 3.0
+        },
+        "vector_audit": {
+          "vector": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "auditable": true,
+          "role_sums": {
+            "background": 1.0,
+            "panel": 0.0,
+            "text-primary": 1.0,
+            "text-secondary": 1.0,
+            "button-background": 1.0,
+            "button-text": 1.0,
+            "success": 1.0,
+            "danger": 1.0,
+            "warning": 1.0,
+            "info": 1.0,
+            "chart-series": 1.0
+          },
+          "violated_rows": [
+            {
+              "row": 1,
+              "family": "one_color_per_role",
+              "activity": 0.0,
+              "lower": 1.0,
+              "upper": 1.0,
+              "violation": 1.0,
+              "beyond_primal_tolerance": true,
+              "coefficients": [
+                [
+                  8,
+                  1
+                ],
+                [
+                  9,
+                  1
+                ],
+                [
+                  10,
+                  1
+                ],
+                [
+                  11,
+                  1
+                ],
+                [
+                  12,
+                  1
+                ],
+                [
+                  13,
+                  1
+                ],
+                [
+                  14,
+                  1
+                ],
+                [
+                  15,
+                  1
+                ]
+              ]
+            }
+          ],
+          "max_row_violation": 1.0,
+          "bound_violations": [],
+          "max_distance_to_integer": 0.0
+        },
+        "backend_status_code": 0,
+        "prototype_status": "NUMERICAL_FAILURE",
+        "prototype_notes": [
+          "role 'panel' has 0 selected candidates"
+        ],
+        "runtime_s": 0.004076082987012342
+      },
+      "presolve_off": {
+        "scipy_status": 2,
+        "scipy_success": false,
+        "scipy_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+        "objective": null,
+        "mip_dual_bound": null,
+        "mip_gap": null,
+        "mip_node_count": null,
+        "options": {
+          "presolve": false,
+          "mip_rel_gap": 0.0,
+          "mip_abs_gap": 0.0,
+          "mip_feasibility_tolerance": 1e-06,
+          "primal_feasibility_tolerance": 1e-07,
+          "time_limit": 3.0
+        },
+        "vector_audit": null,
+        "backend_status_code": 2,
+        "prototype_status": "INFEASIBLE",
+        "prototype_notes": [],
+        "runtime_s": 0.01359766699897591
+      },
+      "full_budget_presolve_off": {
+        "status": "OPTIMAL",
+        "encoded_certified": true,
+        "runtime_s": 0.26232024999626447,
+        "rank": 201,
+        "rank_bound": 201,
+        "verified_palette": {
+          "background": "#ffffff",
+          "panel": "#ffffff",
+          "text-primary": "#212529",
+          "text-secondary": "#465253",
+          "button-background": "#2c3e50",
+          "button-text": "#ffffff",
+          "success": "#0e6d5a",
+          "danger": "#360b07",
+          "warning": "#f39c12",
+          "info": "#52a7e0",
+          "chart-series": "#3498db"
+        },
+        "matches_accepted_marginal_objectives": true
+      }
+    },
+    {
+      "instance": "flatly-8",
+      "budget_index": 6,
+      "budget_encoded": 14981252,
+      "threshold_rank": 322,
+      "threshold_normalized": 3.3160085341614876,
+      "accepted_threshold_search": {
+        "status": "FEASIBLE",
+        "notes": [
+          "search stopped at level 322 after a NUMERICAL_FAILURE solve",
+          "role 'success' has 0 selected candidates"
+        ],
+        "raw_statuses": [
+          0,
+          0
+        ],
+        "incumbent": 27,
+        "bound": 617
+      },
+      "accepted_marginal": {
+        "certified": true,
+        "separation_rank_upper_bound": 201,
+        "proves_target_infeasible": true
+      },
+      "column_roles_and_candidates": [
+        [
+          "background",
+          "c00"
+        ],
+        [
+          "background",
+          "c01"
+        ],
+        [
+          "background",
+          "c02"
+        ],
+        [
+          "background",
+          "c03"
+        ],
+        [
+          "background",
+          "c04"
+        ],
+        [
+          "background",
+          "c05"
+        ],
+        [
+          "background",
+          "c06"
+        ],
+        [
+          "background",
+          "c07"
+        ],
+        [
+          "panel",
+          "c00"
+        ],
+        [
+          "panel",
+          "c01"
+        ],
+        [
+          "panel",
+          "c02"
+        ],
+        [
+          "panel",
+          "c03"
+        ],
+        [
+          "panel",
+          "c04"
+        ],
+        [
+          "panel",
+          "c05"
+        ],
+        [
+          "panel",
+          "c06"
+        ],
+        [
+          "panel",
+          "c07"
+        ],
+        [
+          "text-primary",
+          "c00"
+        ],
+        [
+          "text-primary",
+          "c01"
+        ],
+        [
+          "text-primary",
+          "c02"
+        ],
+        [
+          "text-primary",
+          "c03"
+        ],
+        [
+          "text-primary",
+          "c04"
+        ],
+        [
+          "text-primary",
+          "c05"
+        ],
+        [
+          "text-primary",
+          "c06"
+        ],
+        [
+          "text-primary",
+          "c07"
+        ],
+        [
+          "text-secondary",
+          "c00"
+        ],
+        [
+          "text-secondary",
+          "c01"
+        ],
+        [
+          "text-secondary",
+          "c02"
+        ],
+        [
+          "text-secondary",
+          "c03"
+        ],
+        [
+          "text-secondary",
+          "c04"
+        ],
+        [
+          "text-secondary",
+          "c05"
+        ],
+        [
+          "text-secondary",
+          "c06"
+        ],
+        [
+          "text-secondary",
+          "c07"
+        ],
+        [
+          "button-background",
+          "c00"
+        ],
+        [
+          "button-background",
+          "c01"
+        ],
+        [
+          "button-background",
+          "c02"
+        ],
+        [
+          "button-background",
+          "c03"
+        ],
+        [
+          "button-background",
+          "c04"
+        ],
+        [
+          "button-background",
+          "c05"
+        ],
+        [
+          "button-background",
+          "c06"
+        ],
+        [
+          "button-background",
+          "c07"
+        ],
+        [
+          "button-text",
+          "c00"
+        ],
+        [
+          "button-text",
+          "c01"
+        ],
+        [
+          "button-text",
+          "c02"
+        ],
+        [
+          "button-text",
+          "c03"
+        ],
+        [
+          "button-text",
+          "c04"
+        ],
+        [
+          "button-text",
+          "c05"
+        ],
+        [
+          "button-text",
+          "c06"
+        ],
+        [
+          "button-text",
+          "c07"
+        ],
+        [
+          "success",
+          "c00"
+        ],
+        [
+          "success",
+          "c01"
+        ],
+        [
+          "success",
+          "c02"
+        ],
+        [
+          "success",
+          "c03"
+        ],
+        [
+          "success",
+          "c04"
+        ],
+        [
+          "success",
+          "c05"
+        ],
+        [
+          "success",
+          "c06"
+        ],
+        [
+          "success",
+          "c07"
+        ],
+        [
+          "danger",
+          "c00"
+        ],
+        [
+          "danger",
+          "c01"
+        ],
+        [
+          "danger",
+          "c02"
+        ],
+        [
+          "danger",
+          "c03"
+        ],
+        [
+          "danger",
+          "c04"
+        ],
+        [
+          "danger",
+          "c05"
+        ],
+        [
+          "danger",
+          "c06"
+        ],
+        [
+          "danger",
+          "c07"
+        ],
+        [
+          "warning",
+          "c00"
+        ],
+        [
+          "warning",
+          "c01"
+        ],
+        [
+          "warning",
+          "c02"
+        ],
+        [
+          "warning",
+          "c03"
+        ],
+        [
+          "warning",
+          "c04"
+        ],
+        [
+          "warning",
+          "c05"
+        ],
+        [
+          "warning",
+          "c06"
+        ],
+        [
+          "warning",
+          "c07"
+        ],
+        [
+          "info",
+          "c00"
+        ],
+        [
+          "info",
+          "c01"
+        ],
+        [
+          "info",
+          "c02"
+        ],
+        [
+          "info",
+          "c03"
+        ],
+        [
+          "info",
+          "c04"
+        ],
+        [
+          "info",
+          "c05"
+        ],
+        [
+          "info",
+          "c06"
+        ],
+        [
+          "info",
+          "c07"
+        ],
+        [
+          "chart-series",
+          "c00"
+        ],
+        [
+          "chart-series",
+          "c01"
+        ],
+        [
+          "chart-series",
+          "c02"
+        ],
+        [
+          "chart-series",
+          "c03"
+        ],
+        [
+          "chart-series",
+          "c04"
+        ],
+        [
+          "chart-series",
+          "c05"
+        ],
+        [
+          "chart-series",
+          "c06"
+        ],
+        [
+          "chart-series",
+          "c07"
+        ]
+      ],
+      "variables": 88,
+      "constraints": 616,
+      "presolve_on": {
+        "scipy_status": 0,
+        "scipy_success": true,
+        "scipy_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "objective": 0.0,
+        "mip_dual_bound": 0.0,
+        "mip_gap": 0.0,
+        "mip_node_count": 0.0,
+        "options": {
+          "presolve": true,
+          "mip_rel_gap": 0.0,
+          "mip_abs_gap": 0.0,
+          "mip_feasibility_tolerance": 1e-06,
+          "primal_feasibility_tolerance": 1e-07,
+          "time_limit": 3.0
+        },
+        "vector_audit": {
+          "vector": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "auditable": true,
+          "role_sums": {
+            "background": 1.0,
+            "panel": 1.0,
+            "text-primary": 1.0,
+            "text-secondary": 1.0,
+            "button-background": 1.0,
+            "button-text": 1.0,
+            "success": 0.0,
+            "danger": 1.0,
+            "warning": 1.0,
+            "info": 1.0,
+            "chart-series": 1.0
+          },
+          "violated_rows": [
+            {
+              "row": 6,
+              "family": "one_color_per_role",
+              "activity": 0.0,
+              "lower": 1.0,
+              "upper": 1.0,
+              "violation": 1.0,
+              "beyond_primal_tolerance": true,
+              "coefficients": [
+                [
+                  48,
+                  1
+                ],
+                [
+                  49,
+                  1
+                ],
+                [
+                  50,
+                  1
+                ],
+                [
+                  51,
+                  1
+                ],
+                [
+                  52,
+                  1
+                ],
+                [
+                  53,
+                  1
+                ],
+                [
+                  54,
+                  1
+                ],
+                [
+                  55,
+                  1
+                ]
+              ]
+            }
+          ],
+          "max_row_violation": 1.0,
+          "bound_violations": [],
+          "max_distance_to_integer": 0.0
+        },
+        "backend_status_code": 0,
+        "prototype_status": "NUMERICAL_FAILURE",
+        "prototype_notes": [
+          "role 'success' has 0 selected candidates"
+        ],
+        "runtime_s": 0.0035368749959161505
+      },
+      "presolve_off": {
+        "scipy_status": 2,
+        "scipy_success": false,
+        "scipy_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+        "objective": null,
+        "mip_dual_bound": null,
+        "mip_gap": null,
+        "mip_node_count": null,
+        "options": {
+          "presolve": false,
+          "mip_rel_gap": 0.0,
+          "mip_abs_gap": 0.0,
+          "mip_feasibility_tolerance": 1e-06,
+          "primal_feasibility_tolerance": 1e-07,
+          "time_limit": 3.0
+        },
+        "vector_audit": null,
+        "backend_status_code": 2,
+        "prototype_status": "INFEASIBLE",
+        "prototype_notes": [],
+        "runtime_s": 0.008610125005361624
+      },
+      "full_budget_presolve_off": {
+        "status": "OPTIMAL",
+        "encoded_certified": true,
+        "runtime_s": 0.2872825840022415,
+        "rank": 201,
+        "rank_bound": 201,
+        "verified_palette": {
+          "background": "#ffffff",
+          "panel": "#ffffff",
+          "text-primary": "#212529",
+          "text-secondary": "#465253",
+          "button-background": "#2c3e50",
+          "button-text": "#ffffff",
+          "success": "#0e6d5a",
+          "danger": "#360b07",
+          "warning": "#f39c12",
+          "info": "#52a7e0",
+          "chart-series": "#3498db"
+        },
+        "matches_accepted_marginal_objectives": true
+      }
+    },
+    {
+      "instance": "flatly-8",
+      "budget_index": 7,
+      "budget_encoded": 16962259,
+      "threshold_rank": 323,
+      "threshold_normalized": 3.3246640819874265,
+      "accepted_threshold_search": {
+        "status": "FEASIBLE",
+        "notes": [
+          "search stopped at level 323 after a NUMERICAL_FAILURE solve",
+          "role 'success' has 0 selected candidates"
+        ],
+        "raw_statuses": [
+          0,
+          0
+        ],
+        "incumbent": 29,
+        "bound": 617
+      },
+      "accepted_marginal": {
+        "certified": true,
+        "separation_rank_upper_bound": 201,
+        "proves_target_infeasible": true
+      },
+      "column_roles_and_candidates": [
+        [
+          "background",
+          "c00"
+        ],
+        [
+          "background",
+          "c01"
+        ],
+        [
+          "background",
+          "c02"
+        ],
+        [
+          "background",
+          "c03"
+        ],
+        [
+          "background",
+          "c04"
+        ],
+        [
+          "background",
+          "c05"
+        ],
+        [
+          "background",
+          "c06"
+        ],
+        [
+          "background",
+          "c07"
+        ],
+        [
+          "panel",
+          "c00"
+        ],
+        [
+          "panel",
+          "c01"
+        ],
+        [
+          "panel",
+          "c02"
+        ],
+        [
+          "panel",
+          "c03"
+        ],
+        [
+          "panel",
+          "c04"
+        ],
+        [
+          "panel",
+          "c05"
+        ],
+        [
+          "panel",
+          "c06"
+        ],
+        [
+          "panel",
+          "c07"
+        ],
+        [
+          "text-primary",
+          "c00"
+        ],
+        [
+          "text-primary",
+          "c01"
+        ],
+        [
+          "text-primary",
+          "c02"
+        ],
+        [
+          "text-primary",
+          "c03"
+        ],
+        [
+          "text-primary",
+          "c04"
+        ],
+        [
+          "text-primary",
+          "c05"
+        ],
+        [
+          "text-primary",
+          "c06"
+        ],
+        [
+          "text-primary",
+          "c07"
+        ],
+        [
+          "text-secondary",
+          "c00"
+        ],
+        [
+          "text-secondary",
+          "c01"
+        ],
+        [
+          "text-secondary",
+          "c02"
+        ],
+        [
+          "text-secondary",
+          "c03"
+        ],
+        [
+          "text-secondary",
+          "c04"
+        ],
+        [
+          "text-secondary",
+          "c05"
+        ],
+        [
+          "text-secondary",
+          "c06"
+        ],
+        [
+          "text-secondary",
+          "c07"
+        ],
+        [
+          "button-background",
+          "c00"
+        ],
+        [
+          "button-background",
+          "c01"
+        ],
+        [
+          "button-background",
+          "c02"
+        ],
+        [
+          "button-background",
+          "c03"
+        ],
+        [
+          "button-background",
+          "c04"
+        ],
+        [
+          "button-background",
+          "c05"
+        ],
+        [
+          "button-background",
+          "c06"
+        ],
+        [
+          "button-background",
+          "c07"
+        ],
+        [
+          "button-text",
+          "c00"
+        ],
+        [
+          "button-text",
+          "c01"
+        ],
+        [
+          "button-text",
+          "c02"
+        ],
+        [
+          "button-text",
+          "c03"
+        ],
+        [
+          "button-text",
+          "c04"
+        ],
+        [
+          "button-text",
+          "c05"
+        ],
+        [
+          "button-text",
+          "c06"
+        ],
+        [
+          "button-text",
+          "c07"
+        ],
+        [
+          "success",
+          "c00"
+        ],
+        [
+          "success",
+          "c01"
+        ],
+        [
+          "success",
+          "c02"
+        ],
+        [
+          "success",
+          "c03"
+        ],
+        [
+          "success",
+          "c04"
+        ],
+        [
+          "success",
+          "c05"
+        ],
+        [
+          "success",
+          "c06"
+        ],
+        [
+          "success",
+          "c07"
+        ],
+        [
+          "danger",
+          "c00"
+        ],
+        [
+          "danger",
+          "c01"
+        ],
+        [
+          "danger",
+          "c02"
+        ],
+        [
+          "danger",
+          "c03"
+        ],
+        [
+          "danger",
+          "c04"
+        ],
+        [
+          "danger",
+          "c05"
+        ],
+        [
+          "danger",
+          "c06"
+        ],
+        [
+          "danger",
+          "c07"
+        ],
+        [
+          "warning",
+          "c00"
+        ],
+        [
+          "warning",
+          "c01"
+        ],
+        [
+          "warning",
+          "c02"
+        ],
+        [
+          "warning",
+          "c03"
+        ],
+        [
+          "warning",
+          "c04"
+        ],
+        [
+          "warning",
+          "c05"
+        ],
+        [
+          "warning",
+          "c06"
+        ],
+        [
+          "warning",
+          "c07"
+        ],
+        [
+          "info",
+          "c00"
+        ],
+        [
+          "info",
+          "c01"
+        ],
+        [
+          "info",
+          "c02"
+        ],
+        [
+          "info",
+          "c03"
+        ],
+        [
+          "info",
+          "c04"
+        ],
+        [
+          "info",
+          "c05"
+        ],
+        [
+          "info",
+          "c06"
+        ],
+        [
+          "info",
+          "c07"
+        ],
+        [
+          "chart-series",
+          "c00"
+        ],
+        [
+          "chart-series",
+          "c01"
+        ],
+        [
+          "chart-series",
+          "c02"
+        ],
+        [
+          "chart-series",
+          "c03"
+        ],
+        [
+          "chart-series",
+          "c04"
+        ],
+        [
+          "chart-series",
+          "c05"
+        ],
+        [
+          "chart-series",
+          "c06"
+        ],
+        [
+          "chart-series",
+          "c07"
+        ]
+      ],
+      "variables": 88,
+      "constraints": 617,
+      "presolve_on": {
+        "scipy_status": 0,
+        "scipy_success": true,
+        "scipy_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "objective": 0.0,
+        "mip_dual_bound": 0.0,
+        "mip_gap": 0.0,
+        "mip_node_count": 0.0,
+        "options": {
+          "presolve": true,
+          "mip_rel_gap": 0.0,
+          "mip_abs_gap": 0.0,
+          "mip_feasibility_tolerance": 1e-06,
+          "primal_feasibility_tolerance": 1e-07,
+          "time_limit": 3.0
+        },
+        "vector_audit": {
+          "vector": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "auditable": true,
+          "role_sums": {
+            "background": 1.0,
+            "panel": 1.0,
+            "text-primary": 1.0,
+            "text-secondary": 1.0,
+            "button-background": 1.0,
+            "button-text": 1.0,
+            "success": 0.0,
+            "danger": 1.0,
+            "warning": 1.0,
+            "info": 1.0,
+            "chart-series": 1.0
+          },
+          "violated_rows": [
+            {
+              "row": 6,
+              "family": "one_color_per_role",
+              "activity": 0.0,
+              "lower": 1.0,
+              "upper": 1.0,
+              "violation": 1.0,
+              "beyond_primal_tolerance": true,
+              "coefficients": [
+                [
+                  48,
+                  1
+                ],
+                [
+                  49,
+                  1
+                ],
+                [
+                  50,
+                  1
+                ],
+                [
+                  51,
+                  1
+                ],
+                [
+                  52,
+                  1
+                ],
+                [
+                  53,
+                  1
+                ],
+                [
+                  54,
+                  1
+                ],
+                [
+                  55,
+                  1
+                ]
+              ]
+            }
+          ],
+          "max_row_violation": 1.0,
+          "bound_violations": [],
+          "max_distance_to_integer": 0.0
+        },
+        "backend_status_code": 0,
+        "prototype_status": "NUMERICAL_FAILURE",
+        "prototype_notes": [
+          "role 'success' has 0 selected candidates"
+        ],
+        "runtime_s": 0.0035624169977381825
+      },
+      "presolve_off": {
+        "scipy_status": 2,
+        "scipy_success": false,
+        "scipy_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+        "objective": null,
+        "mip_dual_bound": null,
+        "mip_gap": null,
+        "mip_node_count": null,
+        "options": {
+          "presolve": false,
+          "mip_rel_gap": 0.0,
+          "mip_abs_gap": 0.0,
+          "mip_feasibility_tolerance": 1e-06,
+          "primal_feasibility_tolerance": 1e-07,
+          "time_limit": 3.0
+        },
+        "vector_audit": null,
+        "backend_status_code": 2,
+        "prototype_status": "INFEASIBLE",
+        "prototype_notes": [],
+        "runtime_s": 0.011291415998130105
+      },
+      "full_budget_presolve_off": {
+        "status": "OPTIMAL",
+        "encoded_certified": true,
+        "runtime_s": 0.5264359170105308,
+        "rank": 201,
+        "rank_bound": 201,
+        "verified_palette": {
+          "background": "#ffffff",
+          "panel": "#ffffff",
+          "text-primary": "#212529",
+          "text-secondary": "#465253",
+          "button-background": "#2c3e50",
+          "button-text": "#ffffff",
+          "success": "#0e6d5a",
+          "danger": "#360b07",
+          "warning": "#f39c12",
+          "info": "#52a7e0",
+          "chart-series": "#3498db"
+        },
+        "matches_accepted_marginal_objectives": true
+      }
+    },
+    {
+      "instance": "flatly-8",
+      "budget_index": 8,
+      "budget_encoded": 18943265,
+      "threshold_rank": 323,
+      "threshold_normalized": 3.3246640819874265,
+      "accepted_threshold_search": {
+        "status": "FEASIBLE",
+        "notes": [
+          "search stopped at level 323 after a NUMERICAL_FAILURE solve",
+          "role 'panel' has 0 selected candidates"
+        ],
+        "raw_statuses": [
+          0,
+          0
+        ],
+        "incumbent": 29,
+        "bound": 617
+      },
+      "accepted_marginal": {
+        "certified": true,
+        "separation_rank_upper_bound": 201,
+        "proves_target_infeasible": true
+      },
+      "column_roles_and_candidates": [
+        [
+          "background",
+          "c00"
+        ],
+        [
+          "background",
+          "c01"
+        ],
+        [
+          "background",
+          "c02"
+        ],
+        [
+          "background",
+          "c03"
+        ],
+        [
+          "background",
+          "c04"
+        ],
+        [
+          "background",
+          "c05"
+        ],
+        [
+          "background",
+          "c06"
+        ],
+        [
+          "background",
+          "c07"
+        ],
+        [
+          "panel",
+          "c00"
+        ],
+        [
+          "panel",
+          "c01"
+        ],
+        [
+          "panel",
+          "c02"
+        ],
+        [
+          "panel",
+          "c03"
+        ],
+        [
+          "panel",
+          "c04"
+        ],
+        [
+          "panel",
+          "c05"
+        ],
+        [
+          "panel",
+          "c06"
+        ],
+        [
+          "panel",
+          "c07"
+        ],
+        [
+          "text-primary",
+          "c00"
+        ],
+        [
+          "text-primary",
+          "c01"
+        ],
+        [
+          "text-primary",
+          "c02"
+        ],
+        [
+          "text-primary",
+          "c03"
+        ],
+        [
+          "text-primary",
+          "c04"
+        ],
+        [
+          "text-primary",
+          "c05"
+        ],
+        [
+          "text-primary",
+          "c06"
+        ],
+        [
+          "text-primary",
+          "c07"
+        ],
+        [
+          "text-secondary",
+          "c00"
+        ],
+        [
+          "text-secondary",
+          "c01"
+        ],
+        [
+          "text-secondary",
+          "c02"
+        ],
+        [
+          "text-secondary",
+          "c03"
+        ],
+        [
+          "text-secondary",
+          "c04"
+        ],
+        [
+          "text-secondary",
+          "c05"
+        ],
+        [
+          "text-secondary",
+          "c06"
+        ],
+        [
+          "text-secondary",
+          "c07"
+        ],
+        [
+          "button-background",
+          "c00"
+        ],
+        [
+          "button-background",
+          "c01"
+        ],
+        [
+          "button-background",
+          "c02"
+        ],
+        [
+          "button-background",
+          "c03"
+        ],
+        [
+          "button-background",
+          "c04"
+        ],
+        [
+          "button-background",
+          "c05"
+        ],
+        [
+          "button-background",
+          "c06"
+        ],
+        [
+          "button-background",
+          "c07"
+        ],
+        [
+          "button-text",
+          "c00"
+        ],
+        [
+          "button-text",
+          "c01"
+        ],
+        [
+          "button-text",
+          "c02"
+        ],
+        [
+          "button-text",
+          "c03"
+        ],
+        [
+          "button-text",
+          "c04"
+        ],
+        [
+          "button-text",
+          "c05"
+        ],
+        [
+          "button-text",
+          "c06"
+        ],
+        [
+          "button-text",
+          "c07"
+        ],
+        [
+          "success",
+          "c00"
+        ],
+        [
+          "success",
+          "c01"
+        ],
+        [
+          "success",
+          "c02"
+        ],
+        [
+          "success",
+          "c03"
+        ],
+        [
+          "success",
+          "c04"
+        ],
+        [
+          "success",
+          "c05"
+        ],
+        [
+          "success",
+          "c06"
+        ],
+        [
+          "success",
+          "c07"
+        ],
+        [
+          "danger",
+          "c00"
+        ],
+        [
+          "danger",
+          "c01"
+        ],
+        [
+          "danger",
+          "c02"
+        ],
+        [
+          "danger",
+          "c03"
+        ],
+        [
+          "danger",
+          "c04"
+        ],
+        [
+          "danger",
+          "c05"
+        ],
+        [
+          "danger",
+          "c06"
+        ],
+        [
+          "danger",
+          "c07"
+        ],
+        [
+          "warning",
+          "c00"
+        ],
+        [
+          "warning",
+          "c01"
+        ],
+        [
+          "warning",
+          "c02"
+        ],
+        [
+          "warning",
+          "c03"
+        ],
+        [
+          "warning",
+          "c04"
+        ],
+        [
+          "warning",
+          "c05"
+        ],
+        [
+          "warning",
+          "c06"
+        ],
+        [
+          "warning",
+          "c07"
+        ],
+        [
+          "info",
+          "c00"
+        ],
+        [
+          "info",
+          "c01"
+        ],
+        [
+          "info",
+          "c02"
+        ],
+        [
+          "info",
+          "c03"
+        ],
+        [
+          "info",
+          "c04"
+        ],
+        [
+          "info",
+          "c05"
+        ],
+        [
+          "info",
+          "c06"
+        ],
+        [
+          "info",
+          "c07"
+        ],
+        [
+          "chart-series",
+          "c00"
+        ],
+        [
+          "chart-series",
+          "c01"
+        ],
+        [
+          "chart-series",
+          "c02"
+        ],
+        [
+          "chart-series",
+          "c03"
+        ],
+        [
+          "chart-series",
+          "c04"
+        ],
+        [
+          "chart-series",
+          "c05"
+        ],
+        [
+          "chart-series",
+          "c06"
+        ],
+        [
+          "chart-series",
+          "c07"
+        ]
+      ],
+      "variables": 88,
+      "constraints": 617,
+      "presolve_on": {
+        "scipy_status": 0,
+        "scipy_success": true,
+        "scipy_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "objective": 0.0,
+        "mip_dual_bound": 0.0,
+        "mip_gap": 0.0,
+        "mip_node_count": 0.0,
+        "options": {
+          "presolve": true,
+          "mip_rel_gap": 0.0,
+          "mip_abs_gap": 0.0,
+          "mip_feasibility_tolerance": 1e-06,
+          "primal_feasibility_tolerance": 1e-07,
+          "time_limit": 3.0
+        },
+        "vector_audit": {
+          "vector": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "auditable": true,
+          "role_sums": {
+            "background": 1.0,
+            "panel": 0.0,
+            "text-primary": 1.0,
+            "text-secondary": 1.0,
+            "button-background": 1.0,
+            "button-text": 1.0,
+            "success": 1.0,
+            "danger": 1.0,
+            "warning": 1.0,
+            "info": 1.0,
+            "chart-series": 1.0
+          },
+          "violated_rows": [
+            {
+              "row": 1,
+              "family": "one_color_per_role",
+              "activity": 0.0,
+              "lower": 1.0,
+              "upper": 1.0,
+              "violation": 1.0,
+              "beyond_primal_tolerance": true,
+              "coefficients": [
+                [
+                  8,
+                  1
+                ],
+                [
+                  9,
+                  1
+                ],
+                [
+                  10,
+                  1
+                ],
+                [
+                  11,
+                  1
+                ],
+                [
+                  12,
+                  1
+                ],
+                [
+                  13,
+                  1
+                ],
+                [
+                  14,
+                  1
+                ],
+                [
+                  15,
+                  1
+                ]
+              ]
+            }
+          ],
+          "max_row_violation": 1.0,
+          "bound_violations": [],
+          "max_distance_to_integer": 0.0
+        },
+        "backend_status_code": 0,
+        "prototype_status": "NUMERICAL_FAILURE",
+        "prototype_notes": [
+          "role 'panel' has 0 selected candidates"
+        ],
+        "runtime_s": 0.003704041999299079
+      },
+      "presolve_off": {
+        "scipy_status": 2,
+        "scipy_success": false,
+        "scipy_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+        "objective": null,
+        "mip_dual_bound": null,
+        "mip_gap": null,
+        "mip_node_count": null,
+        "options": {
+          "presolve": false,
+          "mip_rel_gap": 0.0,
+          "mip_abs_gap": 0.0,
+          "mip_feasibility_tolerance": 1e-06,
+          "primal_feasibility_tolerance": 1e-07,
+          "time_limit": 3.0
+        },
+        "vector_audit": null,
+        "backend_status_code": 2,
+        "prototype_status": "INFEASIBLE",
+        "prototype_notes": [],
+        "runtime_s": 0.011249458009842783
+      },
+      "full_budget_presolve_off": {
+        "status": "OPTIMAL",
+        "encoded_certified": true,
+        "runtime_s": 0.6177419580053538,
+        "rank": 201,
+        "rank_bound": 201,
+        "verified_palette": {
+          "background": "#ffffff",
+          "panel": "#ffffff",
+          "text-primary": "#212529",
+          "text-secondary": "#465253",
+          "button-background": "#2c3e50",
+          "button-text": "#ffffff",
+          "success": "#0e6d5a",
+          "danger": "#360b07",
+          "warning": "#f39c12",
+          "info": "#52a7e0",
+          "chart-series": "#3498db"
+        },
+        "matches_accepted_marginal_objectives": true
+      }
+    },
+    {
+      "instance": "flatly-16",
+      "budget_index": 2,
+      "budget_encoded": 6451876,
+      "threshold_rank": 1307,
+      "threshold_normalized": 3.3787552592266743,
+      "accepted_threshold_search": {
+        "status": "FEASIBLE",
+        "notes": [
+          "search stopped at level 1307 after a NUMERICAL_FAILURE solve",
+          "role 'text-secondary' has 0 selected candidates"
+        ],
+        "raw_statuses": [
+          0,
+          0
+        ],
+        "incumbent": 78,
+        "bound": 2536
+      },
+      "accepted_marginal": {
+        "certified": true,
+        "separation_rank_upper_bound": 747,
+        "proves_target_infeasible": true
+      },
+      "column_roles_and_candidates": [
+        [
+          "background",
+          "c00"
+        ],
+        [
+          "background",
+          "c01"
+        ],
+        [
+          "background",
+          "c02"
+        ],
+        [
+          "background",
+          "c03"
+        ],
+        [
+          "background",
+          "c04"
+        ],
+        [
+          "background",
+          "c05"
+        ],
+        [
+          "background",
+          "c06"
+        ],
+        [
+          "background",
+          "c07"
+        ],
+        [
+          "background",
+          "c08"
+        ],
+        [
+          "background",
+          "c09"
+        ],
+        [
+          "background",
+          "c10"
+        ],
+        [
+          "background",
+          "c11"
+        ],
+        [
+          "background",
+          "c12"
+        ],
+        [
+          "background",
+          "c13"
+        ],
+        [
+          "background",
+          "c14"
+        ],
+        [
+          "background",
+          "c15"
+        ],
+        [
+          "panel",
+          "c00"
+        ],
+        [
+          "panel",
+          "c01"
+        ],
+        [
+          "panel",
+          "c02"
+        ],
+        [
+          "panel",
+          "c03"
+        ],
+        [
+          "panel",
+          "c04"
+        ],
+        [
+          "panel",
+          "c05"
+        ],
+        [
+          "panel",
+          "c06"
+        ],
+        [
+          "panel",
+          "c07"
+        ],
+        [
+          "panel",
+          "c08"
+        ],
+        [
+          "panel",
+          "c09"
+        ],
+        [
+          "panel",
+          "c10"
+        ],
+        [
+          "panel",
+          "c11"
+        ],
+        [
+          "panel",
+          "c12"
+        ],
+        [
+          "panel",
+          "c13"
+        ],
+        [
+          "panel",
+          "c14"
+        ],
+        [
+          "panel",
+          "c15"
+        ],
+        [
+          "text-primary",
+          "c00"
+        ],
+        [
+          "text-primary",
+          "c01"
+        ],
+        [
+          "text-primary",
+          "c02"
+        ],
+        [
+          "text-primary",
+          "c03"
+        ],
+        [
+          "text-primary",
+          "c04"
+        ],
+        [
+          "text-primary",
+          "c05"
+        ],
+        [
+          "text-primary",
+          "c06"
+        ],
+        [
+          "text-primary",
+          "c07"
+        ],
+        [
+          "text-primary",
+          "c08"
+        ],
+        [
+          "text-primary",
+          "c09"
+        ],
+        [
+          "text-primary",
+          "c10"
+        ],
+        [
+          "text-primary",
+          "c11"
+        ],
+        [
+          "text-primary",
+          "c12"
+        ],
+        [
+          "text-primary",
+          "c13"
+        ],
+        [
+          "text-primary",
+          "c14"
+        ],
+        [
+          "text-primary",
+          "c15"
+        ],
+        [
+          "text-secondary",
+          "c00"
+        ],
+        [
+          "text-secondary",
+          "c01"
+        ],
+        [
+          "text-secondary",
+          "c02"
+        ],
+        [
+          "text-secondary",
+          "c03"
+        ],
+        [
+          "text-secondary",
+          "c04"
+        ],
+        [
+          "text-secondary",
+          "c05"
+        ],
+        [
+          "text-secondary",
+          "c06"
+        ],
+        [
+          "text-secondary",
+          "c07"
+        ],
+        [
+          "text-secondary",
+          "c08"
+        ],
+        [
+          "text-secondary",
+          "c09"
+        ],
+        [
+          "text-secondary",
+          "c10"
+        ],
+        [
+          "text-secondary",
+          "c11"
+        ],
+        [
+          "text-secondary",
+          "c12"
+        ],
+        [
+          "text-secondary",
+          "c13"
+        ],
+        [
+          "text-secondary",
+          "c14"
+        ],
+        [
+          "text-secondary",
+          "c15"
+        ],
+        [
+          "button-background",
+          "c00"
+        ],
+        [
+          "button-background",
+          "c01"
+        ],
+        [
+          "button-background",
+          "c02"
+        ],
+        [
+          "button-background",
+          "c03"
+        ],
+        [
+          "button-background",
+          "c04"
+        ],
+        [
+          "button-background",
+          "c05"
+        ],
+        [
+          "button-background",
+          "c06"
+        ],
+        [
+          "button-background",
+          "c07"
+        ],
+        [
+          "button-background",
+          "c08"
+        ],
+        [
+          "button-background",
+          "c09"
+        ],
+        [
+          "button-background",
+          "c10"
+        ],
+        [
+          "button-background",
+          "c11"
+        ],
+        [
+          "button-background",
+          "c12"
+        ],
+        [
+          "button-background",
+          "c13"
+        ],
+        [
+          "button-background",
+          "c14"
+        ],
+        [
+          "button-background",
+          "c15"
+        ],
+        [
+          "button-text",
+          "c00"
+        ],
+        [
+          "button-text",
+          "c01"
+        ],
+        [
+          "button-text",
+          "c02"
+        ],
+        [
+          "button-text",
+          "c03"
+        ],
+        [
+          "button-text",
+          "c04"
+        ],
+        [
+          "button-text",
+          "c05"
+        ],
+        [
+          "button-text",
+          "c06"
+        ],
+        [
+          "button-text",
+          "c07"
+        ],
+        [
+          "button-text",
+          "c08"
+        ],
+        [
+          "button-text",
+          "c09"
+        ],
+        [
+          "button-text",
+          "c10"
+        ],
+        [
+          "button-text",
+          "c11"
+        ],
+        [
+          "button-text",
+          "c12"
+        ],
+        [
+          "button-text",
+          "c13"
+        ],
+        [
+          "button-text",
+          "c14"
+        ],
+        [
+          "button-text",
+          "c15"
+        ],
+        [
+          "success",
+          "c00"
+        ],
+        [
+          "success",
+          "c01"
+        ],
+        [
+          "success",
+          "c02"
+        ],
+        [
+          "success",
+          "c03"
+        ],
+        [
+          "success",
+          "c04"
+        ],
+        [
+          "success",
+          "c05"
+        ],
+        [
+          "success",
+          "c06"
+        ],
+        [
+          "success",
+          "c07"
+        ],
+        [
+          "success",
+          "c08"
+        ],
+        [
+          "success",
+          "c09"
+        ],
+        [
+          "success",
+          "c10"
+        ],
+        [
+          "success",
+          "c11"
+        ],
+        [
+          "success",
+          "c12"
+        ],
+        [
+          "success",
+          "c13"
+        ],
+        [
+          "success",
+          "c14"
+        ],
+        [
+          "success",
+          "c15"
+        ],
+        [
+          "danger",
+          "c00"
+        ],
+        [
+          "danger",
+          "c01"
+        ],
+        [
+          "danger",
+          "c02"
+        ],
+        [
+          "danger",
+          "c03"
+        ],
+        [
+          "danger",
+          "c04"
+        ],
+        [
+          "danger",
+          "c05"
+        ],
+        [
+          "danger",
+          "c06"
+        ],
+        [
+          "danger",
+          "c07"
+        ],
+        [
+          "danger",
+          "c08"
+        ],
+        [
+          "danger",
+          "c09"
+        ],
+        [
+          "danger",
+          "c10"
+        ],
+        [
+          "danger",
+          "c11"
+        ],
+        [
+          "danger",
+          "c12"
+        ],
+        [
+          "danger",
+          "c13"
+        ],
+        [
+          "danger",
+          "c14"
+        ],
+        [
+          "danger",
+          "c15"
+        ],
+        [
+          "warning",
+          "c00"
+        ],
+        [
+          "warning",
+          "c01"
+        ],
+        [
+          "warning",
+          "c02"
+        ],
+        [
+          "warning",
+          "c03"
+        ],
+        [
+          "warning",
+          "c04"
+        ],
+        [
+          "warning",
+          "c05"
+        ],
+        [
+          "warning",
+          "c06"
+        ],
+        [
+          "warning",
+          "c07"
+        ],
+        [
+          "warning",
+          "c08"
+        ],
+        [
+          "warning",
+          "c09"
+        ],
+        [
+          "warning",
+          "c10"
+        ],
+        [
+          "warning",
+          "c11"
+        ],
+        [
+          "warning",
+          "c12"
+        ],
+        [
+          "warning",
+          "c13"
+        ],
+        [
+          "warning",
+          "c14"
+        ],
+        [
+          "warning",
+          "c15"
+        ],
+        [
+          "info",
+          "c00"
+        ],
+        [
+          "info",
+          "c01"
+        ],
+        [
+          "info",
+          "c02"
+        ],
+        [
+          "info",
+          "c03"
+        ],
+        [
+          "info",
+          "c04"
+        ],
+        [
+          "info",
+          "c05"
+        ],
+        [
+          "info",
+          "c06"
+        ],
+        [
+          "info",
+          "c07"
+        ],
+        [
+          "info",
+          "c08"
+        ],
+        [
+          "info",
+          "c09"
+        ],
+        [
+          "info",
+          "c10"
+        ],
+        [
+          "info",
+          "c11"
+        ],
+        [
+          "info",
+          "c12"
+        ],
+        [
+          "info",
+          "c13"
+        ],
+        [
+          "info",
+          "c14"
+        ],
+        [
+          "info",
+          "c15"
+        ],
+        [
+          "chart-series",
+          "c00"
+        ],
+        [
+          "chart-series",
+          "c01"
+        ],
+        [
+          "chart-series",
+          "c02"
+        ],
+        [
+          "chart-series",
+          "c03"
+        ],
+        [
+          "chart-series",
+          "c04"
+        ],
+        [
+          "chart-series",
+          "c05"
+        ],
+        [
+          "chart-series",
+          "c06"
+        ],
+        [
+          "chart-series",
+          "c07"
+        ],
+        [
+          "chart-series",
+          "c08"
+        ],
+        [
+          "chart-series",
+          "c09"
+        ],
+        [
+          "chart-series",
+          "c10"
+        ],
+        [
+          "chart-series",
+          "c11"
+        ],
+        [
+          "chart-series",
+          "c12"
+        ],
+        [
+          "chart-series",
+          "c13"
+        ],
+        [
+          "chart-series",
+          "c14"
+        ],
+        [
+          "chart-series",
+          "c15"
+        ]
+      ],
+      "variables": 176,
+      "constraints": 2474,
+      "presolve_on": {
+        "scipy_status": 0,
+        "scipy_success": true,
+        "scipy_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "objective": 0.0,
+        "mip_dual_bound": 0.0,
+        "mip_gap": 0.0,
+        "mip_node_count": 0.0,
+        "options": {
+          "presolve": true,
+          "mip_rel_gap": 0.0,
+          "mip_abs_gap": 0.0,
+          "mip_feasibility_tolerance": 1e-06,
+          "primal_feasibility_tolerance": 1e-07,
+          "time_limit": 3.0
+        },
+        "vector_audit": {
+          "vector": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "auditable": true,
+          "role_sums": {
+            "background": 1.0,
+            "panel": 1.0,
+            "text-primary": 1.0,
+            "text-secondary": 0.0,
+            "button-background": 1.0,
+            "button-text": 1.0,
+            "success": 1.0,
+            "danger": 0.0,
+            "warning": 1.0,
+            "info": 0.0,
+            "chart-series": 1.0
+          },
+          "violated_rows": [
+            {
+              "row": 3,
+              "family": "one_color_per_role",
+              "activity": 0.0,
+              "lower": 1.0,
+              "upper": 1.0,
+              "violation": 1.0,
+              "beyond_primal_tolerance": true,
+              "coefficients": [
+                [
+                  48,
+                  1
+                ],
+                [
+                  49,
+                  1
+                ],
+                [
+                  50,
+                  1
+                ],
+                [
+                  51,
+                  1
+                ],
+                [
+                  52,
+                  1
+                ],
+                [
+                  53,
+                  1
+                ],
+                [
+                  54,
+                  1
+                ],
+                [
+                  55,
+                  1
+                ],
+                [
+                  56,
+                  1
+                ],
+                [
+                  57,
+                  1
+                ],
+                [
+                  58,
+                  1
+                ],
+                [
+                  59,
+                  1
+                ],
+                [
+                  60,
+                  1
+                ],
+                [
+                  61,
+                  1
+                ],
+                [
+                  62,
+                  1
+                ],
+                [
+                  63,
+                  1
+                ]
+              ]
+            },
+            {
+              "row": 7,
+              "family": "one_color_per_role",
+              "activity": 0.0,
+              "lower": 1.0,
+              "upper": 1.0,
+              "violation": 1.0,
+              "beyond_primal_tolerance": true,
+              "coefficients": [
+                [
+                  112,
+                  1
+                ],
+                [
+                  113,
+                  1
+                ],
+                [
+                  114,
+                  1
+                ],
+                [
+                  115,
+                  1
+                ],
+                [
+                  116,
+                  1
+                ],
+                [
+                  117,
+                  1
+                ],
+                [
+                  118,
+                  1
+                ],
+                [
+                  119,
+                  1
+                ],
+                [
+                  120,
+                  1
+                ],
+                [
+                  121,
+                  1
+                ],
+                [
+                  122,
+                  1
+                ],
+                [
+                  123,
+                  1
+                ],
+                [
+                  124,
+                  1
+                ],
+                [
+                  125,
+                  1
+                ],
+                [
+                  126,
+                  1
+                ],
+                [
+                  127,
+                  1
+                ]
+              ]
+            },
+            {
+              "row": 9,
+              "family": "one_color_per_role",
+              "activity": 0.0,
+              "lower": 1.0,
+              "upper": 1.0,
+              "violation": 1.0,
+              "beyond_primal_tolerance": true,
+              "coefficients": [
+                [
+                  144,
+                  1
+                ],
+                [
+                  145,
+                  1
+                ],
+                [
+                  146,
+                  1
+                ],
+                [
+                  147,
+                  1
+                ],
+                [
+                  148,
+                  1
+                ],
+                [
+                  149,
+                  1
+                ],
+                [
+                  150,
+                  1
+                ],
+                [
+                  151,
+                  1
+                ],
+                [
+                  152,
+                  1
+                ],
+                [
+                  153,
+                  1
+                ],
+                [
+                  154,
+                  1
+                ],
+                [
+                  155,
+                  1
+                ],
+                [
+                  156,
+                  1
+                ],
+                [
+                  157,
+                  1
+                ],
+                [
+                  158,
+                  1
+                ],
+                [
+                  159,
+                  1
+                ]
+              ]
+            }
+          ],
+          "max_row_violation": 1.0,
+          "bound_violations": [],
+          "max_distance_to_integer": 0.0
+        },
+        "backend_status_code": 0,
+        "prototype_status": "NUMERICAL_FAILURE",
+        "prototype_notes": [
+          "role 'text-secondary' has 0 selected candidates"
+        ],
+        "runtime_s": 0.011339791002683342
+      },
+      "presolve_off": {
+        "scipy_status": 2,
+        "scipy_success": false,
+        "scipy_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+        "objective": null,
+        "mip_dual_bound": null,
+        "mip_gap": null,
+        "mip_node_count": null,
+        "options": {
+          "presolve": false,
+          "mip_rel_gap": 0.0,
+          "mip_abs_gap": 0.0,
+          "mip_feasibility_tolerance": 1e-06,
+          "primal_feasibility_tolerance": 1e-07,
+          "time_limit": 3.0
+        },
+        "vector_audit": null,
+        "backend_status_code": 2,
+        "prototype_status": "INFEASIBLE",
+        "prototype_notes": [],
+        "runtime_s": 0.025842707997071557
+      },
+      "full_budget_presolve_off": {
+        "status": "OPTIMAL",
+        "encoded_certified": true,
+        "runtime_s": 1.2663024590001442,
+        "rank": 747,
+        "rank_bound": 747,
+        "verified_palette": {
+          "background": "#ffffff",
+          "panel": "#ffffff",
+          "text-primary": "#212529",
+          "text-secondary": "#586869",
+          "button-background": "#2c3e50",
+          "button-text": "#ffffff",
+          "success": "#15a387",
+          "danger": "#bf2717",
+          "warning": "#f4a220",
+          "info": "#175782",
+          "chart-series": "#3498db"
+        },
+        "matches_accepted_marginal_objectives": true
+      }
+    }
+  ]
+}

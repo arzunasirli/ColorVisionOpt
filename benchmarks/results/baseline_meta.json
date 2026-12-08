@@ -1,0 +1,28 @@
+{
+ "budget_evaluations_per_run": 10000,
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "methods": [
+  "random_search",
+  "local_search",
+  "greedy"
+ ],
+ "label": "MODELED historical Nexus One power (PowerTutor); not measured",
+ "runtime_s": 320.68528737498855,
+ "environment": {
+  "python": "3.13.11",
+  "machine": "arm64",
+  "scipy": "1.15.3",
+  "numpy": "2.2.6"
+ }
+}

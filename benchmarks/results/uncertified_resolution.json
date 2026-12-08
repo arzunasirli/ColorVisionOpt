@@ -1,0 +1,2095 @@
+[
+ {
+  "instance": "darkly-16",
+  "eps2_index": 4,
+  "eps3_index": 0,
+  "eps2": 28145790,
+  "eps3": 2077,
+  "weights": [
+   24488,
+   27624244
+  ],
+  "math5_status": "FEASIBLE",
+  "resolved": true,
+  "certified_value": [
+   140,
+   709706538164
+  ],
+  "certifying_strategies": [
+   "threshold/presolve=False/reduce=False",
+   "threshold/presolve=False/reduce=True",
+   "marginal/presolve=True/reduce=False",
+   "marginal/presolve=False/reduce=False",
+   "marginal/presolve=True/reduce=True",
+   "marginal/presolve=False/reduce=True"
+  ],
+  "attempts": [
+   {
+    "method": "threshold",
+    "presolve": true,
+    "reduce_coefficients": false,
+    "status": "FEASIBLE",
+    "certified": false,
+    "objectives": [
+     140,
+     26638802,
+     2077
+    ],
+    "stage1": {
+     "status": "FEASIBLE",
+     "incumbent": 131,
+     "bound": 161,
+     "gap_abs": 30,
+     "calls": 8,
+     "raw_statuses": [
+      0,
+      2,
+      2,
+      2,
+      2,
+      2,
+      0,
+      0
+     ],
+     "notes": [
+      "search stopped at level 146 after a NUMERICAL_FAILURE solve",
+      "role 'danger' has 0 selected candidates",
+      "role 'danger' has 0 selected candidates"
+     ],
+     "runtime_s": 0.06514095900638495
+    },
+    "stage2": {
+     "status": "OPTIMAL",
+     "incumbent": 709706538164,
+     "bound": 709706538164,
+     "gap_abs": 0,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "notes": [],
+     "runtime_s": 0.005691500002285466
+    },
+    "runtime_s": 1.626869167012046,
+    "notes": [],
+    "verified_point": {
+     "candidate_ids": {
+      "background": "c01",
+      "panel": "c01",
+      "text-primary": "c11",
+      "text-secondary": "c11",
+      "button-background": "c01",
+      "button-text": "c10",
+      "success": "c09",
+      "danger": "c01",
+      "warning": "c01",
+      "info": "c01",
+      "chart-series": "c03"
+     },
+     "assignment_hex": {
+      "background": "#000000",
+      "panel": "#000000",
+      "text-primary": "#778798",
+      "text-secondary": "#878787",
+      "button-background": "#000000",
+      "button-text": "#878787",
+      "success": "#005c44",
+      "danger": "#360b07",
+      "warning": "#3a2503",
+      "info": "#092334",
+      "chart-series": "#1c689c"
+     },
+     "F1_rank": 140,
+     "F2_encoded": 26638802,
+     "F3_encoded": 2077,
+     "separation_normalized": 0.6763264279871741,
+     "worst_separation_delta_e2000": 6.763264279871741,
+     "worst_edge": "status-danger-warning",
+     "worst_scenario": "deuteranopia",
+     "fidelity_weighted_delta_e2000": 26.63880258063314,
+     "power_mW_per_pixel_area_weighted": 6.460543709212052e-05,
+     "nexus_one_screen_mW_area_weighted": 389.8084878433743,
+     "failed_contrast_contexts": 0,
+     "status_pairs_below_floor": []
+    }
+   },
+   {
+    "method": "threshold",
+    "presolve": false,
+    "reduce_coefficients": false,
+    "status": "OPTIMAL",
+    "certified": true,
+    "objectives": [
+     140,
+     26638802,
+     2077
+    ],
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 140,
+     "bound": 140,
+     "gap_abs": 0,
+     "calls": 12,
+     "raw_statuses": [
+      0,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      0,
+      2,
+      2,
+      2,
+      2
+     ],
+     "notes": [],
+     "runtime_s": 0.1742365000100108
+    },
+    "stage2": {
+     "status": "OPTIMAL",
+     "incumbent": 709706538164,
+     "bound": 709706538164,
+     "gap_abs": 0,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "notes": [],
+     "runtime_s": 0.014189333000103943
+    },
+    "runtime_s": 0.19467024999903515,
+    "notes": [],
+    "verified_point": {
+     "candidate_ids": {
+      "background": "c01",
+      "panel": "c01",
+      "text-primary": "c11",
+      "text-secondary": "c11",
+      "button-background": "c01",
+      "button-text": "c10",
+      "success": "c09",
+      "danger": "c01",
+      "warning": "c01",
+      "info": "c01",
+      "chart-series": "c03"
+     },
+     "assignment_hex": {
+      "background": "#000000",
+      "panel": "#000000",
+      "text-primary": "#778798",
+      "text-secondary": "#878787",
+      "button-background": "#000000",
+      "button-text": "#878787",
+      "success": "#005c44",
+      "danger": "#360b07",
+      "warning": "#3a2503",
+      "info": "#092334",
+      "chart-series": "#1c689c"
+     },
+     "F1_rank": 140,
+     "F2_encoded": 26638802,
+     "F3_encoded": 2077,
+     "separation_normalized": 0.6763264279871741,
+     "worst_separation_delta_e2000": 6.763264279871741,
+     "worst_edge": "status-danger-warning",
+     "worst_scenario": "deuteranopia",
+     "fidelity_weighted_delta_e2000": 26.63880258063314,
+     "power_mW_per_pixel_area_weighted": 6.460543709212052e-05,
+     "nexus_one_screen_mW_area_weighted": 389.8084878433743,
+     "failed_contrast_contexts": 0,
+     "status_pairs_below_floor": []
+    }
+   },
+   {
+    "method": "threshold",
+    "presolve": true,
+    "reduce_coefficients": true,
+    "status": "FEASIBLE",
+    "certified": false,
+    "objectives": [
+     140,
+     26638802,
+     2077
+    ],
+    "stage1": {
+     "status": "FEASIBLE",
+     "incumbent": 131,
+     "bound": 161,
+     "gap_abs": 30,
+     "calls": 8,
+     "raw_statuses": [
+      0,
+      2,
+      2,
+      2,
+      2,
+      2,
+      0,
+      0
+     ],
+     "notes": [
+      "search stopped at level 146 after a NUMERICAL_FAILURE solve",
+      "role 'danger' has 0 selected candidates",
+      "role 'danger' has 0 selected candidates"
+     ],
+     "runtime_s": 0.06456416699802503
+    },
+    "stage2": {
+     "status": "OPTIMAL",
+     "incumbent": 709706538164,
+     "bound": 709706538164,
+     "gap_abs": 0,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "notes": [],
+     "runtime_s": 0.006542333008837886
+    },
+    "runtime_s": 0.07730262500990648,
+    "notes": [],
+    "verified_point": {
+     "candidate_ids": {
+      "background": "c01",
+      "panel": "c01",
+      "text-primary": "c11",
+      "text-secondary": "c11",
+      "button-background": "c01",
+      "button-text": "c10",
+      "success": "c09",
+      "danger": "c01",
+      "warning": "c01",
+      "info": "c01",
+      "chart-series": "c03"
+     },
+     "assignment_hex": {
+      "background": "#000000",
+      "panel": "#000000",
+      "text-primary": "#778798",
+      "text-secondary": "#878787",
+      "button-background": "#000000",
+      "button-text": "#878787",
+      "success": "#005c44",
+      "danger": "#360b07",
+      "warning": "#3a2503",
+      "info": "#092334",
+      "chart-series": "#1c689c"
+     },
+     "F1_rank": 140,
+     "F2_encoded": 26638802,
+     "F3_encoded": 2077,
+     "separation_normalized": 0.6763264279871741,
+     "worst_separation_delta_e2000": 6.763264279871741,
+     "worst_edge": "status-danger-warning",
+     "worst_scenario": "deuteranopia",
+     "fidelity_weighted_delta_e2000": 26.63880258063314,
+     "power_mW_per_pixel_area_weighted": 6.460543709212052e-05,
+     "nexus_one_screen_mW_area_weighted": 389.8084878433743,
+     "failed_contrast_contexts": 0,
+     "status_pairs_below_floor": []
+    }
+   },
+   {
+    "method": "threshold",
+    "presolve": false,
+    "reduce_coefficients": true,
+    "status": "OPTIMAL",
+    "certified": true,
+    "objectives": [
+     140,
+     26638802,
+     2077
+    ],
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 140,
+     "bound": 140,
+     "gap_abs": 0,
+     "calls": 12,
+     "raw_statuses": [
+      0,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      0,
+      2,
+      2,
+      2,
+      2
+     ],
+     "notes": [],
+     "runtime_s": 0.1754383340012282
+    },
+    "stage2": {
+     "status": "OPTIMAL",
+     "incumbent": 709706538164,
+     "bound": 709706538164,
+     "gap_abs": 0,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "notes": [],
+     "runtime_s": 0.01596408300974872
+    },
+    "runtime_s": 0.19867762499779928,
+    "notes": [],
+    "verified_point": {
+     "candidate_ids": {
+      "background": "c01",
+      "panel": "c01",
+      "text-primary": "c11",
+      "text-secondary": "c11",
+      "button-background": "c01",
+      "button-text": "c10",
+      "success": "c09",
+      "danger": "c01",
+      "warning": "c01",
+      "info": "c01",
+      "chart-series": "c03"
+     },
+     "assignment_hex": {
+      "background": "#000000",
+      "panel": "#000000",
+      "text-primary": "#778798",
+      "text-secondary": "#878787",
+      "button-background": "#000000",
+      "button-text": "#878787",
+      "success": "#005c44",
+      "danger": "#360b07",
+      "warning": "#3a2503",
+      "info": "#092334",
+      "chart-series": "#1c689c"
+     },
+     "F1_rank": 140,
+     "F2_encoded": 26638802,
+     "F3_encoded": 2077,
+     "separation_normalized": 0.6763264279871741,
+     "worst_separation_delta_e2000": 6.763264279871741,
+     "worst_edge": "status-danger-warning",
+     "worst_scenario": "deuteranopia",
+     "fidelity_weighted_delta_e2000": 26.63880258063314,
+     "power_mW_per_pixel_area_weighted": 6.460543709212052e-05,
+     "nexus_one_screen_mW_area_weighted": 389.8084878433743,
+     "failed_contrast_contexts": 0,
+     "status_pairs_below_floor": []
+    }
+   },
+   {
+    "method": "marginal",
+    "presolve": true,
+    "reduce_coefficients": false,
+    "status": "OPTIMAL",
+    "certified": true,
+    "objectives": [
+     140,
+     26638802,
+     2077
+    ],
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 140,
+     "bound": 140,
+     "gap_abs": 0,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "notes": [],
+     "runtime_s": 0.03537704200425651
+    },
+    "stage2": {
+     "status": "OPTIMAL",
+     "incumbent": 709706538164,
+     "bound": 709706538164,
+     "gap_abs": 0,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "notes": [],
+     "runtime_s": 0.005777459009550512
+    },
+    "runtime_s": 0.0475377499969909,
+    "notes": [],
+    "verified_point": {
+     "candidate_ids": {
+      "background": "c01",
+      "panel": "c01",
+      "text-primary": "c11",
+      "text-secondary": "c11",
+      "button-background": "c01",
+      "button-text": "c10",
+      "success": "c09",
+      "danger": "c01",
+      "warning": "c01",
+      "info": "c01",
+      "chart-series": "c03"
+     },
+     "assignment_hex": {
+      "background": "#000000",
+      "panel": "#000000",
+      "text-primary": "#778798",
+      "text-secondary": "#878787",
+      "button-background": "#000000",
+      "button-text": "#878787",
+      "success": "#005c44",
+      "danger": "#360b07",
+      "warning": "#3a2503",
+      "info": "#092334",
+      "chart-series": "#1c689c"
+     },
+     "F1_rank": 140,
+     "F2_encoded": 26638802,
+     "F3_encoded": 2077,
+     "separation_normalized": 0.6763264279871741,
+     "worst_separation_delta_e2000": 6.763264279871741,
+     "worst_edge": "status-danger-warning",
+     "worst_scenario": "deuteranopia",
+     "fidelity_weighted_delta_e2000": 26.63880258063314,
+     "power_mW_per_pixel_area_weighted": 6.460543709212052e-05,
+     "nexus_one_screen_mW_area_weighted": 389.8084878433743,
+     "failed_contrast_contexts": 0,
+     "status_pairs_below_floor": []
+    }
+   },
+   {
+    "method": "marginal",
+    "presolve": false,
+    "reduce_coefficients": false,
+    "status": "OPTIMAL",
+    "certified": true,
+    "objectives": [
+     140,
+     26638802,
+     2077
+    ],
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 140,
+     "bound": 140,
+     "gap_abs": 0,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "notes": [],
+     "runtime_s": 0.3029807919956511
+    },
+    "stage2": {
+     "status": "OPTIMAL",
+     "incumbent": 709706538164,
+     "bound": 709706538164,
+     "gap_abs": 0,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "notes": [],
+     "runtime_s": 0.06960687501123175
+    },
+    "runtime_s": 0.4010682500083931,
+    "notes": [],
+    "verified_point": {
+     "candidate_ids": {
+      "background": "c01",
+      "panel": "c01",
+      "text-primary": "c11",
+      "text-secondary": "c11",
+      "button-background": "c01",
+      "button-text": "c10",
+      "success": "c09",
+      "danger": "c01",
+      "warning": "c01",
+      "info": "c01",
+      "chart-series": "c03"
+     },
+     "assignment_hex": {
+      "background": "#000000",
+      "panel": "#000000",
+      "text-primary": "#778798",
+      "text-secondary": "#878787",
+      "button-background": "#000000",
+      "button-text": "#878787",
+      "success": "#005c44",
+      "danger": "#360b07",
+      "warning": "#3a2503",
+      "info": "#092334",
+      "chart-series": "#1c689c"
+     },
+     "F1_rank": 140,
+     "F2_encoded": 26638802,
+     "F3_encoded": 2077,
+     "separation_normalized": 0.6763264279871741,
+     "worst_separation_delta_e2000": 6.763264279871741,
+     "worst_edge": "status-danger-warning",
+     "worst_scenario": "deuteranopia",
+     "fidelity_weighted_delta_e2000": 26.63880258063314,
+     "power_mW_per_pixel_area_weighted": 6.460543709212052e-05,
+     "nexus_one_screen_mW_area_weighted": 389.8084878433743,
+     "failed_contrast_contexts": 0,
+     "status_pairs_below_floor": []
+    }
+   },
+   {
+    "method": "marginal",
+    "presolve": true,
+    "reduce_coefficients": true,
+    "status": "OPTIMAL",
+    "certified": true,
+    "objectives": [
+     140,
+     26638802,
+     2077
+    ],
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 140,
+     "bound": 140,
+     "gap_abs": 0,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "notes": [],
+     "runtime_s": 0.04171400000632275
+    },
+    "stage2": {
+     "status": "OPTIMAL",
+     "incumbent": 709706538164,
+     "bound": 709706538164,
+     "gap_abs": 0,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "notes": [],
+     "runtime_s": 0.007763708999846131
+    },
+    "runtime_s": 0.06109820799611043,
+    "notes": [],
+    "verified_point": {
+     "candidate_ids": {
+      "background": "c01",
+      "panel": "c01",
+      "text-primary": "c11",
+      "text-secondary": "c11",
+      "button-background": "c01",
+      "button-text": "c10",
+      "success": "c09",
+      "danger": "c01",
+      "warning": "c01",
+      "info": "c01",
+      "chart-series": "c03"
+     },
+     "assignment_hex": {
+      "background": "#000000",
+      "panel": "#000000",
+      "text-primary": "#778798",
+      "text-secondary": "#878787",
+      "button-background": "#000000",
+      "button-text": "#878787",
+      "success": "#005c44",
+      "danger": "#360b07",
+      "warning": "#3a2503",
+      "info": "#092334",
+      "chart-series": "#1c689c"
+     },
+     "F1_rank": 140,
+     "F2_encoded": 26638802,
+     "F3_encoded": 2077,
+     "separation_normalized": 0.6763264279871741,
+     "worst_separation_delta_e2000": 6.763264279871741,
+     "worst_edge": "status-danger-warning",
+     "worst_scenario": "deuteranopia",
+     "fidelity_weighted_delta_e2000": 26.63880258063314,
+     "power_mW_per_pixel_area_weighted": 6.460543709212052e-05,
+     "nexus_one_screen_mW_area_weighted": 389.8084878433743,
+     "failed_contrast_contexts": 0,
+     "status_pairs_below_floor": []
+    }
+   },
+   {
+    "method": "marginal",
+    "presolve": false,
+    "reduce_coefficients": true,
+    "status": "OPTIMAL",
+    "certified": true,
+    "objectives": [
+     140,
+     26638802,
+     2077
+    ],
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 140,
+     "bound": 140,
+     "gap_abs": 0,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "notes": [],
+     "runtime_s": 0.2674740000074962
+    },
+    "stage2": {
+     "status": "OPTIMAL",
+     "incumbent": 709706538164,
+     "bound": 709706538164,
+     "gap_abs": 0,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "notes": [],
+     "runtime_s": 0.019017457991139963
+    },
+    "runtime_s": 0.29331687500234693,
+    "notes": [],
+    "verified_point": {
+     "candidate_ids": {
+      "background": "c01",
+      "panel": "c01",
+      "text-primary": "c11",
+      "text-secondary": "c11",
+      "button-background": "c01",
+      "button-text": "c10",
+      "success": "c09",
+      "danger": "c01",
+      "warning": "c01",
+      "info": "c01",
+      "chart-series": "c03"
+     },
+     "assignment_hex": {
+      "background": "#000000",
+      "panel": "#000000",
+      "text-primary": "#778798",
+      "text-secondary": "#878787",
+      "button-background": "#000000",
+      "button-text": "#878787",
+      "success": "#005c44",
+      "danger": "#360b07",
+      "warning": "#3a2503",
+      "info": "#092334",
+      "chart-series": "#1c689c"
+     },
+     "F1_rank": 140,
+     "F2_encoded": 26638802,
+     "F3_encoded": 2077,
+     "separation_normalized": 0.6763264279871741,
+     "worst_separation_delta_e2000": 6.763264279871741,
+     "worst_edge": "status-danger-warning",
+     "worst_scenario": "deuteranopia",
+     "fidelity_weighted_delta_e2000": 26.63880258063314,
+     "power_mW_per_pixel_area_weighted": 6.460543709212052e-05,
+     "nexus_one_screen_mW_area_weighted": 389.8084878433743,
+     "failed_contrast_contexts": 0,
+     "status_pairs_below_floor": []
+    }
+   }
+  ]
+ },
+ {
+  "instance": "lux-16",
+  "eps2_index": 3,
+  "eps3_index": 1,
+  "eps2": 33014477,
+  "eps3": 25230,
+  "weights": [
+   91892,
+   42165722
+  ],
+  "math5_status": "FEASIBLE",
+  "resolved": true,
+  "certified_value": [
+   1112,
+   3133109856526
+  ],
+  "certifying_strategies": [
+   "threshold/presolve=False/reduce=False",
+   "threshold/presolve=False/reduce=True",
+   "marginal/presolve=False/reduce=False",
+   "marginal/presolve=False/reduce=True"
+  ],
+  "attempts": [
+   {
+    "method": "threshold",
+    "presolve": true,
+    "reduce_coefficients": false,
+    "status": "FEASIBLE",
+    "certified": false,
+    "objectives": [
+     1112,
+     25175754,
+     19439
+    ],
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 1112,
+     "bound": 1112,
+     "gap_abs": 0,
+     "calls": 10,
+     "raw_statuses": [
+      0,
+      2,
+      0,
+      0,
+      2,
+      2,
+      0,
+      2,
+      2,
+      2
+     ],
+     "notes": [],
+     "runtime_s": 0.162303167002392
+    },
+    "stage2": {
+     "status": "FEASIBLE",
+     "incumbent": 3133109856526,
+     "bound": 1424393301446,
+     "gap_abs": 1708716555080,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "notes": [
+      "solver bound is above the verified incumbent and was ignored",
+      "solver reported optimal, but the rounded bound does not close the gap"
+     ],
+     "runtime_s": 0.017101082994486205
+    },
+    "runtime_s": 0.1865211249969434,
+    "notes": [],
+    "verified_point": {
+     "candidate_ids": {
+      "background": "c03",
+      "panel": "c04",
+      "text-primary": "c07",
+      "text-secondary": "c06",
+      "button-background": "c00",
+      "button-text": "c00",
+      "success": "c15",
+      "danger": "c11",
+      "warning": "c12",
+      "info": "c08",
+      "chart-series": "c14"
+     },
+     "assignment_hex": {
+      "background": "#4c4c4c",
+      "panel": "#607386",
+      "text-primary": "#ffffff",
+      "text-secondary": "#ffffff",
+      "button-background": "#1a1a1a",
+      "button-text": "#ffffff",
+      "success": "#d9f2e2",
+      "danger": "#b02a26",
+      "warning": "#ed9b27",
+      "info": "#04141b",
+      "chart-series": "#9dd8f0"
+     },
+     "F1_rank": 1112,
+     "F2_encoded": 25175754,
+     "F3_encoded": 19439,
+     "separation_normalized": 2.7568914439438172,
+     "worst_separation_delta_e2000": 27.56891443943817,
+     "worst_edge": "status-danger-warning",
+     "worst_scenario": "deuteranopia",
+     "fidelity_weighted_delta_e2000": 25.175753814241823,
+     "power_mW_per_pixel_area_weighted": 0.0006043172208747718,
+     "nexus_one_screen_mW_area_weighted": 597.0578128159124,
+     "failed_contrast_contexts": 0,
+     "status_pairs_below_floor": []
+    }
+   },
+   {
+    "method": "threshold",
+    "presolve": false,
+    "reduce_coefficients": false,
+    "status": "OPTIMAL",
+    "certified": true,
+    "objectives": [
+     1112,
+     25175754,
+     19439
+    ],
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 1112,
+     "bound": 1112,
+     "gap_abs": 0,
+     "calls": 11,
+     "raw_statuses": [
+      0,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      2,
+      2,
+      2
+     ],
+     "notes": [],
+     "runtime_s": 4.149111791004543
+    },
+    "stage2": {
+     "status": "OPTIMAL",
+     "incumbent": 3133109856526,
+     "bound": 3133109856526,
+     "gap_abs": 0,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "notes": [],
+     "runtime_s": 0.32673541699477937
+    },
+    "runtime_s": 4.4859415410028305,
+    "notes": [],
+    "verified_point": {
+     "candidate_ids": {
+      "background": "c03",
+      "panel": "c04",
+      "text-primary": "c07",
+      "text-secondary": "c06",
+      "button-background": "c00",
+      "button-text": "c00",
+      "success": "c15",
+      "danger": "c11",
+      "warning": "c12",
+      "info": "c08",
+      "chart-series": "c14"
+     },
+     "assignment_hex": {
+      "background": "#4c4c4c",
+      "panel": "#607386",
+      "text-primary": "#ffffff",
+      "text-secondary": "#ffffff",
+      "button-background": "#1a1a1a",
+      "button-text": "#ffffff",
+      "success": "#d9f2e2",
+      "danger": "#b02a26",
+      "warning": "#ed9b27",
+      "info": "#04141b",
+      "chart-series": "#9dd8f0"
+     },
+     "F1_rank": 1112,
+     "F2_encoded": 25175754,
+     "F3_encoded": 19439,
+     "separation_normalized": 2.7568914439438172,
+     "worst_separation_delta_e2000": 27.56891443943817,
+     "worst_edge": "status-danger-warning",
+     "worst_scenario": "deuteranopia",
+     "fidelity_weighted_delta_e2000": 25.175753814241823,
+     "power_mW_per_pixel_area_weighted": 0.0006043172208747718,
+     "nexus_one_screen_mW_area_weighted": 597.0578128159124,
+     "failed_contrast_contexts": 0,
+     "status_pairs_below_floor": []
+    }
+   },
+   {
+    "method": "threshold",
+    "presolve": true,
+    "reduce_coefficients": true,
+    "status": "FEASIBLE",
+    "certified": false,
+    "objectives": [
+     1112,
+     25175754,
+     19439
+    ],
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 1112,
+     "bound": 1112,
+     "gap_abs": 0,
+     "calls": 10,
+     "raw_statuses": [
+      0,
+      2,
+      0,
+      0,
+      2,
+      2,
+      0,
+      2,
+      2,
+      2
+     ],
+     "notes": [],
+     "runtime_s": 0.18300504100625403
+    },
+    "stage2": {
+     "status": "FEASIBLE",
+     "incumbent": 3133109856526,
+     "bound": 1424393301446,
+     "gap_abs": 1708716555080,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "notes": [
+      "solver bound is above the verified incumbent and was ignored",
+      "solver reported optimal, but the rounded bound does not close the gap"
+     ],
+     "runtime_s": 0.018449832990881987
+    },
+    "runtime_s": 0.20810591700137593,
+    "notes": [],
+    "verified_point": {
+     "candidate_ids": {
+      "background": "c03",
+      "panel": "c04",
+      "text-primary": "c07",
+      "text-secondary": "c06",
+      "button-background": "c00",
+      "button-text": "c00",
+      "success": "c15",
+      "danger": "c11",
+      "warning": "c12",
+      "info": "c08",
+      "chart-series": "c14"
+     },
+     "assignment_hex": {
+      "background": "#4c4c4c",
+      "panel": "#607386",
+      "text-primary": "#ffffff",
+      "text-secondary": "#ffffff",
+      "button-background": "#1a1a1a",
+      "button-text": "#ffffff",
+      "success": "#d9f2e2",
+      "danger": "#b02a26",
+      "warning": "#ed9b27",
+      "info": "#04141b",
+      "chart-series": "#9dd8f0"
+     },
+     "F1_rank": 1112,
+     "F2_encoded": 25175754,
+     "F3_encoded": 19439,
+     "separation_normalized": 2.7568914439438172,
+     "worst_separation_delta_e2000": 27.56891443943817,
+     "worst_edge": "status-danger-warning",
+     "worst_scenario": "deuteranopia",
+     "fidelity_weighted_delta_e2000": 25.175753814241823,
+     "power_mW_per_pixel_area_weighted": 0.0006043172208747718,
+     "nexus_one_screen_mW_area_weighted": 597.0578128159124,
+     "failed_contrast_contexts": 0,
+     "status_pairs_below_floor": []
+    }
+   },
+   {
+    "method": "threshold",
+    "presolve": false,
+    "reduce_coefficients": true,
+    "status": "OPTIMAL",
+    "certified": true,
+    "objectives": [
+     1112,
+     25175754,
+     19439
+    ],
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 1112,
+     "bound": 1112,
+     "gap_abs": 0,
+     "calls": 11,
+     "raw_statuses": [
+      0,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      2,
+      2,
+      2
+     ],
+     "notes": [],
+     "runtime_s": 4.142826249997597
+    },
+    "stage2": {
+     "status": "OPTIMAL",
+     "incumbent": 3133109856526,
+     "bound": 3133109856526,
+     "gap_abs": 0,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "notes": [],
+     "runtime_s": 0.6839667500025826
+    },
+    "runtime_s": 4.838534916998469,
+    "notes": [],
+    "verified_point": {
+     "candidate_ids": {
+      "background": "c03",
+      "panel": "c04",
+      "text-primary": "c07",
+      "text-secondary": "c06",
+      "button-background": "c00",
+      "button-text": "c00",
+      "success": "c15",
+      "danger": "c11",
+      "warning": "c12",
+      "info": "c08",
+      "chart-series": "c14"
+     },
+     "assignment_hex": {
+      "background": "#4c4c4c",
+      "panel": "#607386",
+      "text-primary": "#ffffff",
+      "text-secondary": "#ffffff",
+      "button-background": "#1a1a1a",
+      "button-text": "#ffffff",
+      "success": "#d9f2e2",
+      "danger": "#b02a26",
+      "warning": "#ed9b27",
+      "info": "#04141b",
+      "chart-series": "#9dd8f0"
+     },
+     "F1_rank": 1112,
+     "F2_encoded": 25175754,
+     "F3_encoded": 19439,
+     "separation_normalized": 2.7568914439438172,
+     "worst_separation_delta_e2000": 27.56891443943817,
+     "worst_edge": "status-danger-warning",
+     "worst_scenario": "deuteranopia",
+     "fidelity_weighted_delta_e2000": 25.175753814241823,
+     "power_mW_per_pixel_area_weighted": 0.0006043172208747718,
+     "nexus_one_screen_mW_area_weighted": 597.0578128159124,
+     "failed_contrast_contexts": 0,
+     "status_pairs_below_floor": []
+    }
+   },
+   {
+    "method": "marginal",
+    "presolve": true,
+    "reduce_coefficients": false,
+    "status": "FEASIBLE",
+    "certified": false,
+    "objectives": [
+     1112,
+     25175754,
+     19439
+    ],
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 1112,
+     "bound": 1112,
+     "gap_abs": 0,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "notes": [],
+     "runtime_s": 7.033673957994324
+    },
+    "stage2": {
+     "status": "FEASIBLE",
+     "incumbent": 3133109856526,
+     "bound": 1424393301446,
+     "gap_abs": 1708716555080,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "notes": [
+      "solver bound is above the verified incumbent and was ignored",
+      "solver reported optimal, but the rounded bound does not close the gap"
+     ],
+     "runtime_s": 0.02390437498979736
+    },
+    "runtime_s": 7.067805499988026,
+    "notes": [],
+    "verified_point": {
+     "candidate_ids": {
+      "background": "c03",
+      "panel": "c04",
+      "text-primary": "c07",
+      "text-secondary": "c06",
+      "button-background": "c00",
+      "button-text": "c00",
+      "success": "c15",
+      "danger": "c11",
+      "warning": "c12",
+      "info": "c08",
+      "chart-series": "c14"
+     },
+     "assignment_hex": {
+      "background": "#4c4c4c",
+      "panel": "#607386",
+      "text-primary": "#ffffff",
+      "text-secondary": "#ffffff",
+      "button-background": "#1a1a1a",
+      "button-text": "#ffffff",
+      "success": "#d9f2e2",
+      "danger": "#b02a26",
+      "warning": "#ed9b27",
+      "info": "#04141b",
+      "chart-series": "#9dd8f0"
+     },
+     "F1_rank": 1112,
+     "F2_encoded": 25175754,
+     "F3_encoded": 19439,
+     "separation_normalized": 2.7568914439438172,
+     "worst_separation_delta_e2000": 27.56891443943817,
+     "worst_edge": "status-danger-warning",
+     "worst_scenario": "deuteranopia",
+     "fidelity_weighted_delta_e2000": 25.175753814241823,
+     "power_mW_per_pixel_area_weighted": 0.0006043172208747718,
+     "nexus_one_screen_mW_area_weighted": 597.0578128159124,
+     "failed_contrast_contexts": 0,
+     "status_pairs_below_floor": []
+    }
+   },
+   {
+    "method": "marginal",
+    "presolve": false,
+    "reduce_coefficients": false,
+    "status": "OPTIMAL",
+    "certified": true,
+    "objectives": [
+     1112,
+     25175754,
+     19439
+    ],
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 1112,
+     "bound": 1112,
+     "gap_abs": 0,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "notes": [],
+     "runtime_s": 9.594955917011248
+    },
+    "stage2": {
+     "status": "OPTIMAL",
+     "incumbent": 3133109856526,
+     "bound": 3133109856526,
+     "gap_abs": 0,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "notes": [],
+     "runtime_s": 0.591942332990584
+    },
+    "runtime_s": 10.200199665996479,
+    "notes": [],
+    "verified_point": {
+     "candidate_ids": {
+      "background": "c03",
+      "panel": "c04",
+      "text-primary": "c07",
+      "text-secondary": "c06",
+      "button-background": "c00",
+      "button-text": "c00",
+      "success": "c15",
+      "danger": "c11",
+      "warning": "c12",
+      "info": "c08",
+      "chart-series": "c14"
+     },
+     "assignment_hex": {
+      "background": "#4c4c4c",
+      "panel": "#607386",
+      "text-primary": "#ffffff",
+      "text-secondary": "#ffffff",
+      "button-background": "#1a1a1a",
+      "button-text": "#ffffff",
+      "success": "#d9f2e2",
+      "danger": "#b02a26",
+      "warning": "#ed9b27",
+      "info": "#04141b",
+      "chart-series": "#9dd8f0"
+     },
+     "F1_rank": 1112,
+     "F2_encoded": 25175754,
+     "F3_encoded": 19439,
+     "separation_normalized": 2.7568914439438172,
+     "worst_separation_delta_e2000": 27.56891443943817,
+     "worst_edge": "status-danger-warning",
+     "worst_scenario": "deuteranopia",
+     "fidelity_weighted_delta_e2000": 25.175753814241823,
+     "power_mW_per_pixel_area_weighted": 0.0006043172208747718,
+     "nexus_one_screen_mW_area_weighted": 597.0578128159124,
+     "failed_contrast_contexts": 0,
+     "status_pairs_below_floor": []
+    }
+   },
+   {
+    "method": "marginal",
+    "presolve": true,
+    "reduce_coefficients": true,
+    "status": "FEASIBLE",
+    "certified": false,
+    "objectives": [
+     1112,
+     25175754,
+     19439
+    ],
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 1112,
+     "bound": 1112,
+     "gap_abs": 0,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "notes": [],
+     "runtime_s": 10.17510525000398
+    },
+    "stage2": {
+     "status": "FEASIBLE",
+     "incumbent": 3133109856526,
+     "bound": 1424393301446,
+     "gap_abs": 1708716555080,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "notes": [
+      "solver bound is above the verified incumbent and was ignored",
+      "solver reported optimal, but the rounded bound does not close the gap"
+     ],
+     "runtime_s": 0.035437792001175694
+    },
+    "runtime_s": 10.233481083007064,
+    "notes": [],
+    "verified_point": {
+     "candidate_ids": {
+      "background": "c03",
+      "panel": "c04",
+      "text-primary": "c07",
+      "text-secondary": "c06",
+      "button-background": "c00",
+      "button-text": "c00",
+      "success": "c15",
+      "danger": "c11",
+      "warning": "c12",
+      "info": "c08",
+      "chart-series": "c14"
+     },
+     "assignment_hex": {
+      "background": "#4c4c4c",
+      "panel": "#607386",
+      "text-primary": "#ffffff",
+      "text-secondary": "#ffffff",
+      "button-background": "#1a1a1a",
+      "button-text": "#ffffff",
+      "success": "#d9f2e2",
+      "danger": "#b02a26",
+      "warning": "#ed9b27",
+      "info": "#04141b",
+      "chart-series": "#9dd8f0"
+     },
+     "F1_rank": 1112,
+     "F2_encoded": 25175754,
+     "F3_encoded": 19439,
+     "separation_normalized": 2.7568914439438172,
+     "worst_separation_delta_e2000": 27.56891443943817,
+     "worst_edge": "status-danger-warning",
+     "worst_scenario": "deuteranopia",
+     "fidelity_weighted_delta_e2000": 25.175753814241823,
+     "power_mW_per_pixel_area_weighted": 0.0006043172208747718,
+     "nexus_one_screen_mW_area_weighted": 597.0578128159124,
+     "failed_contrast_contexts": 0,
+     "status_pairs_below_floor": []
+    }
+   },
+   {
+    "method": "marginal",
+    "presolve": false,
+    "reduce_coefficients": true,
+    "status": "OPTIMAL",
+    "certified": true,
+    "objectives": [
+     1112,
+     25175754,
+     19439
+    ],
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 1112,
+     "bound": 1112,
+     "gap_abs": 0,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "notes": [],
+     "runtime_s": 8.616439208999509
+    },
+    "stage2": {
+     "status": "OPTIMAL",
+     "incumbent": 3133109856526,
+     "bound": 3133109856526,
+     "gap_abs": 0,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "notes": [],
+     "runtime_s": 0.5952852499904111
+    },
+    "runtime_s": 9.224541000003228,
+    "notes": [],
+    "verified_point": {
+     "candidate_ids": {
+      "background": "c03",
+      "panel": "c04",
+      "text-primary": "c07",
+      "text-secondary": "c06",
+      "button-background": "c00",
+      "button-text": "c00",
+      "success": "c15",
+      "danger": "c11",
+      "warning": "c12",
+      "info": "c08",
+      "chart-series": "c14"
+     },
+     "assignment_hex": {
+      "background": "#4c4c4c",
+      "panel": "#607386",
+      "text-primary": "#ffffff",
+      "text-secondary": "#ffffff",
+      "button-background": "#1a1a1a",
+      "button-text": "#ffffff",
+      "success": "#d9f2e2",
+      "danger": "#b02a26",
+      "warning": "#ed9b27",
+      "info": "#04141b",
+      "chart-series": "#9dd8f0"
+     },
+     "F1_rank": 1112,
+     "F2_encoded": 25175754,
+     "F3_encoded": 19439,
+     "separation_normalized": 2.7568914439438172,
+     "worst_separation_delta_e2000": 27.56891443943817,
+     "worst_edge": "status-danger-warning",
+     "worst_scenario": "deuteranopia",
+     "fidelity_weighted_delta_e2000": 25.175753814241823,
+     "power_mW_per_pixel_area_weighted": 0.0006043172208747718,
+     "nexus_one_screen_mW_area_weighted": 597.0578128159124,
+     "failed_contrast_contexts": 0,
+     "status_pairs_below_floor": []
+    }
+   }
+  ]
+ },
+ {
+  "instance": "lux-16",
+  "eps2_index": 4,
+  "eps3_index": 1,
+  "eps2": 43555907,
+  "eps3": 25230,
+  "weights": [
+   91892,
+   42165722
+  ],
+  "math5_status": "FEASIBLE",
+  "resolved": true,
+  "certified_value": [
+   1112,
+   3133109856526
+  ],
+  "certifying_strategies": [
+   "threshold/presolve=False/reduce=False",
+   "threshold/presolve=False/reduce=True",
+   "marginal/presolve=False/reduce=False",
+   "marginal/presolve=False/reduce=True"
+  ],
+  "attempts": [
+   {
+    "method": "threshold",
+    "presolve": true,
+    "reduce_coefficients": false,
+    "status": "FEASIBLE",
+    "certified": false,
+    "objectives": [
+     1112,
+     25175754,
+     19439
+    ],
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 1112,
+     "bound": 1112,
+     "gap_abs": 0,
+     "calls": 10,
+     "raw_statuses": [
+      0,
+      2,
+      0,
+      0,
+      2,
+      2,
+      0,
+      2,
+      2,
+      2
+     ],
+     "notes": [],
+     "runtime_s": 0.14376441600325052
+    },
+    "stage2": {
+     "status": "FEASIBLE",
+     "incumbent": 3133109856526,
+     "bound": 1424393301446,
+     "gap_abs": 1708716555080,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "notes": [
+      "solver bound is above the verified incumbent and was ignored",
+      "solver reported optimal, but the rounded bound does not close the gap"
+     ],
+     "runtime_s": 0.015389249994768761
+    },
+    "runtime_s": 0.16552891700121108,
+    "notes": [],
+    "verified_point": {
+     "candidate_ids": {
+      "background": "c03",
+      "panel": "c04",
+      "text-primary": "c07",
+      "text-secondary": "c06",
+      "button-background": "c00",
+      "button-text": "c00",
+      "success": "c15",
+      "danger": "c11",
+      "warning": "c12",
+      "info": "c08",
+      "chart-series": "c14"
+     },
+     "assignment_hex": {
+      "background": "#4c4c4c",
+      "panel": "#607386",
+      "text-primary": "#ffffff",
+      "text-secondary": "#ffffff",
+      "button-background": "#1a1a1a",
+      "button-text": "#ffffff",
+      "success": "#d9f2e2",
+      "danger": "#b02a26",
+      "warning": "#ed9b27",
+      "info": "#04141b",
+      "chart-series": "#9dd8f0"
+     },
+     "F1_rank": 1112,
+     "F2_encoded": 25175754,
+     "F3_encoded": 19439,
+     "separation_normalized": 2.7568914439438172,
+     "worst_separation_delta_e2000": 27.56891443943817,
+     "worst_edge": "status-danger-warning",
+     "worst_scenario": "deuteranopia",
+     "fidelity_weighted_delta_e2000": 25.175753814241823,
+     "power_mW_per_pixel_area_weighted": 0.0006043172208747718,
+     "nexus_one_screen_mW_area_weighted": 597.0578128159124,
+     "failed_contrast_contexts": 0,
+     "status_pairs_below_floor": []
+    }
+   },
+   {
+    "method": "threshold",
+    "presolve": false,
+    "reduce_coefficients": false,
+    "status": "OPTIMAL",
+    "certified": true,
+    "objectives": [
+     1112,
+     25175754,
+     19439
+    ],
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 1112,
+     "bound": 1112,
+     "gap_abs": 0,
+     "calls": 11,
+     "raw_statuses": [
+      0,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "notes": [],
+     "runtime_s": 4.458877958997618
+    },
+    "stage2": {
+     "status": "OPTIMAL",
+     "incumbent": 3133109856526,
+     "bound": 3133109856526,
+     "gap_abs": 0,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "notes": [],
+     "runtime_s": 0.29173425000044517
+    },
+    "runtime_s": 4.760770708002383,
+    "notes": [],
+    "verified_point": {
+     "candidate_ids": {
+      "background": "c03",
+      "panel": "c04",
+      "text-primary": "c07",
+      "text-secondary": "c06",
+      "button-background": "c00",
+      "button-text": "c00",
+      "success": "c15",
+      "danger": "c11",
+      "warning": "c12",
+      "info": "c08",
+      "chart-series": "c14"
+     },
+     "assignment_hex": {
+      "background": "#4c4c4c",
+      "panel": "#607386",
+      "text-primary": "#ffffff",
+      "text-secondary": "#ffffff",
+      "button-background": "#1a1a1a",
+      "button-text": "#ffffff",
+      "success": "#d9f2e2",
+      "danger": "#b02a26",
+      "warning": "#ed9b27",
+      "info": "#04141b",
+      "chart-series": "#9dd8f0"
+     },
+     "F1_rank": 1112,
+     "F2_encoded": 25175754,
+     "F3_encoded": 19439,
+     "separation_normalized": 2.7568914439438172,
+     "worst_separation_delta_e2000": 27.56891443943817,
+     "worst_edge": "status-danger-warning",
+     "worst_scenario": "deuteranopia",
+     "fidelity_weighted_delta_e2000": 25.175753814241823,
+     "power_mW_per_pixel_area_weighted": 0.0006043172208747718,
+     "nexus_one_screen_mW_area_weighted": 597.0578128159124,
+     "failed_contrast_contexts": 0,
+     "status_pairs_below_floor": []
+    }
+   },
+   {
+    "method": "threshold",
+    "presolve": true,
+    "reduce_coefficients": true,
+    "status": "FEASIBLE",
+    "certified": false,
+    "objectives": [
+     1112,
+     25175754,
+     19439
+    ],
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 1112,
+     "bound": 1112,
+     "gap_abs": 0,
+     "calls": 10,
+     "raw_statuses": [
+      0,
+      2,
+      0,
+      0,
+      2,
+      2,
+      0,
+      2,
+      2,
+      2
+     ],
+     "notes": [],
+     "runtime_s": 0.17951399998855777
+    },
+    "stage2": {
+     "status": "FEASIBLE",
+     "incumbent": 3133109856526,
+     "bound": 1424393301446,
+     "gap_abs": 1708716555080,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "notes": [
+      "solver bound is above the verified incumbent and was ignored",
+      "solver reported optimal, but the rounded bound does not close the gap"
+     ],
+     "runtime_s": 0.02166979199682828
+    },
+    "runtime_s": 0.207873124993057,
+    "notes": [],
+    "verified_point": {
+     "candidate_ids": {
+      "background": "c03",
+      "panel": "c04",
+      "text-primary": "c07",
+      "text-secondary": "c06",
+      "button-background": "c00",
+      "button-text": "c00",
+      "success": "c15",
+      "danger": "c11",
+      "warning": "c12",
+      "info": "c08",
+      "chart-series": "c14"
+     },
+     "assignment_hex": {
+      "background": "#4c4c4c",
+      "panel": "#607386",
+      "text-primary": "#ffffff",
+      "text-secondary": "#ffffff",
+      "button-background": "#1a1a1a",
+      "button-text": "#ffffff",
+      "success": "#d9f2e2",
+      "danger": "#b02a26",
+      "warning": "#ed9b27",
+      "info": "#04141b",
+      "chart-series": "#9dd8f0"
+     },
+     "F1_rank": 1112,
+     "F2_encoded": 25175754,
+     "F3_encoded": 19439,
+     "separation_normalized": 2.7568914439438172,
+     "worst_separation_delta_e2000": 27.56891443943817,
+     "worst_edge": "status-danger-warning",
+     "worst_scenario": "deuteranopia",
+     "fidelity_weighted_delta_e2000": 25.175753814241823,
+     "power_mW_per_pixel_area_weighted": 0.0006043172208747718,
+     "nexus_one_screen_mW_area_weighted": 597.0578128159124,
+     "failed_contrast_contexts": 0,
+     "status_pairs_below_floor": []
+    }
+   },
+   {
+    "method": "threshold",
+    "presolve": false,
+    "reduce_coefficients": true,
+    "status": "OPTIMAL",
+    "certified": true,
+    "objectives": [
+     1112,
+     25175754,
+     19439
+    ],
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 1112,
+     "bound": 1112,
+     "gap_abs": 0,
+     "calls": 11,
+     "raw_statuses": [
+      0,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "notes": [],
+     "runtime_s": 4.53150095800811
+    },
+    "stage2": {
+     "status": "OPTIMAL",
+     "incumbent": 3133109856526,
+     "bound": 3133109856526,
+     "gap_abs": 0,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "notes": [],
+     "runtime_s": 0.4536134589870926
+    },
+    "runtime_s": 4.991824833006831,
+    "notes": [],
+    "verified_point": {
+     "candidate_ids": {
+      "background": "c03",
+      "panel": "c04",
+      "text-primary": "c07",
+      "text-secondary": "c06",
+      "button-background": "c00",
+      "button-text": "c00",
+      "success": "c15",
+      "danger": "c11",
+      "warning": "c12",
+      "info": "c08",
+      "chart-series": "c14"
+     },
+     "assignment_hex": {
+      "background": "#4c4c4c",
+      "panel": "#607386",
+      "text-primary": "#ffffff",
+      "text-secondary": "#ffffff",
+      "button-background": "#1a1a1a",
+      "button-text": "#ffffff",
+      "success": "#d9f2e2",
+      "danger": "#b02a26",
+      "warning": "#ed9b27",
+      "info": "#04141b",
+      "chart-series": "#9dd8f0"
+     },
+     "F1_rank": 1112,
+     "F2_encoded": 25175754,
+     "F3_encoded": 19439,
+     "separation_normalized": 2.7568914439438172,
+     "worst_separation_delta_e2000": 27.56891443943817,
+     "worst_edge": "status-danger-warning",
+     "worst_scenario": "deuteranopia",
+     "fidelity_weighted_delta_e2000": 25.175753814241823,
+     "power_mW_per_pixel_area_weighted": 0.0006043172208747718,
+     "nexus_one_screen_mW_area_weighted": 597.0578128159124,
+     "failed_contrast_contexts": 0,
+     "status_pairs_below_floor": []
+    }
+   },
+   {
+    "method": "marginal",
+    "presolve": true,
+    "reduce_coefficients": false,
+    "status": "FEASIBLE",
+    "certified": false,
+    "objectives": [
+     1112,
+     25175754,
+     19439
+    ],
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 1112,
+     "bound": 1112,
+     "gap_abs": 0,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "notes": [],
+     "runtime_s": 4.833276082994416
+    },
+    "stage2": {
+     "status": "FEASIBLE",
+     "incumbent": 3133109856526,
+     "bound": 1424393301446,
+     "gap_abs": 1708716555080,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "notes": [
+      "solver bound is above the verified incumbent and was ignored",
+      "solver reported optimal, but the rounded bound does not close the gap"
+     ],
+     "runtime_s": 0.01640912500442937
+    },
+    "runtime_s": 4.865739083994413,
+    "notes": [],
+    "verified_point": {
+     "candidate_ids": {
+      "background": "c03",
+      "panel": "c04",
+      "text-primary": "c07",
+      "text-secondary": "c06",
+      "button-background": "c00",
+      "button-text": "c00",
+      "success": "c15",
+      "danger": "c11",
+      "warning": "c12",
+      "info": "c08",
+      "chart-series": "c14"
+     },
+     "assignment_hex": {
+      "background": "#4c4c4c",
+      "panel": "#607386",
+      "text-primary": "#ffffff",
+      "text-secondary": "#ffffff",
+      "button-background": "#1a1a1a",
+      "button-text": "#ffffff",
+      "success": "#d9f2e2",
+      "danger": "#b02a26",
+      "warning": "#ed9b27",
+      "info": "#04141b",
+      "chart-series": "#9dd8f0"
+     },
+     "F1_rank": 1112,
+     "F2_encoded": 25175754,
+     "F3_encoded": 19439,
+     "separation_normalized": 2.7568914439438172,
+     "worst_separation_delta_e2000": 27.56891443943817,
+     "worst_edge": "status-danger-warning",
+     "worst_scenario": "deuteranopia",
+     "fidelity_weighted_delta_e2000": 25.175753814241823,
+     "power_mW_per_pixel_area_weighted": 0.0006043172208747718,
+     "nexus_one_screen_mW_area_weighted": 597.0578128159124,
+     "failed_contrast_contexts": 0,
+     "status_pairs_below_floor": []
+    }
+   },
+   {
+    "method": "marginal",
+    "presolve": false,
+    "reduce_coefficients": false,
+    "status": "OPTIMAL",
+    "certified": true,
+    "objectives": [
+     1112,
+     25175754,
+     19439
+    ],
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 1112,
+     "bound": 1112,
+     "gap_abs": 0,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "notes": [],
+     "runtime_s": 5.925797916002921
+    },
+    "stage2": {
+     "status": "OPTIMAL",
+     "incumbent": 3133109856526,
+     "bound": 3133109856526,
+     "gap_abs": 0,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "notes": [],
+     "runtime_s": 0.3610204580036225
+    },
+    "runtime_s": 6.296354165999219,
+    "notes": [],
+    "verified_point": {
+     "candidate_ids": {
+      "background": "c03",
+      "panel": "c04",
+      "text-primary": "c07",
+      "text-secondary": "c06",
+      "button-background": "c00",
+      "button-text": "c00",
+      "success": "c15",
+      "danger": "c11",
+      "warning": "c12",
+      "info": "c08",
+      "chart-series": "c14"
+     },
+     "assignment_hex": {
+      "background": "#4c4c4c",
+      "panel": "#607386",
+      "text-primary": "#ffffff",
+      "text-secondary": "#ffffff",
+      "button-background": "#1a1a1a",
+      "button-text": "#ffffff",
+      "success": "#d9f2e2",
+      "danger": "#b02a26",
+      "warning": "#ed9b27",
+      "info": "#04141b",
+      "chart-series": "#9dd8f0"
+     },
+     "F1_rank": 1112,
+     "F2_encoded": 25175754,
+     "F3_encoded": 19439,
+     "separation_normalized": 2.7568914439438172,
+     "worst_separation_delta_e2000": 27.56891443943817,
+     "worst_edge": "status-danger-warning",
+     "worst_scenario": "deuteranopia",
+     "fidelity_weighted_delta_e2000": 25.175753814241823,
+     "power_mW_per_pixel_area_weighted": 0.0006043172208747718,
+     "nexus_one_screen_mW_area_weighted": 597.0578128159124,
+     "failed_contrast_contexts": 0,
+     "status_pairs_below_floor": []
+    }
+   },
+   {
+    "method": "marginal",
+    "presolve": true,
+    "reduce_coefficients": true,
+    "status": "FEASIBLE",
+    "certified": false,
+    "objectives": [
+     1112,
+     25175754,
+     19439
+    ],
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 1112,
+     "bound": 1112,
+     "gap_abs": 0,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "notes": [],
+     "runtime_s": 4.914138415988418
+    },
+    "stage2": {
+     "status": "FEASIBLE",
+     "incumbent": 3133109856526,
+     "bound": 1424393301446,
+     "gap_abs": 1708716555080,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "notes": [
+      "solver bound is above the verified incumbent and was ignored",
+      "solver reported optimal, but the rounded bound does not close the gap"
+     ],
+     "runtime_s": 0.022217624995391816
+    },
+    "runtime_s": 4.945855625002878,
+    "notes": [],
+    "verified_point": {
+     "candidate_ids": {
+      "background": "c03",
+      "panel": "c04",
+      "text-primary": "c07",
+      "text-secondary": "c06",
+      "button-background": "c00",
+      "button-text": "c00",
+      "success": "c15",
+      "danger": "c11",
+      "warning": "c12",
+      "info": "c08",
+      "chart-series": "c14"
+     },
+     "assignment_hex": {
+      "background": "#4c4c4c",
+      "panel": "#607386",
+      "text-primary": "#ffffff",
+      "text-secondary": "#ffffff",
+      "button-background": "#1a1a1a",
+      "button-text": "#ffffff",
+      "success": "#d9f2e2",
+      "danger": "#b02a26",
+      "warning": "#ed9b27",
+      "info": "#04141b",
+      "chart-series": "#9dd8f0"
+     },
+     "F1_rank": 1112,
+     "F2_encoded": 25175754,
+     "F3_encoded": 19439,
+     "separation_normalized": 2.7568914439438172,
+     "worst_separation_delta_e2000": 27.56891443943817,
+     "worst_edge": "status-danger-warning",
+     "worst_scenario": "deuteranopia",
+     "fidelity_weighted_delta_e2000": 25.175753814241823,
+     "power_mW_per_pixel_area_weighted": 0.0006043172208747718,
+     "nexus_one_screen_mW_area_weighted": 597.0578128159124,
+     "failed_contrast_contexts": 0,
+     "status_pairs_below_floor": []
+    }
+   },
+   {
+    "method": "marginal",
+    "presolve": false,
+    "reduce_coefficients": true,
+    "status": "OPTIMAL",
+    "certified": true,
+    "objectives": [
+     1112,
+     25175754,
+     19439
+    ],
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 1112,
+     "bound": 1112,
+     "gap_abs": 0,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "notes": [],
+     "runtime_s": 5.941791834004107
+    },
+    "stage2": {
+     "status": "OPTIMAL",
+     "incumbent": 3133109856526,
+     "bound": 3133109856526,
+     "gap_abs": 0,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "notes": [],
+     "runtime_s": 0.5333885409927461
+    },
+    "runtime_s": 6.487264041003073,
+    "notes": [],
+    "verified_point": {
+     "candidate_ids": {
+      "background": "c03",
+      "panel": "c04",
+      "text-primary": "c07",
+      "text-secondary": "c06",
+      "button-background": "c00",
+      "button-text": "c00",
+      "success": "c15",
+      "danger": "c11",
+      "warning": "c12",
+      "info": "c08",
+      "chart-series": "c14"
+     },
+     "assignment_hex": {
+      "background": "#4c4c4c",
+      "panel": "#607386",
+      "text-primary": "#ffffff",
+      "text-secondary": "#ffffff",
+      "button-background": "#1a1a1a",
+      "button-text": "#ffffff",
+      "success": "#d9f2e2",
+      "danger": "#b02a26",
+      "warning": "#ed9b27",
+      "info": "#04141b",
+      "chart-series": "#9dd8f0"
+     },
+     "F1_rank": 1112,
+     "F2_encoded": 25175754,
+     "F3_encoded": 19439,
+     "separation_normalized": 2.7568914439438172,
+     "worst_separation_delta_e2000": 27.56891443943817,
+     "worst_edge": "status-danger-warning",
+     "worst_scenario": "deuteranopia",
+     "fidelity_weighted_delta_e2000": 25.175753814241823,
+     "power_mW_per_pixel_area_weighted": 0.0006043172208747718,
+     "nexus_one_screen_mW_area_weighted": 597.0578128159124,
+     "failed_contrast_contexts": 0,
+     "status_pairs_below_floor": []
+    }
+   }
+  ]
+ }
+]

@@ -1,0 +1,432 @@
+{
+  "bootstrap_replicates": 5000,
+  "seeds": {
+    "typical": 20261209,
+    "atypical": 20261210,
+    "oled": 20261211
+  },
+  "human": {
+    "audit": {
+      "nominal_stimuli": 93,
+      "possible_nonself_pairs_per_participant": 4278,
+      "gamut": {
+        "normal": {
+          "color_entries": 93,
+          "colors_clipped": 0,
+          "channels_below_zero": 0,
+          "channels_above_one": 0,
+          "colors_clipped_beyond_tolerance": 0,
+          "max_below_zero": 0.0,
+          "max_above_one": 0.0
+        },
+        "protanopia": {
+          "color_entries": 93,
+          "colors_clipped": 18,
+          "channels_below_zero": 18,
+          "channels_above_one": 0,
+          "colors_clipped_beyond_tolerance": 18,
+          "max_below_zero": 0.437489353264316,
+          "max_above_one": 0.0
+        },
+        "deuteranopia": {
+          "color_entries": 93,
+          "colors_clipped": 10,
+          "channels_below_zero": 9,
+          "channels_above_one": 1,
+          "colors_clipped_beyond_tolerance": 10,
+          "max_below_zero": 0.47136156368317517,
+          "max_above_one": 0.014888635401005379
+        },
+        "tritanopia": {
+          "color_entries": 93,
+          "colors_clipped": 13,
+          "channels_below_zero": 7,
+          "channels_above_one": 6,
+          "colors_clipped_beyond_tolerance": 13,
+          "max_below_zero": 0.35461954958736897,
+          "max_above_one": 0.034548407499642275
+        }
+      },
+      "cohort_audit": {
+        "typical": {
+          "source_participants": 426,
+          "removed_self_pairs": 1448,
+          "observed_nonself_pairs_before_exclusions": 66712,
+          "missing_nonself_pairs_before_exclusions": 1755716
+        },
+        "atypical": {
+          "source_participants": 257,
+          "removed_self_pairs": 236,
+          "observed_nonself_pairs_before_exclusions": 20438,
+          "missing_nonself_pairs_before_exclusions": 1079008
+        }
+      },
+      "anomaly": {
+        "processed_identical_aliases": 2,
+        "unique_nonself_pairs": 158,
+        "self_pairs": 0,
+        "maximum_nominal_pairs_per_atypical_participant": 81,
+        "raw_files_scanned": 1365,
+        "matching_identifier_files": 0,
+        "atypical_raw_sessions_with_compatible_main_ratings": 539,
+        "unmatched_hex_trial_rows": 0,
+        "invalid_raw_rating_rows": 0,
+        "duplicate_export_rows_detected": 90,
+        "within_session_pairs_with_multiple_trial_records": 42652,
+        "best_single_raw_session_pair_overlap": 9,
+        "best_overlap_exact_pair_means": 0,
+        "primary_disposition": "Unreconciled. Excluded from primary estimate; included unchanged in sensitivity."
+      }
+    },
+    "summary": [
+      {
+        "cohort": "typical",
+        "analysis": "primary",
+        "scenario": "normal",
+        "participants": 426,
+        "nonself_participant_pairs": 66712,
+        "median_rho": 0.641279822906273,
+        "rho_ci_low": 0.6270181545239292,
+        "rho_ci_high": 0.6514336750832035,
+        "rho_q1": 0.5763378538335061,
+        "rho_q3": 0.6913068229770002,
+        "median_paired_delta": 0.0,
+        "delta_ci_low": 0.0,
+        "delta_ci_high": 0.0,
+        "positive_delta_n": 0
+      },
+      {
+        "cohort": "typical",
+        "analysis": "primary",
+        "scenario": "protanopia",
+        "participants": 426,
+        "nonself_participant_pairs": 66712,
+        "median_rho": 0.46437008938933044,
+        "rho_ci_low": 0.448889001839077,
+        "rho_ci_high": 0.47211272458182685,
+        "rho_q1": 0.3871069238661483,
+        "rho_q3": 0.5281166869175713,
+        "median_paired_delta": -0.17612361784576488,
+        "delta_ci_low": -0.18189082470302065,
+        "delta_ci_high": -0.170889609515396,
+        "positive_delta_n": 15
+      },
+      {
+        "cohort": "typical",
+        "analysis": "primary",
+        "scenario": "deuteranopia",
+        "participants": 426,
+        "nonself_participant_pairs": 66712,
+        "median_rho": 0.4702271287438592,
+        "rho_ci_low": 0.45676245128365367,
+        "rho_ci_high": 0.48089641084630125,
+        "rho_q1": 0.40597781028792623,
+        "rho_q3": 0.527367800917556,
+        "median_paired_delta": -0.16663962069913316,
+        "delta_ci_low": -0.17348528809681918,
+        "delta_ci_high": -0.15787716191890955,
+        "positive_delta_n": 16
+      },
+      {
+        "cohort": "typical",
+        "analysis": "primary",
+        "scenario": "tritanopia",
+        "participants": 426,
+        "nonself_participant_pairs": 66712,
+        "median_rho": 0.5465890720827087,
+        "rho_ci_low": 0.5389541813424783,
+        "rho_ci_high": 0.563965801192738,
+        "rho_q1": 0.48041263840142434,
+        "rho_q3": 0.6182522177512619,
+        "median_paired_delta": -0.08006225232995184,
+        "delta_ci_low": -0.08535070004483392,
+        "delta_ci_high": -0.07337193805489761,
+        "positive_delta_n": 35
+      },
+      {
+        "cohort": "atypical",
+        "analysis": "primary",
+        "scenario": "normal",
+        "participants": 256,
+        "nonself_participant_pairs": 20280,
+        "median_rho": 0.6234895193812535,
+        "rho_ci_low": 0.6062398188790723,
+        "rho_ci_high": 0.6452425608457766,
+        "rho_q1": 0.5271842478791139,
+        "rho_q3": 0.6959675500695062,
+        "median_paired_delta": 0.0,
+        "delta_ci_low": 0.0,
+        "delta_ci_high": 0.0,
+        "positive_delta_n": 0
+      },
+      {
+        "cohort": "atypical",
+        "analysis": "primary",
+        "scenario": "protanopia",
+        "participants": 256,
+        "nonself_participant_pairs": 20280,
+        "median_rho": 0.668841231085956,
+        "rho_ci_low": 0.6468224256347819,
+        "rho_ci_high": 0.6840225708209335,
+        "rho_q1": 0.5697525331422338,
+        "rho_q3": 0.7529055864609238,
+        "median_paired_delta": 0.05455223001243592,
+        "delta_ci_low": 0.025448335285049164,
+        "delta_ci_high": 0.0791749364092792,
+        "positive_delta_n": 155
+      },
+      {
+        "cohort": "atypical",
+        "analysis": "primary",
+        "scenario": "deuteranopia",
+        "participants": 256,
+        "nonself_participant_pairs": 20280,
+        "median_rho": 0.6720001210212283,
+        "rho_ci_low": 0.645756582669521,
+        "rho_ci_high": 0.6873009177979306,
+        "rho_q1": 0.5767899461321743,
+        "rho_q3": 0.7388338614208414,
+        "median_paired_delta": 0.03656914243417153,
+        "delta_ci_low": 0.01918159562771929,
+        "delta_ci_high": 0.056582070426907605,
+        "positive_delta_n": 160
+      },
+      {
+        "cohort": "atypical",
+        "analysis": "primary",
+        "scenario": "tritanopia",
+        "participants": 256,
+        "nonself_participant_pairs": 20280,
+        "median_rho": 0.48869171263684874,
+        "rho_ci_low": 0.47296037879048364,
+        "rho_ci_high": 0.5024632269123187,
+        "rho_q1": 0.4013087733290496,
+        "rho_q3": 0.5608828350091606,
+        "median_paired_delta": -0.12546142770141236,
+        "delta_ci_low": -0.1373789723526933,
+        "delta_ci_high": -0.10905352684103056,
+        "positive_delta_n": 25
+      },
+      {
+        "cohort": "atypical",
+        "analysis": "include_anomaly",
+        "scenario": "normal",
+        "participants": 257,
+        "nonself_participant_pairs": 20438,
+        "median_rho": 0.6210613214907328,
+        "rho_ci_low": 0.6039858674845429,
+        "rho_ci_high": 0.644886656502869,
+        "rho_q1": 0.5270929343489402,
+        "rho_q3": 0.695966340126789,
+        "median_paired_delta": 0.0,
+        "delta_ci_low": 0.0,
+        "delta_ci_high": 0.0,
+        "positive_delta_n": 0
+      },
+      {
+        "cohort": "atypical",
+        "analysis": "include_anomaly",
+        "scenario": "protanopia",
+        "participants": 257,
+        "nonself_participant_pairs": 20438,
+        "median_rho": 0.6685437664792684,
+        "rho_ci_low": 0.6455661935093288,
+        "rho_ci_high": 0.6842747453546366,
+        "rho_q1": 0.5685750439834657,
+        "rho_q3": 0.7520556137253935,
+        "median_paired_delta": 0.05578302178863981,
+        "delta_ci_low": 0.025202762498824693,
+        "delta_ci_high": 0.0791749364092792,
+        "positive_delta_n": 156
+      },
+      {
+        "cohort": "atypical",
+        "analysis": "include_anomaly",
+        "scenario": "deuteranopia",
+        "participants": 257,
+        "nonself_participant_pairs": 20438,
+        "median_rho": 0.6706619067441872,
+        "rho_ci_low": 0.6465515874275074,
+        "rho_ci_high": 0.6882036915239571,
+        "rho_q1": 0.575973335310022,
+        "rho_q3": 0.7387170767233712,
+        "median_paired_delta": 0.038728364411977134,
+        "delta_ci_low": 0.019610625190258302,
+        "delta_ci_high": 0.05712019081788533,
+        "positive_delta_n": 161
+      },
+      {
+        "cohort": "atypical",
+        "analysis": "include_anomaly",
+        "scenario": "tritanopia",
+        "participants": 257,
+        "nonself_participant_pairs": 20438,
+        "median_rho": 0.48781816193425087,
+        "rho_ci_low": 0.47151343023367953,
+        "rho_ci_high": 0.5000818890495574,
+        "rho_q1": 0.4015936691177561,
+        "rho_q3": 0.5599484916914603,
+        "median_paired_delta": -0.12448498083752896,
+        "delta_ci_low": -0.13698901811733,
+        "delta_ci_high": -0.10830024484494594,
+        "positive_delta_n": 26
+      }
+    ]
+  },
+  "oled": {
+    "primary_1_to_100": {
+      "scenarios_pooled": 992,
+      "brightness_levels_observed": 100,
+      "strata_included": 96,
+      "scenarios_in_included_strata": 977,
+      "mean_of_exact_brightness_stratum_rhos": 0.9454220379723477,
+      "mean_rho_ci": [
+        0.9052606659990429,
+        0.9481963000123206
+      ],
+      "median_exact_brightness_rho": 0.9686274509803922,
+      "negative_rho_strata": 0,
+      "zero_rho_strata": 0,
+      "mean_content_concordance": 0.9398924299635407,
+      "brightness_only_within_stratum_rho": null,
+      "brightness_only_within_stratum_concordance": 0.5,
+      "pooled": [
+        {
+          "predictor": "brightness_only",
+          "rho": 0.726686504225002,
+          "ci_low": 0.689455245735833,
+          "ci_high": 0.7595107161272978
+        },
+        {
+          "predictor": "content_only",
+          "rho": 0.6293013571810067,
+          "ci_low": 0.5816953631168815,
+          "ci_high": 0.6732997444543313
+        },
+        {
+          "predictor": "brightness_times_content",
+          "rho": 0.9947439930822682,
+          "ci_low": 0.9939305692256901,
+          "ci_high": 0.9951475627829548
+        }
+      ],
+      "pooled_gated_minus_brightness_rho": 0.2680574888572662,
+      "pooled_gated_minus_brightness_ci": [
+        0.23509018348220598,
+        0.30501004961268796
+      ]
+    },
+    "sensitivity_include_zero": {
+      "scenarios_pooled": 1000,
+      "brightness_levels_observed": 101,
+      "strata_included": 97,
+      "scenarios_in_included_strata": 985,
+      "mean_of_exact_brightness_stratum_rhos": 0.9457392383663489,
+      "mean_rho_ci": [
+        0.9058789705766377,
+        0.9483998409701474
+      ],
+      "median_exact_brightness_rho": 0.9705882352941176,
+      "negative_rho_strata": 0,
+      "zero_rho_strata": 0,
+      "mean_content_concordance": 0.9401439071215013,
+      "brightness_only_within_stratum_rho": null,
+      "brightness_only_within_stratum_concordance": 0.5,
+      "pooled": [
+        {
+          "predictor": "brightness_only",
+          "rho": 0.6973780690561631,
+          "ci_low": 0.6531319551648284,
+          "ci_high": 0.7365039874359395
+        },
+        {
+          "predictor": "content_only",
+          "rho": 0.6305208425208425,
+          "ci_low": 0.5817592093977023,
+          "ci_high": 0.674535004977274
+        },
+        {
+          "predictor": "brightness_times_content",
+          "rho": 0.9601701141330135,
+          "ci_low": 0.9316884788141337,
+          "ci_high": 0.9824788157759303
+        }
+      ],
+      "pooled_gated_minus_brightness_rho": 0.2627920450768504,
+      "pooled_gated_minus_brightness_ci": [
+        0.2302039575846285,
+        0.3001674125322382
+      ]
+    }
+  },
+  "confusion": {
+    "relative_y": 0.123,
+    "uv_step": 0.0001,
+    "normal_ellipses_excluded": 15,
+    "nominal_white_cd_m2": 100,
+    "illuminant": "D65",
+    "inference": "Per-person median axial error, descriptive only. One acquired tritanopia participant.",
+    "groups": [
+      {
+        "group": "Protanopia",
+        "scenario": "protanopia",
+        "participants": 1,
+        "ellipses_evaluated": 3,
+        "ellipses_excluded": 0,
+        "median_participant_error_deg": 1.957421314869464,
+        "min_participant_error_deg": 1.957421314869464,
+        "max_participant_error_deg": 1.957421314869464,
+        "max_axis_shift_luminance_sensitivity_deg": 4.808953235624358e-11,
+        "max_axis_shift_half_step_deg": 2.3668746962357545e-07
+      },
+      {
+        "group": "Protanomaly",
+        "scenario": "protanopia",
+        "participants": 4,
+        "ellipses_evaluated": 12,
+        "ellipses_excluded": 0,
+        "median_participant_error_deg": 2.10307666623104,
+        "min_participant_error_deg": 0.8762684118526067,
+        "max_participant_error_deg": 2.676268411852618,
+        "max_axis_shift_luminance_sensitivity_deg": 4.808953235624358e-11,
+        "max_axis_shift_half_step_deg": 2.3668746962357545e-07
+      },
+      {
+        "group": "Deuteranopia",
+        "scenario": "deuteranopia",
+        "participants": 2,
+        "ellipses_evaluated": 5,
+        "ellipses_excluded": 0,
+        "median_participant_error_deg": 3.2850651110461584,
+        "min_participant_error_deg": 1.5490822696511515,
+        "max_participant_error_deg": 5.021047952441165,
+        "max_axis_shift_luminance_sensitivity_deg": 4.7123194235609844e-11,
+        "max_axis_shift_half_step_deg": 6.831763244008471e-08
+      },
+      {
+        "group": "Deuteranomaly",
+        "scenario": "deuteranopia",
+        "participants": 13,
+        "ellipses_evaluated": 38,
+        "ellipses_excluded": 0,
+        "median_participant_error_deg": 2.8210479524411767,
+        "min_participant_error_deg": 0.17895204755882332,
+        "max_participant_error_deg": 40.27895204755882,
+        "max_axis_shift_luminance_sensitivity_deg": 4.7123194235609844e-11,
+        "max_axis_shift_half_step_deg": 6.831763244008471e-08
+      },
+      {
+        "group": "Acquired tritanopia",
+        "scenario": "tritanopia",
+        "participants": 1,
+        "ellipses_evaluated": 6,
+        "ellipses_excluded": 0,
+        "median_participant_error_deg": 1.055025713047982,
+        "min_participant_error_deg": 1.055025713047982,
+        "max_participant_error_deg": 1.055025713047982,
+        "max_axis_shift_luminance_sensitivity_deg": 0.002424734570197984,
+        "max_axis_shift_half_step_deg": 0.006722257449339963
+      }
+    ]
+  }
+}

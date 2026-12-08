@@ -1,0 +1,526 @@
+{
+  "inventory_version": 1,
+  "review_date": "2026-12-08",
+  "raw_file_policy": "Local only. Published digests are recorded separately from local SHA-256.",
+  "datasets": [
+    {
+      "id": "togashi_mendeley_v1",
+      "priority": 1,
+      "domain": "human",
+      "source": "https://data.mendeley.com/datasets/bhx8t6z4ff/1",
+      "publication": "https://doi.org/10.64898/2026.02.13.705699",
+      "publication_note": "bioRxiv v2 verified; Mendeley names iScience, but a journal DOI was not independently verified.",
+      "license": {
+        "deposit": "CC BY 4.0",
+        "link": "https://creativecommons.org/licenses/by/4.0/",
+        "fallback": "No separate license observed in the inspected GitHub snapshot; keep local."
+      },
+      "access": "Mendeley archive returned HTTP 403; author-linked public GitHub analysis archive retrieved at a pinned revision. Byte equivalence was not verified.",
+      "files": [
+        {
+          "local_name": "raw/colorexperiment.zip",
+          "download_url": "https://data.mendeley.com/public-files/datasets/bhx8t6z4ff/files/9971434a-553f-4371-8557-5dac85c91156/file_downloaded",
+          "downloaded": false,
+          "publisher_sha256": "609cfab65fc04c2c0ef4f325caaa52724e8b77804e4d190294b64cc3b068d05e",
+          "publisher_checksum_matched": null
+        },
+        {
+          "local_name": "raw/togashi-github.zip",
+          "download_url": "https://codeload.github.com/oizumi-lab/Individual_Color_GWOT/zip/1c0943358fb439cd3438fdfa2c0c6ec9a5c9877d",
+          "downloaded": true,
+          "bytes": 17733393,
+          "sha256": "dcfd519d5283d36d36e8e80ae3a2d74a4dd35a25aaab6c5abd7515f134e87b89"
+        }
+      ],
+      "counts": {
+        "verified_in_fallback": {
+          "session_csvs": 165,
+          "participants": 11,
+          "sessions_per_participant": 15,
+          "stimuli": 93,
+          "distinct_pairs_per_participant_including_self": 4371,
+          "noncatch_main_rating_rows": 52800,
+          "repeat_rows": 4719,
+          "unexpected_zero_ratings": 1
+        },
+        "author_code_analysis_labels": {
+          "T": 3,
+          "I": 4,
+          "A": 4
+        }
+      },
+      "participants": "Real observers. Deposit mentions self-report and Farnsworth–Munsell 100 Hue. Analysis labels are not subtype or severity diagnoses; no verified clinical protan/deutan/tritan counts.",
+      "schema": {
+        "session_keys": [
+          "ID",
+          "session",
+          "index",
+          "Colour1_index",
+          "Colour2_index",
+          "Colour1_PCCS",
+          "Colour2_PCCS",
+          "doublepass",
+          "catch",
+          "similarity",
+          "response_time"
+        ],
+        "stimuli": "Colourcodes and PCCS identify 93 signed RGB triples in session setup rows; b2 = [0.8432, -0.1764, -0.1372].",
+        "units": "Signed RGB drive values; similarity is ordinal on the nominal signed eight-point scale. Author preprocessing maps -4 to dissimilarity 7 and +4 to 0, and maps the observed 0 to 3.",
+        "join": "Join the two PCCS labels in each main trial to setup PCCS; retain participant and pass."
+      },
+      "fitness": {
+        "independent_evaluation": "Conditional on verified display characterization; a signed-drive-to-unit-interval transform alone does not establish sRGB.",
+        "calibration": "Defer",
+        "direct_optimization_input": false,
+        "literature": true
+      },
+      "recommended_experiment": "Verify monitor primaries, white and transfer function, then compare within-person rank associations on non-self first-pass pairs and use double passes for reliability."
+    },
+    {
+      "id": "kawakita_osf_9xwr2",
+      "priority": 2,
+      "domain": "human",
+      "source": "https://osf.io/9xwr2/",
+      "publication": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11926686/",
+      "license": {
+        "deposit": null,
+        "note": "Public access; OSF API declares no project license. Keep locally."
+      },
+      "access": "Both public archives downloaded. Data contains repeated representations of the same accepted participants plus behavioral code archives containing raw session exports.",
+      "files": [
+        {
+          "local_name": "raw/osf-data.zip",
+          "download_url": "https://osf.io/download/7ndtz/",
+          "downloaded": true,
+          "bytes": 4579767,
+          "sha256": "96679e694a7affcf8f75fdac3df9f047f3165defe06f94af87760bfe1015efd6",
+          "publisher_sha256": "96679e694a7affcf8f75fdac3df9f047f3165defe06f94af87760bfe1015efd6",
+          "publisher_checksum_matched": true
+        },
+        {
+          "local_name": "raw/osf-code.zip",
+          "download_url": "https://osf.io/download/vj475/",
+          "downloaded": true,
+          "bytes": 152773612,
+          "sha256": "08db6558c67e7adc5902a4f9802a8a5fee09833dc11fc1cb4e7d0dad032e1cbb",
+          "publisher_sha256": "08db6558c67e7adc5902a4f9802a8a5fee09833dc11fc1cb4e7d0dad032e1cbb",
+          "publisher_checksum_matched": true
+        }
+      ],
+      "counts": {
+        "verified_in_renamed_matrices": {
+          "typical_participants": 426,
+          "atypical_participants": 257,
+          "stimuli": 93,
+          "typical_nonmissing_unordered_with_self": 68160,
+          "atypical_nonmissing_unordered_with_self": 20674,
+          "typical_self_cells": 1448,
+          "atypical_self_cells": 236
+        },
+        "paper_design_main_trials_per_participant_with_repeats": {
+          "typical": 324,
+          "atypical": 162
+        }
+      },
+      "participants": "Real observers on personal screens. Atypical cohort self-identified and passed modified online Ishihara screening, primarily red–green; no individual subtype, severity or tritan diagnosis. Typical cohort is a human comparison group.",
+      "schema": {
+        "matrices": "One 93×93 symmetric matrix per accepted participant. Hex labels on both axes; NA for missing; observed standardized dissimilarities 0–7, with fractional aggregates. Count one triangle plus the diagonal.",
+        "stimuli": "93 matching nominal 8-bit RGB hex labels across cohorts (e.g. #010300, #022C88); study background #7F7F7F. Code archives contain Stimconditions.xlsx and atypical colourcodes.xlsx.",
+        "raw_ratings": "Typical CSV has Colour1, Colour2, similarity; atypical CSV has Circle1_colour, Circle2_colour, Colourpair, similarity. Original typical ordinal 0–7 and atypical -4..+4 excluding 0 with opposite convention to Togashi.",
+        "anomaly": "One atypical matrix contains 316 populated cells including symmetry, exceeding the nominal 81 distinct-pair design; reconcile against accepted raw sessions before inference."
+      },
+      "fitness": {
+        "independent_evaluation": "Best immediately usable nominal-RGB rank check; no measured per-display colors or subtype-specific ranking.",
+        "calibration": "Unsuitable for subtype/severity or thresholds.",
+        "direct_optimization_input": false,
+        "literature": true
+      },
+      "recommended_experiment": "Decode nominal hex as sRGB explicitly, compare predeclared distance variants and normal ΔE00 baseline within cohorts, excluding diagonal and deduplicating symmetric cells. Preserve participants as sampling units and report sensitivity to the anomalous matrix."
+    },
+    {
+      "id": "hathibelagal_dryad_v4",
+      "priority": 3,
+      "domain": "human",
+      "source": "https://doi.org/10.5061/dryad.0vt4b8h49",
+      "publication": "https://doi.org/10.1371/journal.pone.0290782",
+      "license": {
+        "deposit": "CC0-1.0",
+        "link": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "access": "Open landing page, inline README and file manifests available. Direct API downloads HTTP 401 and public landing-page file streams HTTP 403 from this environment. Retrieve via the normal repository download flow if available.",
+      "files": [
+        {
+          "local_name": "raw/dryad.xlsx",
+          "download_url": "https://datadryad.org/downloads/file_stream/2538058",
+          "downloaded": false,
+          "publisher_sha256": "d046db73f631dd32d282c2d0e941a2151f8cda2d59b2cbf01195097f2fe97969",
+          "publisher_checksum_matched": null
+        },
+        {
+          "local_name": "raw/dryad-readme.md",
+          "download_url": "https://datadryad.org/downloads/file_stream/2538060",
+          "downloaded": false,
+          "publisher_sha256": "cc1af5226d9150a70dd6f1a4da3752c93ede53eafc96fdf627c66b1b9fc928a1",
+          "publisher_checksum_matched": null
+        }
+      ],
+      "counts": {
+        "reported_participants": 25,
+        "normal": 10,
+        "protan": 7,
+        "deutan": 8,
+        "cad_threshold_available": 14,
+        "nominal_presentations_per_participant": 180,
+        "maximum_participant_pair_condition_cells": 1125,
+        "verified_nonmissing_workbook_cells": null
+      },
+      "participants": "Real congenital CVD classified by HRR plates with CAD severity data for 14 of 15; no tritans. Types do not imply complete dichromacy.",
+      "schema": {
+        "workbook_publisher_name": "Raw_datasheet_CVD_search.xlsx",
+        "units": {
+          "accuracy": "percent correct",
+          "reaction_time": "seconds on correct responses",
+          "performance_index": "percent correct per second"
+        },
+        "grain": "Two worksheets split by cohort; participant × color combination × saturation summaries over four images. README marks unavailable quantities n/a.",
+        "join": "Join by pair descriptor and saturation to aggregates of four PLOS measured stimulus pairs."
+      },
+      "fitness": {
+        "independent_evaluation": "Conditional visual-search benchmark at grouped grain",
+        "calibration": "Unsuitable for universal thresholds",
+        "direct_optimization_input": false,
+        "literature": true
+      },
+      "recommended_experiment": "Verify downloadable responses and aggregate optical predictors over four images per pair/condition; preserve missing results and distinguish visual search from subjective similarity."
+    },
+    {
+      "id": "hathibelagal_plos_supplement",
+      "priority": 4,
+      "domain": "human",
+      "source": "https://doi.org/10.1371/journal.pone.0290782",
+      "publication": "https://doi.org/10.1371/journal.pone.0290782",
+      "license": {
+        "publication_and_supplement": "CC BY 4.0",
+        "link": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "access": "All three public supplements downloaded and inspected. Same study as Dryad, with no separate participant cohort.",
+      "files": [
+        {
+          "local_name": "raw/plos-s001",
+          "download_url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0290782.s001",
+          "downloaded": true,
+          "bytes": 20165,
+          "sha256": "cabcd170c6f98295139ade5b99c0b07aa75da8b627d421f679c2d0dbe7df5b1e"
+        },
+        {
+          "local_name": "raw/plos-s002",
+          "download_url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0290782.s002",
+          "downloaded": true,
+          "bytes": 77120,
+          "sha256": "da4eea6fa0e718620a9de4e08f684ad17ce7b7df95969dd4a22b6d652b4bc1f3"
+        },
+        {
+          "local_name": "raw/plos-s003",
+          "download_url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0290782.s003",
+          "downloaded": true,
+          "bytes": 204461,
+          "sha256": "1154f368413502f732f77623cb555d4d03962c8b2e1109d368facda1ffd01822"
+        }
+      ],
+      "counts": {
+        "verified_color_rows": 120,
+        "verified_yxy_triplets": 360,
+        "reported_image_pairs_per_condition": 60,
+        "conditions": 3,
+        "cohort_same_as": "hathibelagal_dryad_v4"
+      },
+      "participants": "See Dryad. Supplements contain stimuli and methods, not individual ratings.",
+      "schema": {
+        "s001": "XLSX, serial/image identifiers and two color labels per image; three CIE 1931 Yxy triplets per color row. Each condition has 120 color endpoints. Paired label rows share image identifiers.",
+        "s002": "PDF with monitor gamut plot derived from manufacturer specifications.",
+        "s003": "PDF with GIMP saturation adjustments.",
+        "units": "x and y dimensionless; workbook column Y has no explicit unit label. Published methods say instrument-measured colorimetry; confirm Y scaling and reference white.",
+        "example": {
+          "image_number": 1,
+          "condition": "original",
+          "green_Yxy": [
+            6.09,
+            0.22,
+            0.35
+          ],
+          "blue_Yxy": [
+            25.54,
+            0.15,
+            0.09
+          ]
+        }
+      },
+      "fitness": {
+        "independent_evaluation": "Chromaticity predictor or conditional colorimetric crosswalk with Dryad; no individual response in S1.",
+        "calibration": "Not sufficient to establish display white and full color mapping",
+        "direct_optimization_input": false,
+        "literature": true
+      },
+      "recommended_experiment": "Use xy for descriptive geometry. Yxy supports XYZ when the Y convention is confirmed; obtain the reference white and document gamut mapping before running the sRGB-based simulator."
+    },
+    {
+      "id": "regan_1994_ellipses",
+      "priority": 5,
+      "domain": "human",
+      "source": "https://grkmyldz148.github.io/color-perception-datasets/datasets/regan_1994_cvd_ellipses.html",
+      "publication": "https://doi.org/10.1016/0042-6989(94)90203-8",
+      "publication_full_text": "https://vision.psychol.cam.ac.uk/jdmollon/papers/ReganReffinMollonCambridgeColourTest.pdf",
+      "license": {
+        "deposit": null,
+        "note": "Secondary transcription asks for citation and describes factual results; no explicit redistribution grant verified."
+      },
+      "access": "Public secondary CSV and metadata downloaded; original Tables 1–2 and discussion establish provenance.",
+      "files": [
+        {
+          "local_name": "raw/regan.zip",
+          "download_url": "https://grkmyldz148.github.io/color-perception-datasets/downloads/regan_1994_cvd_ellipses.zip",
+          "downloaded": true,
+          "bytes": 3395,
+          "sha256": "c2069c14f97fb682a9c19368e14364fbbca2ecef08e527a77c585d788ca8ff23"
+        }
+      ],
+      "counts": {
+        "verified_ellipses": 79,
+        "verified_observer_or_eye_ids": 27,
+        "distinct_people_after_merging_two_eyes": 26,
+        "classification_people": {
+          "normal": 5,
+          "protanope": 1,
+          "protanomalous": 3,
+          "extreme_protanomalous": 1,
+          "deuteranope": 2,
+          "deuteranomalous": 11,
+          "extreme_deuteranomalous": 2,
+          "acquired_tritanope": 1
+        }
+      },
+      "participants": "Real observers. The two T eye identifiers refer to one acquired tritanope. Depositor headline count and deutan breakdown differ from the CSV after eye reconciliation.",
+      "schema": {
+        "columns": [
+          "observer",
+          "classification",
+          "age",
+          "sex",
+          "ellipse_no",
+          "center_u",
+          "center_v",
+          "center_x",
+          "center_y",
+          "long_axis_uv",
+          "axis_ratio",
+          "angle_deg",
+          "nagel_midpoint",
+          "nagel_range",
+          "hue100_score"
+        ],
+        "units": "Center in CIE 1931 xy and CIE 1976 u′v′; full major-axis length in u′v′, ratio dimensionless, orientation in degrees modulo 180. No per-point RGB, measured XYZ or trial responses in transcription.",
+        "join": "Observer/eye and field-center number key directly to fitted threshold ellipse.",
+        "example_field_center": {
+          "ellipse_no": 1,
+          "cohort": "normal/protan/deutan",
+          "xy": [
+            0.403,
+            0.442
+          ],
+          "u_prime_v_prime": [
+            0.215,
+            0.531
+          ]
+        }
+      },
+      "fitness": {
+        "independent_evaluation": "Strong directional discrimination check, including a limited tritan case.",
+        "calibration": "Insufficient for general thresholds or global distances.",
+        "direct_optimization_input": false,
+        "literature": true
+      },
+      "recommended_experiment": "Compare local predicted low-sensitivity axes with measured axial orientations in common u′v′ geometry under explicitly stated luminance and gamut treatment. Keep the two eyes clustered by person."
+    },
+    {
+      "id": "interdigital_displaypower2k",
+      "priority": 6,
+      "domain": "oled",
+      "source": "https://www.interdigital.com/data_sets/displaypower2k-dataset",
+      "publications": [
+        "Display Power Modeling for Energy Consumption Control (ICIP 2023)",
+        "Deep-Learning-based Energy Aware Images (ICIP 2023)"
+      ],
+      "license": {
+        "deposit": "InterDigital Limited Database and Software Evaluation License",
+        "note": "Academic noncommercial use; written approval for external redistribution and modifications. Individual source images carry their own terms."
+      },
+      "access": "Provider requires emailing name, affiliation, email and intended use; requester accepts license. No request sent and no archive acquired.",
+      "files": [],
+      "counts": {
+        "provider_nominal": {
+          "uniform_stimuli": 96,
+          "natural_images": 552,
+          "displays": 3,
+          "physical_base_power_readings": 1944,
+          "computed_power_maps": 1296,
+          "extra_sony_measurements_named_in_terms": 130
+        },
+        "verified_file_counts": null,
+        "release_excludes": "Manga109s readings and maps"
+      },
+      "schema": {
+        "described": "Uniform images, instrument-measured CIE Yxy, image-level wattmeter power keyed to display, theoretical pixel maps on two TVs.",
+        "measurement_devices": [
+          "Sony KD-55AF9",
+          "LG 42C2",
+          "LG 65E6V"
+        ],
+        "conditions": "Dark room, standard mode adjusted toward D65; numeric brightness settings, encoding and exact schemas await archive."
+      },
+      "fitness": {
+        "independent_evaluation": "Preferred physical uniform-color benchmark after authorized access and join verification.",
+        "calibration": "Possible per-device future work",
+        "direct_optimization_input": false,
+        "literature": true
+      },
+      "recommended_experiment": "Join uniform stimulus codes and measured CIE Yxy to device-specific wattmeter power. Use measured image totals as outcomes and exclude theoretical maps.",
+      "publication_links": [
+        "https://doi.org/10.1109/ICIP49359.2023.10222364",
+        "https://doi.org/10.1109/ICIP49359.2023.10222188"
+      ]
+    },
+    {
+      "id": "oled_eq",
+      "priority": 7,
+      "domain": "oled",
+      "source": "https://github.com/minhkstn/OLED-EQ",
+      "publication": "https://doi.org/10.1145/3712676.3718337",
+      "revision": "ae70f37b0e36e37f924ec82911aec5c1bc128a01",
+      "license": {
+        "deposit": "CC BY-NC-ND 4.0",
+        "link": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+      },
+      "access": "Full measurement CSV and one representative encoded stimulus downloaded. Remaining clips verified in the pinned tree, approximately 936 MB across all 176, without bulk downloading.",
+      "files": [
+        {
+          "local_name": "raw/oled-energy.csv",
+          "download_url": "https://raw.githubusercontent.com/minhkstn/OLED-EQ/ae70f37b0e36e37f924ec82911aec5c1bc128a01/energy-consumption/energy_measurement.csv",
+          "downloaded": true,
+          "bytes": 40698,
+          "sha256": "d158a40b1ac4184dc8d354f9bf0c93fc4be0285d93cf0e6ae79f407a70fb2357",
+          "publisher_git_blob_sha1": "eec677dd1ce13fb6eec9d58ad7982044b9cee0f2",
+          "publisher_checksum_matched": true
+        },
+        {
+          "local_name": "raw/oled-sample.mp4",
+          "download_url": "https://raw.githubusercontent.com/minhkstn/OLED-EQ/ae70f37b0e36e37f924ec82911aec5c1bc128a01/test-sequence/gameplay_4k_10s_luminance_60/gameplay_4k_10s_luminance_60_0_600k.mp4",
+          "downloaded": true,
+          "bytes": 706469,
+          "sha256": "05a7de8068d77f1d7c03619aa0850b7e068a95b4be9d2339e0aff14dc38a9b93",
+          "publisher_git_blob_sha1": "1ee29b996d1d33cc2844629d29adcf028a906f08",
+          "publisher_checksum_matched": true
+        }
+      ],
+      "counts": {
+        "verified_measurement_rows": 704,
+        "unique_composite_keys": 704,
+        "devices": 4,
+        "source_content_rows_distinct_by_name": 4,
+        "clip_keys": 176,
+        "clip_keys_joined_to_mp4_path": 176,
+        "reduction_levels_including_zero": 11,
+        "bitrates": 4,
+        "paper_reported_qoe_viewers": 28,
+        "paper_reported_qoe_responses": 2240
+      },
+      "schema": {
+        "columns": [
+          "device",
+          "videoName",
+          "luminanceReduction",
+          "bitrate",
+          "Power"
+        ],
+        "units": "bitrate in kb/s per filename convention; reduction is a content treatment index 0–10, not display setting; Power has no unit in CSV, numerical range 33.22–110.60, scaling and aggregation window not independently verified.",
+        "stimuli": "Encoded video join on scene/reduction/bitrate. Sample HEVC yuv420p limited range, 960×540, 10 s, no signaled primary, transfer or matrix tags in the sample. No exact emitted RGB or panel brightness column.",
+        "measurement": "Physical whole-TV playback scalar per row; no time-series trace or model-generated pixel map in inspected measurement CSV.",
+        "participant_classification": "QoE viewer ratings concern video quality. CVD classifications were not verified and ratings do not serve as human color-pair observations."
+      },
+      "fitness": {
+        "independent_evaluation": "Conditional whole-content ordering check, stratified by TV, scene and bitrate.",
+        "calibration": "Insufficient for individual color costs.",
+        "direct_optimization_input": false,
+        "literature": true
+      },
+      "recommended_experiment": "Verify Power units, instrument protocol and decoding convention, then compare within-device and within-content ordering across reduction levels."
+    },
+    {
+      "id": "androwatts",
+      "priority": 8,
+      "domain": "oled",
+      "source": "https://doi.org/10.5281/zenodo.14314943",
+      "publication": "https://doi.org/10.1109/MOBILESoft66462.2025.00015",
+      "publication_full_text": "https://zenodo.org/records/15224281",
+      "license": {
+        "deposit": "CC BY 4.0",
+        "link": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "access": "Public archive downloaded and publisher MD5 matched. Inspected aggregate, source app, parser and published methods.",
+      "files": [
+        {
+          "local_name": "raw/open_data.zip",
+          "download_url": "https://zenodo.org/api/records/14314943/files/open_data.zip/content",
+          "downloaded": true,
+          "bytes": 192671263,
+          "sha256": "cb7344162bc49a668739d8e739f2f9650562024790d1f4572b3da2f32fe86a3e",
+          "publisher_md5": "4f27acd5e9c10d805ac2a375fc69fe97",
+          "publisher_checksum_matched": true
+        },
+        {
+          "local_name": "raw/androwatts-paper.pdf",
+          "download_url": "https://zenodo.org/api/records/15224281/files/MobileSOFT_25___Androwatts.pdf/content",
+          "downloaded": true,
+          "bytes": 453842,
+          "sha256": "9049e9aa088238ac82c74432bcb34decb02711f5334759b002431d03a3b88025"
+        }
+      ],
+      "counts": {
+        "verified_test_rows": 1000,
+        "columns": 69,
+        "distinct_rgb_mean_brightness_tuples": 1000,
+        "distinct_reported_brightness_values": 101,
+        "range_reported_brightness": [
+          0,
+          100
+        ],
+        "phone_devices": 1,
+        "included_perfetto_trace_examples": 1
+      },
+      "schema": {
+        "file": "material/res_test/aggregated.csv",
+        "join": "ID keys the scenario, screenshot RGB means, brightness and measured rail values.",
+        "columns": [
+          "ID",
+          "RougeMesuré",
+          "VertMesuré",
+          "BleuMesuré",
+          "Brightness",
+          "Display_ENERGY_AVG_UWS",
+          "Display_ENERGY_UW",
+          "L22M_DISP_ENERGY_AVG_UWS"
+        ],
+        "units": "Screenshot mean code values on a nominal 0–255 scale, brightness percent-like level (table says 1–100, CSV includes 0), no luminance in cd/m². Parser reads Perfetto energyUws in µW·s (µJ); averaged field is normalized by polling seconds (µW); total field retains µJ despite the suffix _UW.",
+        "device": "Google Pixel 8 G9BQD, OLED display, Android 15, ODPM. Paper describes 30 s mixed workloads, first 1.5 s discarded, screenshot after tracing. Source app sets a Color.rgb background and can animate over it.",
+        "measurement": "Hardware display-rail telemetry, physically sensed by the phone. Distinguish measured rail columns from regression outputs in separate tables."
+      },
+      "fitness": {
+        "independent_evaluation": "Best accessible device-specific rail benchmark for coarse ranking at similar brightness.",
+        "calibration": "Only for an explicitly separate future brightness-aware aggregate model with suitable design.",
+        "direct_optimization_input": false,
+        "literature": true
+      },
+      "recommended_experiment": "Use brightness-stratified ranks on the display rail, compare historical PowerTutor and a brightness-only baseline, and label screenshot mean RGB as summary covariates. Obtain exact stimuli or replay controlled patches before testing per-pixel or absolute cross-device power.",
+      "device_specification": "https://support.google.com/pixelphone/answer/7158570?hl=en-gb"
+    }
+  ]
+}

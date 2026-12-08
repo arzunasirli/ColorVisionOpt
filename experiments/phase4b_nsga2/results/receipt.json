@@ -1,0 +1,82 @@
+{
+  "checkpoint": "ca31bcdebb1536a6adf064db1a2d0bff505dc6e8",
+  "population": 100,
+  "budget_per_seed": 10000,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "crossover_probability": 0.9,
+  "mutation_per_gene": "1 / number of roles",
+  "rng": "NumPy default_rng (PCG64)",
+  "wall_limit_s": 300,
+  "execution": "sequential",
+  "thread_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1"
+  },
+  "environment": {
+    "python": "3.13.11",
+    "architecture": "arm64",
+    "os": "Darwin",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "colour-science": "0.4.7",
+    "matplotlib": "3.10.3"
+  },
+  "accepted_reference_sha256": {
+    "triobjective/results/math5_results.json": "abd7be26503a9a6d121fb5a14a3b411aaaa37e0f1292a426eda5f6ac7dc59946",
+    "math7/results/part_a_fronts.json": "e4f4537e34348f8ef8dbc506741162c6c6ee90b3f5b59e2db48d0358ebf99852",
+    "math7/results/followup_darkly8.json": "64546bfea8852cc205854ba79e14e619a01b16f35d2db421d0913f9d423bfb58",
+    "benchmarks/results/baseline_runs.csv": "b9d9c29fb51ae7662fea0c26c3f013ec43cdd81151f58ca7f57b623af1ab73e4"
+  },
+  "instances_completed": [
+    {
+      "instance": "flatly-8",
+      "wall_s": 23.594992625003215,
+      "independently_verified_distinct_witnesses": 2632
+    },
+    {
+      "instance": "darkly-8",
+      "wall_s": 11.94902554199507,
+      "independently_verified_distinct_witnesses": 1307
+    },
+    {
+      "instance": "lux-8",
+      "wall_s": 16.85711516700394,
+      "independently_verified_distinct_witnesses": 2270
+    },
+    {
+      "instance": "flatly-16",
+      "wall_s": 22.69604700000491,
+      "independently_verified_distinct_witnesses": 3076
+    },
+    {
+      "instance": "darkly-16",
+      "wall_s": 27.186653707991354,
+      "independently_verified_distinct_witnesses": 3939
+    },
+    {
+      "instance": "lux-16",
+      "wall_s": 19.211530374988797,
+      "independently_verified_distinct_witnesses": 2826
+    }
+  ],
+  "status": "completed",
+  "fully_verified_runs": 60,
+  "total_nsga2_evaluations": 600000,
+  "measured_instance_wall_s": 121.49536441698729,
+  "elapsed_output_creation_to_first_figure_s": 122.60831069946289,
+  "figure_recovery_wall_s": 0.8364302499976475,
+  "elapsed_output_creation_through_recovery_s": 153.74743366241455,
+  "timing_note": "Initial runner stopped on the singleton marker offset after saving all comparisons. Figures were exported from the saved comparison tables. Output-directory birth time and first figure timestamp bound the initial output interval; the redo executed no searches."
+}

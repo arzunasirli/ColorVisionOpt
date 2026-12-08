@@ -1,0 +1,196 @@
+instance,method,seed,scope,historical_runtime_s,unique_nondominated_vectors,normalized_hypervolume,igd_plus,igd_reference_type,empirical_reference_overlap,exact_vectors_recovered,exact_recovery_rate,certified_reference_overlap,igd_plus_to_certified_subset,evaluations,feasible_evaluations,feasible_evaluation_rate,duplicate_evaluations,first_feasible_evaluation,search_runtime_s,verification_runtime_s,archive_size,feasible_cells_with_return
+flatly-8,math5_sampled,,sampled MILP front with payoff endpoints,2.793495082994923,7,0.8591405217331107,0.04512205205153926,pooled_empirical,7,,,5,0.03597583742422404,,,,,,,,,
+flatly-8,math7_partial,,partial certified set,,1175,0.9313480127746362,0.01401467395240618,pooled_empirical,1175,,,1175,0.0,,,,,,,,,
+flatly-8,nsga2,0,full multiobjective search,,291,0.9177106038576479,0.011569662950216395,pooled_empirical,76,,,62,0.010090632358869483,10000,3220,0.322,566,160,0.08998179199988954,3.3171151249989634,291,
+flatly-8,nsga2,1,full multiobjective search,,290,0.9087531632831768,0.018541066914365197,pooled_empirical,65,,,8,0.0206760039781728,10000,3505,0.3505,608,70,0.11894016600854229,2.6029601670015836,290,
+flatly-8,nsga2,2,full multiobjective search,,281,0.9330504299554736,0.008056284238001286,pooled_empirical,80,,,55,0.007389969798648227,10000,3357,0.3357,730,16,0.09455487500235904,2.056409083001199,281,
+flatly-8,nsga2,3,full multiobjective search,,287,0.9268182852040605,0.010911303349778469,pooled_empirical,59,,,17,0.011203660188176867,10000,3419,0.3419,571,1,0.09448683400114533,2.0482015000015963,287,
+flatly-8,nsga2,4,full multiobjective search,,315,0.9307442436842447,0.009052721646445527,pooled_empirical,137,,,40,0.009089380813448183,10000,3294,0.3294,819,69,0.08875387499574572,2.346423417009646,315,
+flatly-8,nsga2,5,full multiobjective search,,258,0.9108435960780247,0.023362970835197724,pooled_empirical,42,,,25,0.02480379331857538,10000,2943,0.2943,570,278,0.0922632920119213,1.881892000004882,258,
+flatly-8,nsga2,6,full multiobjective search,,266,0.8907730742739348,0.021802605250996154,pooled_empirical,7,,,0,0.023566253596448157,10000,3268,0.3268,676,33,0.08798195800045505,2.0126246659929166,266,
+flatly-8,nsga2,7,full multiobjective search,,263,0.9109292354762196,0.01626667211520952,pooled_empirical,68,,,26,0.017112287847306232,10000,3518,0.3518,578,39,0.09211933299957309,1.917068124996149,263,
+flatly-8,nsga2,8,full multiobjective search,,291,0.9220300930808316,0.012396691782641911,pooled_empirical,53,,,24,0.011941340091006124,10000,3343,0.3343,623,31,0.0922698750073323,1.9304029589984566,291,
+flatly-8,nsga2,9,full multiobjective search,,290,0.9060191138198979,0.01632172468389236,pooled_empirical,19,,,12,0.013519942504047484,10000,3204,0.3204,604,324,0.1019190829974832,2.1109326659934595,290,
+flatly-8,math6_greedy,,retained incumbents across 25 historical epsilon cells,0.016820041986647993,1,0.5737515887574486,0.13521190435791905,pooled_empirical,0,,,0,0.11165701270402141,2225,,,,,,,,12
+flatly-8,math6_local_search,0,retained incumbents across 25 historical epsilon cells,1.9810530419781571,7,0.8604245981245935,0.040999812281656604,pooled_empirical,6,,,4,0.03036721621689727,250000,,,,,,,,17
+flatly-8,math6_local_search,1,retained incumbents across 25 historical epsilon cells,1.984720002990798,9,0.8581554502825173,0.03825261308957288,pooled_empirical,7,,,5,0.02990913694270939,250000,,,,,,,,17
+flatly-8,math6_local_search,2,retained incumbents across 25 historical epsilon cells,1.9777998359932099,8,0.8659293619727141,0.040263786138589226,pooled_empirical,7,,,6,0.029869022291372574,250000,,,,,,,,17
+flatly-8,math6_local_search,3,retained incumbents across 25 historical epsilon cells,1.953037872997811,8,0.8661087669415648,0.040038735770698365,pooled_empirical,7,,,4,0.03003812408389608,250000,,,,,,,,17
+flatly-8,math6_local_search,4,retained incumbents across 25 historical epsilon cells,1.9444983760331525,9,0.8555114489936264,0.03874969223177275,pooled_empirical,6,,,5,0.02988595042421372,250000,,,,,,,,17
+flatly-8,math6_local_search,5,retained incumbents across 25 historical epsilon cells,1.9521206689532846,8,0.8661087669415648,0.040038735770698365,pooled_empirical,7,,,4,0.03003812408389608,250000,,,,,,,,17
+flatly-8,math6_local_search,6,retained incumbents across 25 historical epsilon cells,1.927180539991241,7,0.8380640703983406,0.0400145722769887,pooled_empirical,7,,,5,0.03015359809402585,250000,,,,,,,,17
+flatly-8,math6_local_search,7,retained incumbents across 25 historical epsilon cells,1.9047165010415483,9,0.8669618453636678,0.0388971180254034,pooled_empirical,6,,,5,0.0297100006361686,250000,,,,,,,,17
+flatly-8,math6_local_search,8,retained incumbents across 25 historical epsilon cells,2.0300053319806466,9,0.861137819115176,0.04082934775776161,pooled_empirical,6,,,4,0.030338575294811754,250000,,,,,,,,17
+flatly-8,math6_local_search,9,retained incumbents across 25 historical epsilon cells,1.9531892519735266,8,0.8661087669415648,0.040038735770698365,pooled_empirical,7,,,4,0.03003812408389608,250000,,,,,,,,17
+flatly-8,math6_random_search,0,retained incumbents across 25 historical epsilon cells,2.5299049159511924,6,0.44142548315524666,0.23502200621897512,pooled_empirical,0,,,0,0.2360385446295897,250000,,,,,,,,12
+flatly-8,math6_random_search,1,retained incumbents across 25 historical epsilon cells,2.4860059580387315,5,0.5171599925917438,0.16623354272280494,pooled_empirical,0,,,0,0.16088462404026924,250000,,,,,,,,13
+flatly-8,math6_random_search,2,retained incumbents across 25 historical epsilon cells,2.477301083970815,6,0.4910099900464988,0.2117070252163984,pooled_empirical,0,,,0,0.19997017161244288,250000,,,,,,,,13
+flatly-8,math6_random_search,3,retained incumbents across 25 historical epsilon cells,2.721550502043101,4,0.4571151373109056,0.2682542593552257,pooled_empirical,0,,,0,0.2885738606788043,250000,,,,,,,,12
+flatly-8,math6_random_search,4,retained incumbents across 25 historical epsilon cells,2.5401604589424096,5,0.49544278119802776,0.20084402892436862,pooled_empirical,0,,,0,0.19934412588637462,250000,,,,,,,,14
+flatly-8,math6_random_search,5,retained incumbents across 25 historical epsilon cells,2.565233252971666,6,0.39182403892239875,0.27364827581214246,pooled_empirical,0,,,0,0.2681316616154002,250000,,,,,,,,12
+flatly-8,math6_random_search,6,retained incumbents across 25 historical epsilon cells,2.462465746983071,4,0.48231102421832767,0.2387134463327727,pooled_empirical,0,,,0,0.24215368342823612,250000,,,,,,,,12
+flatly-8,math6_random_search,7,retained incumbents across 25 historical epsilon cells,2.4968681230093352,4,0.4862986849600416,0.1697920567697606,pooled_empirical,0,,,0,0.1520312153943143,250000,,,,,,,,12
+flatly-8,math6_random_search,8,retained incumbents across 25 historical epsilon cells,2.5531010440172395,6,0.4044995220326416,0.2514101072982498,pooled_empirical,0,,,0,0.2568739029289066,250000,,,,,,,,12
+flatly-8,math6_random_search,9,retained incumbents across 25 historical epsilon cells,2.581680874005542,7,0.47640070305120974,0.19669189760024702,pooled_empirical,0,,,0,0.19711314092666518,250000,,,,,,,,14
+darkly-8,math5_sampled,,sampled MILP front with payoff endpoints,1.7041587920102756,5,1.0052268938152729,0.06115096682802312,complete_encoded_darkly8,,5,0.0075075075075075074,5,,,,,,,,,,
+darkly-8,math7_complete,,complete encoded front,,666,1.201323656740656,0.0,complete_encoded_darkly8,,666,1.0,666,,,,,,,,,,
+darkly-8,nsga2,0,full multiobjective search,,269,1.1953632340895695,0.0029719548353177297,complete_encoded_darkly8,,156,0.23423423423423423,156,,10000,5135,0.5135,1177,171,0.09734925000520889,2.4172269999980927,269,
+darkly-8,nsga2,1,full multiobjective search,,325,1.1667055784416511,0.003277233217559555,complete_encoded_darkly8,,267,0.4009009009009009,267,,10000,5333,0.5333,1479,5,0.09700587499537505,1.8306243749975692,325,
+darkly-8,nsga2,2,full multiobjective search,,296,1.1933944770349398,0.002372422536617708,complete_encoded_darkly8,,206,0.30930930930930933,206,,10000,4938,0.4938,1156,156,0.10013687500031665,1.305825208008173,296,
+darkly-8,nsga2,3,full multiobjective search,,336,1.1831283109588393,0.002783118659913669,complete_encoded_darkly8,,222,0.3333333333333333,222,,10000,5072,0.5072,1231,137,0.13677279099647421,1.1757097499939846,336,
+darkly-8,nsga2,4,full multiobjective search,,338,1.1960280362618334,0.001646747232445232,complete_encoded_darkly8,,269,0.4039039039039039,269,,10000,5248,0.5248,1433,64,0.09877312500611879,0.6505404159979662,338,
+darkly-8,nsga2,5,full multiobjective search,,306,1.1903104418951658,0.0027052378192820446,complete_encoded_darkly8,,191,0.28678678678678676,191,,10000,5080,0.508,1141,122,0.10208395800145809,0.7739564160001464,306,
+darkly-8,nsga2,6,full multiobjective search,,320,1.1927141179417768,0.002424779344782497,complete_encoded_darkly8,,226,0.33933933933933935,226,,10000,5055,0.5055,1111,27,0.10015941600431688,0.5728734580043238,320,
+darkly-8,nsga2,7,full multiobjective search,,290,1.185379354554766,0.004010700118044556,complete_encoded_darkly8,,135,0.20270270270270271,135,,10000,5121,0.5121,1206,7,0.09476150000409689,1.0314090419997228,290,
+darkly-8,nsga2,8,full multiobjective search,,295,1.1961379371801146,0.0024361639574979345,complete_encoded_darkly8,,189,0.28378378378378377,189,,10000,5142,0.5142,1138,31,0.11188050000055227,0.5736273749935208,295,
+darkly-8,nsga2,9,full multiobjective search,,272,1.1953389534629073,0.002494217200578076,complete_encoded_darkly8,,188,0.2822822822822823,188,,10000,5186,0.5186,1145,187,0.12749687499308493,0.36917941700085066,272,
+darkly-8,math6_greedy,,retained incumbents across 25 historical epsilon cells,0.015484041039599106,1,0.6568739697630912,0.13004468269222305,complete_encoded_darkly8,,0,0.0,0,,2225,,,,,,,,16
+darkly-8,math6_local_search,0,retained incumbents across 25 historical epsilon cells,1.9289437530387659,4,1.0051464459630572,0.061184842026272265,complete_encoded_darkly8,,4,0.006006006006006006,4,,250000,,,,,,,,20
+darkly-8,math6_local_search,1,retained incumbents across 25 historical epsilon cells,1.9677031689789146,4,1.0051464459630572,0.061184842026272265,complete_encoded_darkly8,,4,0.006006006006006006,4,,250000,,,,,,,,20
+darkly-8,math6_local_search,2,retained incumbents across 25 historical epsilon cells,1.9754820409725653,4,1.0051464459630572,0.061184842026272265,complete_encoded_darkly8,,4,0.006006006006006006,4,,250000,,,,,,,,20
+darkly-8,math6_local_search,3,retained incumbents across 25 historical epsilon cells,1.9307399549725233,5,1.0051469898615155,0.06118413759207031,complete_encoded_darkly8,,5,0.0075075075075075074,5,,250000,,,,,,,,20
+darkly-8,math6_local_search,4,retained incumbents across 25 historical epsilon cells,1.9346886229905067,4,1.0051464459630572,0.061184842026272265,complete_encoded_darkly8,,4,0.006006006006006006,4,,250000,,,,,,,,20
+darkly-8,math6_local_search,5,retained incumbents across 25 historical epsilon cells,1.9151439140696311,4,1.005127776899771,0.061195600854461796,complete_encoded_darkly8,,4,0.006006006006006006,4,,250000,,,,,,,,20
+darkly-8,math6_local_search,6,retained incumbents across 25 historical epsilon cells,1.962536126957275,4,1.0051464459630572,0.061184842026272265,complete_encoded_darkly8,,4,0.006006006006006006,4,,250000,,,,,,,,20
+darkly-8,math6_local_search,7,retained incumbents across 25 historical epsilon cells,1.9128707930067321,4,1.0051464459630572,0.061184842026272265,complete_encoded_darkly8,,4,0.006006006006006006,4,,250000,,,,,,,,20
+darkly-8,math6_local_search,8,retained incumbents across 25 historical epsilon cells,1.8986534569994546,4,1.0051464459630572,0.061184842026272265,complete_encoded_darkly8,,4,0.006006006006006006,4,,250000,,,,,,,,20
+darkly-8,math6_local_search,9,retained incumbents across 25 historical epsilon cells,1.9318742099858355,4,1.0051464459630572,0.061184842026272265,complete_encoded_darkly8,,4,0.006006006006006006,4,,250000,,,,,,,,20
+darkly-8,math6_random_search,0,retained incumbents across 25 historical epsilon cells,2.6074567490140907,1,0.5760866587613794,0.24209621938113549,complete_encoded_darkly8,,0,0.0,0,,250000,,,,,,,,12
+darkly-8,math6_random_search,1,retained incumbents across 25 historical epsilon cells,2.6069368349708384,3,0.5674497845006347,0.2138031577173406,complete_encoded_darkly8,,0,0.0,0,,250000,,,,,,,,15
+darkly-8,math6_random_search,2,retained incumbents across 25 historical epsilon cells,2.581317498028511,3,0.5583327014102603,0.24151595714328972,complete_encoded_darkly8,,0,0.0,0,,250000,,,,,,,,15
+darkly-8,math6_random_search,3,retained incumbents across 25 historical epsilon cells,2.4714214599953266,3,0.4513544180124242,0.27270726638006904,complete_encoded_darkly8,,0,0.0,0,,250000,,,,,,,,12
+darkly-8,math6_random_search,4,retained incumbents across 25 historical epsilon cells,2.4425813760171877,4,0.470303770705768,0.2802977164093492,complete_encoded_darkly8,,0,0.0,0,,250000,,,,,,,,16
+darkly-8,math6_random_search,5,retained incumbents across 25 historical epsilon cells,2.6424091249791672,3,0.4270782697561646,0.31605927214056323,complete_encoded_darkly8,,0,0.0,0,,250000,,,,,,,,16
+darkly-8,math6_random_search,6,retained incumbents across 25 historical epsilon cells,2.657518583990168,4,0.4871481859779553,0.2941521223808831,complete_encoded_darkly8,,0,0.0,0,,250000,,,,,,,,16
+darkly-8,math6_random_search,7,retained incumbents across 25 historical epsilon cells,2.499812500012922,2,0.5613237064261332,0.22300159910972217,complete_encoded_darkly8,,0,0.0,0,,250000,,,,,,,,15
+darkly-8,math6_random_search,8,retained incumbents across 25 historical epsilon cells,2.487001958943438,6,0.4752440373710634,0.323334461620474,complete_encoded_darkly8,,0,0.0,0,,250000,,,,,,,,15
+darkly-8,math6_random_search,9,retained incumbents across 25 historical epsilon cells,2.423691961012082,3,0.5641539834072918,0.22716152496608935,complete_encoded_darkly8,,0,0.0,0,,250000,,,,,,,,12
+lux-8,math5_sampled,,sampled MILP front with payoff endpoints,1.8099440840014722,7,0.7603855466155539,0.10230410988826728,pooled_empirical,7,,,5,0.10080393495436198,,,,,,,,,
+lux-8,math7_partial,,partial certified set,,714,0.923457003522338,0.016400396261078733,pooled_empirical,714,,,714,0.0,,,,,,,,,
+lux-8,nsga2,0,full multiobjective search,,269,0.86309348139225,0.016699200422504244,pooled_empirical,77,,,41,0.018746317726299352,10000,3102,0.3102,616,102,0.09332216699840501,2.017152000000351,269,
+lux-8,nsga2,1,full multiobjective search,,251,0.867628786590534,0.014540292760590379,pooled_empirical,38,,,12,0.016599377779930122,10000,3476,0.3476,611,210,0.09571037499699742,1.8600332079950022,251,
+lux-8,nsga2,2,full multiobjective search,,252,0.8612869807473784,0.014085833979961906,pooled_empirical,78,,,37,0.016496905063678218,10000,3266,0.3266,686,16,0.08849641699634958,1.8462600830098381,252,
+lux-8,nsga2,3,full multiobjective search,,282,0.8630925384960648,0.015189816128755428,pooled_empirical,85,,,66,0.01599836580891529,10000,3098,0.3098,669,1,0.09275212499778718,2.0752126250008587,282,
+lux-8,nsga2,4,full multiobjective search,,279,0.8630110946637577,0.01592622630991977,pooled_empirical,66,,,47,0.016174798919176538,10000,3164,0.3164,643,113,0.08961962499597576,1.5843717500101775,279,
+lux-8,nsga2,5,full multiobjective search,,274,0.8564841910676008,0.022613829742025273,pooled_empirical,38,,,33,0.023915650154586264,10000,3173,0.3173,669,135,0.0693030840047868,1.8075302499928512,274,
+lux-8,nsga2,6,full multiobjective search,,196,0.8552878668667874,0.017964593109432426,pooled_empirical,47,,,35,0.0204292144601738,10000,3191,0.3191,602,53,0.07300579101138283,0.9428325420012698,196,
+lux-8,nsga2,7,full multiobjective search,,251,0.8619390453403959,0.01602828893063265,pooled_empirical,94,,,19,0.019874096207703754,10000,3631,0.3631,677,39,0.07067329199344385,1.2001644590054639,251,
+lux-8,nsga2,8,full multiobjective search,,276,0.8397274079532542,0.029900789026370212,pooled_empirical,49,,,20,0.034440026981103586,10000,3828,0.3828,789,31,0.07158466699183919,1.3715667920041597,276,
+lux-8,nsga2,9,full multiobjective search,,258,0.8620148458305478,0.014171622570782619,pooled_empirical,62,,,44,0.015976839531265014,10000,3267,0.3267,716,114,0.06851629199809395,1.1684332919976441,258,
+lux-8,math6_greedy,,retained incumbents across 25 historical epsilon cells,0.015919749028398655,1,0.6449602046493057,0.13831452354717047,pooled_empirical,1,,,1,0.09704942662081333,2225,,,,,,,,12
+lux-8,math6_local_search,0,retained incumbents across 25 historical epsilon cells,1.9263810009870213,8,0.8191527988503926,0.06847544501313099,pooled_empirical,8,,,5,0.05959157811046459,250000,,,,,,,,16
+lux-8,math6_local_search,1,retained incumbents across 25 historical epsilon cells,2.0487894600228174,7,0.7593729825603268,0.10241086868343884,pooled_empirical,6,,,4,0.10025265339311612,250000,,,,,,,,16
+lux-8,math6_local_search,2,retained incumbents across 25 historical epsilon cells,1.942817787945387,8,0.7710561339150789,0.09729427459666923,pooled_empirical,8,,,6,0.0969112304965077,250000,,,,,,,,16
+lux-8,math6_local_search,3,retained incumbents across 25 historical epsilon cells,1.927903789037373,9,0.8293476122332117,0.06403897012811337,pooled_empirical,8,,,6,0.05049822486571191,250000,,,,,,,,16
+lux-8,math6_local_search,4,retained incumbents across 25 historical epsilon cells,2.0132752060017083,7,0.802538552089132,0.07236701930627495,pooled_empirical,6,,,4,0.06094128453316481,250000,,,,,,,,16
+lux-8,math6_local_search,5,retained incumbents across 25 historical epsilon cells,2.1506892910401803,8,0.8175168452482481,0.06876096371060804,pooled_empirical,8,,,6,0.059297127376058856,250000,,,,,,,,16
+lux-8,math6_local_search,6,retained incumbents across 25 historical epsilon cells,1.905875581986038,8,0.8179494330323972,0.06793974339809494,pooled_empirical,8,,,6,0.05938643021165706,250000,,,,,,,,16
+lux-8,math6_local_search,7,retained incumbents across 25 historical epsilon cells,1.9838051680126227,7,0.8114725568810772,0.07147722924961397,pooled_empirical,7,,,5,0.05977359085936739,250000,,,,,,,,16
+lux-8,math6_local_search,8,retained incumbents across 25 historical epsilon cells,2.1871203339542262,8,0.8191527988503926,0.06847544501313099,pooled_empirical,8,,,5,0.05959157811046459,250000,,,,,,,,16
+lux-8,math6_local_search,9,retained incumbents across 25 historical epsilon cells,1.9078467079962138,8,0.8029013302865298,0.07236436193374814,pooled_empirical,6,,,4,0.06093779719694964,250000,,,,,,,,16
+lux-8,math6_random_search,0,retained incumbents across 25 historical epsilon cells,2.409804375987733,6,0.41836114819979225,0.21799115486143855,pooled_empirical,0,,,0,0.2302852419080159,250000,,,,,,,,13
+lux-8,math6_random_search,1,retained incumbents across 25 historical epsilon cells,2.5952988380595343,4,0.40668063058433007,0.2315279079878578,pooled_empirical,0,,,0,0.20385450435400648,250000,,,,,,,,11
+lux-8,math6_random_search,2,retained incumbents across 25 historical epsilon cells,2.5486595849506557,6,0.4727682481149095,0.19298336639727043,pooled_empirical,0,,,0,0.17756564275202638,250000,,,,,,,,11
+lux-8,math6_random_search,3,retained incumbents across 25 historical epsilon cells,2.440407417991082,5,0.4407915999955183,0.19498242943104024,pooled_empirical,0,,,0,0.1814400343534446,250000,,,,,,,,13
+lux-8,math6_random_search,4,retained incumbents across 25 historical epsilon cells,2.422810622025281,3,0.46947895553601304,0.19784981875859634,pooled_empirical,0,,,0,0.1904903375178014,250000,,,,,,,,11
+lux-8,math6_random_search,5,retained incumbents across 25 historical epsilon cells,2.438361205990077,3,0.5034036747173484,0.17637234369971577,pooled_empirical,0,,,0,0.1503702166642674,250000,,,,,,,,11
+lux-8,math6_random_search,6,retained incumbents across 25 historical epsilon cells,2.525432750044274,4,0.3271095421504854,0.29171803667671053,pooled_empirical,0,,,0,0.29755441143486494,250000,,,,,,,,11
+lux-8,math6_random_search,7,retained incumbents across 25 historical epsilon cells,2.494559415979893,3,0.4785994247409179,0.1965136870427043,pooled_empirical,0,,,0,0.19913991232657738,250000,,,,,,,,11
+lux-8,math6_random_search,8,retained incumbents across 25 historical epsilon cells,2.4088065870309947,5,0.4989611122661679,0.18068727233037812,pooled_empirical,0,,,0,0.16028696582529886,250000,,,,,,,,12
+lux-8,math6_random_search,9,retained incumbents across 25 historical epsilon cells,2.415770629013423,7,0.4159383522927895,0.2339849828940622,pooled_empirical,0,,,0,0.22993802301756402,250000,,,,,,,,12
+flatly-16,math5_sampled,,sampled MILP front with payoff endpoints,12.772399458001019,9,0.8445380126372892,0.07013575812374667,pooled_empirical,9,,,,,,,,,,,,,
+flatly-16,nsga2,0,full multiobjective search,,281,0.8577672794468295,0.021463203921784232,pooled_empirical,54,,,,,10000,3128,0.3128,453,27,0.10538079199614003,2.0652917499974137,281,
+flatly-16,nsga2,1,full multiobjective search,,292,0.8554873416700729,0.026137818352638068,pooled_empirical,72,,,,,10000,3705,0.3705,475,199,0.07935991699923761,1.9652375410078093,292,
+flatly-16,nsga2,2,full multiobjective search,,310,0.8487815747683172,0.02306713802451899,pooled_empirical,87,,,,,10000,3828,0.3828,575,24,0.08365799998864532,2.059294749997207,310,
+flatly-16,nsga2,3,full multiobjective search,,247,0.8475159221357724,0.02451464147459547,pooled_empirical,98,,,,,10000,2953,0.2953,494,27,0.06989320799766574,1.5175168749992736,247,
+flatly-16,nsga2,4,full multiobjective search,,281,0.8939134007988749,0.018980932396467212,pooled_empirical,43,,,,,10000,3405,0.3405,500,134,0.0702743330039084,2.147753458993975,281,
+flatly-16,nsga2,5,full multiobjective search,,268,0.8489413805696158,0.025055694468022152,pooled_empirical,19,,,,,10000,3440,0.344,511,30,0.07008179200056475,1.6851318330009235,268,
+flatly-16,nsga2,6,full multiobjective search,,305,0.8326127515919838,0.023814848163888656,pooled_empirical,67,,,,,10000,3421,0.3421,551,101,0.07941062499594409,2.3444379590073368,305,
+flatly-16,nsga2,7,full multiobjective search,,466,0.7419062603603125,0.09423436381215253,pooled_empirical,404,,,,,10000,5402,0.5402,572,162,0.08538458299881313,2.880899124997086,466,
+flatly-16,nsga2,8,full multiobjective search,,274,0.8908529112425915,0.02213834856372243,pooled_empirical,24,,,,,10000,3302,0.3302,438,8,0.07612574999802746,2.146994458991685,274,
+flatly-16,nsga2,9,full multiobjective search,,352,0.7779111016789164,0.07852201181807023,pooled_empirical,110,,,,,10000,5118,0.5118,561,34,0.10376304200326558,2.9183437079918804,352,
+flatly-16,math6_greedy,,retained incumbents across 25 historical epsilon cells,0.04418433205864858,1,0.5608207423256286,0.16139174057829322,pooled_empirical,0,,,,,4425,,,,,,,,12
+flatly-16,math6_local_search,0,retained incumbents across 25 historical epsilon cells,2.566367747989716,11,0.8284676241920157,0.05192538487235267,pooled_empirical,10,,,,,250000,,,,,,,,17
+flatly-16,math6_local_search,1,retained incumbents across 25 historical epsilon cells,2.7209256279602414,10,0.861723112256197,0.050951116864445686,pooled_empirical,9,,,,,250000,,,,,,,,16
+flatly-16,math6_local_search,2,retained incumbents across 25 historical epsilon cells,2.7713055000494933,10,0.8635360030307873,0.05020545516010682,pooled_empirical,8,,,,,250000,,,,,,,,16
+flatly-16,math6_local_search,3,retained incumbents across 25 historical epsilon cells,2.632890829947428,12,0.8602763298007616,0.0475145845677361,pooled_empirical,11,,,,,250000,,,,,,,,16
+flatly-16,math6_local_search,4,retained incumbents across 25 historical epsilon cells,2.671631041012006,10,0.8257066062452592,0.054474942524070896,pooled_empirical,10,,,,,250000,,,,,,,,16
+flatly-16,math6_local_search,5,retained incumbents across 25 historical epsilon cells,2.6955299580149585,10,0.8704635033743111,0.04613694726419334,pooled_empirical,9,,,,,250000,,,,,,,,17
+flatly-16,math6_local_search,6,retained incumbents across 25 historical epsilon cells,2.756177123999805,12,0.8788032036856445,0.05215874198141887,pooled_empirical,11,,,,,250000,,,,,,,,17
+flatly-16,math6_local_search,7,retained incumbents across 25 historical epsilon cells,2.732504833053099,12,0.8720407403151721,0.05372836371587333,pooled_empirical,11,,,,,250000,,,,,,,,17
+flatly-16,math6_local_search,8,retained incumbents across 25 historical epsilon cells,2.6819842500408413,12,0.8481523651121996,0.05660231068916519,pooled_empirical,9,,,,,250000,,,,,,,,17
+flatly-16,math6_local_search,9,retained incumbents across 25 historical epsilon cells,3.0258174590126146,11,0.8648422865652463,0.05200095793791462,pooled_empirical,11,,,,,250000,,,,,,,,17
+flatly-16,math6_random_search,0,retained incumbents across 25 historical epsilon cells,3.040656585013494,3,0.5282862962318373,0.18326154059267896,pooled_empirical,0,,,,,250000,,,,,,,,11
+flatly-16,math6_random_search,1,retained incumbents across 25 historical epsilon cells,3.1032470850332174,4,0.39870246527366754,0.2478322681928171,pooled_empirical,0,,,,,250000,,,,,,,,13
+flatly-16,math6_random_search,2,retained incumbents across 25 historical epsilon cells,3.216282208028133,5,0.49945815036619584,0.16735230007110666,pooled_empirical,0,,,,,250000,,,,,,,,12
+flatly-16,math6_random_search,3,retained incumbents across 25 historical epsilon cells,3.063576126995031,5,0.4267692342003222,0.25404434726495384,pooled_empirical,0,,,,,250000,,,,,,,,12
+flatly-16,math6_random_search,4,retained incumbents across 25 historical epsilon cells,3.0139018300251337,4,0.4111579287709535,0.23510197638963204,pooled_empirical,0,,,,,250000,,,,,,,,11
+flatly-16,math6_random_search,5,retained incumbents across 25 historical epsilon cells,3.205551458973787,5,0.4182445012657736,0.23913317120290994,pooled_empirical,0,,,,,250000,,,,,,,,12
+flatly-16,math6_random_search,6,retained incumbents across 25 historical epsilon cells,3.0997682899906067,5,0.41751214087905175,0.2535437181312187,pooled_empirical,0,,,,,250000,,,,,,,,11
+flatly-16,math6_random_search,7,retained incumbents across 25 historical epsilon cells,3.1290665010164957,4,0.3875192426999387,0.23793216804609055,pooled_empirical,0,,,,,250000,,,,,,,,11
+flatly-16,math6_random_search,8,retained incumbents across 25 historical epsilon cells,3.1951566669740714,4,0.4195407076625758,0.22615802808044627,pooled_empirical,0,,,,,250000,,,,,,,,10
+flatly-16,math6_random_search,9,retained incumbents across 25 historical epsilon cells,3.0768220840400318,4,0.3911038171757496,0.2568166099908388,pooled_empirical,0,,,,,250000,,,,,,,,10
+darkly-16,math5_sampled,,sampled MILP front with payoff endpoints,8.275542250004946,4,1.0319163294571678,0.06397926639058042,pooled_empirical,4,,,,,,,,,,,,,
+darkly-16,nsga2,0,full multiobjective search,,400,1.181001933228406,0.003919621770013262,pooled_empirical,123,,,,,10000,5735,0.5735,610,59,0.1034934999916004,3.0262225410115207,400,
+darkly-16,nsga2,1,full multiobjective search,,354,1.1912866059031424,0.004457799206695766,pooled_empirical,77,,,,,10000,5468,0.5468,556,41,0.07723754199105315,2.1632626249920577,354,
+darkly-16,nsga2,2,full multiobjective search,,415,1.1841765442055334,0.0027648123076571543,pooled_empirical,179,,,,,10000,5752,0.5752,670,108,0.08062491699820384,2.4831552079995163,415,
+darkly-16,nsga2,3,full multiobjective search,,485,1.1807966869988098,0.003416144134865956,pooled_empirical,191,,,,,10000,5635,0.5635,774,27,0.08209158400131855,3.180609374991036,485,
+darkly-16,nsga2,4,full multiobjective search,,355,1.1934263707617205,0.003533818167891854,pooled_empirical,123,,,,,10000,5447,0.5447,620,93,0.15807066699198913,2.752661332997377,355,
+darkly-16,nsga2,5,full multiobjective search,,417,1.188425172064259,0.0034068703540437767,pooled_empirical,139,,,,,10000,5246,0.5246,664,211,0.11017737499787472,2.633427708002273,417,
+darkly-16,nsga2,6,full multiobjective search,,393,1.176198030558622,0.004473649606115591,pooled_empirical,98,,,,,10000,5705,0.5705,727,42,0.07879133299866226,2.2700476669997443,393,
+darkly-16,nsga2,7,full multiobjective search,,364,1.1363670795241154,0.005791316378414081,pooled_empirical,197,,,,,10000,5233,0.5233,700,66,0.07920791699143592,2.1119433749991003,364,
+darkly-16,nsga2,8,full multiobjective search,,434,1.1652572969641177,0.005616060771041575,pooled_empirical,104,,,,,10000,5651,0.5651,561,109,0.07909937499789521,2.499093541991897,434,
+darkly-16,nsga2,9,full multiobjective search,,521,1.1770250181744597,0.004579534213442825,pooled_empirical,149,,,,,10000,5764,0.5764,612,97,0.08132616699731443,3.003062042000238,521,
+darkly-16,math6_greedy,,retained incumbents across 25 historical epsilon cells,0.03950345602061134,1,0.6278679880980345,0.1766692735878787,pooled_empirical,0,,,,,4425,,,,,,,,16
+darkly-16,math6_local_search,0,retained incumbents across 25 historical epsilon cells,2.6738331639644457,4,1.0316811877735108,0.06395459430544974,pooled_empirical,4,,,,,250000,,,,,,,,21
+darkly-16,math6_local_search,1,retained incumbents across 25 historical epsilon cells,2.539273874994251,5,1.0403522919741655,0.06143846899591042,pooled_empirical,5,,,,,250000,,,,,,,,21
+darkly-16,math6_local_search,2,retained incumbents across 25 historical epsilon cells,2.597925917012617,4,1.0316811877735108,0.06395459430544974,pooled_empirical,4,,,,,250000,,,,,,,,21
+darkly-16,math6_local_search,3,retained incumbents across 25 historical epsilon cells,2.568551039992599,6,1.0404813109686448,0.06142000366495399,pooled_empirical,6,,,,,250000,,,,,,,,21
+darkly-16,math6_local_search,4,retained incumbents across 25 historical epsilon cells,2.711486878004507,4,1.0316811877735108,0.06395459430544974,pooled_empirical,4,,,,,250000,,,,,,,,21
+darkly-16,math6_local_search,5,retained incumbents across 25 historical epsilon cells,2.6439127109915717,4,1.0316811877735108,0.06395459430544974,pooled_empirical,4,,,,,250000,,,,,,,,21
+darkly-16,math6_local_search,6,retained incumbents across 25 historical epsilon cells,2.6376230819441844,5,1.0319946059909446,0.06392841885866188,pooled_empirical,5,,,,,250000,,,,,,,,21
+darkly-16,math6_local_search,7,retained incumbents across 25 historical epsilon cells,2.7413529549812665,6,1.0404813109686448,0.06142000366495399,pooled_empirical,6,,,,,250000,,,,,,,,21
+darkly-16,math6_local_search,8,retained incumbents across 25 historical epsilon cells,2.736974624960567,5,1.0425076490903415,0.05671198604913427,pooled_empirical,5,,,,,250000,,,,,,,,21
+darkly-16,math6_local_search,9,retained incumbents across 25 historical epsilon cells,2.6034176210232545,6,1.0339328427509151,0.06323819016075666,pooled_empirical,6,,,,,250000,,,,,,,,21
+darkly-16,math6_random_search,0,retained incumbents across 25 historical epsilon cells,3.0436014580045594,1,0.6762169855427528,0.17738412504969403,pooled_empirical,0,,,,,250000,,,,,,,,12
+darkly-16,math6_random_search,1,retained incumbents across 25 historical epsilon cells,3.014816663999227,3,0.3999638855974951,0.37902192782241484,pooled_empirical,0,,,,,250000,,,,,,,,12
+darkly-16,math6_random_search,2,retained incumbents across 25 historical epsilon cells,3.148199748087791,2,0.3742126032309867,0.3642980041521758,pooled_empirical,0,,,,,250000,,,,,,,,12
+darkly-16,math6_random_search,3,retained incumbents across 25 historical epsilon cells,3.1943006260116817,2,0.539793610845071,0.30390969095580933,pooled_empirical,0,,,,,250000,,,,,,,,12
+darkly-16,math6_random_search,4,retained incumbents across 25 historical epsilon cells,3.0750223330251174,1,0.4721785356137614,0.30943574169122423,pooled_empirical,0,,,,,250000,,,,,,,,12
+darkly-16,math6_random_search,5,retained incumbents across 25 historical epsilon cells,3.1370432069525123,4,0.45305389092853876,0.37725700830450826,pooled_empirical,0,,,,,250000,,,,,,,,12
+darkly-16,math6_random_search,6,retained incumbents across 25 historical epsilon cells,3.1436266229720786,4,0.3574070584775101,0.4148101719337953,pooled_empirical,0,,,,,250000,,,,,,,,12
+darkly-16,math6_random_search,7,retained incumbents across 25 historical epsilon cells,3.0167502080003032,3,0.6239432372904906,0.21047338368344495,pooled_empirical,0,,,,,250000,,,,,,,,16
+darkly-16,math6_random_search,8,retained incumbents across 25 historical epsilon cells,3.0599505440040957,2,0.4166715039976906,0.39450497674643814,pooled_empirical,0,,,,,250000,,,,,,,,12
+darkly-16,math6_random_search,9,retained incumbents across 25 historical epsilon cells,3.090111124969553,3,0.5171253043419684,0.3690258755469595,pooled_empirical,0,,,,,250000,,,,,,,,12
+lux-16,math5_sampled,,sampled MILP front with payoff endpoints,13.220797666988801,8,0.8619973009313298,0.06544735258314874,pooled_empirical,8,,,,,,,,,,,,,
+lux-16,nsga2,0,full multiobjective search,,281,0.9260426964816479,0.02165255662088815,pooled_empirical,76,,,,,10000,3421,0.3421,466,27,0.07035383299808018,1.7064799579966348,281,
+lux-16,nsga2,1,full multiobjective search,,248,0.8455888108298006,0.03692971533890001,pooled_empirical,44,,,,,10000,3612,0.3612,479,286,0.06885329198848922,1.5193118749884889,248,
+lux-16,nsga2,2,full multiobjective search,,286,0.9290465137071603,0.02485979965568456,pooled_empirical,39,,,,,10000,3287,0.3287,529,227,0.06797929199819919,1.7577018339943606,286,
+lux-16,nsga2,3,full multiobjective search,,249,0.8444552920379061,0.029581970399323348,pooled_empirical,30,,,,,10000,3254,0.3254,498,27,0.06998879200546071,1.5181317090027733,249,
+lux-16,nsga2,4,full multiobjective search,,399,0.8209747148035016,0.08298998872883959,pooled_empirical,366,,,,,10000,5166,0.5166,752,139,0.07574833299440797,2.521052583004348,399,
+lux-16,nsga2,5,full multiobjective search,,278,0.8793960507040577,0.02748519866529752,pooled_empirical,63,,,,,10000,3107,0.3107,516,101,0.07229712499247398,2.3908358749904437,278,
+lux-16,nsga2,6,full multiobjective search,,295,0.8234979153765352,0.05743406495079897,pooled_empirical,57,,,,,10000,3934,0.3934,560,303,0.08063758400385268,2.0042674169962993,295,
+lux-16,nsga2,7,full multiobjective search,,245,0.8442703650283997,0.04139296398335645,pooled_empirical,47,,,,,10000,3160,0.316,491,79,0.06915508300880902,1.5758089169976301,245,
+lux-16,nsga2,8,full multiobjective search,,318,0.8073164557492236,0.05879715240597475,pooled_empirical,128,,,,,10000,3718,0.3718,487,142,0.07166054099798203,1.9837508339987835,318,
+lux-16,nsga2,9,full multiobjective search,,230,0.9233952217630442,0.0249247861607131,pooled_empirical,50,,,,,10000,3002,0.3002,532,34,0.06812012501177378,1.4223157079977682,230,
+lux-16,math6_greedy,,retained incumbents across 25 historical epsilon cells,0.04246358200907707,1,0.6464562286694654,0.13992794399345282,pooled_empirical,1,,,,,4425,,,,,,,,12
+lux-16,math6_local_search,0,retained incumbents across 25 historical epsilon cells,2.57885558201815,6,0.8287977963016857,0.06908392591375484,pooled_empirical,3,,,,,250000,,,,,,,,16
+lux-16,math6_local_search,1,retained incumbents across 25 historical epsilon cells,2.620802708042902,6,0.8442529613155813,0.07947810556637054,pooled_empirical,5,,,,,250000,,,,,,,,15
+lux-16,math6_local_search,2,retained incumbents across 25 historical epsilon cells,2.5778025000327034,8,0.8699035913204005,0.06152498039432496,pooled_empirical,7,,,,,250000,,,,,,,,16
+lux-16,math6_local_search,3,retained incumbents across 25 historical epsilon cells,2.5586502099904465,5,0.8335842703198062,0.061444921826118985,pooled_empirical,5,,,,,250000,,,,,,,,17
+lux-16,math6_local_search,4,retained incumbents across 25 historical epsilon cells,2.513605626023491,6,0.8609951736690197,0.06544899617457214,pooled_empirical,5,,,,,250000,,,,,,,,16
+lux-16,math6_local_search,5,retained incumbents across 25 historical epsilon cells,2.5359721640415955,8,0.8643666845807013,0.06496976522185513,pooled_empirical,6,,,,,250000,,,,,,,,16
+lux-16,math6_local_search,6,retained incumbents across 25 historical epsilon cells,2.4952187920280267,7,0.8549350944432615,0.07722959343604537,pooled_empirical,6,,,,,250000,,,,,,,,16
+lux-16,math6_local_search,7,retained incumbents across 25 historical epsilon cells,2.5003244589897804,6,0.870987398223773,0.058850469851656595,pooled_empirical,6,,,,,250000,,,,,,,,16
+lux-16,math6_local_search,8,retained incumbents across 25 historical epsilon cells,2.5834784589969786,5,0.8173595178629596,0.0795367566510677,pooled_empirical,4,,,,,250000,,,,,,,,15
+lux-16,math6_local_search,9,retained incumbents across 25 historical epsilon cells,2.514115127007244,6,0.8655823337897299,0.062378454293636414,pooled_empirical,6,,,,,250000,,,,,,,,16
+lux-16,math6_random_search,0,retained incumbents across 25 historical epsilon cells,2.981812041005469,5,0.5046636835059953,0.20772457967687677,pooled_empirical,0,,,,,250000,,,,,,,,12
+lux-16,math6_random_search,1,retained incumbents across 25 historical epsilon cells,2.992055374998017,3,0.48892454584495654,0.21057150218020748,pooled_empirical,0,,,,,250000,,,,,,,,10
+lux-16,math6_random_search,2,retained incumbents across 25 historical epsilon cells,3.0193770810437854,7,0.32001823216121855,0.33190842547823357,pooled_empirical,0,,,,,250000,,,,,,,,12
+lux-16,math6_random_search,3,retained incumbents across 25 historical epsilon cells,2.985243332965183,6,0.3694259344135692,0.29019678157483453,pooled_empirical,0,,,,,250000,,,,,,,,13
+lux-16,math6_random_search,4,retained incumbents across 25 historical epsilon cells,3.000695413997164,7,0.42265658442164133,0.2531069912471056,pooled_empirical,0,,,,,250000,,,,,,,,12
+lux-16,math6_random_search,5,retained incumbents across 25 historical epsilon cells,2.98370237700874,6,0.3335804923554264,0.33118793079041015,pooled_empirical,0,,,,,250000,,,,,,,,12
+lux-16,math6_random_search,6,retained incumbents across 25 historical epsilon cells,3.0592857890296727,5,0.42364335825373334,0.23494227862677136,pooled_empirical,0,,,,,250000,,,,,,,,13
+lux-16,math6_random_search,7,retained incumbents across 25 historical epsilon cells,2.9730499580327887,5,0.4696300239611153,0.2227048179842278,pooled_empirical,0,,,,,250000,,,,,,,,11
+lux-16,math6_random_search,8,retained incumbents across 25 historical epsilon cells,2.9882190840289695,4,0.38287580212416655,0.2811359643352331,pooled_empirical,0,,,,,250000,,,,,,,,11
+lux-16,math6_random_search,9,retained incumbents across 25 historical epsilon cells,3.0447516240237746,4,0.36862741498492063,0.29855965003709223,pooled_empirical,0,,,,,250000,,,,,,,,12

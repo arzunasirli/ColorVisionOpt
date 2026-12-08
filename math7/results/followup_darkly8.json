@@ -1,0 +1,94 @@
+{
+ "instance": "darkly-8",
+ "budget_s": 120.0,
+ "wall_s": 1.4079217499966035,
+ "within_budget": true,
+ "stop": "complete",
+ "target_boxes": [
+  [
+   5213700,
+   3532
+  ]
+ ],
+ "before": {
+  "points": 666,
+  "pending": 0,
+  "unresolved": 1,
+  "box_solves": 1073
+ },
+ "after": {
+  "points": 666,
+  "pending": 0,
+  "unresolved": 0,
+  "box_solves": 1074
+ },
+ "complete": true,
+ "new_box_records": {
+  "[5213700, 3532]": {
+   "status": "CERTIFIED",
+   "source": "solved",
+   "calls": 16,
+   "runtime_s": 1.1442714170116233,
+   "notes": [
+    "FEASIBLE with default",
+    "certified by fallback aggregated"
+   ],
+   "vector": [
+    118,
+    5030231,
+    3476
+   ]
+  },
+  "[5030230, 3532]": {
+   "status": "CERTIFIED",
+   "vector": [
+    97,
+    4562864,
+    3476
+   ],
+   "source": "inherited:(5030230, 3533)"
+  },
+  "[4562863, 3532]": {
+   "status": "CERTIFIED",
+   "vector": [
+    53,
+    3727487,
+    3471
+   ],
+   "source": "inherited:(4562863, 3533)"
+  },
+  "[3727486, 3532]": {
+   "status": "CERTIFIED",
+   "vector": [
+    21,
+    3329607,
+    3472
+   ],
+   "source": "inherited:(3727486, 3534)"
+  },
+  "[3329606, 3532]": {
+   "status": "INFEASIBLE",
+   "source": "inherited_infeasible:(3329606, 3535)"
+  }
+ },
+ "accepted_checkpoint_sha256_unchanged": true,
+ "exact_front": {
+  "front_type": "complete_encoded_front",
+  "points": 666,
+  "sampled_points": 5,
+  "coverage_exact_vectors": 0.0075075075075075074,
+  "hv_exact": 1.2013236567406553,
+  "hv_sampled": 1.005226893815273,
+  "hv_ratio": 0.8367660856214071,
+  "ideal": [
+   257,
+   521546,
+   2148
+  ],
+  "nadir": [
+   16,
+   26463157,
+   14937
+  ]
+ }
+}

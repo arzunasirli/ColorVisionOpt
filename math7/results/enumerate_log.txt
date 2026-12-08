@@ -1,0 +1,43 @@
+flatly-8: solve_limit {'complete': False, 'points': 1175, 'pending_boxes': 128, 'unresolved_boxes': 5, 'distinct_boxes_processed': 20403, 'box_solves': 2000, 'solver_calls': 22035, 'inherited': 17114, 'inherited_infeasible': 1289, 'duplicate_vectors': 737, 'solve_time_s': 250.81838827652973}
+darkly-8: unresolved_boxes {'complete': False, 'points': 666, 'pending_boxes': 0, 'unresolved_boxes': 1, 'distinct_boxes_processed': 7780, 'box_solves': 1073, 'solver_calls': 11223, 'inherited': 5975, 'inherited_infeasible': 732, 'duplicate_vectors': 325, 'solve_time_s': 49.699748848957825}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "math7/run_part_a.py", line 166, in <module>
+    enumerate_full(sys.argv[2:] or None)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "math7/run_part_a.py", line 106, in enumerate_full
+    stop = e.run(limits["max_box_solves"], limits["max_seconds"], checkpoint=path)
+  File "math7/pareto_boxes.py", line 134, in run
+    self.step()
+    ~~~~~~~~~^^
+  File "math7/pareto_boxes.py", line 107, in step
+    out = self.solve_box(*box)
+  File "math7/pareto_boxes.py", line 233, in solve
+    s1 = staged(variants(stage1, stage1=True), notes, calls)
+  File "math7/pareto_boxes.py", line 207, in staged
+    r = fn()
+  File "math7/pareto_boxes.py", line 218, in <lambda>
+    out += [(name, lambda be=be: fn(be, "threshold")) for name, be in fallback_backends]
+                                 ~~^^^^^^^^^^^^^^^^^
+  File "math7/pareto_boxes.py", line 225, in stage1
+    return solver.METHODS[method](inst, b2_b3[0], b2_b3[1], time_limit, be)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "solver_prototype/milp_prototype.py", line 618, in maximize_separation_threshold
+    rec = solve(mid)
+  File "solver_prototype/milp_prototype.py", line 604, in solve
+    rec = _run(build_threshold_model(inst, levels[k], eps2, eps3), inst, backend, remaining)
+  File "solver_prototype/milp_prototype.py", line 467, in _run
+    raw = backend(m, time_limit)
+  File "benchmarks/backends.py", line 75, in backend
+    res = milp(c=np.asarray(work.c, dtype=float), integrality=np.asarray(work.integrality),
+               bounds=Bounds(np.asarray(work.lb, dtype=float), np.asarray(work.ub, dtype=float)),
+               constraints=LinearConstraint(a, np.asarray([r[1] for r in work.rows], dtype=float),
+                                            np.asarray([r[2] for r in work.rows], dtype=float)),
+               options=options)
+  File ".venv/lib/python3.13/site-packages/scipy/optimize/_milp.py", line 372, in milp
+    highs_res = _highs_wrapper(c, indptr, indices, data, b_l, b_u,
+                               lb, ub, integrality, options)
+  File ".venv/lib/python3.13/site-packages/scipy/optimize/_highspy/_highs_wrapper.py", line 206, in _highs_wrapper
+    run_status = highs.run()
+KeyboardInterrupt

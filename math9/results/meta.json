@@ -1,0 +1,23 @@
+{
+ "budget_s": 180.0,
+ "wall_s": 30.828645292000147,
+ "stage_finish_s": {
+  "A1 CVD re-evaluation": 2.25,
+  "B1 OLED re-evaluation": 2.67,
+  "B1b OLED front reselection": 14.78,
+  "A2 CVD limited reoptimization": 21.59,
+  "B2 OLED minimum-power reoptimization": 30.83
+ },
+ "cvd_variants": [
+  "M100",
+  "BRETTEL",
+  "M80",
+  "M50"
+ ],
+ "oled_scenarios": 49,
+ "inputs_sha256": {
+  "triobjective/results/math5_selected_palettes.json": "525ba636fa19ace4b588b0f76b49111568aff7fecb957c8963b9991a77f774fd",
+  "triobjective/results/math5_results.json": "abd7be26503a9a6d121fb5a14a3b411aaaa37e0f1292a426eda5f6ac7dc59946",
+  "experiments/phase3a/results.json": "e267a3b7e4a4e73eda3bbe74aff2c06ea35b97432c9916f60acd4452c3bc14c5"
+ }
+}

@@ -1,0 +1,690 @@
+{
+ "scenarios": {
+  "nominal": {
+   "factors": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.2754095343941784e-05,
+   "modulation": 1.7582e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.2190900000000002e-05
+  },
+  "oat_R-10": {
+   "factors": [
+    0.9,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.2130837903777148e-05,
+   "modulation": 1.7582e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.188443e-05
+  },
+  "oat_R+10": {
+   "factors": [
+    1.1,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.3313759110809186e-05,
+   "modulation": 1.7582e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.2497370000000001e-05
+  },
+  "oat_G-10": {
+   "factors": [
+    1.0,
+    0.9,
+    1.0,
+    1.0
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.2321039724632444e-05,
+   "modulation": 1.7582e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.174291e-05
+  },
+  "oat_G+10": {
+   "factors": [
+    1.0,
+    1.1,
+    1.0,
+    1.0
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.3131726639348195e-05,
+   "modulation": 1.7582e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.2638890000000001e-05
+  },
+  "oat_B-10": {
+   "factors": [
+    1.0,
+    1.0,
+    0.9,
+    1.0
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.2448053467952296e-05,
+   "modulation": 1.7582e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.155045e-05
+  },
+  "oat_B+10": {
+   "factors": [
+    1.0,
+    1.0,
+    1.1,
+    1.0
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.301591604003271e-05,
+   "modulation": 1.7582e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.2831350000000002e-05
+  },
+  "oat_M-10": {
+   "factors": [
+    1.0,
+    1.0,
+    1.0,
+    0.9
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.2754095343941784e-05,
+   "modulation": 1.58238e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.2366720000000001e-05
+  },
+  "oat_M+10": {
+   "factors": [
+    1.0,
+    1.0,
+    1.0,
+    1.1
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.2754095343941784e-05,
+   "modulation": 1.93402e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.2015080000000002e-05
+  },
+  "corner10_----": {
+   "factors": [
+    0.9,
+    0.9,
+    0.9,
+    0.9
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.1478685809547606e-05,
+   "modulation": 1.58238e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.0971810000000001e-05
+  },
+  "corner10_---+": {
+   "factors": [
+    0.9,
+    0.9,
+    0.9,
+    1.1
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.1478685809547606e-05,
+   "modulation": 1.93402e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.0620170000000002e-05
+  },
+  "corner10_--+-": {
+   "factors": [
+    0.9,
+    0.9,
+    1.1,
+    0.9
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.1959840378044353e-05,
+   "modulation": 1.58238e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.2252710000000001e-05
+  },
+  "corner10_--++": {
+   "factors": [
+    0.9,
+    0.9,
+    1.1,
+    1.1
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.1959840378044353e-05,
+   "modulation": 1.93402e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.1901070000000002e-05
+  },
+  "corner10_-+--": {
+   "factors": [
+    0.9,
+    1.1,
+    0.9,
+    0.9
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.2179162290523708e-05,
+   "modulation": 1.58238e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.186779e-05
+  },
+  "corner10_-+-+": {
+   "factors": [
+    0.9,
+    1.1,
+    0.9,
+    1.1
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.2179162290523708e-05,
+   "modulation": 1.93402e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.151615e-05
+  },
+  "corner10_-++-": {
+   "factors": [
+    0.9,
+    1.1,
+    1.1,
+    0.9
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.2722221824899918e-05,
+   "modulation": 1.58238e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.3148690000000001e-05
+  },
+  "corner10_-+++": {
+   "factors": [
+    0.9,
+    1.1,
+    1.1,
+    1.1
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.2722221824899918e-05,
+   "modulation": 1.93402e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.2797050000000001e-05
+  },
+  "corner10_+---": {
+   "factors": [
+    1.1,
+    0.9,
+    0.9,
+    0.9
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.2532315000585316e-05,
+   "modulation": 1.58238e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.158475e-05
+  },
+  "corner10_+--+": {
+   "factors": [
+    1.1,
+    0.9,
+    0.9,
+    1.1
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.2532315000585316e-05,
+   "modulation": 1.93402e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.123311e-05
+  },
+  "corner10_+-+-": {
+   "factors": [
+    1.1,
+    0.9,
+    1.1,
+    0.9
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.3108069165554327e-05,
+   "modulation": 1.58238e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.2865650000000001e-05
+  },
+  "corner10_+-++": {
+   "factors": [
+    1.1,
+    0.9,
+    1.1,
+    1.1
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.3108069165554327e-05,
+   "modulation": 1.93402e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.2514010000000002e-05
+  },
+  "corner10_++--": {
+   "factors": [
+    1.1,
+    1.1,
+    0.9,
+    0.9
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.3371990195317616e-05,
+   "modulation": 1.58238e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.2480730000000001e-05
+  },
+  "corner10_++-+": {
+   "factors": [
+    1.1,
+    1.1,
+    0.9,
+    1.1
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.3371990195317616e-05,
+   "modulation": 1.93402e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.2129090000000001e-05
+  },
+  "corner10_+++-": {
+   "factors": [
+    1.1,
+    1.1,
+    1.1,
+    0.9
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.4029504878335964e-05,
+   "modulation": 1.58238e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.3761630000000001e-05
+  },
+  "corner10_++++": {
+   "factors": [
+    1.1,
+    1.1,
+    1.1,
+    1.1
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.4029504878335964e-05,
+   "modulation": 1.93402e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.3409990000000001e-05
+  },
+  "oat_R-20": {
+   "factors": [
+    0.8,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.1432494816528182e-05,
+   "modulation": 1.7582e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.157796e-05
+  },
+  "oat_R+20": {
+   "factors": [
+    1.2,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.3819089861304859e-05,
+   "modulation": 1.7582e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.280384e-05
+  },
+  "oat_G-20": {
+   "factors": [
+    1.0,
+    0.8,
+    1.0,
+    1.0
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.1819391643185926e-05,
+   "modulation": 1.7582e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.129492e-05
+  },
+  "oat_G+20": {
+   "factors": [
+    1.0,
+    1.2,
+    1.0,
+    1.0
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.3463933840267756e-05,
+   "modulation": 1.7582e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.308688e-05
+  },
+  "oat_B-20": {
+   "factors": [
+    1.0,
+    1.0,
+    0.8,
+    1.0
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.208555367672319e-05,
+   "modulation": 1.7582e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.0910000000000002e-05
+  },
+  "oat_B+20": {
+   "factors": [
+    1.0,
+    1.0,
+    1.2,
+    1.0
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.3242454294866087e-05,
+   "modulation": 1.7582e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.34718e-05
+  },
+  "oat_M-20": {
+   "factors": [
+    1.0,
+    1.0,
+    1.0,
+    0.8
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.2754095343941784e-05,
+   "modulation": 1.40656e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.2542540000000002e-05
+  },
+  "oat_M+20": {
+   "factors": [
+    1.0,
+    1.0,
+    1.0,
+    1.2
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.2754095343941784e-05,
+   "modulation": 2.10984e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.1839260000000001e-05
+  },
+  "corner20_----": {
+   "factors": [
+    0.8,
+    0.8,
+    0.8,
+    0.8
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.0203276275153425e-05,
+   "modulation": 1.40656e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 9.752720000000002e-06
+  },
+  "corner20_---+": {
+   "factors": [
+    0.8,
+    0.8,
+    0.8,
+    1.2
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.0203276275153425e-05,
+   "modulation": 2.10984e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 9.049440000000001e-06
+  },
+  "corner20_--+-": {
+   "factors": [
+    0.8,
+    0.8,
+    1.2,
+    0.8
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.1015760929651846e-05,
+   "modulation": 1.40656e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.231452e-05
+  },
+  "corner20_--++": {
+   "factors": [
+    0.8,
+    0.8,
+    1.2,
+    1.2
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.1015760929651846e-05,
+   "modulation": 2.10984e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.1611240000000001e-05
+  },
+  "corner20_-+--": {
+   "factors": [
+    0.8,
+    1.2,
+    0.8,
+    0.8
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.140595376375034e-05,
+   "modulation": 1.40656e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.1544680000000002e-05
+  },
+  "corner20_-+-+": {
+   "factors": [
+    0.8,
+    1.2,
+    0.8,
+    1.2
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.140595376375034e-05,
+   "modulation": 2.10984e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.0841400000000001e-05
+  },
+  "corner20_-++-": {
+   "factors": [
+    0.8,
+    1.2,
+    1.2,
+    0.8
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.2430884859271697e-05,
+   "modulation": 1.40656e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.4106480000000002e-05
+  },
+  "corner20_-+++": {
+   "factors": [
+    0.8,
+    1.2,
+    1.2,
+    1.2
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.2430884859271697e-05,
+   "modulation": 2.10984e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.34032e-05
+  },
+  "corner20_+---": {
+   "factors": [
+    1.2,
+    0.8,
+    0.8,
+    0.8
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.206251822257012e-05,
+   "modulation": 1.40656e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.0978600000000002e-05
+  },
+  "corner20_+--+": {
+   "factors": [
+    1.2,
+    0.8,
+    0.8,
+    1.2
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.206251822257012e-05,
+   "modulation": 2.10984e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.0275320000000001e-05
+  },
+  "corner20_+-+-": {
+   "factors": [
+    1.2,
+    0.8,
+    1.2,
+    0.8
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.321480262211666e-05,
+   "modulation": 1.40656e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.35404e-05
+  },
+  "corner20_+-++": {
+   "factors": [
+    1.2,
+    0.8,
+    1.2,
+    1.2
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.321480262211666e-05,
+   "modulation": 2.10984e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.2837120000000001e-05
+  },
+  "corner20_++--": {
+   "factors": [
+    1.2,
+    1.2,
+    0.8,
+    0.8
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.3780329789065348e-05,
+   "modulation": 1.40656e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.2770560000000002e-05
+  },
+  "corner20_++-+": {
+   "factors": [
+    1.2,
+    1.2,
+    0.8,
+    1.2
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.3780329789065348e-05,
+   "modulation": 2.10984e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.206728e-05
+  },
+  "corner20_+++-": {
+   "factors": [
+    1.2,
+    1.2,
+    1.2,
+    0.8
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.5304914412730137e-05,
+   "modulation": 1.40656e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.533236e-05
+  },
+  "corner20_++++": {
+   "factors": [
+    1.2,
+    1.2,
+    1.2,
+    1.2
+   ],
+   "all_positive": true,
+   "modulation_limit": 1.5304914412730137e-05,
+   "modulation": 2.10984e-06,
+   "nonnegative_and_convex": true,
+   "max_vertex": "111",
+   "u_max": 1.4629079999999997e-05
+  }
+ }
+}

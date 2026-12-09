@@ -1,0 +1,3238 @@
+[
+  {
+    "interface": "shop",
+    "candidate_count": 8,
+    "palette": "original",
+    "assignment": {
+      "canvas": "c00",
+      "product_surface": "c00",
+      "hero_surface": "c00",
+      "hero_ink": "c00",
+      "product_ink": "c00",
+      "action_ink": "c00",
+      "sale_surface": "c00",
+      "sale_ink": "c00",
+      "review_mark": "c00",
+      "old_price": "c00"
+    },
+    "hex": {
+      "canvas": "#ffffff",
+      "product_surface": "#ffffff",
+      "hero_surface": "#212529",
+      "hero_ink": "#ffffff",
+      "product_ink": "#212529",
+      "action_ink": "#212529",
+      "sale_surface": "#212529",
+      "sale_ink": "#ffffff",
+      "review_mark": "#ffc107",
+      "old_price": "#6c757d"
+    },
+    "objectives": [
+      80,
+      0,
+      64714
+    ],
+    "feasible": false,
+    "raw_worst_delta_e00": 24.769341278570174,
+    "scenario_worst_delta_e00": {
+      "normal": 27.141122534166094,
+      "protan_M100": 27.382681428632193,
+      "deutan_M100": 26.95940673643932,
+      "tritan_BRETTEL": 24.769341278570174,
+      "protan_M80": 27.330146937437974,
+      "deutan_M80": 26.990340652887248,
+      "protan_M50": 27.252187977496124,
+      "deutan_M50": 27.038129284281624,
+      "protan_BRETTEL": 27.262293098310966,
+      "deutan_BRETTEL": 27.052773474693307
+    },
+    "extended_worst_delta_e00": 24.769341278570174,
+    "scenario_floor_violations": {
+      "normal": [],
+      "protan_M100": [],
+      "deutan_M100": [],
+      "tritan_BRETTEL": [],
+      "protan_M80": [],
+      "deutan_M80": [],
+      "protan_M50": [],
+      "deutan_M50": [],
+      "protan_BRETTEL": [],
+      "deutan_BRETTEL": []
+    },
+    "contrast_ratios": {
+      "hero-title": 15.426285095510265,
+      "hero-subtitle": 4.9401104641470726,
+      "footer": 15.426285095510265,
+      "product-title-price": 15.426285095510265,
+      "struck-price": 4.689301797380369,
+      "product-action": 15.426285095510265,
+      "rating-stars": 1.6300483126171652,
+      "sale-label": 15.426285095510265
+    },
+    "failed_wcag_contexts": [
+      "rating-stars"
+    ],
+    "fidelity_delta_e00": 0.0,
+    "approximated_power_mW_per_pixel": 0.0020117266930130533,
+    "modeled_full_render_mW_per_pixel": 0.002011726693013053,
+    "observed_wcag": {
+      "hero-title": {
+        "minimum_observed": 15.426285095510265,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "hero-subtitle": {
+        "minimum_observed": 4.9401104641470726,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "footer": {
+        "minimum_observed": 15.426285095510265,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "product-title-price": {
+        "minimum_observed": 15.426285095510265,
+        "required": 4.5,
+        "samples": 16,
+        "passes": true
+      },
+      "struck-price": {
+        "minimum_observed": 4.689301797380369,
+        "required": 4.5,
+        "samples": 4,
+        "passes": true
+      },
+      "product-action": {
+        "minimum_observed": 15.426285095510265,
+        "required": 4.5,
+        "samples": 8,
+        "passes": true
+      },
+      "rating-stars": {
+        "minimum_observed": 1.6300483126171652,
+        "required": 3,
+        "samples": 4,
+        "passes": false
+      },
+      "sale-label": {
+        "minimum_observed": 15.426285095510265,
+        "required": 4.5,
+        "samples": 4,
+        "passes": true
+      }
+    },
+    "pixel_counts": {
+      "canvas": 360380,
+      "product_surface": 162248,
+      "hero_surface": 370701,
+      "hero_ink": 5405,
+      "product_ink": 2525,
+      "action_ink": 1494,
+      "sale_surface": 2370,
+      "sale_ink": 212,
+      "review_mark": 640,
+      "old_price": 255,
+      "blended": 17976,
+      "unmapped": 304594
+    },
+    "structure_preserved": true,
+    "render_path": "renders/shop/original.png",
+    "certification": "original baseline"
+  },
+  {
+    "interface": "shop",
+    "candidate_count": 8,
+    "palette": "minimum_deviation",
+    "assignment": {
+      "canvas": "c00",
+      "product_surface": "c00",
+      "hero_surface": "c00",
+      "hero_ink": "c00",
+      "product_ink": "c00",
+      "action_ink": "c00",
+      "sale_surface": "c00",
+      "sale_ink": "c00",
+      "review_mark": "c03",
+      "old_price": "c00"
+    },
+    "hex": {
+      "canvas": "#ffffff",
+      "product_surface": "#ffffff",
+      "hero_surface": "#212529",
+      "hero_ink": "#ffffff",
+      "product_ink": "#212529",
+      "action_ink": "#212529",
+      "sale_surface": "#212529",
+      "sale_ink": "#ffffff",
+      "review_mark": "#b88a00",
+      "old_price": "#6c757d"
+    },
+    "objectives": [
+      100,
+      1680428,
+      64704
+    ],
+    "feasible": true,
+    "raw_worst_delta_e00": 26.95940673643932,
+    "scenario_worst_delta_e00": {
+      "normal": 27.141122534166094,
+      "protan_M100": 27.382681428632193,
+      "deutan_M100": 26.95940673643932,
+      "tritan_BRETTEL": 27.142243502475964,
+      "protan_M80": 27.330146937437974,
+      "deutan_M80": 26.990340652887248,
+      "protan_M50": 27.252187977496124,
+      "deutan_M50": 27.038129284281624,
+      "protan_BRETTEL": 27.262293098310966,
+      "deutan_BRETTEL": 27.052773474693307
+    },
+    "extended_worst_delta_e00": 26.95940673643932,
+    "scenario_floor_violations": {
+      "normal": [],
+      "protan_M100": [],
+      "deutan_M100": [],
+      "tritan_BRETTEL": [],
+      "protan_M80": [],
+      "deutan_M80": [],
+      "protan_M50": [],
+      "deutan_M50": [],
+      "protan_BRETTEL": [],
+      "deutan_BRETTEL": []
+    },
+    "contrast_ratios": {
+      "hero-title": 15.426285095510265,
+      "hero-subtitle": 4.9401104641470726,
+      "footer": 15.426285095510265,
+      "product-title-price": 15.426285095510265,
+      "struck-price": 4.689301797380369,
+      "product-action": 15.426285095510265,
+      "rating-stars": 3.146792957355418,
+      "sale-label": 15.426285095510265
+    },
+    "failed_wcag_contexts": [],
+    "fidelity_delta_e00": 1.680427885270312,
+    "approximated_power_mW_per_pixel": 0.002011405602743786,
+    "modeled_full_render_mW_per_pixel": 0.0020112611286167334,
+    "observed_wcag": {
+      "hero-title": {
+        "minimum_observed": 15.426285095510265,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "hero-subtitle": {
+        "minimum_observed": 4.9401104641470726,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "footer": {
+        "minimum_observed": 15.426285095510265,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "product-title-price": {
+        "minimum_observed": 15.426285095510265,
+        "required": 4.5,
+        "samples": 16,
+        "passes": true
+      },
+      "struck-price": {
+        "minimum_observed": 4.689301797380369,
+        "required": 4.5,
+        "samples": 4,
+        "passes": true
+      },
+      "product-action": {
+        "minimum_observed": 15.426285095510265,
+        "required": 4.5,
+        "samples": 8,
+        "passes": true
+      },
+      "rating-stars": {
+        "minimum_observed": 3.146792957355418,
+        "required": 3,
+        "samples": 4,
+        "passes": true
+      },
+      "sale-label": {
+        "minimum_observed": 15.426285095510265,
+        "required": 4.5,
+        "samples": 4,
+        "passes": true
+      }
+    },
+    "pixel_counts": {
+      "canvas": 360380,
+      "product_surface": 162248,
+      "hero_surface": 370701,
+      "hero_ink": 5405,
+      "product_ink": 2525,
+      "action_ink": 1494,
+      "sale_surface": 2370,
+      "sale_ink": 212,
+      "review_mark": 640,
+      "old_price": 255,
+      "blended": 17976,
+      "unmapped": 304594
+    },
+    "structure_preserved": true,
+    "certification": "certified endpoint",
+    "solver_wall_s": 0.10952049998741131,
+    "render_path": "renders/shop/k8-minimum_deviation.png"
+  },
+  {
+    "interface": "shop",
+    "candidate_count": 8,
+    "palette": "maximum_separation",
+    "assignment": {
+      "canvas": "c00",
+      "product_surface": "c00",
+      "hero_surface": "c00",
+      "hero_ink": "c00",
+      "product_ink": "c00",
+      "action_ink": "c01",
+      "sale_surface": "c00",
+      "sale_ink": "c00",
+      "review_mark": "c03",
+      "old_price": "c00"
+    },
+    "hex": {
+      "canvas": "#ffffff",
+      "product_surface": "#ffffff",
+      "hero_surface": "#212529",
+      "hero_ink": "#ffffff",
+      "product_ink": "#212529",
+      "action_ink": "#000000",
+      "sale_surface": "#212529",
+      "sale_ink": "#ffffff",
+      "review_mark": "#b88a00",
+      "old_price": "#6c757d"
+    },
+    "objectives": [
+      123,
+      2617606,
+      64701
+    ],
+    "feasible": true,
+    "raw_worst_delta_e00": 34.297309744008075,
+    "scenario_worst_delta_e00": {
+      "normal": 35.757385906377124,
+      "protan_M100": 36.07140696025712,
+      "deutan_M100": 35.496315714629986,
+      "tritan_BRETTEL": 34.297309744008075,
+      "protan_M80": 35.9948093285605,
+      "deutan_M80": 35.53245574409419,
+      "protan_M50": 35.88306611493753,
+      "deutan_M50": 35.590330072504464,
+      "protan_BRETTEL": 35.87986807421953,
+      "deutan_BRETTEL": 35.6276524375298
+    },
+    "extended_worst_delta_e00": 34.297309744008075,
+    "scenario_floor_violations": {
+      "normal": [],
+      "protan_M100": [],
+      "deutan_M100": [],
+      "tritan_BRETTEL": [],
+      "protan_M80": [],
+      "deutan_M80": [],
+      "protan_M50": [],
+      "deutan_M50": [],
+      "protan_BRETTEL": [],
+      "deutan_BRETTEL": []
+    },
+    "contrast_ratios": {
+      "hero-title": 15.426285095510265,
+      "hero-subtitle": 4.9401104641470726,
+      "footer": 15.426285095510265,
+      "product-title-price": 15.426285095510265,
+      "struck-price": 4.689301797380369,
+      "product-action": 21.0,
+      "rating-stars": 3.146792957355418,
+      "sale-label": 15.426285095510265
+    },
+    "failed_wcag_contexts": [],
+    "fidelity_delta_e00": 2.617605545437289,
+    "approximated_power_mW_per_pixel": 0.002011320593397606,
+    "modeled_full_render_mW_per_pixel": 0.002010923989924153,
+    "observed_wcag": {
+      "hero-title": {
+        "minimum_observed": 15.426285095510265,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "hero-subtitle": {
+        "minimum_observed": 4.9401104641470726,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "footer": {
+        "minimum_observed": 15.426285095510265,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "product-title-price": {
+        "minimum_observed": 15.426285095510265,
+        "required": 4.5,
+        "samples": 16,
+        "passes": true
+      },
+      "struck-price": {
+        "minimum_observed": 4.689301797380369,
+        "required": 4.5,
+        "samples": 4,
+        "passes": true
+      },
+      "product-action": {
+        "minimum_observed": 21.0,
+        "required": 4.5,
+        "samples": 8,
+        "passes": true
+      },
+      "rating-stars": {
+        "minimum_observed": 3.146792957355418,
+        "required": 3,
+        "samples": 4,
+        "passes": true
+      },
+      "sale-label": {
+        "minimum_observed": 15.426285095510265,
+        "required": 4.5,
+        "samples": 4,
+        "passes": true
+      }
+    },
+    "pixel_counts": {
+      "canvas": 360380,
+      "product_surface": 162248,
+      "hero_surface": 370701,
+      "hero_ink": 5405,
+      "product_ink": 2525,
+      "action_ink": 1494,
+      "sale_surface": 2370,
+      "sale_ink": 212,
+      "review_mark": 640,
+      "old_price": 255,
+      "blended": 17976,
+      "unmapped": 304594
+    },
+    "structure_preserved": true,
+    "certification": "certified endpoint",
+    "solver_wall_s": 0.18709733401192352,
+    "render_path": "renders/shop/k8-maximum_separation.png"
+  },
+  {
+    "interface": "shop",
+    "candidate_count": 8,
+    "palette": "minimum_modeled_power",
+    "assignment": {
+      "canvas": "c01",
+      "product_surface": "c01",
+      "hero_surface": "c01",
+      "hero_ink": "c05",
+      "product_ink": "c05",
+      "action_ink": "c05",
+      "sale_surface": "c01",
+      "sale_ink": "c05",
+      "review_mark": "c02",
+      "old_price": "c06"
+    },
+    "hex": {
+      "canvas": "#000000",
+      "product_surface": "#000000",
+      "hero_surface": "#000000",
+      "hero_ink": "#999999",
+      "product_ink": "#8e99a4",
+      "action_ink": "#8e99a4",
+      "sale_surface": "#000000",
+      "sale_ink": "#999999",
+      "review_mark": "#7a5c00",
+      "old_price": "#bbc0c4"
+    },
+    "objectives": [
+      0,
+      41279315,
+      21312
+    ],
+    "feasible": true,
+    "raw_worst_delta_e00": 0.0,
+    "scenario_worst_delta_e00": {
+      "normal": 0.0,
+      "protan_M100": 0.0,
+      "deutan_M100": 0.0,
+      "tritan_BRETTEL": 0.0,
+      "protan_M80": 0.0,
+      "deutan_M80": 0.0,
+      "protan_M50": 0.0,
+      "deutan_M50": 0.0,
+      "protan_BRETTEL": 0.0,
+      "deutan_BRETTEL": 0.0
+    },
+    "extended_worst_delta_e00": 0.0,
+    "scenario_floor_violations": {
+      "normal": [],
+      "protan_M100": [],
+      "deutan_M100": [],
+      "tritan_BRETTEL": [],
+      "protan_M80": [],
+      "deutan_M80": [],
+      "protan_M50": [],
+      "deutan_M50": [],
+      "protan_BRETTEL": [],
+      "deutan_BRETTEL": []
+    },
+    "contrast_ratios": {
+      "hero-title": 7.3709355625018365,
+      "hero-subtitle": 5.280822809644651,
+      "footer": 7.3709355625018365,
+      "product-title-price": 7.242716932293541,
+      "struck-price": 11.4499183168781,
+      "product-action": 7.242716932293541,
+      "rating-stars": 3.3583734800387197,
+      "sale-label": 7.3709355625018365
+    },
+    "failed_wcag_contexts": [],
+    "fidelity_delta_e00": 41.27931512461705,
+    "approximated_power_mW_per_pixel": 0.0006625391356123502,
+    "modeled_full_render_mW_per_pixel": 0.0006435072634900119,
+    "observed_wcag": {
+      "hero-title": {
+        "minimum_observed": 7.3709355625018365,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "hero-subtitle": {
+        "minimum_observed": 5.280822809644651,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "footer": {
+        "minimum_observed": 7.3709355625018365,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "product-title-price": {
+        "minimum_observed": 7.242716932293541,
+        "required": 4.5,
+        "samples": 16,
+        "passes": true
+      },
+      "struck-price": {
+        "minimum_observed": 11.4499183168781,
+        "required": 4.5,
+        "samples": 4,
+        "passes": true
+      },
+      "product-action": {
+        "minimum_observed": 7.242716932293541,
+        "required": 4.5,
+        "samples": 8,
+        "passes": true
+      },
+      "rating-stars": {
+        "minimum_observed": 3.3583734800387197,
+        "required": 3,
+        "samples": 4,
+        "passes": true
+      },
+      "sale-label": {
+        "minimum_observed": 7.3709355625018365,
+        "required": 4.5,
+        "samples": 4,
+        "passes": true
+      }
+    },
+    "pixel_counts": {
+      "canvas": 360380,
+      "product_surface": 162248,
+      "hero_surface": 370680,
+      "hero_ink": 5405,
+      "product_ink": 2525,
+      "action_ink": 1494,
+      "sale_surface": 2370,
+      "sale_ink": 212,
+      "review_mark": 640,
+      "old_price": 255,
+      "blended": 17976,
+      "unmapped": 304615
+    },
+    "structure_preserved": true,
+    "certification": "certified endpoint",
+    "solver_wall_s": 0.11123633300303482,
+    "render_path": "renders/shop/k8-minimum_modeled_power.png"
+  },
+  {
+    "interface": "shop",
+    "candidate_count": 8,
+    "palette": "balanced",
+    "assignment": {
+      "canvas": "c03",
+      "product_surface": "c00",
+      "hero_surface": "c00",
+      "hero_ink": "c00",
+      "product_ink": "c00",
+      "action_ink": "c01",
+      "sale_surface": "c00",
+      "sale_ink": "c00",
+      "review_mark": "c03",
+      "old_price": "c00"
+    },
+    "hex": {
+      "canvas": "#4c4c4c",
+      "product_surface": "#ffffff",
+      "hero_surface": "#212529",
+      "hero_ink": "#ffffff",
+      "product_ink": "#212529",
+      "action_ink": "#000000",
+      "sale_surface": "#212529",
+      "sale_ink": "#ffffff",
+      "review_mark": "#b88a00",
+      "old_price": "#6c757d"
+    },
+    "objectives": [
+      123,
+      8104064,
+      37978
+    ],
+    "feasible": true,
+    "raw_worst_delta_e00": 34.297309744008075,
+    "scenario_worst_delta_e00": {
+      "normal": 35.757385906377124,
+      "protan_M100": 36.07140696025712,
+      "deutan_M100": 35.496315714629986,
+      "tritan_BRETTEL": 34.297309744008075,
+      "protan_M80": 35.9948093285605,
+      "deutan_M80": 35.53245574409419,
+      "protan_M50": 35.88306611493753,
+      "deutan_M50": 35.590330072504464,
+      "protan_BRETTEL": 35.87986807421953,
+      "deutan_BRETTEL": 35.6276524375298
+    },
+    "extended_worst_delta_e00": 34.297309744008075,
+    "scenario_floor_violations": {
+      "normal": [],
+      "protan_M100": [],
+      "deutan_M100": [],
+      "tritan_BRETTEL": [],
+      "protan_M80": [],
+      "deutan_M80": [],
+      "protan_M50": [],
+      "deutan_M50": [],
+      "protan_BRETTEL": [],
+      "deutan_BRETTEL": []
+    },
+    "contrast_ratios": {
+      "hero-title": 15.426285095510265,
+      "hero-subtitle": 4.9401104641470726,
+      "footer": 15.426285095510265,
+      "product-title-price": 15.426285095510265,
+      "struck-price": 4.689301797380369,
+      "product-action": 21.0,
+      "rating-stars": 3.146792957355418,
+      "sale-label": 15.426285095510265
+    },
+    "failed_wcag_contexts": [],
+    "fidelity_delta_e00": 8.104063213742759,
+    "approximated_power_mW_per_pixel": 0.0011805978677128688,
+    "modeled_full_render_mW_per_pixel": 0.0011799924469893435,
+    "observed_wcag": {
+      "hero-title": {
+        "minimum_observed": 15.426285095510265,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "hero-subtitle": {
+        "minimum_observed": 4.9401104641470726,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "footer": {
+        "minimum_observed": 15.426285095510265,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "product-title-price": {
+        "minimum_observed": 15.426285095510265,
+        "required": 4.5,
+        "samples": 16,
+        "passes": true
+      },
+      "struck-price": {
+        "minimum_observed": 4.689301797380369,
+        "required": 4.5,
+        "samples": 4,
+        "passes": true
+      },
+      "product-action": {
+        "minimum_observed": 21.0,
+        "required": 4.5,
+        "samples": 8,
+        "passes": true
+      },
+      "rating-stars": {
+        "minimum_observed": 3.146792957355418,
+        "required": 3,
+        "samples": 4,
+        "passes": true
+      },
+      "sale-label": {
+        "minimum_observed": 15.426285095510265,
+        "required": 4.5,
+        "samples": 4,
+        "passes": true
+      }
+    },
+    "pixel_counts": {
+      "canvas": 360380,
+      "product_surface": 162248,
+      "hero_surface": 370701,
+      "hero_ink": 5405,
+      "product_ink": 2525,
+      "action_ink": 1494,
+      "sale_surface": 2370,
+      "sale_ink": 212,
+      "review_mark": 640,
+      "old_price": 255,
+      "blended": 17976,
+      "unmapped": 304594
+    },
+    "structure_preserved": true,
+    "certification": "certified sample selection",
+    "solver_wall_s": 1.2316615830059163,
+    "render_path": "renders/shop/k8-balanced.png"
+  },
+  {
+    "interface": "shop",
+    "candidate_count": 16,
+    "palette": "original",
+    "assignment": {
+      "canvas": "c00",
+      "product_surface": "c00",
+      "hero_surface": "c00",
+      "hero_ink": "c00",
+      "product_ink": "c00",
+      "action_ink": "c00",
+      "sale_surface": "c00",
+      "sale_ink": "c00",
+      "review_mark": "c00",
+      "old_price": "c00"
+    },
+    "hex": {
+      "canvas": "#ffffff",
+      "product_surface": "#ffffff",
+      "hero_surface": "#212529",
+      "hero_ink": "#ffffff",
+      "product_ink": "#212529",
+      "action_ink": "#212529",
+      "sale_surface": "#212529",
+      "sale_ink": "#ffffff",
+      "review_mark": "#ffc107",
+      "old_price": "#6c757d"
+    },
+    "objectives": [
+      381,
+      0,
+      64714
+    ],
+    "feasible": false,
+    "raw_worst_delta_e00": 24.769341278570174,
+    "scenario_worst_delta_e00": {
+      "normal": 27.141122534166094,
+      "protan_M100": 27.382681428632193,
+      "deutan_M100": 26.95940673643932,
+      "tritan_BRETTEL": 24.769341278570174,
+      "protan_M80": 27.330146937437974,
+      "deutan_M80": 26.990340652887248,
+      "protan_M50": 27.252187977496124,
+      "deutan_M50": 27.038129284281624,
+      "protan_BRETTEL": 27.262293098310966,
+      "deutan_BRETTEL": 27.052773474693307
+    },
+    "extended_worst_delta_e00": 24.769341278570174,
+    "scenario_floor_violations": {
+      "normal": [],
+      "protan_M100": [],
+      "deutan_M100": [],
+      "tritan_BRETTEL": [],
+      "protan_M80": [],
+      "deutan_M80": [],
+      "protan_M50": [],
+      "deutan_M50": [],
+      "protan_BRETTEL": [],
+      "deutan_BRETTEL": []
+    },
+    "contrast_ratios": {
+      "hero-title": 15.426285095510265,
+      "hero-subtitle": 4.9401104641470726,
+      "footer": 15.426285095510265,
+      "product-title-price": 15.426285095510265,
+      "struck-price": 4.689301797380369,
+      "product-action": 15.426285095510265,
+      "rating-stars": 1.6300483126171652,
+      "sale-label": 15.426285095510265
+    },
+    "failed_wcag_contexts": [
+      "rating-stars"
+    ],
+    "fidelity_delta_e00": 0.0,
+    "approximated_power_mW_per_pixel": 0.0020117266930130533,
+    "modeled_full_render_mW_per_pixel": 0.002011726693013053,
+    "observed_wcag": {
+      "hero-title": {
+        "minimum_observed": 15.426285095510265,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "hero-subtitle": {
+        "minimum_observed": 4.9401104641470726,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "footer": {
+        "minimum_observed": 15.426285095510265,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "product-title-price": {
+        "minimum_observed": 15.426285095510265,
+        "required": 4.5,
+        "samples": 16,
+        "passes": true
+      },
+      "struck-price": {
+        "minimum_observed": 4.689301797380369,
+        "required": 4.5,
+        "samples": 4,
+        "passes": true
+      },
+      "product-action": {
+        "minimum_observed": 15.426285095510265,
+        "required": 4.5,
+        "samples": 8,
+        "passes": true
+      },
+      "rating-stars": {
+        "minimum_observed": 1.6300483126171652,
+        "required": 3,
+        "samples": 4,
+        "passes": false
+      },
+      "sale-label": {
+        "minimum_observed": 15.426285095510265,
+        "required": 4.5,
+        "samples": 4,
+        "passes": true
+      }
+    },
+    "pixel_counts": {
+      "canvas": 360380,
+      "product_surface": 162248,
+      "hero_surface": 370701,
+      "hero_ink": 5405,
+      "product_ink": 2525,
+      "action_ink": 1494,
+      "sale_surface": 2370,
+      "sale_ink": 212,
+      "review_mark": 640,
+      "old_price": 255,
+      "blended": 17976,
+      "unmapped": 304594
+    },
+    "structure_preserved": true,
+    "render_path": "renders/shop/original.png",
+    "certification": "original baseline"
+  },
+  {
+    "interface": "shop",
+    "candidate_count": 16,
+    "palette": "minimum_deviation",
+    "assignment": {
+      "canvas": "c00",
+      "product_surface": "c00",
+      "hero_surface": "c00",
+      "hero_ink": "c00",
+      "product_ink": "c00",
+      "action_ink": "c00",
+      "sale_surface": "c00",
+      "sale_ink": "c00",
+      "review_mark": "c03",
+      "old_price": "c00"
+    },
+    "hex": {
+      "canvas": "#ffffff",
+      "product_surface": "#ffffff",
+      "hero_surface": "#212529",
+      "hero_ink": "#ffffff",
+      "product_ink": "#212529",
+      "action_ink": "#212529",
+      "sale_surface": "#212529",
+      "sale_ink": "#ffffff",
+      "review_mark": "#b88a00",
+      "old_price": "#6c757d"
+    },
+    "objectives": [
+      430,
+      1680428,
+      64704
+    ],
+    "feasible": true,
+    "raw_worst_delta_e00": 26.95940673643932,
+    "scenario_worst_delta_e00": {
+      "normal": 27.141122534166094,
+      "protan_M100": 27.382681428632193,
+      "deutan_M100": 26.95940673643932,
+      "tritan_BRETTEL": 27.142243502475964,
+      "protan_M80": 27.330146937437974,
+      "deutan_M80": 26.990340652887248,
+      "protan_M50": 27.252187977496124,
+      "deutan_M50": 27.038129284281624,
+      "protan_BRETTEL": 27.262293098310966,
+      "deutan_BRETTEL": 27.052773474693307
+    },
+    "extended_worst_delta_e00": 26.95940673643932,
+    "scenario_floor_violations": {
+      "normal": [],
+      "protan_M100": [],
+      "deutan_M100": [],
+      "tritan_BRETTEL": [],
+      "protan_M80": [],
+      "deutan_M80": [],
+      "protan_M50": [],
+      "deutan_M50": [],
+      "protan_BRETTEL": [],
+      "deutan_BRETTEL": []
+    },
+    "contrast_ratios": {
+      "hero-title": 15.426285095510265,
+      "hero-subtitle": 4.9401104641470726,
+      "footer": 15.426285095510265,
+      "product-title-price": 15.426285095510265,
+      "struck-price": 4.689301797380369,
+      "product-action": 15.426285095510265,
+      "rating-stars": 3.146792957355418,
+      "sale-label": 15.426285095510265
+    },
+    "failed_wcag_contexts": [],
+    "fidelity_delta_e00": 1.680427885270312,
+    "approximated_power_mW_per_pixel": 0.002011405602743786,
+    "modeled_full_render_mW_per_pixel": 0.0020112611286167334,
+    "observed_wcag": {
+      "hero-title": {
+        "minimum_observed": 15.426285095510265,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "hero-subtitle": {
+        "minimum_observed": 4.9401104641470726,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "footer": {
+        "minimum_observed": 15.426285095510265,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "product-title-price": {
+        "minimum_observed": 15.426285095510265,
+        "required": 4.5,
+        "samples": 16,
+        "passes": true
+      },
+      "struck-price": {
+        "minimum_observed": 4.689301797380369,
+        "required": 4.5,
+        "samples": 4,
+        "passes": true
+      },
+      "product-action": {
+        "minimum_observed": 15.426285095510265,
+        "required": 4.5,
+        "samples": 8,
+        "passes": true
+      },
+      "rating-stars": {
+        "minimum_observed": 3.146792957355418,
+        "required": 3,
+        "samples": 4,
+        "passes": true
+      },
+      "sale-label": {
+        "minimum_observed": 15.426285095510265,
+        "required": 4.5,
+        "samples": 4,
+        "passes": true
+      }
+    },
+    "pixel_counts": {
+      "canvas": 360380,
+      "product_surface": 162248,
+      "hero_surface": 370701,
+      "hero_ink": 5405,
+      "product_ink": 2525,
+      "action_ink": 1494,
+      "sale_surface": 2370,
+      "sale_ink": 212,
+      "review_mark": 640,
+      "old_price": 255,
+      "blended": 17976,
+      "unmapped": 304594
+    },
+    "structure_preserved": true,
+    "certification": "certified endpoint",
+    "solver_wall_s": 0.1962786249932833,
+    "render_path": "renders/shop/k16-minimum_deviation.png"
+  },
+  {
+    "interface": "shop",
+    "candidate_count": 16,
+    "palette": "maximum_separation",
+    "assignment": {
+      "canvas": "c00",
+      "product_surface": "c00",
+      "hero_surface": "c00",
+      "hero_ink": "c00",
+      "product_ink": "c00",
+      "action_ink": "c01",
+      "sale_surface": "c00",
+      "sale_ink": "c00",
+      "review_mark": "c10",
+      "old_price": "c00"
+    },
+    "hex": {
+      "canvas": "#ffffff",
+      "product_surface": "#ffffff",
+      "hero_surface": "#212529",
+      "hero_ink": "#ffffff",
+      "product_ink": "#212529",
+      "action_ink": "#000000",
+      "sale_surface": "#212529",
+      "sale_ink": "#ffffff",
+      "review_mark": "#997300",
+      "old_price": "#6c757d"
+    },
+    "objectives": [
+      573,
+      3510825,
+      64698
+    ],
+    "feasible": true,
+    "raw_worst_delta_e00": 35.496315714629986,
+    "scenario_worst_delta_e00": {
+      "normal": 35.757385906377124,
+      "protan_M100": 36.07140696025712,
+      "deutan_M100": 35.496315714629986,
+      "tritan_BRETTEL": 35.720656888049724,
+      "protan_M80": 35.9948093285605,
+      "deutan_M80": 35.53245574409419,
+      "protan_M50": 35.88306611493753,
+      "deutan_M50": 35.590330072504464,
+      "protan_BRETTEL": 35.87986807421953,
+      "deutan_BRETTEL": 35.6276524375298
+    },
+    "extended_worst_delta_e00": 35.496315714629986,
+    "scenario_floor_violations": {
+      "normal": [],
+      "protan_M100": [],
+      "deutan_M100": [],
+      "tritan_BRETTEL": [],
+      "protan_M80": [],
+      "deutan_M80": [],
+      "protan_M50": [],
+      "deutan_M50": [],
+      "protan_BRETTEL": [],
+      "deutan_BRETTEL": []
+    },
+    "contrast_ratios": {
+      "hero-title": 15.426285095510265,
+      "hero-subtitle": 4.9401104641470726,
+      "footer": 15.426285095510265,
+      "product-title-price": 15.426285095510265,
+      "struck-price": 4.689301797380369,
+      "product-action": 21.0,
+      "rating-stars": 4.368852291704684,
+      "sale-label": 15.426285095510265
+    },
+    "failed_wcag_contexts": [],
+    "fidelity_delta_e00": 3.5108249737891626,
+    "approximated_power_mW_per_pixel": 0.0020112146672721974,
+    "modeled_full_render_mW_per_pixel": 0.0020107670153898666,
+    "observed_wcag": {
+      "hero-title": {
+        "minimum_observed": 15.426285095510265,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "hero-subtitle": {
+        "minimum_observed": 4.9401104641470726,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "footer": {
+        "minimum_observed": 15.426285095510265,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "product-title-price": {
+        "minimum_observed": 15.426285095510265,
+        "required": 4.5,
+        "samples": 16,
+        "passes": true
+      },
+      "struck-price": {
+        "minimum_observed": 4.689301797380369,
+        "required": 4.5,
+        "samples": 4,
+        "passes": true
+      },
+      "product-action": {
+        "minimum_observed": 21.0,
+        "required": 4.5,
+        "samples": 8,
+        "passes": true
+      },
+      "rating-stars": {
+        "minimum_observed": 4.368852291704684,
+        "required": 3,
+        "samples": 4,
+        "passes": true
+      },
+      "sale-label": {
+        "minimum_observed": 15.426285095510265,
+        "required": 4.5,
+        "samples": 4,
+        "passes": true
+      }
+    },
+    "pixel_counts": {
+      "canvas": 360380,
+      "product_surface": 162248,
+      "hero_surface": 370701,
+      "hero_ink": 5405,
+      "product_ink": 2525,
+      "action_ink": 1494,
+      "sale_surface": 2370,
+      "sale_ink": 212,
+      "review_mark": 640,
+      "old_price": 255,
+      "blended": 17976,
+      "unmapped": 304594
+    },
+    "structure_preserved": true,
+    "certification": "certified endpoint",
+    "solver_wall_s": 2.2543594169983407,
+    "render_path": "renders/shop/k16-maximum_separation.png"
+  },
+  {
+    "interface": "shop",
+    "candidate_count": 16,
+    "palette": "minimum_modeled_power",
+    "assignment": {
+      "canvas": "c01",
+      "product_surface": "c01",
+      "hero_surface": "c01",
+      "hero_ink": "c10",
+      "product_ink": "c11",
+      "action_ink": "c11",
+      "sale_surface": "c01",
+      "sale_ink": "c10",
+      "review_mark": "c02",
+      "old_price": "c05"
+    },
+    "hex": {
+      "canvas": "#000000",
+      "product_surface": "#000000",
+      "hero_surface": "#000000",
+      "hero_ink": "#878787",
+      "product_ink": "#7a8794",
+      "action_ink": "#7a8794",
+      "sale_surface": "#000000",
+      "sale_ink": "#878787",
+      "review_mark": "#7a5c00",
+      "old_price": "#9299a0"
+    },
+    "objectives": [
+      0,
+      39833146,
+      21246
+    ],
+    "feasible": true,
+    "raw_worst_delta_e00": 0.0,
+    "scenario_worst_delta_e00": {
+      "normal": 0.0,
+      "protan_M100": 0.0,
+      "deutan_M100": 0.0,
+      "tritan_BRETTEL": 0.0,
+      "protan_M80": 0.0,
+      "deutan_M80": 0.0,
+      "protan_M50": 0.0,
+      "deutan_M50": 0.0,
+      "protan_BRETTEL": 0.0,
+      "deutan_BRETTEL": 0.0
+    },
+    "extended_worst_delta_e00": 0.0,
+    "scenario_floor_violations": {
+      "normal": [],
+      "protan_M100": [],
+      "deutan_M100": [],
+      "tritan_BRETTEL": [],
+      "protan_M80": [],
+      "deutan_M80": [],
+      "protan_M50": [],
+      "deutan_M50": [],
+      "protan_BRETTEL": [],
+      "deutan_BRETTEL": []
+    },
+    "contrast_ratios": {
+      "hero-title": 5.845622449311096,
+      "hero-subtitle": 5.280822809644651,
+      "footer": 5.845622449311096,
+      "product-title-price": 5.720727853817651,
+      "struck-price": 7.286304629994801,
+      "product-action": 5.720727853817651,
+      "rating-stars": 3.3583734800387197,
+      "sale-label": 5.845622449311096
+    },
+    "failed_wcag_contexts": [],
+    "fidelity_delta_e00": 39.83314502704368,
+    "approximated_power_mW_per_pixel": 0.0006604768382285364,
+    "modeled_full_render_mW_per_pixel": 0.0006406433449370131,
+    "observed_wcag": {
+      "hero-title": {
+        "minimum_observed": 5.845622449311096,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "hero-subtitle": {
+        "minimum_observed": 5.280822809644651,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "footer": {
+        "minimum_observed": 5.845622449311096,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "product-title-price": {
+        "minimum_observed": 5.720727853817651,
+        "required": 4.5,
+        "samples": 16,
+        "passes": true
+      },
+      "struck-price": {
+        "minimum_observed": 7.286304629994801,
+        "required": 4.5,
+        "samples": 4,
+        "passes": true
+      },
+      "product-action": {
+        "minimum_observed": 5.720727853817651,
+        "required": 4.5,
+        "samples": 8,
+        "passes": true
+      },
+      "rating-stars": {
+        "minimum_observed": 3.3583734800387197,
+        "required": 3,
+        "samples": 4,
+        "passes": true
+      },
+      "sale-label": {
+        "minimum_observed": 5.845622449311096,
+        "required": 4.5,
+        "samples": 4,
+        "passes": true
+      }
+    },
+    "pixel_counts": {
+      "canvas": 360380,
+      "product_surface": 162248,
+      "hero_surface": 370680,
+      "hero_ink": 5405,
+      "product_ink": 2525,
+      "action_ink": 1494,
+      "sale_surface": 2370,
+      "sale_ink": 212,
+      "review_mark": 640,
+      "old_price": 255,
+      "blended": 17976,
+      "unmapped": 304615
+    },
+    "structure_preserved": true,
+    "certification": "certified endpoint",
+    "solver_wall_s": 0.25174975000845734,
+    "render_path": "renders/shop/k16-minimum_modeled_power.png"
+  },
+  {
+    "interface": "shop",
+    "candidate_count": 16,
+    "palette": "balanced",
+    "assignment": {
+      "canvas": "c08",
+      "product_surface": "c00",
+      "hero_surface": "c00",
+      "hero_ink": "c00",
+      "product_ink": "c00",
+      "action_ink": "c01",
+      "sale_surface": "c00",
+      "sale_ink": "c00",
+      "review_mark": "c10",
+      "old_price": "c00"
+    },
+    "hex": {
+      "canvas": "#3b3b3b",
+      "product_surface": "#ffffff",
+      "hero_surface": "#212529",
+      "hero_ink": "#ffffff",
+      "product_ink": "#212529",
+      "action_ink": "#000000",
+      "sale_surface": "#212529",
+      "sale_ink": "#ffffff",
+      "review_mark": "#997300",
+      "old_price": "#6c757d"
+    },
+    "objectives": [
+      573,
+      9902086,
+      36940
+    ],
+    "feasible": true,
+    "raw_worst_delta_e00": 35.496315714629986,
+    "scenario_worst_delta_e00": {
+      "normal": 35.757385906377124,
+      "protan_M100": 36.07140696025712,
+      "deutan_M100": 35.496315714629986,
+      "tritan_BRETTEL": 35.720656888049724,
+      "protan_M80": 35.9948093285605,
+      "deutan_M80": 35.53245574409419,
+      "protan_M50": 35.88306611493753,
+      "deutan_M50": 35.590330072504464,
+      "protan_BRETTEL": 35.87986807421953,
+      "deutan_BRETTEL": 35.6276524375298
+    },
+    "extended_worst_delta_e00": 35.496315714629986,
+    "scenario_floor_violations": {
+      "normal": [],
+      "protan_M100": [],
+      "deutan_M100": [],
+      "tritan_BRETTEL": [],
+      "protan_M80": [],
+      "deutan_M80": [],
+      "protan_M50": [],
+      "deutan_M50": [],
+      "protan_BRETTEL": [],
+      "deutan_BRETTEL": []
+    },
+    "contrast_ratios": {
+      "hero-title": 15.426285095510265,
+      "hero-subtitle": 4.9401104641470726,
+      "footer": 15.426285095510265,
+      "product-title-price": 15.426285095510265,
+      "struck-price": 4.689301797380369,
+      "product-action": 21.0,
+      "rating-stars": 4.368852291704684,
+      "sale-label": 15.426285095510265
+    },
+    "failed_wcag_contexts": [],
+    "fidelity_delta_e00": 9.902086236225825,
+    "approximated_power_mW_per_pixel": 0.0011483140372271089,
+    "modeled_full_render_mW_per_pixel": 0.0011476435134511092,
+    "observed_wcag": {
+      "hero-title": {
+        "minimum_observed": 15.426285095510265,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "hero-subtitle": {
+        "minimum_observed": 4.9401104641470726,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "footer": {
+        "minimum_observed": 15.426285095510265,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "product-title-price": {
+        "minimum_observed": 15.426285095510265,
+        "required": 4.5,
+        "samples": 16,
+        "passes": true
+      },
+      "struck-price": {
+        "minimum_observed": 4.689301797380369,
+        "required": 4.5,
+        "samples": 4,
+        "passes": true
+      },
+      "product-action": {
+        "minimum_observed": 21.0,
+        "required": 4.5,
+        "samples": 8,
+        "passes": true
+      },
+      "rating-stars": {
+        "minimum_observed": 4.368852291704684,
+        "required": 3,
+        "samples": 4,
+        "passes": true
+      },
+      "sale-label": {
+        "minimum_observed": 15.426285095510265,
+        "required": 4.5,
+        "samples": 4,
+        "passes": true
+      }
+    },
+    "pixel_counts": {
+      "canvas": 360380,
+      "product_surface": 162248,
+      "hero_surface": 370701,
+      "hero_ink": 5405,
+      "product_ink": 2525,
+      "action_ink": 1494,
+      "sale_surface": 2370,
+      "sale_ink": 212,
+      "review_mark": 640,
+      "old_price": 255,
+      "blended": 17976,
+      "unmapped": 304594
+    },
+    "structure_preserved": true,
+    "certification": "certified sample selection",
+    "solver_wall_s": 9.973795458005043,
+    "render_path": "renders/shop/k16-balanced.png"
+  },
+  {
+    "interface": "admin",
+    "candidate_count": 8,
+    "palette": "original",
+    "assignment": {
+      "canvas": "c00",
+      "title": "c00",
+      "breadcrumb": "c00",
+      "search_button": "c00",
+      "search_ink": "c00",
+      "primary": "c00",
+      "primary_ink": "c00",
+      "warning": "c00",
+      "warning_ink": "c00",
+      "success": "c00",
+      "success_ink": "c00",
+      "danger": "c00",
+      "danger_ink": "c00"
+    },
+    "hex": {
+      "canvas": "#ffffff",
+      "title": "#212529",
+      "breadcrumb": "#6c757d",
+      "search_button": "#0d6efd",
+      "search_ink": "#ffffff",
+      "primary": "#0d6efd",
+      "primary_ink": "#ffffff",
+      "warning": "#ffc107",
+      "warning_ink": "#ffffff",
+      "success": "#198754",
+      "success_ink": "#ffffff",
+      "danger": "#dc3545",
+      "danger_ink": "#ffffff"
+    },
+    "objectives": [
+      25,
+      0,
+      70199
+    ],
+    "feasible": false,
+    "raw_worst_delta_e00": 5.800637556246829,
+    "scenario_worst_delta_e00": {
+      "normal": 31.172659566646853,
+      "protan_M100": 11.715786256707714,
+      "deutan_M100": 11.776343940886553,
+      "tritan_BRETTEL": 5.800637556246829,
+      "protan_M80": 17.55312506889377,
+      "deutan_M80": 13.656081526086203,
+      "protan_M50": 31.38933968406514,
+      "deutan_M50": 26.94068330095288,
+      "protan_BRETTEL": 14.360335113239971,
+      "deutan_BRETTEL": 11.631261217250584
+    },
+    "extended_worst_delta_e00": 5.800637556246829,
+    "scenario_floor_violations": {
+      "normal": [],
+      "protan_M100": [],
+      "deutan_M100": [],
+      "tritan_BRETTEL": [],
+      "protan_M80": [],
+      "deutan_M80": [],
+      "protan_M50": [],
+      "deutan_M50": [],
+      "protan_BRETTEL": [],
+      "deutan_BRETTEL": []
+    },
+    "contrast_ratios": {
+      "title": 15.426285095510265,
+      "breadcrumb": 4.689301797380369,
+      "search-icon": 4.500782787406787,
+      "search-boundary-against-input": 4.500782787406787,
+      "primary-label": 4.500782787406787,
+      "primary-link": 4.739717992305132,
+      "warning-label": 1.6300483126171652,
+      "warning-link": 1.7360379080827808,
+      "success-label": 4.530800584587276,
+      "success-link": 4.7688800762742085,
+      "danger-label": 4.527516759217673,
+      "danger-link": 4.769675938282185
+    },
+    "failed_wcag_contexts": [
+      "warning-label",
+      "warning-link"
+    ],
+    "fidelity_delta_e00": 0.0,
+    "approximated_power_mW_per_pixel": 0.0021822398315437907,
+    "modeled_full_render_mW_per_pixel": 0.002182239831543792,
+    "observed_wcag": {
+      "title": {
+        "minimum_observed": 15.426285095510265,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "breadcrumb": {
+        "minimum_observed": 4.689301797380369,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "search-icon": {
+        "minimum_observed": 4.500782787406787,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "search-boundary-against-input": {
+        "minimum_observed": 4.500782787406787,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "primary-label": {
+        "minimum_observed": 4.500782787406787,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "primary-link": {
+        "minimum_observed": 4.739717992305132,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "warning-label": {
+        "minimum_observed": 1.6300483126171652,
+        "required": 4.5,
+        "samples": 1,
+        "passes": false
+      },
+      "warning-link": {
+        "minimum_observed": 1.7360379080827808,
+        "required": 4.5,
+        "samples": 1,
+        "passes": false
+      },
+      "success-label": {
+        "minimum_observed": 4.530800584587276,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "success-link": {
+        "minimum_observed": 4.7688800762742085,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "danger-label": {
+        "minimum_observed": 4.527516759217673,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "danger-link": {
+        "minimum_observed": 4.769675938282185,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      }
+    },
+    "pixel_counts": {
+      "canvas": 230447,
+      "title": 1822,
+      "breadcrumb": 127,
+      "search_button": 1295,
+      "search_ink": 36,
+      "primary": 12363,
+      "primary_ink": 314,
+      "warning": 12302,
+      "warning_ink": 337,
+      "success": 12253,
+      "success_ink": 339,
+      "danger": 12355,
+      "danger_ink": 319,
+      "blended": 40770,
+      "unmapped": 903721
+    },
+    "structure_preserved": true,
+    "render_path": "renders/admin/original.png",
+    "certification": "original baseline"
+  },
+  {
+    "interface": "admin",
+    "candidate_count": 8,
+    "palette": "minimum_deviation",
+    "assignment": {
+      "canvas": "c00",
+      "title": "c00",
+      "breadcrumb": "c00",
+      "search_button": "c00",
+      "search_ink": "c00",
+      "primary": "c00",
+      "primary_ink": "c00",
+      "warning": "c02",
+      "warning_ink": "c00",
+      "success": "c00",
+      "success_ink": "c00",
+      "danger": "c00",
+      "danger_ink": "c00"
+    },
+    "hex": {
+      "canvas": "#ffffff",
+      "title": "#212529",
+      "breadcrumb": "#6c757d",
+      "search_button": "#0d6efd",
+      "search_ink": "#ffffff",
+      "primary": "#0d6efd",
+      "primary_ink": "#ffffff",
+      "warning": "#7a5c00",
+      "warning_ink": "#ffffff",
+      "success": "#198754",
+      "success_ink": "#ffffff",
+      "danger": "#dc3545",
+      "danger_ink": "#ffffff"
+    },
+    "objectives": [
+      25,
+      2785624,
+      69881
+    ],
+    "feasible": true,
+    "raw_worst_delta_e00": 5.800637556246829,
+    "scenario_worst_delta_e00": {
+      "normal": 32.173923781382804,
+      "protan_M100": 11.715786256707714,
+      "deutan_M100": 11.776343940886553,
+      "tritan_BRETTEL": 5.800637556246829,
+      "protan_M80": 15.2509874730971,
+      "deutan_M80": 13.209858038374124,
+      "protan_M50": 18.764289320774807,
+      "deutan_M50": 18.4959939864771,
+      "protan_BRETTEL": 13.934327385889208,
+      "deutan_BRETTEL": 11.631261217250584
+    },
+    "extended_worst_delta_e00": 5.800637556246829,
+    "scenario_floor_violations": {
+      "normal": [],
+      "protan_M100": [],
+      "deutan_M100": [],
+      "tritan_BRETTEL": [],
+      "protan_M80": [],
+      "deutan_M80": [],
+      "protan_M50": [],
+      "deutan_M50": [],
+      "protan_BRETTEL": [],
+      "deutan_BRETTEL": []
+    },
+    "contrast_ratios": {
+      "title": 15.426285095510265,
+      "breadcrumb": 4.689301797380369,
+      "search-icon": 4.500782787406787,
+      "search-boundary-against-input": 4.500782787406787,
+      "primary-label": 4.500782787406787,
+      "primary-link": 4.739717992305132,
+      "warning-label": 6.253026986074784,
+      "warning-link": 6.537914377971143,
+      "success-label": 4.530800584587276,
+      "success-link": 4.7688800762742085,
+      "danger-label": 4.527516759217673,
+      "danger-link": 4.769675938282185
+    },
+    "failed_wcag_contexts": [],
+    "fidelity_delta_e00": 2.78562394415833,
+    "approximated_power_mW_per_pixel": 0.0021723682882976536,
+    "modeled_full_render_mW_per_pixel": 0.0021655317180029952,
+    "observed_wcag": {
+      "title": {
+        "minimum_observed": 15.426285095510265,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "breadcrumb": {
+        "minimum_observed": 4.689301797380369,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "search-icon": {
+        "minimum_observed": 4.500782787406787,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "search-boundary-against-input": {
+        "minimum_observed": 4.500782787406787,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "primary-label": {
+        "minimum_observed": 4.500782787406787,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "primary-link": {
+        "minimum_observed": 4.739717992305132,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "warning-label": {
+        "minimum_observed": 6.253026986074784,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "warning-link": {
+        "minimum_observed": 6.537914377971143,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "success-label": {
+        "minimum_observed": 4.530800584587276,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "success-link": {
+        "minimum_observed": 4.7688800762742085,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "danger-label": {
+        "minimum_observed": 4.527516759217673,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "danger-link": {
+        "minimum_observed": 4.769675938282185,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      }
+    },
+    "pixel_counts": {
+      "canvas": 230447,
+      "title": 1822,
+      "breadcrumb": 127,
+      "search_button": 1295,
+      "search_ink": 36,
+      "primary": 12363,
+      "primary_ink": 314,
+      "warning": 12302,
+      "warning_ink": 337,
+      "success": 12253,
+      "success_ink": 339,
+      "danger": 12355,
+      "danger_ink": 319,
+      "blended": 40770,
+      "unmapped": 903721
+    },
+    "structure_preserved": true,
+    "certification": "certified endpoint",
+    "solver_wall_s": 0.13897875000839122,
+    "render_path": "renders/admin/k8-minimum_deviation.png"
+  },
+  {
+    "interface": "admin",
+    "candidate_count": 8,
+    "palette": "maximum_separation",
+    "assignment": {
+      "canvas": "c01",
+      "title": "c04",
+      "breadcrumb": "c05",
+      "search_button": "c00",
+      "search_ink": "c00",
+      "primary": "c00",
+      "primary_ink": "c00",
+      "warning": "c04",
+      "warning_ink": "c03",
+      "success": "c07",
+      "success_ink": "c03",
+      "danger": "c04",
+      "danger_ink": "c00"
+    },
+    "hex": {
+      "canvas": "#000000",
+      "title": "#66737f",
+      "breadcrumb": "#9299a0",
+      "search_button": "#0d6efd",
+      "search_ink": "#ffffff",
+      "primary": "#0d6efd",
+      "primary_ink": "#ffffff",
+      "warning": "#f5b800",
+      "warning_ink": "#4c4c4c",
+      "success": "#baf2d8",
+      "success_ink": "#4c4c4c",
+      "danger": "#d12435",
+      "danger_ink": "#ffffff"
+    },
+    "objectives": [
+      259,
+      22253922,
+      51945
+    ],
+    "feasible": true,
+    "raw_worst_delta_e00": 25.51325039435833,
+    "scenario_worst_delta_e00": {
+      "normal": 35.34444056034146,
+      "protan_M100": 25.51325039435833,
+      "deutan_M100": 26.104106703544538,
+      "tritan_BRETTEL": 30.143706570199026,
+      "protan_M80": 25.9969465105274,
+      "deutan_M80": 26.70396239100104,
+      "protan_M50": 28.008757478078046,
+      "deutan_M50": 28.226931208321673,
+      "protan_BRETTEL": 25.04263509509451,
+      "deutan_BRETTEL": 26.17377557212201
+    },
+    "extended_worst_delta_e00": 25.04263509509451,
+    "scenario_floor_violations": {
+      "normal": [],
+      "protan_M100": [],
+      "deutan_M100": [],
+      "tritan_BRETTEL": [],
+      "protan_M80": [],
+      "deutan_M80": [],
+      "protan_M50": [],
+      "deutan_M50": [],
+      "protan_BRETTEL": [],
+      "deutan_BRETTEL": []
+    },
+    "contrast_ratios": {
+      "title": 4.323710821835023,
+      "breadcrumb": 7.286304629994801,
+      "search-icon": 4.500782787406787,
+      "search-boundary-against-input": 4.500782787406787,
+      "primary-label": 4.500782787406787,
+      "primary-link": 4.739717992305132,
+      "warning-label": 4.800242779100036,
+      "warning-link": 4.5103399194990175,
+      "success-label": 6.861860039434218,
+      "success-link": 6.432463572806071,
+      "danger-label": 5.230619607736719,
+      "danger-link": 5.497772540208801
+    },
+    "failed_wcag_contexts": [],
+    "fidelity_delta_e00": 22.253921193477556,
+    "approximated_power_mW_per_pixel": 0.00161482018791331,
+    "modeled_full_render_mW_per_pixel": 0.0016220774195555168,
+    "observed_wcag": {
+      "title": {
+        "minimum_observed": 4.323710821835023,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "breadcrumb": {
+        "minimum_observed": 7.286304629994801,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "search-icon": {
+        "minimum_observed": 4.500782787406787,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "search-boundary-against-input": {
+        "minimum_observed": 4.500782787406787,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "primary-label": {
+        "minimum_observed": 4.500782787406787,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "primary-link": {
+        "minimum_observed": 4.739717992305132,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "warning-label": {
+        "minimum_observed": 4.800242779100036,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "warning-link": {
+        "minimum_observed": 4.5103399194990175,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "success-label": {
+        "minimum_observed": 6.861860039434218,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "success-link": {
+        "minimum_observed": 6.432463572806071,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "danger-label": {
+        "minimum_observed": 5.230619607736719,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "danger-link": {
+        "minimum_observed": 5.497772540208801,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      }
+    },
+    "pixel_counts": {
+      "canvas": 230447,
+      "title": 1822,
+      "breadcrumb": 127,
+      "search_button": 1295,
+      "search_ink": 36,
+      "primary": 12363,
+      "primary_ink": 314,
+      "warning": 12302,
+      "warning_ink": 337,
+      "success": 12253,
+      "success_ink": 339,
+      "danger": 12355,
+      "danger_ink": 319,
+      "blended": 40770,
+      "unmapped": 903721
+    },
+    "structure_preserved": true,
+    "certification": "certified endpoint",
+    "solver_wall_s": 0.47650241600058507,
+    "render_path": "renders/admin/k8-maximum_separation.png"
+  },
+  {
+    "interface": "admin",
+    "candidate_count": 8,
+    "palette": "minimum_modeled_power",
+    "assignment": {
+      "canvas": "c01",
+      "title": "c04",
+      "breadcrumb": "c05",
+      "search_button": "c01",
+      "search_ink": "c05",
+      "primary": "c01",
+      "primary_ink": "c05",
+      "warning": "c01",
+      "warning_ink": "c05",
+      "success": "c01",
+      "success_ink": "c05",
+      "danger": "c01",
+      "danger_ink": "c05"
+    },
+    "hex": {
+      "canvas": "#000000",
+      "title": "#66737f",
+      "breadcrumb": "#9299a0",
+      "search_button": "#01193d",
+      "search_ink": "#999999",
+      "primary": "#01193d",
+      "primary_ink": "#999999",
+      "warning": "#3d2e00",
+      "warning_ink": "#999999",
+      "success": "#0a3420",
+      "success_ink": "#999999",
+      "danger": "#34090d",
+      "danger_ink": "#999999"
+    },
+    "objectives": [
+      15,
+      35342304,
+      50111
+    ],
+    "feasible": true,
+    "raw_worst_delta_e00": 4.688301747992574,
+    "scenario_worst_delta_e00": {
+      "normal": 18.019352696852543,
+      "protan_M100": 4.688301747992574,
+      "deutan_M100": 5.430385396455238,
+      "tritan_BRETTEL": 5.493435326910544,
+      "protan_M80": 6.430129609474195,
+      "deutan_M80": 7.66442132181098,
+      "protan_M50": 11.527054703939882,
+      "deutan_M50": 11.681031644182863,
+      "protan_BRETTEL": 4.229028984647245,
+      "deutan_BRETTEL": 5.470844357364499
+    },
+    "extended_worst_delta_e00": 4.229028984647245,
+    "scenario_floor_violations": {
+      "normal": [],
+      "protan_M100": [],
+      "deutan_M100": [],
+      "tritan_BRETTEL": [],
+      "protan_M80": [],
+      "deutan_M80": [],
+      "protan_M50": [],
+      "deutan_M50": [],
+      "protan_BRETTEL": [],
+      "deutan_BRETTEL": []
+    },
+    "contrast_ratios": {
+      "title": 4.323710821835023,
+      "breadcrumb": 7.286304629994801,
+      "search-icon": 6.103145736185092,
+      "search-boundary-against-input": 17.388031596953063,
+      "primary-label": 6.103145736185092,
+      "primary-link": 6.155355369420356,
+      "warning-label": 4.638089708344953,
+      "warning-link": 4.735331047137868,
+      "success-label": 4.833528816840354,
+      "success-link": 4.9266054978019715,
+      "danger-label": 6.1893855723551034,
+      "danger-link": 6.2392343441278655
+    },
+    "failed_wcag_contexts": [],
+    "fidelity_delta_e00": 35.34230563404343,
+    "approximated_power_mW_per_pixel": 0.001557775521000647,
+    "modeled_full_render_mW_per_pixel": 0.0015262753454436896,
+    "observed_wcag": {
+      "title": {
+        "minimum_observed": 4.323710821835023,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "breadcrumb": {
+        "minimum_observed": 7.286304629994801,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "search-icon": {
+        "minimum_observed": 6.103145736185092,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "search-boundary-against-input": {
+        "minimum_observed": 17.388031596953063,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "primary-label": {
+        "minimum_observed": 6.103145736185092,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "primary-link": {
+        "minimum_observed": 6.155355369420356,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "warning-label": {
+        "minimum_observed": 4.638089708344953,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "warning-link": {
+        "minimum_observed": 4.735331047137868,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "success-label": {
+        "minimum_observed": 4.833528816840354,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "success-link": {
+        "minimum_observed": 4.9266054978019715,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "danger-label": {
+        "minimum_observed": 6.1893855723551034,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "danger-link": {
+        "minimum_observed": 6.2392343441278655,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      }
+    },
+    "pixel_counts": {
+      "canvas": 230447,
+      "title": 1822,
+      "breadcrumb": 127,
+      "search_button": 1295,
+      "search_ink": 36,
+      "primary": 12363,
+      "primary_ink": 314,
+      "warning": 12302,
+      "warning_ink": 337,
+      "success": 12253,
+      "success_ink": 339,
+      "danger": 12355,
+      "danger_ink": 319,
+      "blended": 40770,
+      "unmapped": 903721
+    },
+    "structure_preserved": true,
+    "certification": "certified endpoint",
+    "solver_wall_s": 0.1589238330052467,
+    "render_path": "renders/admin/k8-minimum_modeled_power.png"
+  },
+  {
+    "interface": "admin",
+    "candidate_count": 8,
+    "palette": "balanced",
+    "assignment": {
+      "canvas": "c01",
+      "title": "c04",
+      "breadcrumb": "c05",
+      "search_button": "c00",
+      "search_ink": "c00",
+      "primary": "c00",
+      "primary_ink": "c00",
+      "warning": "c04",
+      "warning_ink": "c03",
+      "success": "c07",
+      "success_ink": "c03",
+      "danger": "c04",
+      "danger_ink": "c00"
+    },
+    "hex": {
+      "canvas": "#000000",
+      "title": "#66737f",
+      "breadcrumb": "#9299a0",
+      "search_button": "#0d6efd",
+      "search_ink": "#ffffff",
+      "primary": "#0d6efd",
+      "primary_ink": "#ffffff",
+      "warning": "#f5b800",
+      "warning_ink": "#4c4c4c",
+      "success": "#baf2d8",
+      "success_ink": "#4c4c4c",
+      "danger": "#d12435",
+      "danger_ink": "#ffffff"
+    },
+    "objectives": [
+      259,
+      22253922,
+      51945
+    ],
+    "feasible": true,
+    "raw_worst_delta_e00": 25.51325039435833,
+    "scenario_worst_delta_e00": {
+      "normal": 35.34444056034146,
+      "protan_M100": 25.51325039435833,
+      "deutan_M100": 26.104106703544538,
+      "tritan_BRETTEL": 30.143706570199026,
+      "protan_M80": 25.9969465105274,
+      "deutan_M80": 26.70396239100104,
+      "protan_M50": 28.008757478078046,
+      "deutan_M50": 28.226931208321673,
+      "protan_BRETTEL": 25.04263509509451,
+      "deutan_BRETTEL": 26.17377557212201
+    },
+    "extended_worst_delta_e00": 25.04263509509451,
+    "scenario_floor_violations": {
+      "normal": [],
+      "protan_M100": [],
+      "deutan_M100": [],
+      "tritan_BRETTEL": [],
+      "protan_M80": [],
+      "deutan_M80": [],
+      "protan_M50": [],
+      "deutan_M50": [],
+      "protan_BRETTEL": [],
+      "deutan_BRETTEL": []
+    },
+    "contrast_ratios": {
+      "title": 4.323710821835023,
+      "breadcrumb": 7.286304629994801,
+      "search-icon": 4.500782787406787,
+      "search-boundary-against-input": 4.500782787406787,
+      "primary-label": 4.500782787406787,
+      "primary-link": 4.739717992305132,
+      "warning-label": 4.800242779100036,
+      "warning-link": 4.5103399194990175,
+      "success-label": 6.861860039434218,
+      "success-link": 6.432463572806071,
+      "danger-label": 5.230619607736719,
+      "danger-link": 5.497772540208801
+    },
+    "failed_wcag_contexts": [],
+    "fidelity_delta_e00": 22.253921193477556,
+    "approximated_power_mW_per_pixel": 0.00161482018791331,
+    "modeled_full_render_mW_per_pixel": 0.0016220774195555168,
+    "observed_wcag": {
+      "title": {
+        "minimum_observed": 4.323710821835023,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "breadcrumb": {
+        "minimum_observed": 7.286304629994801,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "search-icon": {
+        "minimum_observed": 4.500782787406787,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "search-boundary-against-input": {
+        "minimum_observed": 4.500782787406787,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "primary-label": {
+        "minimum_observed": 4.500782787406787,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "primary-link": {
+        "minimum_observed": 4.739717992305132,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "warning-label": {
+        "minimum_observed": 4.800242779100036,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "warning-link": {
+        "minimum_observed": 4.5103399194990175,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "success-label": {
+        "minimum_observed": 6.861860039434218,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "success-link": {
+        "minimum_observed": 6.432463572806071,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "danger-label": {
+        "minimum_observed": 5.230619607736719,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "danger-link": {
+        "minimum_observed": 5.497772540208801,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      }
+    },
+    "pixel_counts": {
+      "canvas": 230447,
+      "title": 1822,
+      "breadcrumb": 127,
+      "search_button": 1295,
+      "search_ink": 36,
+      "primary": 12363,
+      "primary_ink": 314,
+      "warning": 12302,
+      "warning_ink": 337,
+      "success": 12253,
+      "success_ink": 339,
+      "danger": 12355,
+      "danger_ink": 319,
+      "blended": 40770,
+      "unmapped": 903721
+    },
+    "structure_preserved": true,
+    "certification": "certified sample selection",
+    "solver_wall_s": 3.0471537499979604,
+    "render_path": "renders/admin/k8-balanced.png"
+  },
+  {
+    "interface": "admin",
+    "candidate_count": 16,
+    "palette": "original",
+    "assignment": {
+      "canvas": "c00",
+      "title": "c00",
+      "breadcrumb": "c00",
+      "search_button": "c00",
+      "search_ink": "c00",
+      "primary": "c00",
+      "primary_ink": "c00",
+      "warning": "c00",
+      "warning_ink": "c00",
+      "success": "c00",
+      "success_ink": "c00",
+      "danger": "c00",
+      "danger_ink": "c00"
+    },
+    "hex": {
+      "canvas": "#ffffff",
+      "title": "#212529",
+      "breadcrumb": "#6c757d",
+      "search_button": "#0d6efd",
+      "search_ink": "#ffffff",
+      "primary": "#0d6efd",
+      "primary_ink": "#ffffff",
+      "warning": "#ffc107",
+      "warning_ink": "#ffffff",
+      "success": "#198754",
+      "success_ink": "#ffffff",
+      "danger": "#dc3545",
+      "danger_ink": "#ffffff"
+    },
+    "objectives": [
+      107,
+      0,
+      70199
+    ],
+    "feasible": false,
+    "raw_worst_delta_e00": 5.800637556246829,
+    "scenario_worst_delta_e00": {
+      "normal": 31.172659566646853,
+      "protan_M100": 11.715786256707714,
+      "deutan_M100": 11.776343940886553,
+      "tritan_BRETTEL": 5.800637556246829,
+      "protan_M80": 17.55312506889377,
+      "deutan_M80": 13.656081526086203,
+      "protan_M50": 31.38933968406514,
+      "deutan_M50": 26.94068330095288,
+      "protan_BRETTEL": 14.360335113239971,
+      "deutan_BRETTEL": 11.631261217250584
+    },
+    "extended_worst_delta_e00": 5.800637556246829,
+    "scenario_floor_violations": {
+      "normal": [],
+      "protan_M100": [],
+      "deutan_M100": [],
+      "tritan_BRETTEL": [],
+      "protan_M80": [],
+      "deutan_M80": [],
+      "protan_M50": [],
+      "deutan_M50": [],
+      "protan_BRETTEL": [],
+      "deutan_BRETTEL": []
+    },
+    "contrast_ratios": {
+      "title": 15.426285095510265,
+      "breadcrumb": 4.689301797380369,
+      "search-icon": 4.500782787406787,
+      "search-boundary-against-input": 4.500782787406787,
+      "primary-label": 4.500782787406787,
+      "primary-link": 4.739717992305132,
+      "warning-label": 1.6300483126171652,
+      "warning-link": 1.7360379080827808,
+      "success-label": 4.530800584587276,
+      "success-link": 4.7688800762742085,
+      "danger-label": 4.527516759217673,
+      "danger-link": 4.769675938282185
+    },
+    "failed_wcag_contexts": [
+      "warning-label",
+      "warning-link"
+    ],
+    "fidelity_delta_e00": 0.0,
+    "approximated_power_mW_per_pixel": 0.0021822398315437907,
+    "modeled_full_render_mW_per_pixel": 0.002182239831543792,
+    "observed_wcag": {
+      "title": {
+        "minimum_observed": 15.426285095510265,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "breadcrumb": {
+        "minimum_observed": 4.689301797380369,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "search-icon": {
+        "minimum_observed": 4.500782787406787,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "search-boundary-against-input": {
+        "minimum_observed": 4.500782787406787,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "primary-label": {
+        "minimum_observed": 4.500782787406787,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "primary-link": {
+        "minimum_observed": 4.739717992305132,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "warning-label": {
+        "minimum_observed": 1.6300483126171652,
+        "required": 4.5,
+        "samples": 1,
+        "passes": false
+      },
+      "warning-link": {
+        "minimum_observed": 1.7360379080827808,
+        "required": 4.5,
+        "samples": 1,
+        "passes": false
+      },
+      "success-label": {
+        "minimum_observed": 4.530800584587276,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "success-link": {
+        "minimum_observed": 4.7688800762742085,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "danger-label": {
+        "minimum_observed": 4.527516759217673,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "danger-link": {
+        "minimum_observed": 4.769675938282185,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      }
+    },
+    "pixel_counts": {
+      "canvas": 230447,
+      "title": 1822,
+      "breadcrumb": 127,
+      "search_button": 1295,
+      "search_ink": 36,
+      "primary": 12363,
+      "primary_ink": 314,
+      "warning": 12302,
+      "warning_ink": 337,
+      "success": 12253,
+      "success_ink": 339,
+      "danger": 12355,
+      "danger_ink": 319,
+      "blended": 40770,
+      "unmapped": 903721
+    },
+    "structure_preserved": true,
+    "render_path": "renders/admin/original.png",
+    "certification": "original baseline"
+  },
+  {
+    "interface": "admin",
+    "candidate_count": 16,
+    "palette": "minimum_deviation",
+    "assignment": {
+      "canvas": "c00",
+      "title": "c00",
+      "breadcrumb": "c00",
+      "search_button": "c00",
+      "search_ink": "c00",
+      "primary": "c00",
+      "primary_ink": "c00",
+      "warning": "c02",
+      "warning_ink": "c00",
+      "success": "c00",
+      "success_ink": "c00",
+      "danger": "c00",
+      "danger_ink": "c00"
+    },
+    "hex": {
+      "canvas": "#ffffff",
+      "title": "#212529",
+      "breadcrumb": "#6c757d",
+      "search_button": "#0d6efd",
+      "search_ink": "#ffffff",
+      "primary": "#0d6efd",
+      "primary_ink": "#ffffff",
+      "warning": "#7a5c00",
+      "warning_ink": "#ffffff",
+      "success": "#198754",
+      "success_ink": "#ffffff",
+      "danger": "#dc3545",
+      "danger_ink": "#ffffff"
+    },
+    "objectives": [
+      107,
+      2785624,
+      69881
+    ],
+    "feasible": true,
+    "raw_worst_delta_e00": 5.800637556246829,
+    "scenario_worst_delta_e00": {
+      "normal": 32.173923781382804,
+      "protan_M100": 11.715786256707714,
+      "deutan_M100": 11.776343940886553,
+      "tritan_BRETTEL": 5.800637556246829,
+      "protan_M80": 15.2509874730971,
+      "deutan_M80": 13.209858038374124,
+      "protan_M50": 18.764289320774807,
+      "deutan_M50": 18.4959939864771,
+      "protan_BRETTEL": 13.934327385889208,
+      "deutan_BRETTEL": 11.631261217250584
+    },
+    "extended_worst_delta_e00": 5.800637556246829,
+    "scenario_floor_violations": {
+      "normal": [],
+      "protan_M100": [],
+      "deutan_M100": [],
+      "tritan_BRETTEL": [],
+      "protan_M80": [],
+      "deutan_M80": [],
+      "protan_M50": [],
+      "deutan_M50": [],
+      "protan_BRETTEL": [],
+      "deutan_BRETTEL": []
+    },
+    "contrast_ratios": {
+      "title": 15.426285095510265,
+      "breadcrumb": 4.689301797380369,
+      "search-icon": 4.500782787406787,
+      "search-boundary-against-input": 4.500782787406787,
+      "primary-label": 4.500782787406787,
+      "primary-link": 4.739717992305132,
+      "warning-label": 6.253026986074784,
+      "warning-link": 6.537914377971143,
+      "success-label": 4.530800584587276,
+      "success-link": 4.7688800762742085,
+      "danger-label": 4.527516759217673,
+      "danger-link": 4.769675938282185
+    },
+    "failed_wcag_contexts": [],
+    "fidelity_delta_e00": 2.78562394415833,
+    "approximated_power_mW_per_pixel": 0.0021723682882976536,
+    "modeled_full_render_mW_per_pixel": 0.0021655317180029952,
+    "observed_wcag": {
+      "title": {
+        "minimum_observed": 15.426285095510265,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "breadcrumb": {
+        "minimum_observed": 4.689301797380369,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "search-icon": {
+        "minimum_observed": 4.500782787406787,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "search-boundary-against-input": {
+        "minimum_observed": 4.500782787406787,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "primary-label": {
+        "minimum_observed": 4.500782787406787,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "primary-link": {
+        "minimum_observed": 4.739717992305132,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "warning-label": {
+        "minimum_observed": 6.253026986074784,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "warning-link": {
+        "minimum_observed": 6.537914377971143,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "success-label": {
+        "minimum_observed": 4.530800584587276,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "success-link": {
+        "minimum_observed": 4.7688800762742085,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "danger-label": {
+        "minimum_observed": 4.527516759217673,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "danger-link": {
+        "minimum_observed": 4.769675938282185,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      }
+    },
+    "pixel_counts": {
+      "canvas": 230447,
+      "title": 1822,
+      "breadcrumb": 127,
+      "search_button": 1295,
+      "search_ink": 36,
+      "primary": 12363,
+      "primary_ink": 314,
+      "warning": 12302,
+      "warning_ink": 337,
+      "success": 12253,
+      "success_ink": 339,
+      "danger": 12355,
+      "danger_ink": 319,
+      "blended": 40770,
+      "unmapped": 903721
+    },
+    "structure_preserved": true,
+    "certification": "certified endpoint",
+    "solver_wall_s": 0.34883575000276323,
+    "render_path": "renders/admin/k16-minimum_deviation.png"
+  },
+  {
+    "interface": "admin",
+    "candidate_count": 16,
+    "palette": "maximum_separation",
+    "assignment": {
+      "canvas": "c04",
+      "title": "c00",
+      "breadcrumb": "c07",
+      "search_button": "c09",
+      "search_ink": "c00",
+      "primary": "c09",
+      "primary_ink": "c00",
+      "warning": "c04",
+      "warning_ink": "c03",
+      "success": "c15",
+      "success_ink": "c09",
+      "danger": "c09",
+      "danger_ink": "c00"
+    },
+    "hex": {
+      "canvas": "#737373",
+      "title": "#212529",
+      "breadcrumb": "#ffffff",
+      "search_button": "#01255b",
+      "search_ink": "#ffffff",
+      "primary": "#01255b",
+      "primary_ink": "#ffffff",
+      "warning": "#f5b800",
+      "warning_ink": "#4c4c4c",
+      "success": "#d4f7e7",
+      "success_ink": "#616161",
+      "danger": "#4e0e14",
+      "danger_ink": "#ffffff"
+    },
+    "objectives": [
+      1130,
+      23348736,
+      55143
+    ],
+    "feasible": true,
+    "raw_worst_delta_e00": 27.69118047902011,
+    "scenario_worst_delta_e00": {
+      "normal": 30.287177951471598,
+      "protan_M100": 28.004272042399027,
+      "deutan_M100": 27.69118047902011,
+      "tritan_BRETTEL": 28.240674605774743,
+      "protan_M80": 26.989835102146053,
+      "deutan_M80": 27.81645678096187,
+      "protan_M50": 27.866815378362,
+      "deutan_M50": 29.01834822783659,
+      "protan_BRETTEL": 27.6116634033096,
+      "deutan_BRETTEL": 27.938966663820846
+    },
+    "extended_worst_delta_e00": 26.989835102146053,
+    "scenario_floor_violations": {
+      "normal": [],
+      "protan_M100": [],
+      "deutan_M100": [],
+      "tritan_BRETTEL": [],
+      "protan_M80": [],
+      "deutan_M80": [],
+      "protan_M50": [],
+      "deutan_M50": [],
+      "protan_BRETTEL": [],
+      "deutan_BRETTEL": []
+    },
+    "contrast_ratios": {
+      "title": 3.2533462397791695,
+      "breadcrumb": 4.741667181590045,
+      "search-icon": 14.820210223663537,
+      "search-boundary-against-input": 14.820210223663537,
+      "primary-label": 14.820210223663537,
+      "primary-link": 15.063638486185033,
+      "warning-label": 4.800242779100036,
+      "warning-link": 4.5103399194990175,
+      "success-label": 5.3845078108846645,
+      "success-link": 5.045169147091196,
+      "danger-label": 15.0337529093006,
+      "danger-link": 15.275165774063298
+    },
+    "failed_wcag_contexts": [],
+    "fidelity_delta_e00": 23.348735108864926,
+    "approximated_power_mW_per_pixel": 0.001714257667323423,
+    "modeled_full_render_mW_per_pixel": 0.0017105987324116925,
+    "observed_wcag": {
+      "title": {
+        "minimum_observed": 3.2533462397791695,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "breadcrumb": {
+        "minimum_observed": 4.741667181590045,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "search-icon": {
+        "minimum_observed": 14.820210223663537,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "search-boundary-against-input": {
+        "minimum_observed": 14.820210223663537,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "primary-label": {
+        "minimum_observed": 14.820210223663537,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "primary-link": {
+        "minimum_observed": 15.063638486185033,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "warning-label": {
+        "minimum_observed": 4.800242779100036,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "warning-link": {
+        "minimum_observed": 4.5103399194990175,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "success-label": {
+        "minimum_observed": 5.3845078108846645,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "success-link": {
+        "minimum_observed": 5.045169147091196,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "danger-label": {
+        "minimum_observed": 15.0337529093006,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "danger-link": {
+        "minimum_observed": 15.275165774063298,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      }
+    },
+    "pixel_counts": {
+      "canvas": 230447,
+      "title": 1822,
+      "breadcrumb": 127,
+      "search_button": 1295,
+      "search_ink": 36,
+      "primary": 12363,
+      "primary_ink": 314,
+      "warning": 12302,
+      "warning_ink": 337,
+      "success": 12253,
+      "success_ink": 339,
+      "danger": 12355,
+      "danger_ink": 319,
+      "blended": 40770,
+      "unmapped": 903721
+    },
+    "structure_preserved": true,
+    "certification": "certified endpoint",
+    "solver_wall_s": 4.134652583001298,
+    "render_path": "renders/admin/k16-maximum_separation.png"
+  },
+  {
+    "interface": "admin",
+    "candidate_count": 16,
+    "palette": "minimum_modeled_power",
+    "assignment": {
+      "canvas": "c01",
+      "title": "c10",
+      "breadcrumb": "c11",
+      "search_button": "c08",
+      "search_ink": "c09",
+      "primary": "c08",
+      "primary_ink": "c10",
+      "warning": "c01",
+      "warning_ink": "c05",
+      "success": "c01",
+      "success_ink": "c05",
+      "danger": "c08",
+      "danger_ink": "c10"
+    },
+    "hex": {
+      "canvas": "#000000",
+      "title": "#56616b",
+      "breadcrumb": "#7e8890",
+      "search_button": "#000c1e",
+      "search_ink": "#616161",
+      "primary": "#000c1e",
+      "primary_ink": "#878787",
+      "warning": "#3d2e00",
+      "warning_ink": "#999999",
+      "success": "#0a3420",
+      "success_ink": "#999999",
+      "danger": "#1a0507",
+      "danger_ink": "#878787"
+    },
+    "objectives": [
+      5,
+      38007111,
+      50062
+    ],
+    "feasible": true,
+    "raw_worst_delta_e00": 1.4892554428158224,
+    "scenario_worst_delta_e00": {
+      "normal": 9.591338323822992,
+      "protan_M100": 1.4892554428158224,
+      "deutan_M100": 3.3406064521783465,
+      "tritan_BRETTEL": 5.875735512439307,
+      "protan_M80": 2.036954065949162,
+      "deutan_M80": 3.2181488765653605,
+      "protan_M50": 4.008783128937638,
+      "deutan_M50": 4.1577162300896795,
+      "protan_BRETTEL": 1.3811488055019845,
+      "deutan_BRETTEL": 3.2334951945720083
+    },
+    "extended_worst_delta_e00": 1.3811488055019845,
+    "scenario_floor_violations": {
+      "normal": [],
+      "protan_M100": [],
+      "deutan_M100": [],
+      "tritan_BRETTEL": [],
+      "protan_M80": [],
+      "deutan_M80": [],
+      "protan_M50": [],
+      "deutan_M50": [],
+      "protan_BRETTEL": [],
+      "deutan_BRETTEL": []
+    },
+    "contrast_ratios": {
+      "title": 3.317871756791938,
+      "breadcrumb": 5.81151106554702,
+      "search-icon": 3.1649900111280838,
+      "search-boundary-against-input": 19.601688839021993,
+      "primary-label": 5.456384396276082,
+      "primary-link": 5.469841265101428,
+      "warning-label": 4.638089708344953,
+      "warning-link": 4.735331047137868,
+      "success-label": 4.833528816840354,
+      "success-link": 4.9266054978019715,
+      "danger-label": 5.469850767866867,
+      "danger-link": 5.48406318261364
+    },
+    "failed_wcag_contexts": [],
+    "fidelity_delta_e00": 38.00710999267423,
+    "approximated_power_mW_per_pixel": 0.0015562288342611712,
+    "modeled_full_render_mW_per_pixel": 0.0015237333850175833,
+    "observed_wcag": {
+      "title": {
+        "minimum_observed": 3.317871756791938,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "breadcrumb": {
+        "minimum_observed": 5.81151106554702,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "search-icon": {
+        "minimum_observed": 3.1649900111280838,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "search-boundary-against-input": {
+        "minimum_observed": 19.601688839021993,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "primary-label": {
+        "minimum_observed": 5.456384396276082,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "primary-link": {
+        "minimum_observed": 5.469841265101428,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "warning-label": {
+        "minimum_observed": 4.638089708344953,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "warning-link": {
+        "minimum_observed": 4.735331047137868,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "success-label": {
+        "minimum_observed": 4.833528816840354,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "success-link": {
+        "minimum_observed": 4.9266054978019715,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "danger-label": {
+        "minimum_observed": 5.469850767866867,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "danger-link": {
+        "minimum_observed": 5.48406318261364,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      }
+    },
+    "pixel_counts": {
+      "canvas": 230447,
+      "title": 1822,
+      "breadcrumb": 127,
+      "search_button": 1295,
+      "search_ink": 36,
+      "primary": 12363,
+      "primary_ink": 314,
+      "warning": 12302,
+      "warning_ink": 337,
+      "success": 12253,
+      "success_ink": 339,
+      "danger": 12355,
+      "danger_ink": 319,
+      "blended": 40770,
+      "unmapped": 903721
+    },
+    "structure_preserved": true,
+    "certification": "certified endpoint",
+    "solver_wall_s": 0.30555095900490414,
+    "render_path": "renders/admin/k16-minimum_modeled_power.png"
+  },
+  {
+    "interface": "admin",
+    "candidate_count": 16,
+    "palette": "balanced",
+    "assignment": {
+      "canvas": "c11",
+      "title": "c00",
+      "breadcrumb": "c09",
+      "search_button": "c00",
+      "search_ink": "c00",
+      "primary": "c00",
+      "primary_ink": "c00",
+      "warning": "c04",
+      "warning_ink": "c03",
+      "success": "c08",
+      "success_ink": "c00",
+      "danger": "c00",
+      "danger_ink": "c00"
+    },
+    "hex": {
+      "canvas": "#adadad",
+      "title": "#212529",
+      "breadcrumb": "#363b3f",
+      "search_button": "#0d6efd",
+      "search_ink": "#ffffff",
+      "primary": "#0d6efd",
+      "primary_ink": "#ffffff",
+      "warning": "#f5b800",
+      "warning_ink": "#4c4c4c",
+      "success": "#051a10",
+      "success_ink": "#ffffff",
+      "danger": "#dc3545",
+      "danger_ink": "#ffffff"
+    },
+    "objectives": [
+      901,
+      10215458,
+      59875
+    ],
+    "feasible": true,
+    "raw_worst_delta_e00": 22.953727887462378,
+    "scenario_worst_delta_e00": {
+      "normal": 29.2629830777796,
+      "protan_M100": 24.825918808719525,
+      "deutan_M100": 23.376846754938253,
+      "tritan_BRETTEL": 22.953727887462378,
+      "protan_M80": 28.478360525966398,
+      "deutan_M80": 24.722863926252586,
+      "protan_M50": 28.713617072458717,
+      "deutan_M50": 26.953382906571445,
+      "protan_BRETTEL": 23.426581302141106,
+      "deutan_BRETTEL": 23.43794713131535
+    },
+    "extended_worst_delta_e00": 22.953727887462378,
+    "scenario_floor_violations": {
+      "normal": [],
+      "protan_M100": [],
+      "deutan_M100": [],
+      "tritan_BRETTEL": [],
+      "protan_M80": [],
+      "deutan_M80": [],
+      "protan_M50": [],
+      "deutan_M50": [],
+      "protan_BRETTEL": [],
+      "deutan_BRETTEL": []
+    },
+    "contrast_ratios": {
+      "title": 6.874027137939416,
+      "breadcrumb": 5.046715700166272,
+      "search-icon": 4.500782787406787,
+      "search-boundary-against-input": 4.500782787406787,
+      "primary-label": 4.500782787406787,
+      "primary-link": 4.739717992305132,
+      "warning-label": 4.800242779100036,
+      "warning-link": 4.5103399194990175,
+      "success-label": 18.077066940910374,
+      "success-link": 18.191288573521838,
+      "danger-label": 4.527516759217673,
+      "danger-link": 4.769675938282185
+    },
+    "failed_wcag_contexts": [],
+    "fidelity_delta_e00": 10.21545746725694,
+    "approximated_power_mW_per_pixel": 0.0018613038258449206,
+    "modeled_full_render_mW_per_pixel": 0.0018552417877662208,
+    "observed_wcag": {
+      "title": {
+        "minimum_observed": 6.874027137939416,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "breadcrumb": {
+        "minimum_observed": 5.046715700166272,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "search-icon": {
+        "minimum_observed": 4.500782787406787,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "search-boundary-against-input": {
+        "minimum_observed": 4.500782787406787,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "primary-label": {
+        "minimum_observed": 4.500782787406787,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "primary-link": {
+        "minimum_observed": 4.739717992305132,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "warning-label": {
+        "minimum_observed": 4.800242779100036,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "warning-link": {
+        "minimum_observed": 4.5103399194990175,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "success-label": {
+        "minimum_observed": 18.077066940910374,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "success-link": {
+        "minimum_observed": 18.191288573521838,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "danger-label": {
+        "minimum_observed": 4.527516759217673,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "danger-link": {
+        "minimum_observed": 4.769675938282185,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      }
+    },
+    "pixel_counts": {
+      "canvas": 230447,
+      "title": 1822,
+      "breadcrumb": 127,
+      "search_button": 1295,
+      "search_ink": 36,
+      "primary": 12363,
+      "primary_ink": 314,
+      "warning": 12302,
+      "warning_ink": 337,
+      "success": 12253,
+      "success_ink": 339,
+      "danger": 12355,
+      "danger_ink": 319,
+      "blended": 40770,
+      "unmapped": 903721
+    },
+    "structure_preserved": true,
+    "certification": "certified sample selection",
+    "solver_wall_s": 19.01493799999298,
+    "render_path": "renders/admin/k16-balanced.png"
+  }
+]

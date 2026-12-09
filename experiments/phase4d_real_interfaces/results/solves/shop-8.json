@@ -1,0 +1,1205 @@
+{
+  "instance": "shop-8",
+  "endpoint_calls": {
+    "minimum_deviation": {
+      "order": [
+        2,
+        1,
+        3
+      ],
+      "status": "OPTIMAL",
+      "certified": true,
+      "notes": [],
+      "wall_s": 0.10952049998741131,
+      "stages": [
+        {
+          "status": "OPTIMAL",
+          "incumbent": 1680428,
+          "bound": 1680428,
+          "gap_abs": 0,
+          "gap_rel": 0.0,
+          "calls": 1,
+          "raw_statuses": [
+            0
+          ],
+          "runtime_s": 0.011479125008918345,
+          "notes": []
+        },
+        {
+          "status": "OPTIMAL",
+          "incumbent": 100,
+          "bound": 100,
+          "gap_abs": 0,
+          "gap_rel": 0.0,
+          "calls": 7,
+          "raw_statuses": [
+            0,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "runtime_s": 0.023058082995703444,
+          "notes": []
+        },
+        {
+          "status": "OPTIMAL",
+          "incumbent": 64704,
+          "bound": 64704,
+          "gap_abs": 0,
+          "gap_rel": 0.0,
+          "calls": 1,
+          "raw_statuses": [
+            0
+          ],
+          "runtime_s": 0.003727165996679105,
+          "notes": []
+        }
+      ],
+      "point": {
+        "assignment": {
+          "canvas": "c00",
+          "product_surface": "c00",
+          "hero_surface": "c00",
+          "hero_ink": "c00",
+          "product_ink": "c00",
+          "action_ink": "c00",
+          "sale_surface": "c00",
+          "sale_ink": "c00",
+          "review_mark": "c03",
+          "old_price": "c00"
+        },
+        "hex": {
+          "canvas": "#ffffff",
+          "product_surface": "#ffffff",
+          "hero_surface": "#212529",
+          "hero_ink": "#ffffff",
+          "product_ink": "#212529",
+          "action_ink": "#212529",
+          "sale_surface": "#212529",
+          "sale_ink": "#ffffff",
+          "review_mark": "#b88a00",
+          "old_price": "#6c757d"
+        },
+        "objectives": [
+          100,
+          1680428,
+          64704
+        ],
+        "feasible": true,
+        "raw_worst_delta_e00": 26.95940673643932,
+        "scenario_worst_delta_e00": {
+          "normal": 27.141122534166094,
+          "protan_M100": 27.382681428632193,
+          "deutan_M100": 26.95940673643932,
+          "tritan_BRETTEL": 27.142243502475964,
+          "protan_M80": 27.330146937437974,
+          "deutan_M80": 26.990340652887248,
+          "protan_M50": 27.252187977496124,
+          "deutan_M50": 27.038129284281624,
+          "protan_BRETTEL": 27.262293098310966,
+          "deutan_BRETTEL": 27.052773474693307
+        },
+        "extended_worst_delta_e00": 26.95940673643932,
+        "scenario_floor_violations": {
+          "normal": [],
+          "protan_M100": [],
+          "deutan_M100": [],
+          "tritan_BRETTEL": [],
+          "protan_M80": [],
+          "deutan_M80": [],
+          "protan_M50": [],
+          "deutan_M50": [],
+          "protan_BRETTEL": [],
+          "deutan_BRETTEL": []
+        },
+        "contrast_ratios": {
+          "hero-title": 15.426285095510265,
+          "hero-subtitle": 4.9401104641470726,
+          "footer": 15.426285095510265,
+          "product-title-price": 15.426285095510265,
+          "struck-price": 4.689301797380369,
+          "product-action": 15.426285095510265,
+          "rating-stars": 3.146792957355418,
+          "sale-label": 15.426285095510265
+        },
+        "failed_wcag_contexts": [],
+        "fidelity_delta_e00": 1.680427885270312,
+        "approximated_power_mW_per_pixel": 0.002011405602743786
+      }
+    },
+    "maximum_separation": {
+      "order": [
+        1,
+        2,
+        3
+      ],
+      "status": "OPTIMAL",
+      "certified": true,
+      "notes": [],
+      "wall_s": 0.18709733401192352,
+      "stages": [
+        {
+          "status": "OPTIMAL",
+          "incumbent": 123,
+          "bound": 123,
+          "gap_abs": 0,
+          "gap_rel": 0.0,
+          "calls": 6,
+          "raw_statuses": [
+            0,
+            2,
+            0,
+            0,
+            2,
+            2
+          ],
+          "runtime_s": 0.10821799999393988,
+          "notes": []
+        },
+        {
+          "status": "OPTIMAL",
+          "incumbent": 2617606,
+          "bound": 2617606,
+          "gap_abs": 0,
+          "gap_rel": 0.0,
+          "calls": 1,
+          "raw_statuses": [
+            0
+          ],
+          "runtime_s": 0.003719792002812028,
+          "notes": []
+        },
+        {
+          "status": "OPTIMAL",
+          "incumbent": 64701,
+          "bound": 64701,
+          "gap_abs": 0,
+          "gap_rel": 0.0,
+          "calls": 1,
+          "raw_statuses": [
+            0
+          ],
+          "runtime_s": 0.004531333004706539,
+          "notes": []
+        }
+      ],
+      "point": {
+        "assignment": {
+          "canvas": "c00",
+          "product_surface": "c00",
+          "hero_surface": "c00",
+          "hero_ink": "c00",
+          "product_ink": "c00",
+          "action_ink": "c01",
+          "sale_surface": "c00",
+          "sale_ink": "c00",
+          "review_mark": "c03",
+          "old_price": "c00"
+        },
+        "hex": {
+          "canvas": "#ffffff",
+          "product_surface": "#ffffff",
+          "hero_surface": "#212529",
+          "hero_ink": "#ffffff",
+          "product_ink": "#212529",
+          "action_ink": "#000000",
+          "sale_surface": "#212529",
+          "sale_ink": "#ffffff",
+          "review_mark": "#b88a00",
+          "old_price": "#6c757d"
+        },
+        "objectives": [
+          123,
+          2617606,
+          64701
+        ],
+        "feasible": true,
+        "raw_worst_delta_e00": 34.297309744008075,
+        "scenario_worst_delta_e00": {
+          "normal": 35.757385906377124,
+          "protan_M100": 36.07140696025712,
+          "deutan_M100": 35.496315714629986,
+          "tritan_BRETTEL": 34.297309744008075,
+          "protan_M80": 35.9948093285605,
+          "deutan_M80": 35.53245574409419,
+          "protan_M50": 35.88306611493753,
+          "deutan_M50": 35.590330072504464,
+          "protan_BRETTEL": 35.87986807421953,
+          "deutan_BRETTEL": 35.6276524375298
+        },
+        "extended_worst_delta_e00": 34.297309744008075,
+        "scenario_floor_violations": {
+          "normal": [],
+          "protan_M100": [],
+          "deutan_M100": [],
+          "tritan_BRETTEL": [],
+          "protan_M80": [],
+          "deutan_M80": [],
+          "protan_M50": [],
+          "deutan_M50": [],
+          "protan_BRETTEL": [],
+          "deutan_BRETTEL": []
+        },
+        "contrast_ratios": {
+          "hero-title": 15.426285095510265,
+          "hero-subtitle": 4.9401104641470726,
+          "footer": 15.426285095510265,
+          "product-title-price": 15.426285095510265,
+          "struck-price": 4.689301797380369,
+          "product-action": 21.0,
+          "rating-stars": 3.146792957355418,
+          "sale-label": 15.426285095510265
+        },
+        "failed_wcag_contexts": [],
+        "fidelity_delta_e00": 2.617605545437289,
+        "approximated_power_mW_per_pixel": 0.002011320593397606
+      }
+    },
+    "minimum_modeled_power": {
+      "order": [
+        3,
+        1,
+        2
+      ],
+      "status": "OPTIMAL",
+      "certified": true,
+      "notes": [],
+      "wall_s": 0.11123633300303482,
+      "stages": [
+        {
+          "status": "OPTIMAL",
+          "incumbent": 21312,
+          "bound": 21312,
+          "gap_abs": 0,
+          "gap_rel": 0.0,
+          "calls": 1,
+          "raw_statuses": [
+            0
+          ],
+          "runtime_s": 0.005439375003334135,
+          "notes": []
+        },
+        {
+          "status": "OPTIMAL",
+          "incumbent": 0,
+          "bound": 0,
+          "gap_abs": 0,
+          "gap_rel": 0.0,
+          "calls": 8,
+          "raw_statuses": [
+            0,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "runtime_s": 0.031609207988367416,
+          "notes": []
+        },
+        {
+          "status": "OPTIMAL",
+          "incumbent": 41279315,
+          "bound": 41279315,
+          "gap_abs": 0,
+          "gap_rel": 0.0,
+          "calls": 1,
+          "raw_statuses": [
+            0
+          ],
+          "runtime_s": 0.0035608750040410087,
+          "notes": []
+        }
+      ],
+      "point": {
+        "assignment": {
+          "canvas": "c01",
+          "product_surface": "c01",
+          "hero_surface": "c01",
+          "hero_ink": "c05",
+          "product_ink": "c05",
+          "action_ink": "c05",
+          "sale_surface": "c01",
+          "sale_ink": "c05",
+          "review_mark": "c02",
+          "old_price": "c06"
+        },
+        "hex": {
+          "canvas": "#000000",
+          "product_surface": "#000000",
+          "hero_surface": "#000000",
+          "hero_ink": "#999999",
+          "product_ink": "#8e99a4",
+          "action_ink": "#8e99a4",
+          "sale_surface": "#000000",
+          "sale_ink": "#999999",
+          "review_mark": "#7a5c00",
+          "old_price": "#bbc0c4"
+        },
+        "objectives": [
+          0,
+          41279315,
+          21312
+        ],
+        "feasible": true,
+        "raw_worst_delta_e00": 0.0,
+        "scenario_worst_delta_e00": {
+          "normal": 0.0,
+          "protan_M100": 0.0,
+          "deutan_M100": 0.0,
+          "tritan_BRETTEL": 0.0,
+          "protan_M80": 0.0,
+          "deutan_M80": 0.0,
+          "protan_M50": 0.0,
+          "deutan_M50": 0.0,
+          "protan_BRETTEL": 0.0,
+          "deutan_BRETTEL": 0.0
+        },
+        "extended_worst_delta_e00": 0.0,
+        "scenario_floor_violations": {
+          "normal": [],
+          "protan_M100": [],
+          "deutan_M100": [],
+          "tritan_BRETTEL": [],
+          "protan_M80": [],
+          "deutan_M80": [],
+          "protan_M50": [],
+          "deutan_M50": [],
+          "protan_BRETTEL": [],
+          "deutan_BRETTEL": []
+        },
+        "contrast_ratios": {
+          "hero-title": 7.3709355625018365,
+          "hero-subtitle": 5.280822809644651,
+          "footer": 7.3709355625018365,
+          "product-title-price": 7.242716932293541,
+          "struck-price": 11.4499183168781,
+          "product-action": 7.242716932293541,
+          "rating-stars": 3.3583734800387197,
+          "sale-label": 7.3709355625018365
+        },
+        "failed_wcag_contexts": [],
+        "fidelity_delta_e00": 41.27931512461705,
+        "approximated_power_mW_per_pixel": 0.0006625391356123502
+      }
+    }
+  },
+  "epsilon_calls": [
+    {
+      "fractions": [
+        0.5,
+        0.5
+      ],
+      "budgets": [
+        21479872,
+        43008
+      ],
+      "weights": [
+        43392,
+        39598887
+      ],
+      "status": "OPTIMAL",
+      "certified": true,
+      "wall_s": 0.2305174170032842,
+      "notes": [],
+      "stages": [
+        {
+          "status": "OPTIMAL",
+          "incumbent": 123,
+          "bound": 123,
+          "gap_abs": 0,
+          "gap_rel": 0.0,
+          "calls": 8,
+          "raw_statuses": [
+            0,
+            0,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "runtime_s": 0.14450887498969678,
+          "notes": []
+        },
+        {
+          "status": "OPTIMAL",
+          "incumbent": 1855538075574,
+          "bound": 1855538075574,
+          "gap_abs": 0,
+          "gap_rel": 0.0,
+          "calls": 1,
+          "raw_statuses": [
+            0
+          ],
+          "runtime_s": 0.015020583989098668,
+          "notes": []
+        }
+      ],
+      "point": {
+        "assignment": {
+          "canvas": "c03",
+          "product_surface": "c00",
+          "hero_surface": "c00",
+          "hero_ink": "c00",
+          "product_ink": "c00",
+          "action_ink": "c01",
+          "sale_surface": "c00",
+          "sale_ink": "c00",
+          "review_mark": "c03",
+          "old_price": "c00"
+        },
+        "hex": {
+          "canvas": "#4c4c4c",
+          "product_surface": "#ffffff",
+          "hero_surface": "#212529",
+          "hero_ink": "#ffffff",
+          "product_ink": "#212529",
+          "action_ink": "#000000",
+          "sale_surface": "#212529",
+          "sale_ink": "#ffffff",
+          "review_mark": "#b88a00",
+          "old_price": "#6c757d"
+        },
+        "objectives": [
+          123,
+          8104064,
+          37978
+        ],
+        "feasible": true,
+        "raw_worst_delta_e00": 34.297309744008075,
+        "scenario_worst_delta_e00": {
+          "normal": 35.757385906377124,
+          "protan_M100": 36.07140696025712,
+          "deutan_M100": 35.496315714629986,
+          "tritan_BRETTEL": 34.297309744008075,
+          "protan_M80": 35.9948093285605,
+          "deutan_M80": 35.53245574409419,
+          "protan_M50": 35.88306611493753,
+          "deutan_M50": 35.590330072504464,
+          "protan_BRETTEL": 35.87986807421953,
+          "deutan_BRETTEL": 35.6276524375298
+        },
+        "extended_worst_delta_e00": 34.297309744008075,
+        "scenario_floor_violations": {
+          "normal": [],
+          "protan_M100": [],
+          "deutan_M100": [],
+          "tritan_BRETTEL": [],
+          "protan_M80": [],
+          "deutan_M80": [],
+          "protan_M50": [],
+          "deutan_M50": [],
+          "protan_BRETTEL": [],
+          "deutan_BRETTEL": []
+        },
+        "contrast_ratios": {
+          "hero-title": 15.426285095510265,
+          "hero-subtitle": 4.9401104641470726,
+          "footer": 15.426285095510265,
+          "product-title-price": 15.426285095510265,
+          "struck-price": 4.689301797380369,
+          "product-action": 21.0,
+          "rating-stars": 3.146792957355418,
+          "sale-label": 15.426285095510265
+        },
+        "failed_wcag_contexts": [],
+        "fidelity_delta_e00": 8.104063213742759,
+        "approximated_power_mW_per_pixel": 0.0011805978677128688
+      }
+    },
+    {
+      "fractions": [
+        0.25,
+        0.75
+      ],
+      "budgets": [
+        11580150,
+        53856
+      ],
+      "weights": [
+        43392,
+        39598887
+      ],
+      "status": "OPTIMAL",
+      "certified": true,
+      "wall_s": 0.12786945801053662,
+      "notes": [],
+      "stages": [
+        {
+          "status": "OPTIMAL",
+          "incumbent": 123,
+          "bound": 123,
+          "gap_abs": 0,
+          "gap_rel": 0.0,
+          "calls": 4,
+          "raw_statuses": [
+            0,
+            2,
+            0,
+            0
+          ],
+          "runtime_s": 0.04521783300151583,
+          "notes": []
+        },
+        {
+          "status": "OPTIMAL",
+          "incumbent": 1855538075574,
+          "bound": 1855538075574,
+          "gap_abs": 0,
+          "gap_rel": 0.0,
+          "calls": 1,
+          "raw_statuses": [
+            0
+          ],
+          "runtime_s": 0.013467665994539857,
+          "notes": []
+        }
+      ],
+      "point": {
+        "assignment": {
+          "canvas": "c03",
+          "product_surface": "c00",
+          "hero_surface": "c00",
+          "hero_ink": "c00",
+          "product_ink": "c00",
+          "action_ink": "c01",
+          "sale_surface": "c00",
+          "sale_ink": "c00",
+          "review_mark": "c03",
+          "old_price": "c00"
+        },
+        "hex": {
+          "canvas": "#4c4c4c",
+          "product_surface": "#ffffff",
+          "hero_surface": "#212529",
+          "hero_ink": "#ffffff",
+          "product_ink": "#212529",
+          "action_ink": "#000000",
+          "sale_surface": "#212529",
+          "sale_ink": "#ffffff",
+          "review_mark": "#b88a00",
+          "old_price": "#6c757d"
+        },
+        "objectives": [
+          123,
+          8104064,
+          37978
+        ],
+        "feasible": true,
+        "raw_worst_delta_e00": 34.297309744008075,
+        "scenario_worst_delta_e00": {
+          "normal": 35.757385906377124,
+          "protan_M100": 36.07140696025712,
+          "deutan_M100": 35.496315714629986,
+          "tritan_BRETTEL": 34.297309744008075,
+          "protan_M80": 35.9948093285605,
+          "deutan_M80": 35.53245574409419,
+          "protan_M50": 35.88306611493753,
+          "deutan_M50": 35.590330072504464,
+          "protan_BRETTEL": 35.87986807421953,
+          "deutan_BRETTEL": 35.6276524375298
+        },
+        "extended_worst_delta_e00": 34.297309744008075,
+        "scenario_floor_violations": {
+          "normal": [],
+          "protan_M100": [],
+          "deutan_M100": [],
+          "tritan_BRETTEL": [],
+          "protan_M80": [],
+          "deutan_M80": [],
+          "protan_M50": [],
+          "deutan_M50": [],
+          "protan_BRETTEL": [],
+          "deutan_BRETTEL": []
+        },
+        "contrast_ratios": {
+          "hero-title": 15.426285095510265,
+          "hero-subtitle": 4.9401104641470726,
+          "footer": 15.426285095510265,
+          "product-title-price": 15.426285095510265,
+          "struck-price": 4.689301797380369,
+          "product-action": 21.0,
+          "rating-stars": 3.146792957355418,
+          "sale-label": 15.426285095510265
+        },
+        "failed_wcag_contexts": [],
+        "fidelity_delta_e00": 8.104063213742759,
+        "approximated_power_mW_per_pixel": 0.0011805978677128688
+      }
+    },
+    {
+      "fractions": [
+        0.75,
+        0.25
+      ],
+      "budgets": [
+        31379593,
+        32160
+      ],
+      "weights": [
+        43392,
+        39598887
+      ],
+      "status": "OPTIMAL",
+      "certified": true,
+      "wall_s": 0.20687045900558587,
+      "notes": [],
+      "stages": [
+        {
+          "status": "OPTIMAL",
+          "incumbent": 88,
+          "bound": 88,
+          "gap_abs": 0,
+          "gap_rel": 0.0,
+          "calls": 5,
+          "raw_statuses": [
+            0,
+            2,
+            0,
+            2,
+            0
+          ],
+          "runtime_s": 0.1147432919970015,
+          "notes": []
+        },
+        {
+          "status": "OPTIMAL",
+          "incumbent": 2215391746695,
+          "bound": 2215391746695,
+          "gap_abs": 0,
+          "gap_rel": 0.0,
+          "calls": 1,
+          "raw_statuses": [
+            0
+          ],
+          "runtime_s": 0.01655991699954029,
+          "notes": []
+        }
+      ],
+      "point": {
+        "assignment": {
+          "canvas": "c03",
+          "product_surface": "c02",
+          "hero_surface": "c00",
+          "hero_ink": "c00",
+          "product_ink": "c05",
+          "action_ink": "c05",
+          "sale_surface": "c04",
+          "sale_ink": "c00",
+          "review_mark": "c00",
+          "old_price": "c07"
+        },
+        "hex": {
+          "canvas": "#4c4c4c",
+          "product_surface": "#262626",
+          "hero_surface": "#212529",
+          "hero_ink": "#ffffff",
+          "product_ink": "#8e99a4",
+          "action_ink": "#8e99a4",
+          "sale_surface": "#66737f",
+          "sale_ink": "#ffffff",
+          "review_mark": "#ffc107",
+          "old_price": "#ffffff"
+        },
+        "objectives": [
+          88,
+          28013446,
+          25249
+        ],
+        "feasible": true,
+        "raw_worst_delta_e00": 25.701315261789674,
+        "scenario_worst_delta_e00": {
+          "normal": 26.25762602540768,
+          "protan_M100": 25.701315261789674,
+          "deutan_M100": 26.359047377824815,
+          "tritan_BRETTEL": 26.113042560129728,
+          "protan_M80": 25.789520118079597,
+          "deutan_M80": 26.396006756964148,
+          "protan_M50": 25.929930008631022,
+          "deutan_M50": 26.354403506396427,
+          "protan_BRETTEL": 25.92735189162085,
+          "deutan_BRETTEL": 26.342775691230628
+        },
+        "extended_worst_delta_e00": 25.701315261789674,
+        "scenario_floor_violations": {
+          "normal": [],
+          "protan_M100": [],
+          "deutan_M100": [],
+          "tritan_BRETTEL": [],
+          "protan_M80": [],
+          "deutan_M80": [],
+          "protan_M50": [],
+          "deutan_M50": [],
+          "protan_BRETTEL": [],
+          "deutan_BRETTEL": []
+        },
+        "contrast_ratios": {
+          "hero-title": 15.426285095510265,
+          "hero-subtitle": 4.9401104641470726,
+          "footer": 15.426285095510265,
+          "product-title-price": 5.219422366434715,
+          "struck-price": 15.133529408889883,
+          "product-action": 5.219422366434715,
+          "rating-stars": 9.284098693119018,
+          "sale-label": 4.856939065847933
+        },
+        "failed_wcag_contexts": [],
+        "fidelity_delta_e00": 28.013445541777912,
+        "approximated_power_mW_per_pixel": 0.0007849114986513392
+      }
+    },
+    {
+      "fractions": [
+        0.75,
+        0.75
+      ],
+      "budgets": [
+        31379593,
+        53856
+      ],
+      "weights": [
+        43392,
+        39598887
+      ],
+      "status": "OPTIMAL",
+      "certified": true,
+      "wall_s": 0.24405187499360181,
+      "notes": [],
+      "stages": [
+        {
+          "status": "OPTIMAL",
+          "incumbent": 123,
+          "bound": 123,
+          "gap_abs": 0,
+          "gap_rel": 0.0,
+          "calls": 5,
+          "raw_statuses": [
+            0,
+            2,
+            0,
+            0,
+            2
+          ],
+          "runtime_s": 0.15816474999883212,
+          "notes": []
+        },
+        {
+          "status": "OPTIMAL",
+          "incumbent": 1855538075574,
+          "bound": 1855538075574,
+          "gap_abs": 0,
+          "gap_rel": 0.0,
+          "calls": 1,
+          "raw_statuses": [
+            0
+          ],
+          "runtime_s": 0.01439041699632071,
+          "notes": []
+        }
+      ],
+      "point": {
+        "assignment": {
+          "canvas": "c03",
+          "product_surface": "c00",
+          "hero_surface": "c00",
+          "hero_ink": "c00",
+          "product_ink": "c00",
+          "action_ink": "c01",
+          "sale_surface": "c00",
+          "sale_ink": "c00",
+          "review_mark": "c03",
+          "old_price": "c00"
+        },
+        "hex": {
+          "canvas": "#4c4c4c",
+          "product_surface": "#ffffff",
+          "hero_surface": "#212529",
+          "hero_ink": "#ffffff",
+          "product_ink": "#212529",
+          "action_ink": "#000000",
+          "sale_surface": "#212529",
+          "sale_ink": "#ffffff",
+          "review_mark": "#b88a00",
+          "old_price": "#6c757d"
+        },
+        "objectives": [
+          123,
+          8104064,
+          37978
+        ],
+        "feasible": true,
+        "raw_worst_delta_e00": 34.297309744008075,
+        "scenario_worst_delta_e00": {
+          "normal": 35.757385906377124,
+          "protan_M100": 36.07140696025712,
+          "deutan_M100": 35.496315714629986,
+          "tritan_BRETTEL": 34.297309744008075,
+          "protan_M80": 35.9948093285605,
+          "deutan_M80": 35.53245574409419,
+          "protan_M50": 35.88306611493753,
+          "deutan_M50": 35.590330072504464,
+          "protan_BRETTEL": 35.87986807421953,
+          "deutan_BRETTEL": 35.6276524375298
+        },
+        "extended_worst_delta_e00": 34.297309744008075,
+        "scenario_floor_violations": {
+          "normal": [],
+          "protan_M100": [],
+          "deutan_M100": [],
+          "tritan_BRETTEL": [],
+          "protan_M80": [],
+          "deutan_M80": [],
+          "protan_M50": [],
+          "deutan_M50": [],
+          "protan_BRETTEL": [],
+          "deutan_BRETTEL": []
+        },
+        "contrast_ratios": {
+          "hero-title": 15.426285095510265,
+          "hero-subtitle": 4.9401104641470726,
+          "footer": 15.426285095510265,
+          "product-title-price": 15.426285095510265,
+          "struck-price": 4.689301797380369,
+          "product-action": 21.0,
+          "rating-stars": 3.146792957355418,
+          "sale-label": 15.426285095510265
+        },
+        "failed_wcag_contexts": [],
+        "fidelity_delta_e00": 8.104063213742759,
+        "approximated_power_mW_per_pixel": 0.0011805978677128688
+      }
+    },
+    {
+      "fractions": [
+        0.25,
+        0.25
+      ],
+      "budgets": [
+        11580150,
+        32160
+      ],
+      "weights": [
+        43392,
+        39598887
+      ],
+      "status": "INFEASIBLE",
+      "certified": false,
+      "wall_s": 0.007522750005591661,
+      "notes": [],
+      "stages": [
+        {
+          "status": "INFEASIBLE",
+          "incumbent": null,
+          "bound": null,
+          "gap_abs": null,
+          "gap_rel": null,
+          "calls": 1,
+          "raw_statuses": [
+            2
+          ],
+          "runtime_s": 0.007485040987376124,
+          "notes": []
+        },
+        null
+      ],
+      "point": null
+    }
+  ],
+  "representatives": {
+    "minimum_deviation": {
+      "assignment": {
+        "canvas": "c00",
+        "product_surface": "c00",
+        "hero_surface": "c00",
+        "hero_ink": "c00",
+        "product_ink": "c00",
+        "action_ink": "c00",
+        "sale_surface": "c00",
+        "sale_ink": "c00",
+        "review_mark": "c03",
+        "old_price": "c00"
+      },
+      "hex": {
+        "canvas": "#ffffff",
+        "product_surface": "#ffffff",
+        "hero_surface": "#212529",
+        "hero_ink": "#ffffff",
+        "product_ink": "#212529",
+        "action_ink": "#212529",
+        "sale_surface": "#212529",
+        "sale_ink": "#ffffff",
+        "review_mark": "#b88a00",
+        "old_price": "#6c757d"
+      },
+      "objectives": [
+        100,
+        1680428,
+        64704
+      ],
+      "feasible": true,
+      "raw_worst_delta_e00": 26.95940673643932,
+      "scenario_worst_delta_e00": {
+        "normal": 27.141122534166094,
+        "protan_M100": 27.382681428632193,
+        "deutan_M100": 26.95940673643932,
+        "tritan_BRETTEL": 27.142243502475964,
+        "protan_M80": 27.330146937437974,
+        "deutan_M80": 26.990340652887248,
+        "protan_M50": 27.252187977496124,
+        "deutan_M50": 27.038129284281624,
+        "protan_BRETTEL": 27.262293098310966,
+        "deutan_BRETTEL": 27.052773474693307
+      },
+      "extended_worst_delta_e00": 26.95940673643932,
+      "scenario_floor_violations": {
+        "normal": [],
+        "protan_M100": [],
+        "deutan_M100": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "contrast_ratios": {
+        "hero-title": 15.426285095510265,
+        "hero-subtitle": 4.9401104641470726,
+        "footer": 15.426285095510265,
+        "product-title-price": 15.426285095510265,
+        "struck-price": 4.689301797380369,
+        "product-action": 15.426285095510265,
+        "rating-stars": 3.146792957355418,
+        "sale-label": 15.426285095510265
+      },
+      "failed_wcag_contexts": [],
+      "fidelity_delta_e00": 1.680427885270312,
+      "approximated_power_mW_per_pixel": 0.002011405602743786
+    },
+    "maximum_separation": {
+      "assignment": {
+        "canvas": "c00",
+        "product_surface": "c00",
+        "hero_surface": "c00",
+        "hero_ink": "c00",
+        "product_ink": "c00",
+        "action_ink": "c01",
+        "sale_surface": "c00",
+        "sale_ink": "c00",
+        "review_mark": "c03",
+        "old_price": "c00"
+      },
+      "hex": {
+        "canvas": "#ffffff",
+        "product_surface": "#ffffff",
+        "hero_surface": "#212529",
+        "hero_ink": "#ffffff",
+        "product_ink": "#212529",
+        "action_ink": "#000000",
+        "sale_surface": "#212529",
+        "sale_ink": "#ffffff",
+        "review_mark": "#b88a00",
+        "old_price": "#6c757d"
+      },
+      "objectives": [
+        123,
+        2617606,
+        64701
+      ],
+      "feasible": true,
+      "raw_worst_delta_e00": 34.297309744008075,
+      "scenario_worst_delta_e00": {
+        "normal": 35.757385906377124,
+        "protan_M100": 36.07140696025712,
+        "deutan_M100": 35.496315714629986,
+        "tritan_BRETTEL": 34.297309744008075,
+        "protan_M80": 35.9948093285605,
+        "deutan_M80": 35.53245574409419,
+        "protan_M50": 35.88306611493753,
+        "deutan_M50": 35.590330072504464,
+        "protan_BRETTEL": 35.87986807421953,
+        "deutan_BRETTEL": 35.6276524375298
+      },
+      "extended_worst_delta_e00": 34.297309744008075,
+      "scenario_floor_violations": {
+        "normal": [],
+        "protan_M100": [],
+        "deutan_M100": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "contrast_ratios": {
+        "hero-title": 15.426285095510265,
+        "hero-subtitle": 4.9401104641470726,
+        "footer": 15.426285095510265,
+        "product-title-price": 15.426285095510265,
+        "struck-price": 4.689301797380369,
+        "product-action": 21.0,
+        "rating-stars": 3.146792957355418,
+        "sale-label": 15.426285095510265
+      },
+      "failed_wcag_contexts": [],
+      "fidelity_delta_e00": 2.617605545437289,
+      "approximated_power_mW_per_pixel": 0.002011320593397606
+    },
+    "minimum_modeled_power": {
+      "assignment": {
+        "canvas": "c01",
+        "product_surface": "c01",
+        "hero_surface": "c01",
+        "hero_ink": "c05",
+        "product_ink": "c05",
+        "action_ink": "c05",
+        "sale_surface": "c01",
+        "sale_ink": "c05",
+        "review_mark": "c02",
+        "old_price": "c06"
+      },
+      "hex": {
+        "canvas": "#000000",
+        "product_surface": "#000000",
+        "hero_surface": "#000000",
+        "hero_ink": "#999999",
+        "product_ink": "#8e99a4",
+        "action_ink": "#8e99a4",
+        "sale_surface": "#000000",
+        "sale_ink": "#999999",
+        "review_mark": "#7a5c00",
+        "old_price": "#bbc0c4"
+      },
+      "objectives": [
+        0,
+        41279315,
+        21312
+      ],
+      "feasible": true,
+      "raw_worst_delta_e00": 0.0,
+      "scenario_worst_delta_e00": {
+        "normal": 0.0,
+        "protan_M100": 0.0,
+        "deutan_M100": 0.0,
+        "tritan_BRETTEL": 0.0,
+        "protan_M80": 0.0,
+        "deutan_M80": 0.0,
+        "protan_M50": 0.0,
+        "deutan_M50": 0.0,
+        "protan_BRETTEL": 0.0,
+        "deutan_BRETTEL": 0.0
+      },
+      "extended_worst_delta_e00": 0.0,
+      "scenario_floor_violations": {
+        "normal": [],
+        "protan_M100": [],
+        "deutan_M100": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "contrast_ratios": {
+        "hero-title": 7.3709355625018365,
+        "hero-subtitle": 5.280822809644651,
+        "footer": 7.3709355625018365,
+        "product-title-price": 7.242716932293541,
+        "struck-price": 11.4499183168781,
+        "product-action": 7.242716932293541,
+        "rating-stars": 3.3583734800387197,
+        "sale-label": 7.3709355625018365
+      },
+      "failed_wcag_contexts": [],
+      "fidelity_delta_e00": 41.27931512461705,
+      "approximated_power_mW_per_pixel": 0.0006625391356123502
+    },
+    "balanced": {
+      "assignment": {
+        "canvas": "c03",
+        "product_surface": "c00",
+        "hero_surface": "c00",
+        "hero_ink": "c00",
+        "product_ink": "c00",
+        "action_ink": "c01",
+        "sale_surface": "c00",
+        "sale_ink": "c00",
+        "review_mark": "c03",
+        "old_price": "c00"
+      },
+      "hex": {
+        "canvas": "#4c4c4c",
+        "product_surface": "#ffffff",
+        "hero_surface": "#212529",
+        "hero_ink": "#ffffff",
+        "product_ink": "#212529",
+        "action_ink": "#000000",
+        "sale_surface": "#212529",
+        "sale_ink": "#ffffff",
+        "review_mark": "#b88a00",
+        "old_price": "#6c757d"
+      },
+      "objectives": [
+        123,
+        8104064,
+        37978
+      ],
+      "feasible": true,
+      "raw_worst_delta_e00": 34.297309744008075,
+      "scenario_worst_delta_e00": {
+        "normal": 35.757385906377124,
+        "protan_M100": 36.07140696025712,
+        "deutan_M100": 35.496315714629986,
+        "tritan_BRETTEL": 34.297309744008075,
+        "protan_M80": 35.9948093285605,
+        "deutan_M80": 35.53245574409419,
+        "protan_M50": 35.88306611493753,
+        "deutan_M50": 35.590330072504464,
+        "protan_BRETTEL": 35.87986807421953,
+        "deutan_BRETTEL": 35.6276524375298
+      },
+      "extended_worst_delta_e00": 34.297309744008075,
+      "scenario_floor_violations": {
+        "normal": [],
+        "protan_M100": [],
+        "deutan_M100": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "contrast_ratios": {
+        "hero-title": 15.426285095510265,
+        "hero-subtitle": 4.9401104641470726,
+        "footer": 15.426285095510265,
+        "product-title-price": 15.426285095510265,
+        "struck-price": 4.689301797380369,
+        "product-action": 21.0,
+        "rating-stars": 3.146792957355418,
+        "sale-label": 15.426285095510265
+      },
+      "failed_wcag_contexts": [],
+      "fidelity_delta_e00": 8.104063213742759,
+      "approximated_power_mW_per_pixel": 0.0011805978677128688
+    }
+  },
+  "status": "complete",
+  "instance_sha256": "fad52300fd014e834e25c94889b8ace023a1f40584ce82c13460d168da1852ba",
+  "certified_sampled_front_size": 5,
+  "wall_s": 1.2316615830059163
+}

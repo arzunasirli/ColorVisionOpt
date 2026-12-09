@@ -1,0 +1,10 @@
+# Source attribution
+
+Both interface packages are copyright © 2013–2023 Start Bootstrap LLC. Their MIT license notices are retained in `shop/LICENSE` and `admin/LICENSE`. Source files under `dist/` are the unmodified package files used by the renderer. Both packages bundle Bootstrap CSS. These are upstream demonstration templates with sample content.
+
+- [Shop Homepage 5.0.6](https://github.com/StartBootstrap/startbootstrap-shop-homepage/tree/fb3a49020b840cdbcb0a588fdbda8fc019710a6f)
+- [SB Admin 7.0.7](https://github.com/StartBootstrap/startbootstrap-sb-admin/tree/adde34b9616b9840c4da756323131f59ac445090)
+
+The [source inventory](inventory.json) pins the npm package bytes, retained source files and original runtime URLs by SHA-256. Runtime assets are acquired into the ignored `runtime/` directory. Chromium resolves the original markup URLs from that directory. Bootstrap Icons and Bootstrap are MIT-licensed. Chart.js 2.8.0 carries an MIT source banner. SB Admin's Simple-DataTables 7.1.2 dependency declares LGPL-3.0 on npm and is downloaded as an unmodified separate asset. SB Admin uses Font Awesome Free 6.3.0 (Fonticons, Inc.) under its separate icon and code terms. The storefront's upstream Dummy Image placeholder is fetched at the template's original URL and retained locally. Its redistribution terms were not verified. [Font Awesome Free license](https://fontawesome.com/license/free)
+
+The public checkpoint keeps the 36 storefront PNGs and the two PDFs that embed them local because the generated placeholder's redistribution terms remain unverified. The [Dummy Image project](https://dummyimage.com/) identifies Russell Heimlich as the author and publishes the generator code under MIT. The numerical storefront results and acquisition instructions are included. The reproduction command creates the local storefront visuals. The published SB Admin screenshots depict Font Awesome Free icons by Fonticons, Inc. under CC BY 4.0, including simulated-color render variants. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)

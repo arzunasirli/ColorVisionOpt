@@ -1,0 +1,27 @@
+{
+  "browser": {
+    "chromium": "159.0.8154.6",
+    "revision": "1255",
+    "playwright": "1.65.3",
+    "viewport": {
+      "width": 1280,
+      "height": 960
+    },
+    "device_scale": 1,
+    "platform": "arm64",
+    "offlined_resources": true
+  },
+  "python": "3.13.11",
+  "scipy": "1.15.3",
+  "optimization_wall_limit_s": 300,
+  "optimization_wall_s": 33.28576633299235,
+  "design_sha256": "c9cbc7fc36137fb1ce410901719f9eda4c6b66275dac183b88d6939e48c69d01",
+  "annotations_sha256": "a3f85dab6fa86d7ce626e0707aa89795a54dceeda57c2c7c8fd0652791f7fa51",
+  "source_inventory_sha256": "4533fca320282501478726aa302715c45b2258078e31f12cb4a42dc0606265a1",
+  "completed_instances": [
+    "shop-8",
+    "admin-8",
+    "shop-16",
+    "admin-16"
+  ]
+}

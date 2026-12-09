@@ -1,0 +1,1450 @@
+{
+  "instance": "admin-16",
+  "endpoint_calls": {
+    "minimum_deviation": {
+      "order": [
+        2,
+        1,
+        3
+      ],
+      "status": "OPTIMAL",
+      "certified": true,
+      "notes": [],
+      "wall_s": 0.34883575000276323,
+      "stages": [
+        {
+          "status": "OPTIMAL",
+          "incumbent": 2785624,
+          "bound": 2785624,
+          "gap_abs": 0,
+          "gap_rel": 0.0,
+          "calls": 1,
+          "raw_statuses": [
+            0
+          ],
+          "runtime_s": 0.015473999999812804,
+          "notes": []
+        },
+        {
+          "status": "OPTIMAL",
+          "incumbent": 107,
+          "bound": 107,
+          "gap_abs": 0,
+          "gap_rel": 0.0,
+          "calls": 12,
+          "raw_statuses": [
+            0,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "runtime_s": 0.2238310830143746,
+          "notes": []
+        },
+        {
+          "status": "OPTIMAL",
+          "incumbent": 69881,
+          "bound": 69881,
+          "gap_abs": 0,
+          "gap_rel": 0.0,
+          "calls": 1,
+          "raw_statuses": [
+            0
+          ],
+          "runtime_s": 0.018247166997753084,
+          "notes": []
+        }
+      ],
+      "point": {
+        "assignment": {
+          "canvas": "c00",
+          "title": "c00",
+          "breadcrumb": "c00",
+          "search_button": "c00",
+          "search_ink": "c00",
+          "primary": "c00",
+          "primary_ink": "c00",
+          "warning": "c02",
+          "warning_ink": "c00",
+          "success": "c00",
+          "success_ink": "c00",
+          "danger": "c00",
+          "danger_ink": "c00"
+        },
+        "hex": {
+          "canvas": "#ffffff",
+          "title": "#212529",
+          "breadcrumb": "#6c757d",
+          "search_button": "#0d6efd",
+          "search_ink": "#ffffff",
+          "primary": "#0d6efd",
+          "primary_ink": "#ffffff",
+          "warning": "#7a5c00",
+          "warning_ink": "#ffffff",
+          "success": "#198754",
+          "success_ink": "#ffffff",
+          "danger": "#dc3545",
+          "danger_ink": "#ffffff"
+        },
+        "objectives": [
+          107,
+          2785624,
+          69881
+        ],
+        "feasible": true,
+        "raw_worst_delta_e00": 5.800637556246829,
+        "scenario_worst_delta_e00": {
+          "normal": 32.173923781382804,
+          "protan_M100": 11.715786256707714,
+          "deutan_M100": 11.776343940886553,
+          "tritan_BRETTEL": 5.800637556246829,
+          "protan_M80": 15.2509874730971,
+          "deutan_M80": 13.209858038374124,
+          "protan_M50": 18.764289320774807,
+          "deutan_M50": 18.4959939864771,
+          "protan_BRETTEL": 13.934327385889208,
+          "deutan_BRETTEL": 11.631261217250584
+        },
+        "extended_worst_delta_e00": 5.800637556246829,
+        "scenario_floor_violations": {
+          "normal": [],
+          "protan_M100": [],
+          "deutan_M100": [],
+          "tritan_BRETTEL": [],
+          "protan_M80": [],
+          "deutan_M80": [],
+          "protan_M50": [],
+          "deutan_M50": [],
+          "protan_BRETTEL": [],
+          "deutan_BRETTEL": []
+        },
+        "contrast_ratios": {
+          "title": 15.426285095510265,
+          "breadcrumb": 4.689301797380369,
+          "search-icon": 4.500782787406787,
+          "search-boundary-against-input": 4.500782787406787,
+          "primary-label": 4.500782787406787,
+          "primary-link": 4.739717992305132,
+          "warning-label": 6.253026986074784,
+          "warning-link": 6.537914377971143,
+          "success-label": 4.530800584587276,
+          "success-link": 4.7688800762742085,
+          "danger-label": 4.527516759217673,
+          "danger-link": 4.769675938282185
+        },
+        "failed_wcag_contexts": [],
+        "fidelity_delta_e00": 2.78562394415833,
+        "approximated_power_mW_per_pixel": 0.0021723682882976536
+      }
+    },
+    "maximum_separation": {
+      "order": [
+        1,
+        2,
+        3
+      ],
+      "status": "OPTIMAL",
+      "certified": true,
+      "notes": [],
+      "wall_s": 4.134652583001298,
+      "stages": [
+        {
+          "status": "OPTIMAL",
+          "incumbent": 1130,
+          "bound": 1130,
+          "gap_abs": 0,
+          "gap_rel": 0.0,
+          "calls": 10,
+          "raw_statuses": [
+            0,
+            2,
+            0,
+            0,
+            2,
+            2,
+            0,
+            0,
+            2,
+            2
+          ],
+          "runtime_s": 3.3888680419913726,
+          "notes": []
+        },
+        {
+          "status": "OPTIMAL",
+          "incumbent": 23348736,
+          "bound": 23348736,
+          "gap_abs": 0,
+          "gap_rel": 0.0,
+          "calls": 1,
+          "raw_statuses": [
+            0
+          ],
+          "runtime_s": 0.4027595410007052,
+          "notes": []
+        },
+        {
+          "status": "OPTIMAL",
+          "incumbent": 55143,
+          "bound": 55143,
+          "gap_abs": 0,
+          "gap_rel": 0.0,
+          "calls": 1,
+          "raw_statuses": [
+            0
+          ],
+          "runtime_s": 0.2506982920021983,
+          "notes": []
+        }
+      ],
+      "point": {
+        "assignment": {
+          "canvas": "c04",
+          "title": "c00",
+          "breadcrumb": "c07",
+          "search_button": "c09",
+          "search_ink": "c00",
+          "primary": "c09",
+          "primary_ink": "c00",
+          "warning": "c04",
+          "warning_ink": "c03",
+          "success": "c15",
+          "success_ink": "c09",
+          "danger": "c09",
+          "danger_ink": "c00"
+        },
+        "hex": {
+          "canvas": "#737373",
+          "title": "#212529",
+          "breadcrumb": "#ffffff",
+          "search_button": "#01255b",
+          "search_ink": "#ffffff",
+          "primary": "#01255b",
+          "primary_ink": "#ffffff",
+          "warning": "#f5b800",
+          "warning_ink": "#4c4c4c",
+          "success": "#d4f7e7",
+          "success_ink": "#616161",
+          "danger": "#4e0e14",
+          "danger_ink": "#ffffff"
+        },
+        "objectives": [
+          1130,
+          23348736,
+          55143
+        ],
+        "feasible": true,
+        "raw_worst_delta_e00": 27.69118047902011,
+        "scenario_worst_delta_e00": {
+          "normal": 30.287177951471598,
+          "protan_M100": 28.004272042399027,
+          "deutan_M100": 27.69118047902011,
+          "tritan_BRETTEL": 28.240674605774743,
+          "protan_M80": 26.989835102146053,
+          "deutan_M80": 27.81645678096187,
+          "protan_M50": 27.866815378362,
+          "deutan_M50": 29.01834822783659,
+          "protan_BRETTEL": 27.6116634033096,
+          "deutan_BRETTEL": 27.938966663820846
+        },
+        "extended_worst_delta_e00": 26.989835102146053,
+        "scenario_floor_violations": {
+          "normal": [],
+          "protan_M100": [],
+          "deutan_M100": [],
+          "tritan_BRETTEL": [],
+          "protan_M80": [],
+          "deutan_M80": [],
+          "protan_M50": [],
+          "deutan_M50": [],
+          "protan_BRETTEL": [],
+          "deutan_BRETTEL": []
+        },
+        "contrast_ratios": {
+          "title": 3.2533462397791695,
+          "breadcrumb": 4.741667181590045,
+          "search-icon": 14.820210223663537,
+          "search-boundary-against-input": 14.820210223663537,
+          "primary-label": 14.820210223663537,
+          "primary-link": 15.063638486185033,
+          "warning-label": 4.800242779100036,
+          "warning-link": 4.5103399194990175,
+          "success-label": 5.3845078108846645,
+          "success-link": 5.045169147091196,
+          "danger-label": 15.0337529093006,
+          "danger-link": 15.275165774063298
+        },
+        "failed_wcag_contexts": [],
+        "fidelity_delta_e00": 23.348735108864926,
+        "approximated_power_mW_per_pixel": 0.001714257667323423
+      }
+    },
+    "minimum_modeled_power": {
+      "order": [
+        3,
+        1,
+        2
+      ],
+      "status": "OPTIMAL",
+      "certified": true,
+      "notes": [],
+      "wall_s": 0.30555095900490414,
+      "stages": [
+        {
+          "status": "OPTIMAL",
+          "incumbent": 50062,
+          "bound": 50062,
+          "gap_abs": 0,
+          "gap_rel": 0.0,
+          "calls": 1,
+          "raw_statuses": [
+            0
+          ],
+          "runtime_s": 0.017283666995353997,
+          "notes": []
+        },
+        {
+          "status": "OPTIMAL",
+          "incumbent": 5,
+          "bound": 5,
+          "gap_abs": 0,
+          "gap_rel": 0.0,
+          "calls": 12,
+          "raw_statuses": [
+            0,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "runtime_s": 0.17026466700190213,
+          "notes": []
+        },
+        {
+          "status": "OPTIMAL",
+          "incumbent": 38007111,
+          "bound": 38007111,
+          "gap_abs": 0,
+          "gap_rel": 0.0,
+          "calls": 1,
+          "raw_statuses": [
+            0
+          ],
+          "runtime_s": 0.019236292006098665,
+          "notes": []
+        }
+      ],
+      "point": {
+        "assignment": {
+          "canvas": "c01",
+          "title": "c10",
+          "breadcrumb": "c11",
+          "search_button": "c08",
+          "search_ink": "c09",
+          "primary": "c08",
+          "primary_ink": "c10",
+          "warning": "c01",
+          "warning_ink": "c05",
+          "success": "c01",
+          "success_ink": "c05",
+          "danger": "c08",
+          "danger_ink": "c10"
+        },
+        "hex": {
+          "canvas": "#000000",
+          "title": "#56616b",
+          "breadcrumb": "#7e8890",
+          "search_button": "#000c1e",
+          "search_ink": "#616161",
+          "primary": "#000c1e",
+          "primary_ink": "#878787",
+          "warning": "#3d2e00",
+          "warning_ink": "#999999",
+          "success": "#0a3420",
+          "success_ink": "#999999",
+          "danger": "#1a0507",
+          "danger_ink": "#878787"
+        },
+        "objectives": [
+          5,
+          38007111,
+          50062
+        ],
+        "feasible": true,
+        "raw_worst_delta_e00": 1.4892554428158224,
+        "scenario_worst_delta_e00": {
+          "normal": 9.591338323822992,
+          "protan_M100": 1.4892554428158224,
+          "deutan_M100": 3.3406064521783465,
+          "tritan_BRETTEL": 5.875735512439307,
+          "protan_M80": 2.036954065949162,
+          "deutan_M80": 3.2181488765653605,
+          "protan_M50": 4.008783128937638,
+          "deutan_M50": 4.1577162300896795,
+          "protan_BRETTEL": 1.3811488055019845,
+          "deutan_BRETTEL": 3.2334951945720083
+        },
+        "extended_worst_delta_e00": 1.3811488055019845,
+        "scenario_floor_violations": {
+          "normal": [],
+          "protan_M100": [],
+          "deutan_M100": [],
+          "tritan_BRETTEL": [],
+          "protan_M80": [],
+          "deutan_M80": [],
+          "protan_M50": [],
+          "deutan_M50": [],
+          "protan_BRETTEL": [],
+          "deutan_BRETTEL": []
+        },
+        "contrast_ratios": {
+          "title": 3.317871756791938,
+          "breadcrumb": 5.81151106554702,
+          "search-icon": 3.1649900111280838,
+          "search-boundary-against-input": 19.601688839021993,
+          "primary-label": 5.456384396276082,
+          "primary-link": 5.469841265101428,
+          "warning-label": 4.638089708344953,
+          "warning-link": 4.735331047137868,
+          "success-label": 4.833528816840354,
+          "success-link": 4.9266054978019715,
+          "danger-label": 5.469850767866867,
+          "danger-link": 5.48406318261364
+        },
+        "failed_wcag_contexts": [],
+        "fidelity_delta_e00": 38.00710999267423,
+        "approximated_power_mW_per_pixel": 0.0015562288342611712
+      }
+    }
+  },
+  "epsilon_calls": [
+    {
+      "fractions": [
+        0.5,
+        0.5
+      ],
+      "budgets": [
+        20396368,
+        59972
+      ],
+      "weights": [
+        19819,
+        35221487
+      ],
+      "status": "OPTIMAL",
+      "certified": true,
+      "wall_s": 4.382535917000496,
+      "notes": [],
+      "stages": [
+        {
+          "status": "OPTIMAL",
+          "incumbent": 1119,
+          "bound": 1119,
+          "gap_abs": 0,
+          "gap_rel": 0.0,
+          "calls": 11,
+          "raw_statuses": [
+            0,
+            2,
+            0,
+            0,
+            2,
+            2,
+            2,
+            2,
+            2,
+            0,
+            2
+          ],
+          "runtime_s": 4.023020916007226,
+          "notes": []
+        },
+        {
+          "status": "OPTIMAL",
+          "incumbent": 2393994569144,
+          "bound": 2393994569144,
+          "gap_abs": 0,
+          "gap_rel": 0.0,
+          "calls": 1,
+          "raw_statuses": [
+            0
+          ],
+          "runtime_s": 0.26476274999731686,
+          "notes": []
+        }
+      ],
+      "point": {
+        "assignment": {
+          "canvas": "c10",
+          "title": "c00",
+          "breadcrumb": "c08",
+          "search_button": "c10",
+          "search_ink": "c00",
+          "primary": "c10",
+          "primary_ink": "c00",
+          "warning": "c00",
+          "warning_ink": "c03",
+          "success": "c15",
+          "success_ink": "c09",
+          "danger": "c10",
+          "danger_ink": "c00"
+        },
+        "hex": {
+          "canvas": "#878787",
+          "title": "#212529",
+          "breadcrumb": "#131416",
+          "search_button": "#013e98",
+          "search_ink": "#ffffff",
+          "primary": "#013e98",
+          "primary_ink": "#ffffff",
+          "warning": "#ffc107",
+          "warning_ink": "#4c4c4c",
+          "success": "#d4f7e7",
+          "success_ink": "#616161",
+          "danger": "#821721",
+          "danger_ink": "#ffffff"
+        },
+        "objectives": [
+          1119,
+          19861014,
+          56794
+        ],
+        "feasible": true,
+        "raw_worst_delta_e00": 27.467020514766663,
+        "scenario_worst_delta_e00": {
+          "normal": 31.33561426145448,
+          "protan_M100": 27.533944090221944,
+          "deutan_M100": 27.467020514766663,
+          "tritan_BRETTEL": 28.614565865819483,
+          "protan_M80": 27.82372041045302,
+          "deutan_M80": 27.657151532612314,
+          "protan_M50": 29.003387152697375,
+          "deutan_M50": 28.301709929617697,
+          "protan_BRETTEL": 27.016981868066182,
+          "deutan_BRETTEL": 27.435150722155473
+        },
+        "extended_worst_delta_e00": 27.016981868066182,
+        "scenario_floor_violations": {
+          "normal": [],
+          "protan_M100": [],
+          "deutan_M100": [],
+          "tritan_BRETTEL": [],
+          "protan_M80": [],
+          "deutan_M80": [],
+          "protan_M50": [],
+          "deutan_M50": [],
+          "protan_BRETTEL": [],
+          "deutan_BRETTEL": []
+        },
+        "contrast_ratios": {
+          "title": 4.294106593513713,
+          "breadcrumb": 5.130721794068523,
+          "search-icon": 9.795963731101194,
+          "search-boundary-against-input": 9.795963731101194,
+          "primary-label": 9.795963731101194,
+          "primary-link": 10.122345002063852,
+          "warning-label": 5.268201005310816,
+          "warning-link": 4.946563735303797,
+          "success-label": 5.3845078108846645,
+          "success-link": 5.045169147091196,
+          "danger-label": 10.030162905639965,
+          "danger-link": 10.361869972690512
+        },
+        "failed_wcag_contexts": [],
+        "fidelity_delta_e00": 19.861014099077796,
+        "approximated_power_mW_per_pixel": 0.0017655408549844163
+      }
+    },
+    {
+      "fractions": [
+        0.25,
+        0.75
+      ],
+      "budgets": [
+        11590996,
+        64926
+      ],
+      "weights": [
+        19819,
+        35221487
+      ],
+      "status": "OPTIMAL",
+      "certified": true,
+      "wall_s": 2.8500397500029067,
+      "notes": [],
+      "stages": [
+        {
+          "status": "OPTIMAL",
+          "incumbent": 901,
+          "bound": 901,
+          "gap_abs": 0,
+          "gap_rel": 0.0,
+          "calls": 10,
+          "raw_statuses": [
+            0,
+            2,
+            0,
+            2,
+            0,
+            2,
+            2,
+            2,
+            0,
+            2
+          ],
+          "runtime_s": 2.550098791005439,
+          "notes": []
+        },
+        {
+          "status": "OPTIMAL",
+          "incumbent": 2311346696227,
+          "bound": 2311346696227,
+          "gap_abs": 0,
+          "gap_rel": 0.0,
+          "calls": 1,
+          "raw_statuses": [
+            0
+          ],
+          "runtime_s": 0.208948125000461,
+          "notes": []
+        }
+      ],
+      "point": {
+        "assignment": {
+          "canvas": "c11",
+          "title": "c00",
+          "breadcrumb": "c09",
+          "search_button": "c00",
+          "search_ink": "c00",
+          "primary": "c00",
+          "primary_ink": "c00",
+          "warning": "c04",
+          "warning_ink": "c03",
+          "success": "c08",
+          "success_ink": "c00",
+          "danger": "c00",
+          "danger_ink": "c00"
+        },
+        "hex": {
+          "canvas": "#adadad",
+          "title": "#212529",
+          "breadcrumb": "#363b3f",
+          "search_button": "#0d6efd",
+          "search_ink": "#ffffff",
+          "primary": "#0d6efd",
+          "primary_ink": "#ffffff",
+          "warning": "#f5b800",
+          "warning_ink": "#4c4c4c",
+          "success": "#051a10",
+          "success_ink": "#ffffff",
+          "danger": "#dc3545",
+          "danger_ink": "#ffffff"
+        },
+        "objectives": [
+          901,
+          10215458,
+          59875
+        ],
+        "feasible": true,
+        "raw_worst_delta_e00": 22.953727887462378,
+        "scenario_worst_delta_e00": {
+          "normal": 29.2629830777796,
+          "protan_M100": 24.825918808719525,
+          "deutan_M100": 23.376846754938253,
+          "tritan_BRETTEL": 22.953727887462378,
+          "protan_M80": 28.478360525966398,
+          "deutan_M80": 24.722863926252586,
+          "protan_M50": 28.713617072458717,
+          "deutan_M50": 26.953382906571445,
+          "protan_BRETTEL": 23.426581302141106,
+          "deutan_BRETTEL": 23.43794713131535
+        },
+        "extended_worst_delta_e00": 22.953727887462378,
+        "scenario_floor_violations": {
+          "normal": [],
+          "protan_M100": [],
+          "deutan_M100": [],
+          "tritan_BRETTEL": [],
+          "protan_M80": [],
+          "deutan_M80": [],
+          "protan_M50": [],
+          "deutan_M50": [],
+          "protan_BRETTEL": [],
+          "deutan_BRETTEL": []
+        },
+        "contrast_ratios": {
+          "title": 6.874027137939416,
+          "breadcrumb": 5.046715700166272,
+          "search-icon": 4.500782787406787,
+          "search-boundary-against-input": 4.500782787406787,
+          "primary-label": 4.500782787406787,
+          "primary-link": 4.739717992305132,
+          "warning-label": 4.800242779100036,
+          "warning-link": 4.5103399194990175,
+          "success-label": 18.077066940910374,
+          "success-link": 18.191288573521838,
+          "danger-label": 4.527516759217673,
+          "danger-link": 4.769675938282185
+        },
+        "failed_wcag_contexts": [],
+        "fidelity_delta_e00": 10.21545746725694,
+        "approximated_power_mW_per_pixel": 0.0018613038258449206
+      }
+    },
+    {
+      "fractions": [
+        0.75,
+        0.25
+      ],
+      "budgets": [
+        29201739,
+        55017
+      ],
+      "weights": [
+        19819,
+        35221487
+      ],
+      "status": "OPTIMAL",
+      "certified": true,
+      "wall_s": 1.509469959011767,
+      "notes": [],
+      "stages": [
+        {
+          "status": "OPTIMAL",
+          "incumbent": 1130,
+          "bound": 1130,
+          "gap_abs": 0,
+          "gap_rel": 0.0,
+          "calls": 10,
+          "raw_statuses": [
+            0,
+            2,
+            0,
+            0,
+            2,
+            0,
+            2,
+            0,
+            2,
+            0
+          ],
+          "runtime_s": 1.2611923749936977,
+          "notes": []
+        },
+        {
+          "status": "OPTIMAL",
+          "incumbent": 2505555559564,
+          "bound": 2505555559564,
+          "gap_abs": 0,
+          "gap_rel": 0.0,
+          "calls": 1,
+          "raw_statuses": [
+            0
+          ],
+          "runtime_s": 0.15807508300349582,
+          "notes": []
+        }
+      ],
+      "point": {
+        "assignment": {
+          "canvas": "c04",
+          "title": "c08",
+          "breadcrumb": "c07",
+          "search_button": "c08",
+          "search_ink": "c00",
+          "primary": "c09",
+          "primary_ink": "c11",
+          "warning": "c11",
+          "warning_ink": "c08",
+          "success": "c15",
+          "success_ink": "c09",
+          "danger": "c09",
+          "danger_ink": "c11"
+        },
+        "hex": {
+          "canvas": "#737373",
+          "title": "#121417",
+          "breadcrumb": "#ffffff",
+          "search_button": "#000c1e",
+          "search_ink": "#ffffff",
+          "primary": "#01255b",
+          "primary_ink": "#adadad",
+          "warning": "#d6a100",
+          "warning_ink": "#3b3b3b",
+          "success": "#d4f7e7",
+          "success_ink": "#616161",
+          "danger": "#4e0e14",
+          "danger_ink": "#adadad"
+        },
+        "objectives": [
+          1130,
+          28648015,
+          55017
+        ],
+        "feasible": true,
+        "raw_worst_delta_e00": 27.69118047902011,
+        "scenario_worst_delta_e00": {
+          "normal": 30.287177951471598,
+          "protan_M100": 28.004272042399027,
+          "deutan_M100": 27.69118047902011,
+          "tritan_BRETTEL": 28.240674605774743,
+          "protan_M80": 26.989835102146053,
+          "deutan_M80": 27.81645678096187,
+          "protan_M50": 27.866815378362,
+          "deutan_M50": 29.01834822783659,
+          "protan_BRETTEL": 27.6116634033096,
+          "deutan_BRETTEL": 27.938966663820846
+        },
+        "extended_worst_delta_e00": 26.989835102146053,
+        "scenario_floor_violations": {
+          "normal": [],
+          "protan_M100": [],
+          "deutan_M100": [],
+          "tritan_BRETTEL": [],
+          "protan_M80": [],
+          "deutan_M80": [],
+          "protan_M50": [],
+          "deutan_M50": [],
+          "protan_BRETTEL": [],
+          "deutan_BRETTEL": []
+        },
+        "contrast_ratios": {
+          "title": 3.891231431578754,
+          "breadcrumb": 4.741667181590045,
+          "search-icon": 19.601688839021993,
+          "search-boundary-against-input": 19.601688839021993,
+          "primary-label": 6.603957248079149,
+          "primary-link": 6.7124300574661095,
+          "warning-label": 4.7779234914898625,
+          "warning-link": 4.500252082449743,
+          "success-label": 5.3845078108846645,
+          "success-link": 5.045169147091196,
+          "danger-label": 6.6991129000776235,
+          "danger-link": 6.806687638490144
+        },
+        "failed_wcag_contexts": [],
+        "fidelity_delta_e00": 28.648013175992332,
+        "approximated_power_mW_per_pixel": 0.0017103105112460694
+      }
+    },
+    {
+      "fractions": [
+        0.75,
+        0.75
+      ],
+      "budgets": [
+        29201739,
+        64926
+      ],
+      "weights": [
+        19819,
+        35221487
+      ],
+      "status": "OPTIMAL",
+      "certified": true,
+      "wall_s": 4.37251762500091,
+      "notes": [],
+      "stages": [
+        {
+          "status": "OPTIMAL",
+          "incumbent": 1130,
+          "bound": 1130,
+          "gap_abs": 0,
+          "gap_rel": 0.0,
+          "calls": 12,
+          "raw_statuses": [
+            0,
+            2,
+            0,
+            0,
+            0,
+            2,
+            2,
+            2,
+            0,
+            2,
+            2,
+            2
+          ],
+          "runtime_s": 3.6401372919935966,
+          "notes": []
+        },
+        {
+          "status": "OPTIMAL",
+          "incumbent": 2404967056425,
+          "bound": 2404967056425,
+          "gap_abs": 0,
+          "gap_rel": 0.0,
+          "calls": 1,
+          "raw_statuses": [
+            0
+          ],
+          "runtime_s": 0.6416883339988999,
+          "notes": []
+        }
+      ],
+      "point": {
+        "assignment": {
+          "canvas": "c04",
+          "title": "c00",
+          "breadcrumb": "c07",
+          "search_button": "c09",
+          "search_ink": "c00",
+          "primary": "c09",
+          "primary_ink": "c00",
+          "warning": "c04",
+          "warning_ink": "c03",
+          "success": "c15",
+          "success_ink": "c09",
+          "danger": "c09",
+          "danger_ink": "c00"
+        },
+        "hex": {
+          "canvas": "#737373",
+          "title": "#212529",
+          "breadcrumb": "#ffffff",
+          "search_button": "#01255b",
+          "search_ink": "#ffffff",
+          "primary": "#01255b",
+          "primary_ink": "#ffffff",
+          "warning": "#f5b800",
+          "warning_ink": "#4c4c4c",
+          "success": "#d4f7e7",
+          "success_ink": "#616161",
+          "danger": "#4e0e14",
+          "danger_ink": "#ffffff"
+        },
+        "objectives": [
+          1130,
+          23348736,
+          55143
+        ],
+        "feasible": true,
+        "raw_worst_delta_e00": 27.69118047902011,
+        "scenario_worst_delta_e00": {
+          "normal": 30.287177951471598,
+          "protan_M100": 28.004272042399027,
+          "deutan_M100": 27.69118047902011,
+          "tritan_BRETTEL": 28.240674605774743,
+          "protan_M80": 26.989835102146053,
+          "deutan_M80": 27.81645678096187,
+          "protan_M50": 27.866815378362,
+          "deutan_M50": 29.01834822783659,
+          "protan_BRETTEL": 27.6116634033096,
+          "deutan_BRETTEL": 27.938966663820846
+        },
+        "extended_worst_delta_e00": 26.989835102146053,
+        "scenario_floor_violations": {
+          "normal": [],
+          "protan_M100": [],
+          "deutan_M100": [],
+          "tritan_BRETTEL": [],
+          "protan_M80": [],
+          "deutan_M80": [],
+          "protan_M50": [],
+          "deutan_M50": [],
+          "protan_BRETTEL": [],
+          "deutan_BRETTEL": []
+        },
+        "contrast_ratios": {
+          "title": 3.2533462397791695,
+          "breadcrumb": 4.741667181590045,
+          "search-icon": 14.820210223663537,
+          "search-boundary-against-input": 14.820210223663537,
+          "primary-label": 14.820210223663537,
+          "primary-link": 15.063638486185033,
+          "warning-label": 4.800242779100036,
+          "warning-link": 4.5103399194990175,
+          "success-label": 5.3845078108846645,
+          "success-link": 5.045169147091196,
+          "danger-label": 15.0337529093006,
+          "danger-link": 15.275165774063298
+        },
+        "failed_wcag_contexts": [],
+        "fidelity_delta_e00": 23.348735108864926,
+        "approximated_power_mW_per_pixel": 0.001714257667323423
+      }
+    },
+    {
+      "fractions": [
+        0.25,
+        0.25
+      ],
+      "budgets": [
+        11590996,
+        55017
+      ],
+      "weights": [
+        19819,
+        35221487
+      ],
+      "status": "OPTIMAL",
+      "certified": true,
+      "wall_s": 1.103946499992162,
+      "notes": [],
+      "stages": [
+        {
+          "status": "OPTIMAL",
+          "incumbent": 364,
+          "bound": 364,
+          "gap_abs": 0,
+          "gap_rel": 0.0,
+          "calls": 10,
+          "raw_statuses": [
+            0,
+            2,
+            2,
+            2,
+            0,
+            0,
+            2,
+            2,
+            2,
+            2
+          ],
+          "runtime_s": 0.8420295840041945,
+          "notes": []
+        },
+        {
+          "status": "OPTIMAL",
+          "incumbent": 2143602363161,
+          "bound": 2143602363161,
+          "gap_abs": 0,
+          "gap_rel": 0.0,
+          "calls": 1,
+          "raw_statuses": [
+            0
+          ],
+          "runtime_s": 0.16119749999779742,
+          "notes": []
+        }
+      ],
+      "point": {
+        "assignment": {
+          "canvas": "c04",
+          "title": "c00",
+          "breadcrumb": "c07",
+          "search_button": "c00",
+          "search_ink": "c00",
+          "primary": "c00",
+          "primary_ink": "c00",
+          "warning": "c02",
+          "warning_ink": "c00",
+          "success": "c01",
+          "success_ink": "c00",
+          "danger": "c00",
+          "danger_ink": "c00"
+        },
+        "hex": {
+          "canvas": "#737373",
+          "title": "#212529",
+          "breadcrumb": "#ffffff",
+          "search_button": "#0d6efd",
+          "search_ink": "#ffffff",
+          "primary": "#0d6efd",
+          "primary_ink": "#ffffff",
+          "warning": "#7a5c00",
+          "warning_ink": "#ffffff",
+          "success": "#0a3420",
+          "success_ink": "#ffffff",
+          "danger": "#dc3545",
+          "danger_ink": "#ffffff"
+        },
+        "objectives": [
+          364,
+          10728067,
+          54824
+        ],
+        "feasible": true,
+        "raw_worst_delta_e00": 12.353197760037288,
+        "scenario_worst_delta_e00": {
+          "normal": 24.340652461350434,
+          "protan_M100": 12.353197760037288,
+          "deutan_M100": 12.858148616776159,
+          "tritan_BRETTEL": 18.397943965652544,
+          "protan_M80": 15.456902030395053,
+          "deutan_M80": 13.209858038374124,
+          "protan_M50": 22.15128166052208,
+          "deutan_M50": 19.595889688187018,
+          "protan_BRETTEL": 13.52050855192225,
+          "deutan_BRETTEL": 12.697679241261282
+        },
+        "extended_worst_delta_e00": 12.353197760037288,
+        "scenario_floor_violations": {
+          "normal": [],
+          "protan_M100": [],
+          "deutan_M100": [],
+          "tritan_BRETTEL": [],
+          "protan_M80": [],
+          "deutan_M80": [],
+          "protan_M50": [],
+          "deutan_M50": [],
+          "protan_BRETTEL": [],
+          "deutan_BRETTEL": []
+        },
+        "contrast_ratios": {
+          "title": 3.2533462397791695,
+          "breadcrumb": 4.741667181590045,
+          "search-icon": 4.500782787406787,
+          "search-boundary-against-input": 4.500782787406787,
+          "primary-label": 4.500782787406787,
+          "primary-link": 4.739717992305132,
+          "warning-label": 6.253026986074784,
+          "warning-link": 6.537914377971143,
+          "success-label": 13.77085775515788,
+          "success-link": 14.036035802587525,
+          "danger-label": 4.527516759217673,
+          "danger-link": 4.769675938282185
+        },
+        "failed_wcag_contexts": [],
+        "fidelity_delta_e00": 10.728067035853334,
+        "approximated_power_mW_per_pixel": 0.001704289515299297
+      }
+    }
+  ],
+  "representatives": {
+    "minimum_deviation": {
+      "assignment": {
+        "canvas": "c00",
+        "title": "c00",
+        "breadcrumb": "c00",
+        "search_button": "c00",
+        "search_ink": "c00",
+        "primary": "c00",
+        "primary_ink": "c00",
+        "warning": "c02",
+        "warning_ink": "c00",
+        "success": "c00",
+        "success_ink": "c00",
+        "danger": "c00",
+        "danger_ink": "c00"
+      },
+      "hex": {
+        "canvas": "#ffffff",
+        "title": "#212529",
+        "breadcrumb": "#6c757d",
+        "search_button": "#0d6efd",
+        "search_ink": "#ffffff",
+        "primary": "#0d6efd",
+        "primary_ink": "#ffffff",
+        "warning": "#7a5c00",
+        "warning_ink": "#ffffff",
+        "success": "#198754",
+        "success_ink": "#ffffff",
+        "danger": "#dc3545",
+        "danger_ink": "#ffffff"
+      },
+      "objectives": [
+        107,
+        2785624,
+        69881
+      ],
+      "feasible": true,
+      "raw_worst_delta_e00": 5.800637556246829,
+      "scenario_worst_delta_e00": {
+        "normal": 32.173923781382804,
+        "protan_M100": 11.715786256707714,
+        "deutan_M100": 11.776343940886553,
+        "tritan_BRETTEL": 5.800637556246829,
+        "protan_M80": 15.2509874730971,
+        "deutan_M80": 13.209858038374124,
+        "protan_M50": 18.764289320774807,
+        "deutan_M50": 18.4959939864771,
+        "protan_BRETTEL": 13.934327385889208,
+        "deutan_BRETTEL": 11.631261217250584
+      },
+      "extended_worst_delta_e00": 5.800637556246829,
+      "scenario_floor_violations": {
+        "normal": [],
+        "protan_M100": [],
+        "deutan_M100": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "contrast_ratios": {
+        "title": 15.426285095510265,
+        "breadcrumb": 4.689301797380369,
+        "search-icon": 4.500782787406787,
+        "search-boundary-against-input": 4.500782787406787,
+        "primary-label": 4.500782787406787,
+        "primary-link": 4.739717992305132,
+        "warning-label": 6.253026986074784,
+        "warning-link": 6.537914377971143,
+        "success-label": 4.530800584587276,
+        "success-link": 4.7688800762742085,
+        "danger-label": 4.527516759217673,
+        "danger-link": 4.769675938282185
+      },
+      "failed_wcag_contexts": [],
+      "fidelity_delta_e00": 2.78562394415833,
+      "approximated_power_mW_per_pixel": 0.0021723682882976536
+    },
+    "maximum_separation": {
+      "assignment": {
+        "canvas": "c04",
+        "title": "c00",
+        "breadcrumb": "c07",
+        "search_button": "c09",
+        "search_ink": "c00",
+        "primary": "c09",
+        "primary_ink": "c00",
+        "warning": "c04",
+        "warning_ink": "c03",
+        "success": "c15",
+        "success_ink": "c09",
+        "danger": "c09",
+        "danger_ink": "c00"
+      },
+      "hex": {
+        "canvas": "#737373",
+        "title": "#212529",
+        "breadcrumb": "#ffffff",
+        "search_button": "#01255b",
+        "search_ink": "#ffffff",
+        "primary": "#01255b",
+        "primary_ink": "#ffffff",
+        "warning": "#f5b800",
+        "warning_ink": "#4c4c4c",
+        "success": "#d4f7e7",
+        "success_ink": "#616161",
+        "danger": "#4e0e14",
+        "danger_ink": "#ffffff"
+      },
+      "objectives": [
+        1130,
+        23348736,
+        55143
+      ],
+      "feasible": true,
+      "raw_worst_delta_e00": 27.69118047902011,
+      "scenario_worst_delta_e00": {
+        "normal": 30.287177951471598,
+        "protan_M100": 28.004272042399027,
+        "deutan_M100": 27.69118047902011,
+        "tritan_BRETTEL": 28.240674605774743,
+        "protan_M80": 26.989835102146053,
+        "deutan_M80": 27.81645678096187,
+        "protan_M50": 27.866815378362,
+        "deutan_M50": 29.01834822783659,
+        "protan_BRETTEL": 27.6116634033096,
+        "deutan_BRETTEL": 27.938966663820846
+      },
+      "extended_worst_delta_e00": 26.989835102146053,
+      "scenario_floor_violations": {
+        "normal": [],
+        "protan_M100": [],
+        "deutan_M100": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "contrast_ratios": {
+        "title": 3.2533462397791695,
+        "breadcrumb": 4.741667181590045,
+        "search-icon": 14.820210223663537,
+        "search-boundary-against-input": 14.820210223663537,
+        "primary-label": 14.820210223663537,
+        "primary-link": 15.063638486185033,
+        "warning-label": 4.800242779100036,
+        "warning-link": 4.5103399194990175,
+        "success-label": 5.3845078108846645,
+        "success-link": 5.045169147091196,
+        "danger-label": 15.0337529093006,
+        "danger-link": 15.275165774063298
+      },
+      "failed_wcag_contexts": [],
+      "fidelity_delta_e00": 23.348735108864926,
+      "approximated_power_mW_per_pixel": 0.001714257667323423
+    },
+    "minimum_modeled_power": {
+      "assignment": {
+        "canvas": "c01",
+        "title": "c10",
+        "breadcrumb": "c11",
+        "search_button": "c08",
+        "search_ink": "c09",
+        "primary": "c08",
+        "primary_ink": "c10",
+        "warning": "c01",
+        "warning_ink": "c05",
+        "success": "c01",
+        "success_ink": "c05",
+        "danger": "c08",
+        "danger_ink": "c10"
+      },
+      "hex": {
+        "canvas": "#000000",
+        "title": "#56616b",
+        "breadcrumb": "#7e8890",
+        "search_button": "#000c1e",
+        "search_ink": "#616161",
+        "primary": "#000c1e",
+        "primary_ink": "#878787",
+        "warning": "#3d2e00",
+        "warning_ink": "#999999",
+        "success": "#0a3420",
+        "success_ink": "#999999",
+        "danger": "#1a0507",
+        "danger_ink": "#878787"
+      },
+      "objectives": [
+        5,
+        38007111,
+        50062
+      ],
+      "feasible": true,
+      "raw_worst_delta_e00": 1.4892554428158224,
+      "scenario_worst_delta_e00": {
+        "normal": 9.591338323822992,
+        "protan_M100": 1.4892554428158224,
+        "deutan_M100": 3.3406064521783465,
+        "tritan_BRETTEL": 5.875735512439307,
+        "protan_M80": 2.036954065949162,
+        "deutan_M80": 3.2181488765653605,
+        "protan_M50": 4.008783128937638,
+        "deutan_M50": 4.1577162300896795,
+        "protan_BRETTEL": 1.3811488055019845,
+        "deutan_BRETTEL": 3.2334951945720083
+      },
+      "extended_worst_delta_e00": 1.3811488055019845,
+      "scenario_floor_violations": {
+        "normal": [],
+        "protan_M100": [],
+        "deutan_M100": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "contrast_ratios": {
+        "title": 3.317871756791938,
+        "breadcrumb": 5.81151106554702,
+        "search-icon": 3.1649900111280838,
+        "search-boundary-against-input": 19.601688839021993,
+        "primary-label": 5.456384396276082,
+        "primary-link": 5.469841265101428,
+        "warning-label": 4.638089708344953,
+        "warning-link": 4.735331047137868,
+        "success-label": 4.833528816840354,
+        "success-link": 4.9266054978019715,
+        "danger-label": 5.469850767866867,
+        "danger-link": 5.48406318261364
+      },
+      "failed_wcag_contexts": [],
+      "fidelity_delta_e00": 38.00710999267423,
+      "approximated_power_mW_per_pixel": 0.0015562288342611712
+    },
+    "balanced": {
+      "assignment": {
+        "canvas": "c11",
+        "title": "c00",
+        "breadcrumb": "c09",
+        "search_button": "c00",
+        "search_ink": "c00",
+        "primary": "c00",
+        "primary_ink": "c00",
+        "warning": "c04",
+        "warning_ink": "c03",
+        "success": "c08",
+        "success_ink": "c00",
+        "danger": "c00",
+        "danger_ink": "c00"
+      },
+      "hex": {
+        "canvas": "#adadad",
+        "title": "#212529",
+        "breadcrumb": "#363b3f",
+        "search_button": "#0d6efd",
+        "search_ink": "#ffffff",
+        "primary": "#0d6efd",
+        "primary_ink": "#ffffff",
+        "warning": "#f5b800",
+        "warning_ink": "#4c4c4c",
+        "success": "#051a10",
+        "success_ink": "#ffffff",
+        "danger": "#dc3545",
+        "danger_ink": "#ffffff"
+      },
+      "objectives": [
+        901,
+        10215458,
+        59875
+      ],
+      "feasible": true,
+      "raw_worst_delta_e00": 22.953727887462378,
+      "scenario_worst_delta_e00": {
+        "normal": 29.2629830777796,
+        "protan_M100": 24.825918808719525,
+        "deutan_M100": 23.376846754938253,
+        "tritan_BRETTEL": 22.953727887462378,
+        "protan_M80": 28.478360525966398,
+        "deutan_M80": 24.722863926252586,
+        "protan_M50": 28.713617072458717,
+        "deutan_M50": 26.953382906571445,
+        "protan_BRETTEL": 23.426581302141106,
+        "deutan_BRETTEL": 23.43794713131535
+      },
+      "extended_worst_delta_e00": 22.953727887462378,
+      "scenario_floor_violations": {
+        "normal": [],
+        "protan_M100": [],
+        "deutan_M100": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "contrast_ratios": {
+        "title": 6.874027137939416,
+        "breadcrumb": 5.046715700166272,
+        "search-icon": 4.500782787406787,
+        "search-boundary-against-input": 4.500782787406787,
+        "primary-label": 4.500782787406787,
+        "primary-link": 4.739717992305132,
+        "warning-label": 4.800242779100036,
+        "warning-link": 4.5103399194990175,
+        "success-label": 18.077066940910374,
+        "success-link": 18.191288573521838,
+        "danger-label": 4.527516759217673,
+        "danger-link": 4.769675938282185
+      },
+      "failed_wcag_contexts": [],
+      "fidelity_delta_e00": 10.21545746725694,
+      "approximated_power_mW_per_pixel": 0.0018613038258449206
+    }
+  },
+  "status": "complete",
+  "instance_sha256": "4ec5cc7f49902844a07995a590ff54e0b8b98b2a5246a091d135053d9f67af79",
+  "certified_sampled_front_size": 7,
+  "wall_s": 19.01493799999298
+}

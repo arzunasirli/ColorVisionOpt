@@ -1,0 +1,296 @@
+{
+  "shop": {
+    "original_signature": {
+      "dom": "2ba2fa1d0ef708e6e8b420b3d1463e1d0443fee6f59574efcd9ed5348941679d",
+      "text": "f47f0accce1cad36e0bb40b0093c29e70c8139cfc68cfeb95c0bf0a24319d169",
+      "nodes": "960221643c4714392dad92bd0298bbe1ff2f8163ff39f3080a14ceccb8ddd07d",
+      "canvases": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "colors": {
+      "canvas": [
+        255,
+        255,
+        255
+      ],
+      "product_surface": [
+        255,
+        255,
+        255
+      ],
+      "hero_surface": [
+        33,
+        37,
+        41
+      ],
+      "hero_ink": [
+        255,
+        255,
+        255
+      ],
+      "product_ink": [
+        33,
+        37,
+        41
+      ],
+      "action_ink": [
+        33,
+        37,
+        41
+      ],
+      "sale_surface": [
+        33,
+        37,
+        41
+      ],
+      "sale_ink": [
+        255,
+        255,
+        255
+      ],
+      "review_mark": [
+        255,
+        193,
+        7
+      ],
+      "old_price": [
+        108,
+        117,
+        125
+      ]
+    },
+    "original_dom_wcag": {
+      "hero-title": {
+        "minimum_observed": 15.426285095510265,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "hero-subtitle": {
+        "minimum_observed": 4.9401104641470726,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "footer": {
+        "minimum_observed": 15.426285095510265,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "product-title-price": {
+        "minimum_observed": 15.426285095510265,
+        "required": 4.5,
+        "samples": 16,
+        "passes": true
+      },
+      "struck-price": {
+        "minimum_observed": 4.689301797380369,
+        "required": 4.5,
+        "samples": 4,
+        "passes": true
+      },
+      "product-action": {
+        "minimum_observed": 15.426285095510265,
+        "required": 4.5,
+        "samples": 8,
+        "passes": true
+      },
+      "rating-stars": {
+        "minimum_observed": 1.6300483126171652,
+        "required": 3,
+        "samples": 4,
+        "passes": false
+      },
+      "sale-label": {
+        "minimum_observed": 15.426285095510265,
+        "required": 4.5,
+        "samples": 4,
+        "passes": true
+      }
+    },
+    "original_pixel_counts": {
+      "canvas": 360380,
+      "product_surface": 162248,
+      "hero_surface": 370701,
+      "hero_ink": 5405,
+      "product_ink": 2525,
+      "action_ink": 1494,
+      "sale_surface": 2370,
+      "sale_ink": 212,
+      "review_mark": 640,
+      "old_price": 255,
+      "blended": 17976,
+      "unmapped": 304594
+    },
+    "full_modeled_power": 0.002011726693013053,
+    "diagnostic_restore_changed_pixels": 0
+  },
+  "admin": {
+    "original_signature": {
+      "dom": "07893df86c23410d8ab41d39b79ad5ee6478bdecf78659927808e07f0c1bc847",
+      "text": "e7db5dadebb43e295d1a264298f907c32850b204a043b4fc28f93f1e6cedf9e4",
+      "nodes": "f7ded483523e5606f5e0fd05455452cf0b3ff8debb5d69f730dfd74f1bb0d5f8",
+      "canvases": "45a4bc90f34d2f7870658d791abafdf467a6047c9f9e7425f7474dd2661e3109"
+    },
+    "colors": {
+      "canvas": [
+        255,
+        255,
+        255
+      ],
+      "title": [
+        33,
+        37,
+        41
+      ],
+      "breadcrumb": [
+        108,
+        117,
+        125
+      ],
+      "search_button": [
+        13,
+        110,
+        253
+      ],
+      "search_ink": [
+        255,
+        255,
+        255
+      ],
+      "primary": [
+        13,
+        110,
+        253
+      ],
+      "primary_ink": [
+        255,
+        255,
+        255
+      ],
+      "warning": [
+        255,
+        193,
+        7
+      ],
+      "warning_ink": [
+        255,
+        255,
+        255
+      ],
+      "success": [
+        25,
+        135,
+        84
+      ],
+      "success_ink": [
+        255,
+        255,
+        255
+      ],
+      "danger": [
+        220,
+        53,
+        69
+      ],
+      "danger_ink": [
+        255,
+        255,
+        255
+      ]
+    },
+    "original_dom_wcag": {
+      "title": {
+        "minimum_observed": 15.426285095510265,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "breadcrumb": {
+        "minimum_observed": 4.689301797380369,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "search-icon": {
+        "minimum_observed": 4.500782787406787,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "search-boundary-against-input": {
+        "minimum_observed": 4.500782787406787,
+        "required": 3,
+        "samples": 1,
+        "passes": true
+      },
+      "primary-label": {
+        "minimum_observed": 4.500782787406787,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "primary-link": {
+        "minimum_observed": 4.739717992305132,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "warning-label": {
+        "minimum_observed": 1.6300483126171652,
+        "required": 4.5,
+        "samples": 1,
+        "passes": false
+      },
+      "warning-link": {
+        "minimum_observed": 1.7360379080827808,
+        "required": 4.5,
+        "samples": 1,
+        "passes": false
+      },
+      "success-label": {
+        "minimum_observed": 4.530800584587276,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "success-link": {
+        "minimum_observed": 4.7688800762742085,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "danger-label": {
+        "minimum_observed": 4.527516759217673,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      },
+      "danger-link": {
+        "minimum_observed": 4.769675938282185,
+        "required": 4.5,
+        "samples": 1,
+        "passes": true
+      }
+    },
+    "original_pixel_counts": {
+      "canvas": 230447,
+      "title": 1822,
+      "breadcrumb": 127,
+      "search_button": 1295,
+      "search_ink": 36,
+      "primary": 12363,
+      "primary_ink": 314,
+      "warning": 12302,
+      "warning_ink": 337,
+      "success": 12253,
+      "success_ink": 339,
+      "danger": 12355,
+      "danger_ink": 319,
+      "blended": 40770,
+      "unmapped": 903721
+    },
+    "full_modeled_power": 0.002182239831543792,
+    "diagnostic_restore_changed_pixels": 12
+  }
+}

@@ -1,0 +1,2097 @@
+{
+ "flatly-16-coarse:[10699239, 48788]": {
+  "original_notes": [
+   "FEASIBLE with default",
+   "UNKNOWN with presolve_off",
+   "UNKNOWN with marginal",
+   "stage 1 UNKNOWN"
+  ],
+  "replay": [
+   {
+    "backend": "default",
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 421,
+     "bound": 421,
+     "calls": 10,
+     "raw_statuses": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      2,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "OPTIMAL",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 0.16370316699612886
+    },
+    "stage2": {
+     "status": "OPTIMAL",
+     "incumbent": 10181861,
+     "bound": 10181861,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.01680329200462438
+    },
+    "stage3": {
+     "status": "OPTIMAL",
+     "incumbent": 45297,
+     "bound": 45297,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.013052499998593703
+    },
+    "stage4": {
+     "status": "OPTIMAL",
+     "incumbent": 402,
+     "bound": 402,
+     "calls": 9,
+     "raw_statuses": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      2,
+      2,
+      2,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 0.12932170799467713
+    },
+    "vector": [
+     402,
+     10181861,
+     45297
+    ],
+    "certified": true
+   },
+   {
+    "backend": "presolve_off",
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 421,
+     "bound": 421,
+     "calls": 8,
+     "raw_statuses": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 1.5663936249911785
+    },
+    "stage2": {
+     "status": "OPTIMAL",
+     "incumbent": 10181861,
+     "bound": 10181861,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.1268131669930881
+    },
+    "stage3": {
+     "status": "OPTIMAL",
+     "incumbent": 45297,
+     "bound": 45297,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.14117724999960046
+    },
+    "stage4": {
+     "status": "OPTIMAL",
+     "incumbent": 402,
+     "bound": 402,
+     "calls": 10,
+     "raw_statuses": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 1.5812552499992307
+    },
+    "vector": [
+     402,
+     10181861,
+     45297
+    ],
+    "certified": true
+   },
+   {
+    "backend": "presolve_off+exact_reduction",
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 421,
+     "bound": 421,
+     "calls": 8,
+     "raw_statuses": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 1.5350062910001725
+    },
+    "stage2": {
+     "status": "OPTIMAL",
+     "incumbent": 10181861,
+     "bound": 10181861,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.1431508340028813
+    },
+    "stage3": {
+     "status": "OPTIMAL",
+     "incumbent": 45297,
+     "bound": 45297,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.18127854200429283
+    },
+    "stage4": {
+     "status": "OPTIMAL",
+     "incumbent": 402,
+     "bound": 402,
+     "calls": 10,
+     "raw_statuses": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 1.4542704580089776
+    },
+    "vector": [
+     402,
+     10181861,
+     45297
+    ],
+    "certified": true
+   },
+   {
+    "backend": "aggregated",
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 421,
+     "bound": 421,
+     "calls": 9,
+     "raw_statuses": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 0.1847996250144206
+    },
+    "stage2": {
+     "status": "OPTIMAL",
+     "incumbent": 10181861,
+     "bound": 10181861,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.020799000005354173
+    },
+    "stage3": {
+     "status": "OPTIMAL",
+     "incumbent": 45297,
+     "bound": 45297,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.01610299998719711
+    },
+    "stage4": {
+     "status": "OPTIMAL",
+     "incumbent": 402,
+     "bound": 402,
+     "calls": 10,
+     "raw_statuses": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 0.1667639999941457
+    },
+    "vector": [
+     402,
+     10181861,
+     45297
+    ],
+    "certified": true
+   },
+   {
+    "backend": "aggregated+presolve_off",
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 421,
+     "bound": 421,
+     "calls": 10,
+     "raw_statuses": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      2,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "OPTIMAL",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 1.0991520829993533
+    },
+    "stage2": {
+     "status": "OPTIMAL",
+     "incumbent": 10181861,
+     "bound": 10181861,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.08732287499879021
+    },
+    "stage3": {
+     "status": "OPTIMAL",
+     "incumbent": 45297,
+     "bound": 45297,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.04221704100200441
+    },
+    "stage4": {
+     "status": "OPTIMAL",
+     "incumbent": 402,
+     "bound": 402,
+     "calls": 9,
+     "raw_statuses": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      2,
+      2,
+      2,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 0.2750052089977544
+    },
+    "vector": [
+     402,
+     10181861,
+     45297
+    ],
+    "certified": true
+   }
+  ]
+ },
+ "lux-16-coarse:[10545873, 64361]": {
+  "original_notes": [
+   "UNKNOWN with default",
+   "UNKNOWN with presolve_off",
+   "stage 3 UNKNOWN"
+  ],
+  "replay": [
+   {
+    "backend": "default",
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 780,
+     "bound": 780,
+     "calls": 12,
+     "raw_statuses": [
+      0,
+      2,
+      0,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 0.31512754199502524
+    },
+    "stage2": {
+     "status": "OPTIMAL",
+     "incumbent": 9454206,
+     "bound": 9454206,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.0299531670025317
+    },
+    "stage3": {
+     "status": "OPTIMAL",
+     "incumbent": 64281,
+     "bound": 64281,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.030931208006222732
+    },
+    "stage4": {
+     "status": "OPTIMAL",
+     "incumbent": 713,
+     "bound": 713,
+     "calls": 9,
+     "raw_statuses": [
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "OPTIMAL",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 0.22922149999067187
+    },
+    "vector": [
+     713,
+     9454206,
+     64281
+    ],
+    "certified": true
+   },
+   {
+    "backend": "presolve_off",
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 780,
+     "bound": 780,
+     "calls": 10,
+     "raw_statuses": [
+      0,
+      2,
+      0,
+      2,
+      2,
+      2,
+      2,
+      2,
+      0,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 6.114313000012771
+    },
+    "stage2": {
+     "status": "OPTIMAL",
+     "incumbent": 9454206,
+     "bound": 9454206,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.12516633300401736
+    },
+    "stage3": {
+     "status": "OPTIMAL",
+     "incumbent": 64281,
+     "bound": 64281,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.3016562499979045
+    },
+    "stage4": {
+     "status": "OPTIMAL",
+     "incumbent": 713,
+     "bound": 713,
+     "calls": 11,
+     "raw_statuses": [
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "OPTIMAL",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 4.065520000003744
+    },
+    "vector": [
+     713,
+     9454206,
+     64281
+    ],
+    "certified": true
+   },
+   {
+    "backend": "presolve_off+exact_reduction",
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 780,
+     "bound": 780,
+     "calls": 10,
+     "raw_statuses": [
+      0,
+      2,
+      0,
+      2,
+      2,
+      2,
+      2,
+      2,
+      0,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 5.221069708990399
+    },
+    "stage2": {
+     "status": "OPTIMAL",
+     "incumbent": 9454206,
+     "bound": 9454206,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.129635833989596
+    },
+    "stage3": {
+     "status": "OPTIMAL",
+     "incumbent": 64281,
+     "bound": 64281,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.32947879200219177
+    },
+    "stage4": {
+     "status": "OPTIMAL",
+     "incumbent": 713,
+     "bound": 713,
+     "calls": 11,
+     "raw_statuses": [
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "OPTIMAL",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 4.297711042003357
+    },
+    "vector": [
+     713,
+     9454206,
+     64281
+    ],
+    "certified": true
+   },
+   {
+    "backend": "aggregated",
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 780,
+     "bound": 780,
+     "calls": 10,
+     "raw_statuses": [
+      0,
+      2,
+      0,
+      2,
+      2,
+      2,
+      2,
+      2,
+      0,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 0.3543212910008151
+    },
+    "stage2": {
+     "status": "OPTIMAL",
+     "incumbent": 9454206,
+     "bound": 9454206,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.04882254199765157
+    },
+    "stage3": {
+     "status": "OPTIMAL",
+     "incumbent": 64281,
+     "bound": 64281,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.04264791699824855
+    },
+    "stage4": {
+     "status": "OPTIMAL",
+     "incumbent": 713,
+     "bound": 713,
+     "calls": 11,
+     "raw_statuses": [
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      2,
+      2,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "OPTIMAL",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 0.5552026249933988
+    },
+    "vector": [
+     713,
+     9454206,
+     64281
+    ],
+    "certified": true
+   },
+   {
+    "backend": "aggregated+presolve_off",
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 780,
+     "bound": 780,
+     "calls": 12,
+     "raw_statuses": [
+      0,
+      2,
+      0,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 3.3375990000058664
+    },
+    "stage2": {
+     "status": "OPTIMAL",
+     "incumbent": 9454206,
+     "bound": 9454206,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.14025212499836925
+    },
+    "stage3": {
+     "status": "OPTIMAL",
+     "incumbent": 64281,
+     "bound": 64281,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.368032750004204
+    },
+    "stage4": {
+     "status": "OPTIMAL",
+     "incumbent": 713,
+     "bound": 713,
+     "calls": 11,
+     "raw_statuses": [
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "OPTIMAL",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 1.8670491660013795
+    },
+    "vector": [
+     713,
+     9454206,
+     64281
+    ],
+    "certified": true
+   }
+  ]
+ },
+ "flatly-16-medium:[18467147, 7367]": {
+  "original_notes": [
+   "FEASIBLE with default",
+   "UNKNOWN with presolve_off",
+   "UNKNOWN with marginal",
+   "stage 1 UNKNOWN"
+  ],
+  "replay": [
+   {
+    "backend": "default",
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 391,
+     "bound": 391,
+     "calls": 11,
+     "raw_statuses": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 0.20013133398606442
+    },
+    "stage2": {
+     "status": "OPTIMAL",
+     "incumbent": 18234121,
+     "bound": 18234121,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.011803959001554176
+    },
+    "stage3": {
+     "status": "OPTIMAL",
+     "incumbent": 6933,
+     "bound": 6933,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.009391041996423155
+    },
+    "stage4": {
+     "status": "OPTIMAL",
+     "incumbent": 391,
+     "bound": 391,
+     "calls": 11,
+     "raw_statuses": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 0.10309495800174773
+    },
+    "vector": [
+     391,
+     18234121,
+     6933
+    ],
+    "certified": true
+   },
+   {
+    "backend": "presolve_off",
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 391,
+     "bound": 391,
+     "calls": 11,
+     "raw_statuses": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 0.8838024169963319
+    },
+    "stage2": {
+     "status": "OPTIMAL",
+     "incumbent": 18234121,
+     "bound": 18234121,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.05506933300057426
+    },
+    "stage3": {
+     "status": "OPTIMAL",
+     "incumbent": 6933,
+     "bound": 6933,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.0270164579997072
+    },
+    "stage4": {
+     "status": "OPTIMAL",
+     "incumbent": 391,
+     "bound": 391,
+     "calls": 12,
+     "raw_statuses": [
+      0,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 0.24036725000769366
+    },
+    "vector": [
+     391,
+     18234121,
+     6933
+    ],
+    "certified": true
+   },
+   {
+    "backend": "presolve_off+exact_reduction",
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 391,
+     "bound": 391,
+     "calls": 11,
+     "raw_statuses": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 0.8859104580042185
+    },
+    "stage2": {
+     "status": "OPTIMAL",
+     "incumbent": 18234121,
+     "bound": 18234121,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.058586833998560905
+    },
+    "stage3": {
+     "status": "OPTIMAL",
+     "incumbent": 6933,
+     "bound": 6933,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.029877916997065768
+    },
+    "stage4": {
+     "status": "OPTIMAL",
+     "incumbent": 391,
+     "bound": 391,
+     "calls": 12,
+     "raw_statuses": [
+      0,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 0.2418888749962207
+    },
+    "vector": [
+     391,
+     18234121,
+     6933
+    ],
+    "certified": true
+   },
+   {
+    "backend": "aggregated",
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 391,
+     "bound": 391,
+     "calls": 11,
+     "raw_statuses": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 0.1719740419939626
+    },
+    "stage2": {
+     "status": "OPTIMAL",
+     "incumbent": 18234121,
+     "bound": 18234121,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.018635790998814628
+    },
+    "stage3": {
+     "status": "OPTIMAL",
+     "incumbent": 6933,
+     "bound": 6933,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.01247762500133831
+    },
+    "stage4": {
+     "status": "OPTIMAL",
+     "incumbent": 391,
+     "bound": 391,
+     "calls": 11,
+     "raw_statuses": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 0.13571270799729973
+    },
+    "vector": [
+     391,
+     18234121,
+     6933
+    ],
+    "certified": true
+   },
+   {
+    "backend": "aggregated+presolve_off",
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 391,
+     "bound": 391,
+     "calls": 9,
+     "raw_statuses": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 0.4584957090119133
+    },
+    "stage2": {
+     "status": "OPTIMAL",
+     "incumbent": 18234121,
+     "bound": 18234121,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.05803587500122376
+    },
+    "stage3": {
+     "status": "OPTIMAL",
+     "incumbent": 6933,
+     "bound": 6933,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.016044375006458722
+    },
+    "stage4": {
+     "status": "OPTIMAL",
+     "incumbent": 391,
+     "bound": 391,
+     "calls": 11,
+     "raw_statuses": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 0.14699650001421105
+    },
+    "vector": [
+     391,
+     18234121,
+     6933
+    ],
+    "certified": true
+   }
+  ]
+ },
+ "lux-16-medium:[18064807, 55668]": {
+  "original_notes": [
+   "FEASIBLE with default",
+   "UNKNOWN with presolve_off",
+   "UNKNOWN with marginal",
+   "stage 4 UNKNOWN"
+  ],
+  "replay": [
+   {
+    "backend": "default",
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 994,
+     "bound": 994,
+     "calls": 10,
+     "raw_statuses": [
+      0,
+      2,
+      0,
+      2,
+      2,
+      2,
+      0,
+      2,
+      2,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 0.6340738750004675
+    },
+    "stage2": {
+     "status": "OPTIMAL",
+     "incumbent": 13780024,
+     "bound": 13780024,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.02357112499885261
+    },
+    "stage3": {
+     "status": "OPTIMAL",
+     "incumbent": 54076,
+     "bound": 54076,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.02443241600121837
+    },
+    "stage4": {
+     "status": "OPTIMAL",
+     "incumbent": 970,
+     "bound": 970,
+     "calls": 11,
+     "raw_statuses": [
+      0,
+      2,
+      0,
+      2,
+      0,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 0.2710968340106774
+    },
+    "vector": [
+     970,
+     13780024,
+     54076
+    ],
+    "certified": true
+   },
+   {
+    "backend": "presolve_off",
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 994,
+     "bound": 994,
+     "calls": 11,
+     "raw_statuses": [
+      0,
+      2,
+      0,
+      2,
+      0,
+      2,
+      0,
+      2,
+      2,
+      2,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 6.475567208995926
+    },
+    "stage2": {
+     "status": "OPTIMAL",
+     "incumbent": 13780024,
+     "bound": 13780024,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.423774124996271
+    },
+    "stage3": {
+     "status": "OPTIMAL",
+     "incumbent": 54076,
+     "bound": 54076,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.7524274589959532
+    },
+    "stage4": {
+     "status": "OPTIMAL",
+     "incumbent": 970,
+     "bound": 970,
+     "calls": 11,
+     "raw_statuses": [
+      0,
+      2,
+      0,
+      2,
+      0,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 4.679717916995287
+    },
+    "vector": [
+     970,
+     13780024,
+     54076
+    ],
+    "certified": true
+   },
+   {
+    "backend": "presolve_off+exact_reduction",
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 994,
+     "bound": 994,
+     "calls": 11,
+     "raw_statuses": [
+      0,
+      2,
+      0,
+      2,
+      0,
+      2,
+      0,
+      2,
+      2,
+      2,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 5.888193040998885
+    },
+    "stage2": {
+     "status": "OPTIMAL",
+     "incumbent": 13780024,
+     "bound": 13780024,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.38511983399803285
+    },
+    "stage3": {
+     "status": "OPTIMAL",
+     "incumbent": 54076,
+     "bound": 54076,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.713595458000782
+    },
+    "stage4": {
+     "status": "OPTIMAL",
+     "incumbent": 970,
+     "bound": 970,
+     "calls": 11,
+     "raw_statuses": [
+      0,
+      2,
+      0,
+      2,
+      0,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 4.648309416996199
+    },
+    "vector": [
+     970,
+     13780024,
+     54076
+    ],
+    "certified": true
+   },
+   {
+    "backend": "aggregated",
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 994,
+     "bound": 994,
+     "calls": 11,
+     "raw_statuses": [
+      0,
+      2,
+      0,
+      2,
+      0,
+      2,
+      2,
+      0,
+      2,
+      2,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 1.0832192079978995
+    },
+    "stage2": {
+     "status": "OPTIMAL",
+     "incumbent": 13780024,
+     "bound": 13780024,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.04524854099145159
+    },
+    "stage3": {
+     "status": "OPTIMAL",
+     "incumbent": 54076,
+     "bound": 54076,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.041164083013427444
+    },
+    "stage4": {
+     "status": "OPTIMAL",
+     "incumbent": 970,
+     "bound": 970,
+     "calls": 11,
+     "raw_statuses": [
+      0,
+      2,
+      0,
+      2,
+      0,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 0.3583645000035176
+    },
+    "vector": [
+     970,
+     13780024,
+     54076
+    ],
+    "certified": true
+   },
+   {
+    "backend": "aggregated+presolve_off",
+    "stage1": {
+     "status": "OPTIMAL",
+     "incumbent": 994,
+     "bound": 994,
+     "calls": 10,
+     "raw_statuses": [
+      0,
+      2,
+      0,
+      2,
+      0,
+      2,
+      0,
+      2,
+      0,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 2.4468782500043744
+    },
+    "stage2": {
+     "status": "OPTIMAL",
+     "incumbent": 13780024,
+     "bound": 13780024,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.1512547089951113
+    },
+    "stage3": {
+     "status": "OPTIMAL",
+     "incumbent": 54076,
+     "bound": 54076,
+     "calls": 1,
+     "raw_statuses": [
+      0
+     ],
+     "per_call_status": [
+      "OPTIMAL"
+     ],
+     "notes": [],
+     "runtime_s": 0.3160530829918571
+    },
+    "stage4": {
+     "status": "OPTIMAL",
+     "incumbent": 970,
+     "bound": 970,
+     "calls": 11,
+     "raw_statuses": [
+      0,
+      2,
+      0,
+      2,
+      0,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "per_call_status": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "OPTIMAL",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE",
+      "INFEASIBLE"
+     ],
+     "notes": [],
+     "runtime_s": 2.9692993749922607
+    },
+    "vector": [
+     970,
+     13780024,
+     54076
+    ],
+    "certified": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "budget_s": 300.0,
+ "experiment_wall_s": 200.2782995000016,
+ "comparison_post_processing_s": 24.881498166010715,
+ "call_limit_s": 10.0,
+ "tolerances": {
+  "fine": {
+   "eps1_dE00": 0.5,
+   "eps2_weighted_dE00": 0.1,
+   "eps3_mW_per_pixel": 5.579911795428242e-05,
+   "E2": 100000,
+   "E3": 1794
+  },
+  "medium": {
+   "eps1_dE00": 1.0,
+   "eps2_weighted_dE00": 0.25,
+   "eps3_mW_per_pixel": 0.00011197127744856484,
+   "E2": 250000,
+   "E3": 3601
+  },
+  "coarse": {
+   "eps1_dE00": 2.0,
+   "eps2_weighted_dE00": 0.5,
+   "eps3_mW_per_pixel": 0.0002239425548971297,
+   "E2": 500000,
+   "E3": 7203
+  }
+ },
+ "encoding_error_bounds": {
+  "fidelity": 5.5e-06,
+  "power_mW_per_pixel": 1.8652077000000002e-07
+ },
+ "inputs_sha256": {
+  "math7/state/darkly-8.followup.json": "3af671c1ee270260bc6a290042b45163b048fdfdb87f50db75450a8940e18214",
+  "triobjective/results/math5_results.json": "abd7be26503a9a6d121fb5a14a3b411aaaa37e0f1292a426eda5f6ac7dc59946",
+  "experiments/phase4c_fair_benchmark/results/darkly-8_reference.json": "6cbe5b0017425f423fcd5c033d135b4ec1e98c87be3a24f0b90583c6e58b1cee"
+ },
+ "comparison_note": "Recomputed after correcting the Phase 4C NSGA-II archive sign convention (no solver calls)."
+}

@@ -1,0 +1,4756 @@
+{
+  "layout_signature": {
+    "dom": "b273e0550bf69f36b00eecd63c45d9f6d17542dc0e301750bb9afc1d4d54799e",
+    "text": "e9f6513687c83fe8539294f28e784da89cfea5fbf456623a82c68b501a5bca7e",
+    "nodes": "20ae4fa9f22fd3b6a2199a722e19ef7f18788a47ef1c4a80584ccadeea5d6374",
+    "canvases": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "rows": [
+    {
+      "interface": "darkly",
+      "instance": "darkly-rgb",
+      "method": "original",
+      "category": null,
+      "k": null,
+      "comparison_setting": "practical_rgb",
+      "palette": {
+        "background": "#222222",
+        "panel": "#292929",
+        "text-primary": "#dee2e6",
+        "text-secondary": "#888888",
+        "button-background": "#375a7f",
+        "button-text": "#ffffff",
+        "success": "#00bc8c",
+        "danger": "#e74c3c",
+        "warning": "#f39c12",
+        "info": "#3498db",
+        "chart-series": "#3498db"
+      },
+      "primary_worst_delta_e00": 6.214579554183318,
+      "extended_worst_delta_e00": 6.214579554183318,
+      "scenario_separation": {
+        "protan_M100": 16.856820586062355,
+        "deutan_M100": 13.858581356899911,
+        "normal": 30.702304529193412,
+        "tritan_BRETTEL": 6.214579554183318,
+        "protan_M80": 18.90491935108905,
+        "deutan_M80": 14.73579087459906,
+        "protan_M50": 25.202575471198077,
+        "deutan_M50": 18.762973341802713,
+        "protan_BRETTEL": 16.091067002871707,
+        "deutan_BRETTEL": 13.930248676412761
+      },
+      "pair_scenario_separation": {
+        "protan_M100": {
+          "success/danger": 22.988112950086983,
+          "success/warning": 16.856820586062355,
+          "success/info": 38.25241481805787,
+          "danger/warning": 22.840515549934324,
+          "danger/info": 45.98744828199775,
+          "warning/info": 53.594628619090756,
+          "success/panel": 52.36329230824047,
+          "danger/panel": 29.35028804585387,
+          "warning/panel": 52.81179115744784,
+          "info/panel": 46.337451669077204,
+          "chart-series/panel": 46.337451669077204
+        },
+        "deutan_M100": {
+          "success/danger": 17.78232755989821,
+          "success/warning": 23.29107196477501,
+          "success/info": 33.328637471019746,
+          "danger/warning": 13.858581356899911,
+          "danger/info": 51.52920695874798,
+          "warning/info": 58.57419281963703,
+          "success/panel": 44.645604751805465,
+          "danger/panel": 43.117624348874735,
+          "warning/panel": 61.507186034771415,
+          "info/panel": 41.6780087420688,
+          "chart-series/panel": 41.6780087420688
+        },
+        "normal": {
+          "success/danger": 67.78566345086276,
+          "success/warning": 46.199674060618364,
+          "success/info": 37.46695415390916,
+          "danger/warning": 30.702304529193412,
+          "danger/info": 50.333317924149945,
+          "warning/info": 51.473066119835586,
+          "success/panel": 53.05177101736687,
+          "danger/panel": 41.90718980225762,
+          "warning/panel": 58.47890988332105,
+          "info/panel": 43.37342172249135,
+          "chart-series/panel": 43.37342172249135
+        },
+        "tritan_BRETTEL": {
+          "success/danger": 63.387561706313214,
+          "success/warning": 54.97349015029387,
+          "success/info": 6.214579554183318,
+          "danger/warning": 15.970337481165407,
+          "danger/info": 65.04720535607576,
+          "warning/info": 57.81618417175865,
+          "success/panel": 50.70669871429263,
+          "danger/panel": 41.41524041298594,
+          "warning/panel": 56.35680845328544,
+          "info/panel": 43.29870222494155,
+          "chart-series/panel": 43.29870222494155
+        },
+        "protan_M80": {
+          "success/danger": 24.442445256495546,
+          "success/warning": 18.90491935108905,
+          "success/info": 40.174577545836385,
+          "danger/warning": 22.369668791935393,
+          "danger/info": 44.00151441641574,
+          "warning/info": 53.03690103473053,
+          "success/panel": 51.736443500926384,
+          "danger/panel": 31.61683086754893,
+          "warning/panel": 53.90379129888168,
+          "info/panel": 45.71788882144108,
+          "chart-series/panel": 45.71788882144108
+        },
+        "deutan_M80": {
+          "success/danger": 19.63789562802087,
+          "success/warning": 23.833093103547743,
+          "success/info": 35.15699542481041,
+          "danger/warning": 14.73579087459906,
+          "danger/info": 48.99271282429858,
+          "warning/info": 57.1643368431287,
+          "success/panel": 45.651748026513616,
+          "danger/panel": 42.198514218868894,
+          "warning/panel": 60.85926657045707,
+          "info/panel": 41.98110318096428,
+          "chart-series/panel": 41.98110318096428
+        },
+        "protan_M50": {
+          "success/danger": 35.37212792251957,
+          "success/warning": 26.117350572845453,
+          "success/info": 38.61522385245413,
+          "danger/warning": 25.202575471198077,
+          "danger/info": 43.35665230780575,
+          "warning/info": 52.153762189202126,
+          "success/panel": 51.666591502735415,
+          "danger/panel": 35.677903747333225,
+          "warning/panel": 55.58218207871209,
+          "info/panel": 44.78197993562325,
+          "chart-series/panel": 44.78197993562325
+        },
+        "deutan_M50": {
+          "success/danger": 29.99542803363752,
+          "success/warning": 27.87673928017268,
+          "success/info": 35.60606426409166,
+          "danger/warning": 18.762973341802713,
+          "danger/info": 45.65607168696792,
+          "warning/info": 54.76925829705334,
+          "success/panel": 48.121962646317456,
+          "danger/panel": 41.30338197896612,
+          "warning/panel": 59.89964908074962,
+          "info/panel": 42.43281762185408,
+          "chart-series/panel": 42.43281762185408
+        },
+        "protan_BRETTEL": {
+          "success/danger": 23.89386422956691,
+          "success/warning": 16.091067002871707,
+          "success/info": 39.17063884238351,
+          "danger/warning": 24.42939127720074,
+          "danger/info": 44.16139753306593,
+          "warning/info": 53.40726378202262,
+          "success/panel": 54.18082961725796,
+          "danger/panel": 28.502704045222973,
+          "warning/panel": 54.28712636000014,
+          "info/panel": 44.32056453575287,
+          "chart-series/panel": 44.32056453575287
+        },
+        "deutan_BRETTEL": {
+          "success/danger": 18.340193741506823,
+          "success/warning": 23.465781655281944,
+          "success/info": 31.924258874577102,
+          "danger/warning": 13.930248676412761,
+          "danger/info": 50.05844197075016,
+          "warning/info": 56.48049435431574,
+          "success/panel": 44.44738479937695,
+          "danger/panel": 42.275060353127095,
+          "warning/panel": 60.082618468215145,
+          "info/panel": 42.902794595933756,
+          "chart-series/panel": 42.902794595933756
+        }
+      },
+      "fidelity_delta_e00": 0.0,
+      "critical_failures": [],
+      "extended_critical_failures": {
+        "protan_M100": [],
+        "deutan_M100": [],
+        "normal": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "annotated_wcag_failures": [
+        "page-subtitle",
+        "status-labels",
+        "chart-ticks"
+      ],
+      "wcag": {
+        "page-heading": {
+          "elements": 1,
+          "minimum_observed_ratio": 12.218183010872,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "page-subtitle": {
+          "elements": 1,
+          "minimum_observed_ratio": 4.488150949135477,
+          "required_ratio": 4.5,
+          "passes": false
+        },
+        "panel-headings": {
+          "elements": 2,
+          "minimum_observed_ratio": 11.172390022891951,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "service-names": {
+          "elements": 4,
+          "minimum_observed_ratio": 11.172390022891951,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "status-labels": {
+          "elements": 4,
+          "minimum_observed_ratio": 4.103995892084413,
+          "required_ratio": 4.5,
+          "passes": false
+        },
+        "chart-ticks": {
+          "elements": 5,
+          "minimum_observed_ratio": 4.103995892084413,
+          "required_ratio": 4.5,
+          "passes": false
+        },
+        "button-labels": {
+          "elements": 2,
+          "minimum_observed_ratio": 7.163881058134201,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-bars": {
+          "elements": 5,
+          "minimum_observed_ratio": 4.6139971957353945,
+          "required_ratio": 3.0,
+          "passes": true
+        }
+      },
+      "feasible": false,
+      "encoded": null,
+      "outside_domain_roles": [],
+      "domain_membership": {
+        "8": true,
+        "16": true
+      },
+      "full_modeled_mW_per_pixel": 0.00018463566746775042,
+      "render_path": "renders/darkly/original-rgb.png",
+      "structure_preserved": true,
+      "baseline_runtime_s": 0.0,
+      "render_evaluation_s": 0.06692929199198261,
+      "repair": {
+        "runtime_s": 0.0
+      },
+      "accepted_render_reused_for_comparison": null
+    },
+    {
+      "interface": "darkly",
+      "instance": "darkly-rgb",
+      "method": "dark",
+      "category": null,
+      "k": null,
+      "comparison_setting": "practical_rgb",
+      "palette": {
+        "background": "#222222",
+        "panel": "#292929",
+        "text-primary": "#dee2e6",
+        "text-secondary": "#999999",
+        "button-background": "#375a7f",
+        "button-text": "#ffffff",
+        "success": "#00bc8c",
+        "danger": "#e74c3c",
+        "warning": "#f39c12",
+        "info": "#3498db",
+        "chart-series": "#3498db"
+      },
+      "primary_worst_delta_e00": 6.214579554183318,
+      "extended_worst_delta_e00": 6.214579554183318,
+      "scenario_separation": {
+        "protan_M100": 16.856820586062355,
+        "deutan_M100": 13.858581356899911,
+        "normal": 30.702304529193412,
+        "tritan_BRETTEL": 6.214579554183318,
+        "protan_M80": 18.90491935108905,
+        "deutan_M80": 14.73579087459906,
+        "protan_M50": 25.202575471198077,
+        "deutan_M50": 18.762973341802713,
+        "protan_BRETTEL": 16.091067002871707,
+        "deutan_BRETTEL": 13.930248676412761
+      },
+      "pair_scenario_separation": {
+        "protan_M100": {
+          "success/danger": 22.988112950086983,
+          "success/warning": 16.856820586062355,
+          "success/info": 38.25241481805787,
+          "danger/warning": 22.840515549934324,
+          "danger/info": 45.98744828199775,
+          "warning/info": 53.594628619090756,
+          "success/panel": 52.36329230824047,
+          "danger/panel": 29.35028804585387,
+          "warning/panel": 52.81179115744784,
+          "info/panel": 46.337451669077204,
+          "chart-series/panel": 46.337451669077204
+        },
+        "deutan_M100": {
+          "success/danger": 17.78232755989821,
+          "success/warning": 23.29107196477501,
+          "success/info": 33.328637471019746,
+          "danger/warning": 13.858581356899911,
+          "danger/info": 51.52920695874798,
+          "warning/info": 58.57419281963703,
+          "success/panel": 44.645604751805465,
+          "danger/panel": 43.117624348874735,
+          "warning/panel": 61.507186034771415,
+          "info/panel": 41.6780087420688,
+          "chart-series/panel": 41.6780087420688
+        },
+        "normal": {
+          "success/danger": 67.78566345086276,
+          "success/warning": 46.199674060618364,
+          "success/info": 37.46695415390916,
+          "danger/warning": 30.702304529193412,
+          "danger/info": 50.333317924149945,
+          "warning/info": 51.473066119835586,
+          "success/panel": 53.05177101736687,
+          "danger/panel": 41.90718980225762,
+          "warning/panel": 58.47890988332105,
+          "info/panel": 43.37342172249135,
+          "chart-series/panel": 43.37342172249135
+        },
+        "tritan_BRETTEL": {
+          "success/danger": 63.387561706313214,
+          "success/warning": 54.97349015029387,
+          "success/info": 6.214579554183318,
+          "danger/warning": 15.970337481165407,
+          "danger/info": 65.04720535607576,
+          "warning/info": 57.81618417175865,
+          "success/panel": 50.70669871429263,
+          "danger/panel": 41.41524041298594,
+          "warning/panel": 56.35680845328544,
+          "info/panel": 43.29870222494155,
+          "chart-series/panel": 43.29870222494155
+        },
+        "protan_M80": {
+          "success/danger": 24.442445256495546,
+          "success/warning": 18.90491935108905,
+          "success/info": 40.174577545836385,
+          "danger/warning": 22.369668791935393,
+          "danger/info": 44.00151441641574,
+          "warning/info": 53.03690103473053,
+          "success/panel": 51.736443500926384,
+          "danger/panel": 31.61683086754893,
+          "warning/panel": 53.90379129888168,
+          "info/panel": 45.71788882144108,
+          "chart-series/panel": 45.71788882144108
+        },
+        "deutan_M80": {
+          "success/danger": 19.63789562802087,
+          "success/warning": 23.833093103547743,
+          "success/info": 35.15699542481041,
+          "danger/warning": 14.73579087459906,
+          "danger/info": 48.99271282429858,
+          "warning/info": 57.1643368431287,
+          "success/panel": 45.651748026513616,
+          "danger/panel": 42.198514218868894,
+          "warning/panel": 60.85926657045707,
+          "info/panel": 41.98110318096428,
+          "chart-series/panel": 41.98110318096428
+        },
+        "protan_M50": {
+          "success/danger": 35.37212792251957,
+          "success/warning": 26.117350572845453,
+          "success/info": 38.61522385245413,
+          "danger/warning": 25.202575471198077,
+          "danger/info": 43.35665230780575,
+          "warning/info": 52.153762189202126,
+          "success/panel": 51.666591502735415,
+          "danger/panel": 35.677903747333225,
+          "warning/panel": 55.58218207871209,
+          "info/panel": 44.78197993562325,
+          "chart-series/panel": 44.78197993562325
+        },
+        "deutan_M50": {
+          "success/danger": 29.99542803363752,
+          "success/warning": 27.87673928017268,
+          "success/info": 35.60606426409166,
+          "danger/warning": 18.762973341802713,
+          "danger/info": 45.65607168696792,
+          "warning/info": 54.76925829705334,
+          "success/panel": 48.121962646317456,
+          "danger/panel": 41.30338197896612,
+          "warning/panel": 59.89964908074962,
+          "info/panel": 42.43281762185408,
+          "chart-series/panel": 42.43281762185408
+        },
+        "protan_BRETTEL": {
+          "success/danger": 23.89386422956691,
+          "success/warning": 16.091067002871707,
+          "success/info": 39.17063884238351,
+          "danger/warning": 24.42939127720074,
+          "danger/info": 44.16139753306593,
+          "warning/info": 53.40726378202262,
+          "success/panel": 54.18082961725796,
+          "danger/panel": 28.502704045222973,
+          "warning/panel": 54.28712636000014,
+          "info/panel": 44.32056453575287,
+          "chart-series/panel": 44.32056453575287
+        },
+        "deutan_BRETTEL": {
+          "success/danger": 18.340193741506823,
+          "success/warning": 23.465781655281944,
+          "success/info": 31.924258874577102,
+          "danger/warning": 13.930248676412761,
+          "danger/info": 50.05844197075016,
+          "warning/info": 56.48049435431574,
+          "success/panel": 44.44738479937695,
+          "danger/panel": 42.275060353127095,
+          "warning/panel": 60.082618468215145,
+          "info/panel": 42.902794595933756,
+          "chart-series/panel": 42.902794595933756
+        }
+      },
+      "fidelity_delta_e00": 0.5215457759209464,
+      "critical_failures": [],
+      "extended_critical_failures": {
+        "protan_M100": [],
+        "deutan_M100": [],
+        "normal": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "annotated_wcag_failures": [],
+      "wcag": {
+        "page-heading": {
+          "elements": 1,
+          "minimum_observed_ratio": 12.218183010872,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "page-subtitle": {
+          "elements": 1,
+          "minimum_observed_ratio": 5.5843557165241995,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "panel-headings": {
+          "elements": 2,
+          "minimum_observed_ratio": 11.172390022891951,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "service-names": {
+          "elements": 4,
+          "minimum_observed_ratio": 11.172390022891951,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "status-labels": {
+          "elements": 4,
+          "minimum_observed_ratio": 5.106373020935938,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-ticks": {
+          "elements": 5,
+          "minimum_observed_ratio": 5.106373020935938,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "button-labels": {
+          "elements": 2,
+          "minimum_observed_ratio": 7.163881058134201,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-bars": {
+          "elements": 5,
+          "minimum_observed_ratio": 4.6139971957353945,
+          "required_ratio": 3.0,
+          "passes": true
+        }
+      },
+      "feasible": true,
+      "encoded": null,
+      "outside_domain_roles": [],
+      "domain_membership": {
+        "8": true,
+        "16": true
+      },
+      "full_modeled_mW_per_pixel": 0.0001860322301796581,
+      "render_path": "renders/darkly/dark-rgb.png",
+      "structure_preserved": true,
+      "baseline_runtime_s": 0.05046645899710711,
+      "render_evaluation_s": 0.06840299999748822,
+      "repair": {
+        "runtime_s": 0.05046645899710711,
+        "edits": [
+          {
+            "check": "page-subtitle",
+            "role": "text-secondary",
+            "from": "#888888",
+            "to": "#999999"
+          }
+        ],
+        "target": {
+          "background": "#222222",
+          "panel": "#292929",
+          "text-primary": "#dee2e6",
+          "text-secondary": "#888888",
+          "button-background": "#375a7f",
+          "button-text": "#ffffff",
+          "success": "#00bc8c",
+          "danger": "#e74c3c",
+          "warning": "#f39c12",
+          "info": "#3498db",
+          "chart-series": "#3498db"
+        },
+        "remaining_repair_score": [
+          0,
+          0,
+          0.0
+        ]
+      },
+      "accepted_render_reused_for_comparison": null
+    },
+    {
+      "interface": "darkly",
+      "instance": "darkly-rgb",
+      "method": "okabe_ito",
+      "category": null,
+      "k": null,
+      "comparison_setting": "practical_rgb",
+      "palette": {
+        "background": "#222222",
+        "panel": "#292929",
+        "text-primary": "#dee2e6",
+        "text-secondary": "#999999",
+        "button-background": "#375a7f",
+        "button-text": "#ffffff",
+        "success": "#009e73",
+        "danger": "#d55e00",
+        "warning": "#e69f00",
+        "info": "#56b4e9",
+        "chart-series": "#cc79a7"
+      },
+      "primary_worst_delta_e00": 10.551346764917412,
+      "extended_worst_delta_e00": 10.551346764917412,
+      "scenario_separation": {
+        "protan_M100": 17.904869285491607,
+        "deutan_M100": 12.5064590740375,
+        "normal": 22.24102658876673,
+        "tritan_BRETTEL": 10.551346764917412,
+        "protan_M80": 17.601026574402574,
+        "deutan_M80": 13.030733932575142,
+        "protan_M50": 18.253473427408608,
+        "deutan_M50": 14.903581156919028,
+        "protan_BRETTEL": 17.848870499756256,
+        "deutan_BRETTEL": 12.674853839033583
+      },
+      "pair_scenario_separation": {
+        "protan_M100": {
+          "success/danger": 18.158596767546182,
+          "success/warning": 17.904869285491607,
+          "success/info": 35.90570982691543,
+          "danger/warning": 18.168211932877558,
+          "danger/info": 52.097488257928674,
+          "warning/info": 50.54135854203295,
+          "success/panel": 39.984635267085075,
+          "danger/panel": 34.530476513644,
+          "warning/panel": 52.73029770632066,
+          "info/panel": 56.414648295172306,
+          "chart-series/panel": 37.16396539725705
+        },
+        "deutan_M100": {
+          "success/danger": 20.472355714642493,
+          "success/warning": 26.50363771352245,
+          "success/info": 32.07155484567406,
+          "danger/warning": 12.5064590740375,
+          "danger/info": 52.758204468863006,
+          "warning/info": 54.26032289589611,
+          "success/panel": 33.71168474792528,
+          "danger/panel": 43.676141566265336,
+          "warning/panel": 59.953083159332095,
+          "info/panel": 50.73598851475082,
+          "chart-series/panel": 41.23256942013303
+        },
+        "normal": {
+          "success/danger": 54.36294154223316,
+          "success/warning": 42.86794063833983,
+          "success/info": 34.694061126282854,
+          "danger/warning": 22.24102658876673,
+          "danger/info": 52.26466419825026,
+          "warning/info": 53.6156375507822,
+          "success/panel": 42.678612707123044,
+          "danger/panel": 41.95196670334014,
+          "warning/panel": 57.42964548639017,
+          "info/panel": 53.211809074528375,
+          "chart-series/panel": 45.1973164922632
+        },
+        "tritan_BRETTEL": {
+          "success/danger": 55.83240319372746,
+          "success/warning": 50.889236758467966,
+          "success/info": 10.551346764917412,
+          "danger/warning": 15.327083758755109,
+          "danger/info": 61.126509909769126,
+          "warning/info": 53.03177518758008,
+          "success/panel": 39.60764643402873,
+          "danger/panel": 40.14221573133406,
+          "warning/panel": 54.90633712067442,
+          "info/panel": 53.3898182138125,
+          "chart-series/panel": 44.23314409201156
+        },
+        "protan_M80": {
+          "success/danger": 19.63309583490096,
+          "success/warning": 19.959539081836862,
+          "success/info": 37.42931942587081,
+          "danger/warning": 17.601026574402574,
+          "danger/info": 50.3494449975819,
+          "warning/info": 49.89943392541842,
+          "success/panel": 39.56343356018996,
+          "danger/panel": 35.75060484233946,
+          "warning/panel": 53.62963448440998,
+          "info/panel": 55.67330257451452,
+          "chart-series/panel": 38.083978263000716
+        },
+        "deutan_M80": {
+          "success/danger": 21.275710650612066,
+          "success/warning": 26.65448514844833,
+          "success/info": 33.578895677388694,
+          "danger/warning": 13.030733932575142,
+          "danger/info": 51.102828225000685,
+          "warning/info": 53.01034530288909,
+          "success/panel": 34.643171077727644,
+          "danger/panel": 43.01068748789605,
+          "warning/panel": 59.42670538451296,
+          "info/panel": 51.11329507632589,
+          "chart-series/panel": 41.24838775367579
+        },
+        "protan_M50": {
+          "success/danger": 28.218419239449602,
+          "success/warning": 26.053735139529216,
+          "success/info": 36.24756674985126,
+          "danger/warning": 18.253473427408608,
+          "danger/info": 48.57735934517411,
+          "warning/info": 48.882976005760334,
+          "success/panel": 39.92843588375456,
+          "danger/panel": 37.825495963686585,
+          "warning/panel": 55.00416843841177,
+          "info/panel": 54.58082127177193,
+          "chart-series/panel": 40.39424290852055
+        },
+        "deutan_M50": {
+          "success/danger": 27.40618784783142,
+          "success/warning": 29.259450552581477,
+          "success/info": 33.90128576803698,
+          "danger/warning": 14.903581156919028,
+          "danger/info": 48.84002148783189,
+          "warning/info": 50.903659017150076,
+          "success/panel": 37.131511026324944,
+          "danger/panel": 42.168562234316916,
+          "warning/panel": 58.64399356137374,
+          "info/panel": 51.701806685729956,
+          "chart-series/panel": 42.22994621979162
+        },
+        "protan_BRETTEL": {
+          "success/danger": 18.039111257350168,
+          "success/warning": 17.848870499756256,
+          "success/info": 35.516065667234535,
+          "danger/warning": 18.868295565819125,
+          "danger/info": 51.03590991084798,
+          "warning/info": 50.290512622146316,
+          "success/panel": 41.39037820208517,
+          "danger/panel": 34.830875998372925,
+          "warning/panel": 54.53927915262704,
+          "info/panel": 54.58665040877599,
+          "chart-series/panel": 35.912057322434144
+        },
+        "deutan_BRETTEL": {
+          "success/danger": 20.242849071462377,
+          "success/warning": 26.257944015705494,
+          "success/info": 31.48644698386789,
+          "danger/warning": 12.674853839033583,
+          "danger/info": 51.344813045899016,
+          "warning/info": 52.61002377394177,
+          "success/panel": 33.52530559570835,
+          "danger/panel": 42.62800296030016,
+          "warning/panel": 58.53180764323882,
+          "info/panel": 52.01916958578048,
+          "chart-series/panel": 41.35134389320866
+        }
+      },
+      "fidelity_delta_e00": 7.650566429556301,
+      "critical_failures": [],
+      "extended_critical_failures": {
+        "protan_M100": [],
+        "deutan_M100": [],
+        "normal": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "annotated_wcag_failures": [],
+      "wcag": {
+        "page-heading": {
+          "elements": 1,
+          "minimum_observed_ratio": 12.218183010872,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "page-subtitle": {
+          "elements": 1,
+          "minimum_observed_ratio": 5.5843557165241995,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "panel-headings": {
+          "elements": 2,
+          "minimum_observed_ratio": 11.172390022891951,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "service-names": {
+          "elements": 4,
+          "minimum_observed_ratio": 11.172390022891951,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "status-labels": {
+          "elements": 4,
+          "minimum_observed_ratio": 5.106373020935938,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-ticks": {
+          "elements": 5,
+          "minimum_observed_ratio": 5.106373020935938,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "button-labels": {
+          "elements": 2,
+          "minimum_observed_ratio": 7.163881058134201,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-bars": {
+          "elements": 5,
+          "minimum_observed_ratio": 4.752707185407202,
+          "required_ratio": 3.0,
+          "passes": true
+        }
+      },
+      "feasible": true,
+      "encoded": null,
+      "outside_domain_roles": [],
+      "domain_membership": {
+        "8": false,
+        "16": false
+      },
+      "full_modeled_mW_per_pixel": 0.00017436366293097698,
+      "render_path": "renders/darkly/okabe_ito-rgb.png",
+      "structure_preserved": true,
+      "baseline_runtime_s": 0.04956804099492729,
+      "render_evaluation_s": 0.06583883299026638,
+      "repair": {
+        "runtime_s": 0.04956804099492729,
+        "edits": [
+          {
+            "check": "page-subtitle",
+            "role": "text-secondary",
+            "from": "#888888",
+            "to": "#999999"
+          }
+        ],
+        "target": {
+          "background": "#222222",
+          "panel": "#292929",
+          "text-primary": "#dee2e6",
+          "text-secondary": "#888888",
+          "button-background": "#375a7f",
+          "button-text": "#ffffff",
+          "success": "#009e73",
+          "danger": "#d55e00",
+          "warning": "#e69f00",
+          "info": "#56b4e9",
+          "chart-series": "#cc79a7"
+        },
+        "remaining_repair_score": [
+          0,
+          0,
+          0.0
+        ]
+      },
+      "accepted_render_reused_for_comparison": null
+    },
+    {
+      "interface": "darkly",
+      "instance": "darkly-rgb",
+      "method": "greedy",
+      "category": null,
+      "k": null,
+      "comparison_setting": "practical_rgb",
+      "palette": {
+        "background": "#222222",
+        "panel": "#292929",
+        "text-primary": "#dee2e6",
+        "text-secondary": "#999999",
+        "button-background": "#375a7f",
+        "button-text": "#ffffff",
+        "success": "#00bc8c",
+        "danger": "#e74c3c",
+        "warning": "#f39c12",
+        "info": "#3498db",
+        "chart-series": "#3498db"
+      },
+      "primary_worst_delta_e00": 6.214579554183318,
+      "extended_worst_delta_e00": 6.214579554183318,
+      "scenario_separation": {
+        "protan_M100": 16.856820586062355,
+        "deutan_M100": 13.858581356899911,
+        "normal": 30.702304529193412,
+        "tritan_BRETTEL": 6.214579554183318,
+        "protan_M80": 18.90491935108905,
+        "deutan_M80": 14.73579087459906,
+        "protan_M50": 25.202575471198077,
+        "deutan_M50": 18.762973341802713,
+        "protan_BRETTEL": 16.091067002871707,
+        "deutan_BRETTEL": 13.930248676412761
+      },
+      "pair_scenario_separation": {
+        "protan_M100": {
+          "success/danger": 22.988112950086983,
+          "success/warning": 16.856820586062355,
+          "success/info": 38.25241481805787,
+          "danger/warning": 22.840515549934324,
+          "danger/info": 45.98744828199775,
+          "warning/info": 53.594628619090756,
+          "success/panel": 52.36329230824047,
+          "danger/panel": 29.35028804585387,
+          "warning/panel": 52.81179115744784,
+          "info/panel": 46.337451669077204,
+          "chart-series/panel": 46.337451669077204
+        },
+        "deutan_M100": {
+          "success/danger": 17.78232755989821,
+          "success/warning": 23.29107196477501,
+          "success/info": 33.328637471019746,
+          "danger/warning": 13.858581356899911,
+          "danger/info": 51.52920695874798,
+          "warning/info": 58.57419281963703,
+          "success/panel": 44.645604751805465,
+          "danger/panel": 43.117624348874735,
+          "warning/panel": 61.507186034771415,
+          "info/panel": 41.6780087420688,
+          "chart-series/panel": 41.6780087420688
+        },
+        "normal": {
+          "success/danger": 67.78566345086276,
+          "success/warning": 46.199674060618364,
+          "success/info": 37.46695415390916,
+          "danger/warning": 30.702304529193412,
+          "danger/info": 50.333317924149945,
+          "warning/info": 51.473066119835586,
+          "success/panel": 53.05177101736687,
+          "danger/panel": 41.90718980225762,
+          "warning/panel": 58.47890988332105,
+          "info/panel": 43.37342172249135,
+          "chart-series/panel": 43.37342172249135
+        },
+        "tritan_BRETTEL": {
+          "success/danger": 63.387561706313214,
+          "success/warning": 54.97349015029387,
+          "success/info": 6.214579554183318,
+          "danger/warning": 15.970337481165407,
+          "danger/info": 65.04720535607576,
+          "warning/info": 57.81618417175865,
+          "success/panel": 50.70669871429263,
+          "danger/panel": 41.41524041298594,
+          "warning/panel": 56.35680845328544,
+          "info/panel": 43.29870222494155,
+          "chart-series/panel": 43.29870222494155
+        },
+        "protan_M80": {
+          "success/danger": 24.442445256495546,
+          "success/warning": 18.90491935108905,
+          "success/info": 40.174577545836385,
+          "danger/warning": 22.369668791935393,
+          "danger/info": 44.00151441641574,
+          "warning/info": 53.03690103473053,
+          "success/panel": 51.736443500926384,
+          "danger/panel": 31.61683086754893,
+          "warning/panel": 53.90379129888168,
+          "info/panel": 45.71788882144108,
+          "chart-series/panel": 45.71788882144108
+        },
+        "deutan_M80": {
+          "success/danger": 19.63789562802087,
+          "success/warning": 23.833093103547743,
+          "success/info": 35.15699542481041,
+          "danger/warning": 14.73579087459906,
+          "danger/info": 48.99271282429858,
+          "warning/info": 57.1643368431287,
+          "success/panel": 45.651748026513616,
+          "danger/panel": 42.198514218868894,
+          "warning/panel": 60.85926657045707,
+          "info/panel": 41.98110318096428,
+          "chart-series/panel": 41.98110318096428
+        },
+        "protan_M50": {
+          "success/danger": 35.37212792251957,
+          "success/warning": 26.117350572845453,
+          "success/info": 38.61522385245413,
+          "danger/warning": 25.202575471198077,
+          "danger/info": 43.35665230780575,
+          "warning/info": 52.153762189202126,
+          "success/panel": 51.666591502735415,
+          "danger/panel": 35.677903747333225,
+          "warning/panel": 55.58218207871209,
+          "info/panel": 44.78197993562325,
+          "chart-series/panel": 44.78197993562325
+        },
+        "deutan_M50": {
+          "success/danger": 29.99542803363752,
+          "success/warning": 27.87673928017268,
+          "success/info": 35.60606426409166,
+          "danger/warning": 18.762973341802713,
+          "danger/info": 45.65607168696792,
+          "warning/info": 54.76925829705334,
+          "success/panel": 48.121962646317456,
+          "danger/panel": 41.30338197896612,
+          "warning/panel": 59.89964908074962,
+          "info/panel": 42.43281762185408,
+          "chart-series/panel": 42.43281762185408
+        },
+        "protan_BRETTEL": {
+          "success/danger": 23.89386422956691,
+          "success/warning": 16.091067002871707,
+          "success/info": 39.17063884238351,
+          "danger/warning": 24.42939127720074,
+          "danger/info": 44.16139753306593,
+          "warning/info": 53.40726378202262,
+          "success/panel": 54.18082961725796,
+          "danger/panel": 28.502704045222973,
+          "warning/panel": 54.28712636000014,
+          "info/panel": 44.32056453575287,
+          "chart-series/panel": 44.32056453575287
+        },
+        "deutan_BRETTEL": {
+          "success/danger": 18.340193741506823,
+          "success/warning": 23.465781655281944,
+          "success/info": 31.924258874577102,
+          "danger/warning": 13.930248676412761,
+          "danger/info": 50.05844197075016,
+          "warning/info": 56.48049435431574,
+          "success/panel": 44.44738479937695,
+          "danger/panel": 42.275060353127095,
+          "warning/panel": 60.082618468215145,
+          "info/panel": 42.902794595933756,
+          "chart-series/panel": 42.902794595933756
+        }
+      },
+      "fidelity_delta_e00": 0.5215457759209464,
+      "critical_failures": [],
+      "extended_critical_failures": {
+        "protan_M100": [],
+        "deutan_M100": [],
+        "normal": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "annotated_wcag_failures": [],
+      "wcag": {
+        "page-heading": {
+          "elements": 1,
+          "minimum_observed_ratio": 12.218183010872,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "page-subtitle": {
+          "elements": 1,
+          "minimum_observed_ratio": 5.5843557165241995,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "panel-headings": {
+          "elements": 2,
+          "minimum_observed_ratio": 11.172390022891951,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "service-names": {
+          "elements": 4,
+          "minimum_observed_ratio": 11.172390022891951,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "status-labels": {
+          "elements": 4,
+          "minimum_observed_ratio": 5.106373020935938,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-ticks": {
+          "elements": 5,
+          "minimum_observed_ratio": 5.106373020935938,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "button-labels": {
+          "elements": 2,
+          "minimum_observed_ratio": 7.163881058134201,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-bars": {
+          "elements": 5,
+          "minimum_observed_ratio": 4.6139971957353945,
+          "required_ratio": 3.0,
+          "passes": true
+        }
+      },
+      "feasible": true,
+      "encoded": null,
+      "outside_domain_roles": [],
+      "domain_membership": {
+        "8": true,
+        "16": true
+      },
+      "full_modeled_mW_per_pixel": 0.0001860322301796581,
+      "render_path": "renders/darkly/greedy-rgb.png",
+      "structure_preserved": true,
+      "baseline_runtime_s": 0.054756500001531094,
+      "render_evaluation_s": 0.05905079099466093,
+      "repair": {
+        "runtime_s": 0.054756500001531094,
+        "edits": [
+          {
+            "check": "page-subtitle",
+            "role": "text-secondary",
+            "from": "#888888",
+            "to": "#999999"
+          }
+        ],
+        "target": {
+          "background": "#222222",
+          "panel": "#292929",
+          "text-primary": "#dee2e6",
+          "text-secondary": "#888888",
+          "button-background": "#375a7f",
+          "button-text": "#ffffff",
+          "success": "#00bc8c",
+          "danger": "#e74c3c",
+          "warning": "#f39c12",
+          "info": "#3498db",
+          "chart-series": "#3498db"
+        },
+        "remaining_repair_score": [
+          0,
+          0,
+          0.0
+        ]
+      },
+      "accepted_render_reused_for_comparison": null
+    },
+    {
+      "interface": "darkly",
+      "instance": "darkly-8",
+      "method": "dark",
+      "category": null,
+      "k": 8,
+      "comparison_setting": "candidate_domain",
+      "palette": {
+        "background": "#222222",
+        "panel": "#292929",
+        "text-primary": "#dee2e6",
+        "text-secondary": "#999999",
+        "button-background": "#375a7f",
+        "button-text": "#ffffff",
+        "success": "#00bc8c",
+        "danger": "#e74c3c",
+        "warning": "#f39c12",
+        "info": "#3498db",
+        "chart-series": "#3498db"
+      },
+      "primary_worst_delta_e00": 6.214579554183318,
+      "extended_worst_delta_e00": 6.214579554183318,
+      "scenario_separation": {
+        "protan_M100": 16.856820586062355,
+        "deutan_M100": 13.858581356899911,
+        "normal": 30.702304529193412,
+        "tritan_BRETTEL": 6.214579554183318,
+        "protan_M80": 18.90491935108905,
+        "deutan_M80": 14.73579087459906,
+        "protan_M50": 25.202575471198077,
+        "deutan_M50": 18.762973341802713,
+        "protan_BRETTEL": 16.091067002871707,
+        "deutan_BRETTEL": 13.930248676412761
+      },
+      "pair_scenario_separation": {
+        "protan_M100": {
+          "success/danger": 22.988112950086983,
+          "success/warning": 16.856820586062355,
+          "success/info": 38.25241481805787,
+          "danger/warning": 22.840515549934324,
+          "danger/info": 45.98744828199775,
+          "warning/info": 53.594628619090756,
+          "success/panel": 52.36329230824047,
+          "danger/panel": 29.35028804585387,
+          "warning/panel": 52.81179115744784,
+          "info/panel": 46.337451669077204,
+          "chart-series/panel": 46.337451669077204
+        },
+        "deutan_M100": {
+          "success/danger": 17.78232755989821,
+          "success/warning": 23.29107196477501,
+          "success/info": 33.328637471019746,
+          "danger/warning": 13.858581356899911,
+          "danger/info": 51.52920695874798,
+          "warning/info": 58.57419281963703,
+          "success/panel": 44.645604751805465,
+          "danger/panel": 43.117624348874735,
+          "warning/panel": 61.507186034771415,
+          "info/panel": 41.6780087420688,
+          "chart-series/panel": 41.6780087420688
+        },
+        "normal": {
+          "success/danger": 67.78566345086276,
+          "success/warning": 46.199674060618364,
+          "success/info": 37.46695415390916,
+          "danger/warning": 30.702304529193412,
+          "danger/info": 50.333317924149945,
+          "warning/info": 51.473066119835586,
+          "success/panel": 53.05177101736687,
+          "danger/panel": 41.90718980225762,
+          "warning/panel": 58.47890988332105,
+          "info/panel": 43.37342172249135,
+          "chart-series/panel": 43.37342172249135
+        },
+        "tritan_BRETTEL": {
+          "success/danger": 63.387561706313214,
+          "success/warning": 54.97349015029387,
+          "success/info": 6.214579554183318,
+          "danger/warning": 15.970337481165407,
+          "danger/info": 65.04720535607576,
+          "warning/info": 57.81618417175865,
+          "success/panel": 50.70669871429263,
+          "danger/panel": 41.41524041298594,
+          "warning/panel": 56.35680845328544,
+          "info/panel": 43.29870222494155,
+          "chart-series/panel": 43.29870222494155
+        },
+        "protan_M80": {
+          "success/danger": 24.442445256495546,
+          "success/warning": 18.90491935108905,
+          "success/info": 40.174577545836385,
+          "danger/warning": 22.369668791935393,
+          "danger/info": 44.00151441641574,
+          "warning/info": 53.03690103473053,
+          "success/panel": 51.736443500926384,
+          "danger/panel": 31.61683086754893,
+          "warning/panel": 53.90379129888168,
+          "info/panel": 45.71788882144108,
+          "chart-series/panel": 45.71788882144108
+        },
+        "deutan_M80": {
+          "success/danger": 19.63789562802087,
+          "success/warning": 23.833093103547743,
+          "success/info": 35.15699542481041,
+          "danger/warning": 14.73579087459906,
+          "danger/info": 48.99271282429858,
+          "warning/info": 57.1643368431287,
+          "success/panel": 45.651748026513616,
+          "danger/panel": 42.198514218868894,
+          "warning/panel": 60.85926657045707,
+          "info/panel": 41.98110318096428,
+          "chart-series/panel": 41.98110318096428
+        },
+        "protan_M50": {
+          "success/danger": 35.37212792251957,
+          "success/warning": 26.117350572845453,
+          "success/info": 38.61522385245413,
+          "danger/warning": 25.202575471198077,
+          "danger/info": 43.35665230780575,
+          "warning/info": 52.153762189202126,
+          "success/panel": 51.666591502735415,
+          "danger/panel": 35.677903747333225,
+          "warning/panel": 55.58218207871209,
+          "info/panel": 44.78197993562325,
+          "chart-series/panel": 44.78197993562325
+        },
+        "deutan_M50": {
+          "success/danger": 29.99542803363752,
+          "success/warning": 27.87673928017268,
+          "success/info": 35.60606426409166,
+          "danger/warning": 18.762973341802713,
+          "danger/info": 45.65607168696792,
+          "warning/info": 54.76925829705334,
+          "success/panel": 48.121962646317456,
+          "danger/panel": 41.30338197896612,
+          "warning/panel": 59.89964908074962,
+          "info/panel": 42.43281762185408,
+          "chart-series/panel": 42.43281762185408
+        },
+        "protan_BRETTEL": {
+          "success/danger": 23.89386422956691,
+          "success/warning": 16.091067002871707,
+          "success/info": 39.17063884238351,
+          "danger/warning": 24.42939127720074,
+          "danger/info": 44.16139753306593,
+          "warning/info": 53.40726378202262,
+          "success/panel": 54.18082961725796,
+          "danger/panel": 28.502704045222973,
+          "warning/panel": 54.28712636000014,
+          "info/panel": 44.32056453575287,
+          "chart-series/panel": 44.32056453575287
+        },
+        "deutan_BRETTEL": {
+          "success/danger": 18.340193741506823,
+          "success/warning": 23.465781655281944,
+          "success/info": 31.924258874577102,
+          "danger/warning": 13.930248676412761,
+          "danger/info": 50.05844197075016,
+          "warning/info": 56.48049435431574,
+          "success/panel": 44.44738479937695,
+          "danger/panel": 42.275060353127095,
+          "warning/panel": 60.082618468215145,
+          "info/panel": 42.902794595933756,
+          "chart-series/panel": 42.902794595933756
+        }
+      },
+      "fidelity_delta_e00": 0.5215457759209464,
+      "critical_failures": [],
+      "extended_critical_failures": {
+        "protan_M100": [],
+        "deutan_M100": [],
+        "normal": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "annotated_wcag_failures": [],
+      "wcag": {
+        "page-heading": {
+          "elements": 1,
+          "minimum_observed_ratio": 12.218183010872,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "page-subtitle": {
+          "elements": 1,
+          "minimum_observed_ratio": 5.5843557165241995,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "panel-headings": {
+          "elements": 2,
+          "minimum_observed_ratio": 11.172390022891951,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "service-names": {
+          "elements": 4,
+          "minimum_observed_ratio": 11.172390022891951,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "status-labels": {
+          "elements": 4,
+          "minimum_observed_ratio": 5.106373020935938,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-ticks": {
+          "elements": 5,
+          "minimum_observed_ratio": 5.106373020935938,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "button-labels": {
+          "elements": 2,
+          "minimum_observed_ratio": 7.163881058134201,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-bars": {
+          "elements": 5,
+          "minimum_observed_ratio": 4.6139971957353945,
+          "required_ratio": 3.0,
+          "passes": true
+        }
+      },
+      "feasible": true,
+      "encoded": [
+        21,
+        521546,
+        5959
+      ],
+      "outside_domain_roles": [],
+      "domain_membership": {
+        "8": true,
+        "16": true
+      },
+      "full_modeled_mW_per_pixel": 0.0001860322301796581,
+      "render_path": "renders/darkly/dark-8.png",
+      "structure_preserved": true,
+      "baseline_runtime_s": 0.04538058300386183,
+      "render_evaluation_s": 0.05529374998877756,
+      "repair": {
+        "runtime_s": 0.04538058300386183,
+        "edits": [
+          {
+            "check": "page-subtitle",
+            "role": "text-secondary",
+            "from": "#888888",
+            "to": "#999999"
+          }
+        ],
+        "target": {
+          "background": "#222222",
+          "panel": "#292929",
+          "text-primary": "#dee2e6",
+          "text-secondary": "#888888",
+          "button-background": "#375a7f",
+          "button-text": "#ffffff",
+          "success": "#00bc8c",
+          "danger": "#e74c3c",
+          "warning": "#f39c12",
+          "info": "#3498db",
+          "chart-series": "#3498db"
+        },
+        "remaining_repair_score": [
+          0,
+          0,
+          0.0
+        ]
+      },
+      "accepted_render_reused_for_comparison": null
+    },
+    {
+      "interface": "darkly",
+      "instance": "darkly-8",
+      "method": "okabe_ito",
+      "category": null,
+      "k": 8,
+      "comparison_setting": "candidate_domain",
+      "palette": {
+        "background": "#222222",
+        "panel": "#292929",
+        "text-primary": "#dee2e6",
+        "text-secondary": "#999999",
+        "button-background": "#375a7f",
+        "button-text": "#ffffff",
+        "success": "#00b889",
+        "danger": "#da2d1b",
+        "warning": "#f39c12",
+        "info": "#52a7e0",
+        "chart-series": "#badcf3"
+      },
+      "primary_worst_delta_e00": 0.5168141955828652,
+      "extended_worst_delta_e00": 0.5168141955828652,
+      "scenario_separation": {
+        "protan_M100": 16.841791376808803,
+        "deutan_M100": 18.057008796905595,
+        "normal": 33.18539921680074,
+        "tritan_BRETTEL": 0.5168141955828652,
+        "protan_M80": 18.936927644297928,
+        "deutan_M80": 18.973586957468225,
+        "protan_M50": 26.127914702831536,
+        "deutan_M50": 22.482322278485412,
+        "protan_BRETTEL": 16.083932847287926,
+        "deutan_BRETTEL": 18.206119130356534
+      },
+      "pair_scenario_separation": {
+        "protan_M100": {
+          "success/danger": 31.41668353576987,
+          "success/warning": 16.841791376808803,
+          "success/info": 35.676571303725055,
+          "danger/warning": 29.578856495173543,
+          "danger/info": 52.940290014947074,
+          "warning/info": 51.25078638722062,
+          "success/panel": 50.59519735040845,
+          "danger/panel": 26.361821606002124,
+          "warning/panel": 52.81179115744784,
+          "info/panel": 51.31774849937962,
+          "chart-series/panel": 70.74911902324855
+        },
+        "deutan_M100": {
+          "success/danger": 21.6003022146218,
+          "success/warning": 23.698848949074897,
+          "success/info": 30.76472556469088,
+          "danger/warning": 18.057008796905595,
+          "danger/info": 52.24802291404387,
+          "warning/info": 55.34352781854957,
+          "success/panel": 43.09413797517732,
+          "danger/panel": 39.07298611829479,
+          "warning/panel": 61.507186034771415,
+          "info/panel": 46.4091335459197,
+          "chart-series/panel": 69.44717602853467
+        },
+        "normal": {
+          "success/danger": 69.1930871075075,
+          "success/warning": 46.09737114013683,
+          "success/info": 34.833510615479085,
+          "danger/warning": 33.18539921680074,
+          "danger/info": 53.93546552400767,
+          "warning/info": 49.39814680490096,
+          "success/panel": 51.56139563846673,
+          "danger/panel": 38.30311444460779,
+          "warning/panel": 58.47890988332105,
+          "info/panel": 48.36340425127419,
+          "chart-series/panel": 70.21547596905437
+        },
+        "tritan_BRETTEL": {
+          "success/danger": 65.43349644374287,
+          "success/warning": 54.65202020078803,
+          "success/info": 0.5168141955828652,
+          "danger/warning": 22.381537643474033,
+          "danger/info": 65.10295020832181,
+          "warning/info": 54.5008644035895,
+          "success/panel": 49.15067037610641,
+          "danger/panel": 37.401377713446486,
+          "warning/panel": 56.35680845328544,
+          "info/panel": 48.42999978080418,
+          "chart-series/panel": 70.21086516760857
+        },
+        "protan_M80": {
+          "success/danger": 31.591754620089628,
+          "success/warning": 18.936927644297928,
+          "success/info": 37.34672021912181,
+          "danger/warning": 28.478391855400705,
+          "danger/info": 50.31613721931915,
+          "warning/info": 50.59568954532736,
+          "success/panel": 49.99886737597151,
+          "danger/panel": 28.62777196696305,
+          "warning/panel": 53.90379129888168,
+          "info/panel": 50.669121511664294,
+          "chart-series/panel": 70.59786051571322
+        },
+        "deutan_M80": {
+          "success/danger": 23.532967770646696,
+          "success/warning": 24.18422133355137,
+          "success/info": 32.45587355951318,
+          "danger/warning": 18.973586957468225,
+          "danger/info": 50.223934552634766,
+          "warning/info": 53.9938296938161,
+          "success/panel": 44.088223755752225,
+          "danger/panel": 38.2718990033854,
+          "warning/panel": 60.85926657045707,
+          "info/panel": 46.73020353224,
+          "chart-series/panel": 69.54453249366406
+        },
+        "protan_M50": {
+          "success/danger": 39.900476930283055,
+          "success/warning": 26.127914702831536,
+          "success/info": 35.93657489909093,
+          "danger/warning": 29.756831933970062,
+          "danger/info": 48.56283429267976,
+          "warning/info": 49.6114473226708,
+          "success/panel": 49.99483737303251,
+          "danger/panel": 32.349545120864725,
+          "warning/panel": 55.58218207871209,
+          "info/panel": 49.70029010033332,
+          "chart-series/panel": 70.37788758687141
+        },
+        "deutan_M50": {
+          "success/danger": 32.99987579621306,
+          "success/warning": 28.067166673944723,
+          "success/info": 33.021345312144135,
+          "danger/warning": 22.482322278485412,
+          "danger/info": 47.77053693075086,
+          "warning/info": 51.73341708958038,
+          "success/panel": 46.56093890277313,
+          "danger/panel": 37.47644529026576,
+          "warning/panel": 59.89964908074962,
+          "info/panel": 47.218742577788646,
+          "chart-series/panel": 69.70078682569519
+        },
+        "protan_BRETTEL": {
+          "success/danger": 32.321681058457955,
+          "success/warning": 16.083932847287926,
+          "success/info": 36.08391112807188,
+          "danger/warning": 31.54314004630873,
+          "danger/info": 50.961698379904774,
+          "warning/info": 50.750334977366336,
+          "success/panel": 52.347000276447396,
+          "danger/panel": 25.014909135979508,
+          "warning/panel": 54.28712636000014,
+          "info/panel": 49.46305938050966,
+          "chart-series/panel": 70.4179635126451
+        },
+        "deutan_BRETTEL": {
+          "success/danger": 22.303465605483815,
+          "success/warning": 23.833644573000935,
+          "success/info": 29.706012418863356,
+          "danger/warning": 18.206119130356534,
+          "danger/info": 51.362144092769945,
+          "warning/info": 53.67392170780268,
+          "success/panel": 42.90293136812963,
+          "danger/panel": 38.371872309717794,
+          "warning/panel": 60.082618468215145,
+          "info/panel": 47.6118502199804,
+          "chart-series/panel": 69.76213458598437
+        }
+      },
+      "fidelity_delta_e00": 3.7075837978459476,
+      "critical_failures": [
+        "success/info"
+      ],
+      "extended_critical_failures": {
+        "protan_M100": [],
+        "deutan_M100": [],
+        "normal": [],
+        "tritan_BRETTEL": [
+          "success/info"
+        ],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "annotated_wcag_failures": [],
+      "wcag": {
+        "page-heading": {
+          "elements": 1,
+          "minimum_observed_ratio": 12.218183010872,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "page-subtitle": {
+          "elements": 1,
+          "minimum_observed_ratio": 5.5843557165241995,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "panel-headings": {
+          "elements": 2,
+          "minimum_observed_ratio": 11.172390022891951,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "service-names": {
+          "elements": 4,
+          "minimum_observed_ratio": 11.172390022891951,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "status-labels": {
+          "elements": 4,
+          "minimum_observed_ratio": 5.106373020935938,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-ticks": {
+          "elements": 5,
+          "minimum_observed_ratio": 5.106373020935938,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "button-labels": {
+          "elements": 2,
+          "minimum_observed_ratio": 7.163881058134201,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-bars": {
+          "elements": 5,
+          "minimum_observed_ratio": 10.127841582118613,
+          "required_ratio": 3.0,
+          "passes": true
+        }
+      },
+      "feasible": false,
+      "encoded": [
+        1,
+        3707583,
+        7434
+      ],
+      "outside_domain_roles": [],
+      "domain_membership": {
+        "8": true,
+        "16": true
+      },
+      "full_modeled_mW_per_pixel": 0.0002319027403574127,
+      "render_path": "renders/darkly/okabe_ito-8.png",
+      "structure_preserved": true,
+      "baseline_runtime_s": 0.044495125010143965,
+      "render_evaluation_s": 0.054841292003402486,
+      "repair": {
+        "runtime_s": 0.044495125010143965,
+        "edits": [
+          {
+            "check": "page-subtitle",
+            "role": "text-secondary",
+            "from": "#888888",
+            "to": "#999999"
+          }
+        ],
+        "target": {
+          "background": "#222222",
+          "panel": "#292929",
+          "text-primary": "#dee2e6",
+          "text-secondary": "#888888",
+          "button-background": "#375a7f",
+          "button-text": "#ffffff",
+          "success": "#009e73",
+          "danger": "#d55e00",
+          "warning": "#e69f00",
+          "info": "#56b4e9",
+          "chart-series": "#cc79a7"
+        },
+        "remaining_repair_score": [
+          0,
+          0,
+          0.0
+        ]
+      },
+      "accepted_render_reused_for_comparison": null
+    },
+    {
+      "interface": "darkly",
+      "instance": "darkly-8",
+      "method": "greedy",
+      "category": null,
+      "k": 8,
+      "comparison_setting": "candidate_domain",
+      "palette": {
+        "background": "#222222",
+        "panel": "#292929",
+        "text-primary": "#dee2e6",
+        "text-secondary": "#999999",
+        "button-background": "#375a7f",
+        "button-text": "#ffffff",
+        "success": "#00bc8c",
+        "danger": "#e74c3c",
+        "warning": "#f39c12",
+        "info": "#3498db",
+        "chart-series": "#3498db"
+      },
+      "primary_worst_delta_e00": 6.214579554183318,
+      "extended_worst_delta_e00": 6.214579554183318,
+      "scenario_separation": {
+        "protan_M100": 16.856820586062355,
+        "deutan_M100": 13.858581356899911,
+        "normal": 30.702304529193412,
+        "tritan_BRETTEL": 6.214579554183318,
+        "protan_M80": 18.90491935108905,
+        "deutan_M80": 14.73579087459906,
+        "protan_M50": 25.202575471198077,
+        "deutan_M50": 18.762973341802713,
+        "protan_BRETTEL": 16.091067002871707,
+        "deutan_BRETTEL": 13.930248676412761
+      },
+      "pair_scenario_separation": {
+        "protan_M100": {
+          "success/danger": 22.988112950086983,
+          "success/warning": 16.856820586062355,
+          "success/info": 38.25241481805787,
+          "danger/warning": 22.840515549934324,
+          "danger/info": 45.98744828199775,
+          "warning/info": 53.594628619090756,
+          "success/panel": 52.36329230824047,
+          "danger/panel": 29.35028804585387,
+          "warning/panel": 52.81179115744784,
+          "info/panel": 46.337451669077204,
+          "chart-series/panel": 46.337451669077204
+        },
+        "deutan_M100": {
+          "success/danger": 17.78232755989821,
+          "success/warning": 23.29107196477501,
+          "success/info": 33.328637471019746,
+          "danger/warning": 13.858581356899911,
+          "danger/info": 51.52920695874798,
+          "warning/info": 58.57419281963703,
+          "success/panel": 44.645604751805465,
+          "danger/panel": 43.117624348874735,
+          "warning/panel": 61.507186034771415,
+          "info/panel": 41.6780087420688,
+          "chart-series/panel": 41.6780087420688
+        },
+        "normal": {
+          "success/danger": 67.78566345086276,
+          "success/warning": 46.199674060618364,
+          "success/info": 37.46695415390916,
+          "danger/warning": 30.702304529193412,
+          "danger/info": 50.333317924149945,
+          "warning/info": 51.473066119835586,
+          "success/panel": 53.05177101736687,
+          "danger/panel": 41.90718980225762,
+          "warning/panel": 58.47890988332105,
+          "info/panel": 43.37342172249135,
+          "chart-series/panel": 43.37342172249135
+        },
+        "tritan_BRETTEL": {
+          "success/danger": 63.387561706313214,
+          "success/warning": 54.97349015029387,
+          "success/info": 6.214579554183318,
+          "danger/warning": 15.970337481165407,
+          "danger/info": 65.04720535607576,
+          "warning/info": 57.81618417175865,
+          "success/panel": 50.70669871429263,
+          "danger/panel": 41.41524041298594,
+          "warning/panel": 56.35680845328544,
+          "info/panel": 43.29870222494155,
+          "chart-series/panel": 43.29870222494155
+        },
+        "protan_M80": {
+          "success/danger": 24.442445256495546,
+          "success/warning": 18.90491935108905,
+          "success/info": 40.174577545836385,
+          "danger/warning": 22.369668791935393,
+          "danger/info": 44.00151441641574,
+          "warning/info": 53.03690103473053,
+          "success/panel": 51.736443500926384,
+          "danger/panel": 31.61683086754893,
+          "warning/panel": 53.90379129888168,
+          "info/panel": 45.71788882144108,
+          "chart-series/panel": 45.71788882144108
+        },
+        "deutan_M80": {
+          "success/danger": 19.63789562802087,
+          "success/warning": 23.833093103547743,
+          "success/info": 35.15699542481041,
+          "danger/warning": 14.73579087459906,
+          "danger/info": 48.99271282429858,
+          "warning/info": 57.1643368431287,
+          "success/panel": 45.651748026513616,
+          "danger/panel": 42.198514218868894,
+          "warning/panel": 60.85926657045707,
+          "info/panel": 41.98110318096428,
+          "chart-series/panel": 41.98110318096428
+        },
+        "protan_M50": {
+          "success/danger": 35.37212792251957,
+          "success/warning": 26.117350572845453,
+          "success/info": 38.61522385245413,
+          "danger/warning": 25.202575471198077,
+          "danger/info": 43.35665230780575,
+          "warning/info": 52.153762189202126,
+          "success/panel": 51.666591502735415,
+          "danger/panel": 35.677903747333225,
+          "warning/panel": 55.58218207871209,
+          "info/panel": 44.78197993562325,
+          "chart-series/panel": 44.78197993562325
+        },
+        "deutan_M50": {
+          "success/danger": 29.99542803363752,
+          "success/warning": 27.87673928017268,
+          "success/info": 35.60606426409166,
+          "danger/warning": 18.762973341802713,
+          "danger/info": 45.65607168696792,
+          "warning/info": 54.76925829705334,
+          "success/panel": 48.121962646317456,
+          "danger/panel": 41.30338197896612,
+          "warning/panel": 59.89964908074962,
+          "info/panel": 42.43281762185408,
+          "chart-series/panel": 42.43281762185408
+        },
+        "protan_BRETTEL": {
+          "success/danger": 23.89386422956691,
+          "success/warning": 16.091067002871707,
+          "success/info": 39.17063884238351,
+          "danger/warning": 24.42939127720074,
+          "danger/info": 44.16139753306593,
+          "warning/info": 53.40726378202262,
+          "success/panel": 54.18082961725796,
+          "danger/panel": 28.502704045222973,
+          "warning/panel": 54.28712636000014,
+          "info/panel": 44.32056453575287,
+          "chart-series/panel": 44.32056453575287
+        },
+        "deutan_BRETTEL": {
+          "success/danger": 18.340193741506823,
+          "success/warning": 23.465781655281944,
+          "success/info": 31.924258874577102,
+          "danger/warning": 13.930248676412761,
+          "danger/info": 50.05844197075016,
+          "warning/info": 56.48049435431574,
+          "success/panel": 44.44738479937695,
+          "danger/panel": 42.275060353127095,
+          "warning/panel": 60.082618468215145,
+          "info/panel": 42.902794595933756,
+          "chart-series/panel": 42.902794595933756
+        }
+      },
+      "fidelity_delta_e00": 0.5215457759209464,
+      "critical_failures": [],
+      "extended_critical_failures": {
+        "protan_M100": [],
+        "deutan_M100": [],
+        "normal": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "annotated_wcag_failures": [],
+      "wcag": {
+        "page-heading": {
+          "elements": 1,
+          "minimum_observed_ratio": 12.218183010872,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "page-subtitle": {
+          "elements": 1,
+          "minimum_observed_ratio": 5.5843557165241995,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "panel-headings": {
+          "elements": 2,
+          "minimum_observed_ratio": 11.172390022891951,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "service-names": {
+          "elements": 4,
+          "minimum_observed_ratio": 11.172390022891951,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "status-labels": {
+          "elements": 4,
+          "minimum_observed_ratio": 5.106373020935938,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-ticks": {
+          "elements": 5,
+          "minimum_observed_ratio": 5.106373020935938,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "button-labels": {
+          "elements": 2,
+          "minimum_observed_ratio": 7.163881058134201,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-bars": {
+          "elements": 5,
+          "minimum_observed_ratio": 4.6139971957353945,
+          "required_ratio": 3.0,
+          "passes": true
+        }
+      },
+      "feasible": true,
+      "encoded": [
+        21,
+        521546,
+        5959
+      ],
+      "outside_domain_roles": [],
+      "domain_membership": {
+        "8": true,
+        "16": true
+      },
+      "full_modeled_mW_per_pixel": 0.0001860322301796581,
+      "render_path": "renders/darkly/greedy-8.png",
+      "structure_preserved": true,
+      "baseline_runtime_s": 0.05412662500748411,
+      "render_evaluation_s": 0.06313675000274088,
+      "repair": {
+        "runtime_s": 0.05412662500748411,
+        "edits": [
+          {
+            "check": "page-subtitle",
+            "role": "text-secondary",
+            "from": "#888888",
+            "to": "#999999"
+          }
+        ],
+        "target": {
+          "background": "#222222",
+          "panel": "#292929",
+          "text-primary": "#dee2e6",
+          "text-secondary": "#888888",
+          "button-background": "#375a7f",
+          "button-text": "#ffffff",
+          "success": "#00bc8c",
+          "danger": "#e74c3c",
+          "warning": "#f39c12",
+          "info": "#3498db",
+          "chart-series": "#3498db"
+        },
+        "remaining_repair_score": [
+          0,
+          0,
+          0.0
+        ]
+      },
+      "accepted_render_reused_for_comparison": null
+    },
+    {
+      "interface": "darkly",
+      "instance": "darkly-16",
+      "method": "dark",
+      "category": null,
+      "k": 16,
+      "comparison_setting": "candidate_domain",
+      "palette": {
+        "background": "#222222",
+        "panel": "#292929",
+        "text-primary": "#dee2e6",
+        "text-secondary": "#999999",
+        "button-background": "#375a7f",
+        "button-text": "#ffffff",
+        "success": "#00bc8c",
+        "danger": "#e74c3c",
+        "warning": "#f39c12",
+        "info": "#3498db",
+        "chart-series": "#3498db"
+      },
+      "primary_worst_delta_e00": 6.214579554183318,
+      "extended_worst_delta_e00": 6.214579554183318,
+      "scenario_separation": {
+        "protan_M100": 16.856820586062355,
+        "deutan_M100": 13.858581356899911,
+        "normal": 30.702304529193412,
+        "tritan_BRETTEL": 6.214579554183318,
+        "protan_M80": 18.90491935108905,
+        "deutan_M80": 14.73579087459906,
+        "protan_M50": 25.202575471198077,
+        "deutan_M50": 18.762973341802713,
+        "protan_BRETTEL": 16.091067002871707,
+        "deutan_BRETTEL": 13.930248676412761
+      },
+      "pair_scenario_separation": {
+        "protan_M100": {
+          "success/danger": 22.988112950086983,
+          "success/warning": 16.856820586062355,
+          "success/info": 38.25241481805787,
+          "danger/warning": 22.840515549934324,
+          "danger/info": 45.98744828199775,
+          "warning/info": 53.594628619090756,
+          "success/panel": 52.36329230824047,
+          "danger/panel": 29.35028804585387,
+          "warning/panel": 52.81179115744784,
+          "info/panel": 46.337451669077204,
+          "chart-series/panel": 46.337451669077204
+        },
+        "deutan_M100": {
+          "success/danger": 17.78232755989821,
+          "success/warning": 23.29107196477501,
+          "success/info": 33.328637471019746,
+          "danger/warning": 13.858581356899911,
+          "danger/info": 51.52920695874798,
+          "warning/info": 58.57419281963703,
+          "success/panel": 44.645604751805465,
+          "danger/panel": 43.117624348874735,
+          "warning/panel": 61.507186034771415,
+          "info/panel": 41.6780087420688,
+          "chart-series/panel": 41.6780087420688
+        },
+        "normal": {
+          "success/danger": 67.78566345086276,
+          "success/warning": 46.199674060618364,
+          "success/info": 37.46695415390916,
+          "danger/warning": 30.702304529193412,
+          "danger/info": 50.333317924149945,
+          "warning/info": 51.473066119835586,
+          "success/panel": 53.05177101736687,
+          "danger/panel": 41.90718980225762,
+          "warning/panel": 58.47890988332105,
+          "info/panel": 43.37342172249135,
+          "chart-series/panel": 43.37342172249135
+        },
+        "tritan_BRETTEL": {
+          "success/danger": 63.387561706313214,
+          "success/warning": 54.97349015029387,
+          "success/info": 6.214579554183318,
+          "danger/warning": 15.970337481165407,
+          "danger/info": 65.04720535607576,
+          "warning/info": 57.81618417175865,
+          "success/panel": 50.70669871429263,
+          "danger/panel": 41.41524041298594,
+          "warning/panel": 56.35680845328544,
+          "info/panel": 43.29870222494155,
+          "chart-series/panel": 43.29870222494155
+        },
+        "protan_M80": {
+          "success/danger": 24.442445256495546,
+          "success/warning": 18.90491935108905,
+          "success/info": 40.174577545836385,
+          "danger/warning": 22.369668791935393,
+          "danger/info": 44.00151441641574,
+          "warning/info": 53.03690103473053,
+          "success/panel": 51.736443500926384,
+          "danger/panel": 31.61683086754893,
+          "warning/panel": 53.90379129888168,
+          "info/panel": 45.71788882144108,
+          "chart-series/panel": 45.71788882144108
+        },
+        "deutan_M80": {
+          "success/danger": 19.63789562802087,
+          "success/warning": 23.833093103547743,
+          "success/info": 35.15699542481041,
+          "danger/warning": 14.73579087459906,
+          "danger/info": 48.99271282429858,
+          "warning/info": 57.1643368431287,
+          "success/panel": 45.651748026513616,
+          "danger/panel": 42.198514218868894,
+          "warning/panel": 60.85926657045707,
+          "info/panel": 41.98110318096428,
+          "chart-series/panel": 41.98110318096428
+        },
+        "protan_M50": {
+          "success/danger": 35.37212792251957,
+          "success/warning": 26.117350572845453,
+          "success/info": 38.61522385245413,
+          "danger/warning": 25.202575471198077,
+          "danger/info": 43.35665230780575,
+          "warning/info": 52.153762189202126,
+          "success/panel": 51.666591502735415,
+          "danger/panel": 35.677903747333225,
+          "warning/panel": 55.58218207871209,
+          "info/panel": 44.78197993562325,
+          "chart-series/panel": 44.78197993562325
+        },
+        "deutan_M50": {
+          "success/danger": 29.99542803363752,
+          "success/warning": 27.87673928017268,
+          "success/info": 35.60606426409166,
+          "danger/warning": 18.762973341802713,
+          "danger/info": 45.65607168696792,
+          "warning/info": 54.76925829705334,
+          "success/panel": 48.121962646317456,
+          "danger/panel": 41.30338197896612,
+          "warning/panel": 59.89964908074962,
+          "info/panel": 42.43281762185408,
+          "chart-series/panel": 42.43281762185408
+        },
+        "protan_BRETTEL": {
+          "success/danger": 23.89386422956691,
+          "success/warning": 16.091067002871707,
+          "success/info": 39.17063884238351,
+          "danger/warning": 24.42939127720074,
+          "danger/info": 44.16139753306593,
+          "warning/info": 53.40726378202262,
+          "success/panel": 54.18082961725796,
+          "danger/panel": 28.502704045222973,
+          "warning/panel": 54.28712636000014,
+          "info/panel": 44.32056453575287,
+          "chart-series/panel": 44.32056453575287
+        },
+        "deutan_BRETTEL": {
+          "success/danger": 18.340193741506823,
+          "success/warning": 23.465781655281944,
+          "success/info": 31.924258874577102,
+          "danger/warning": 13.930248676412761,
+          "danger/info": 50.05844197075016,
+          "warning/info": 56.48049435431574,
+          "success/panel": 44.44738479937695,
+          "danger/panel": 42.275060353127095,
+          "warning/panel": 60.082618468215145,
+          "info/panel": 42.902794595933756,
+          "chart-series/panel": 42.902794595933756
+        }
+      },
+      "fidelity_delta_e00": 0.5215457759209464,
+      "critical_failures": [],
+      "extended_critical_failures": {
+        "protan_M100": [],
+        "deutan_M100": [],
+        "normal": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "annotated_wcag_failures": [],
+      "wcag": {
+        "page-heading": {
+          "elements": 1,
+          "minimum_observed_ratio": 12.218183010872,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "page-subtitle": {
+          "elements": 1,
+          "minimum_observed_ratio": 5.5843557165241995,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "panel-headings": {
+          "elements": 2,
+          "minimum_observed_ratio": 11.172390022891951,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "service-names": {
+          "elements": 4,
+          "minimum_observed_ratio": 11.172390022891951,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "status-labels": {
+          "elements": 4,
+          "minimum_observed_ratio": 5.106373020935938,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-ticks": {
+          "elements": 5,
+          "minimum_observed_ratio": 5.106373020935938,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "button-labels": {
+          "elements": 2,
+          "minimum_observed_ratio": 7.163881058134201,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-bars": {
+          "elements": 5,
+          "minimum_observed_ratio": 4.6139971957353945,
+          "required_ratio": 3.0,
+          "passes": true
+        }
+      },
+      "feasible": true,
+      "encoded": [
+        121,
+        521546,
+        5959
+      ],
+      "outside_domain_roles": [],
+      "domain_membership": {
+        "8": true,
+        "16": true
+      },
+      "full_modeled_mW_per_pixel": 0.0001860322301796581,
+      "render_path": "renders/darkly/dark-16.png",
+      "structure_preserved": true,
+      "baseline_runtime_s": 0.04689450000296347,
+      "render_evaluation_s": 0.05839441699208692,
+      "repair": {
+        "runtime_s": 0.04689450000296347,
+        "edits": [
+          {
+            "check": "page-subtitle",
+            "role": "text-secondary",
+            "from": "#888888",
+            "to": "#999999"
+          }
+        ],
+        "target": {
+          "background": "#222222",
+          "panel": "#292929",
+          "text-primary": "#dee2e6",
+          "text-secondary": "#888888",
+          "button-background": "#375a7f",
+          "button-text": "#ffffff",
+          "success": "#00bc8c",
+          "danger": "#e74c3c",
+          "warning": "#f39c12",
+          "info": "#3498db",
+          "chart-series": "#3498db"
+        },
+        "remaining_repair_score": [
+          0,
+          0,
+          0.0
+        ]
+      },
+      "accepted_render_reused_for_comparison": null
+    },
+    {
+      "interface": "darkly",
+      "instance": "darkly-16",
+      "method": "okabe_ito",
+      "category": null,
+      "k": 16,
+      "comparison_setting": "candidate_domain",
+      "palette": {
+        "background": "#222222",
+        "panel": "#292929",
+        "text-primary": "#dee2e6",
+        "text-secondary": "#999999",
+        "button-background": "#375a7f",
+        "button-text": "#ffffff",
+        "success": "#009972",
+        "danger": "#e53f2e",
+        "warning": "#f4a220",
+        "info": "#6cb4e5",
+        "chart-series": "#d4e9f7"
+      },
+      "primary_worst_delta_e00": 12.401543257872317,
+      "extended_worst_delta_e00": 12.401543257872317,
+      "scenario_separation": {
+        "protan_M100": 17.76397931133256,
+        "deutan_M100": 15.613644725507852,
+        "normal": 32.75848254775213,
+        "tritan_BRETTEL": 12.401543257872317,
+        "protan_M80": 20.274389160691076,
+        "deutan_M80": 16.56781521801204,
+        "protan_M50": 27.985120525129503,
+        "deutan_M50": 20.594064296617226,
+        "protan_BRETTEL": 18.2843487308712,
+        "deutan_BRETTEL": 15.722946392803317
+      },
+      "pair_scenario_separation": {
+        "protan_M100": {
+          "success/danger": 17.76397931133256,
+          "success/warning": 20.12695704582287,
+          "success/info": 34.31423891794538,
+          "danger/warning": 26.383801888131966,
+          "danger/info": 48.833801135741254,
+          "warning/info": 49.50330205417135,
+          "success/panel": 37.8757310190219,
+          "danger/panel": 28.174833771045797,
+          "warning/panel": 54.83211384506802,
+          "info/panel": 56.38533368756444,
+          "chart-series/panel": 72.56389348520685
+        },
+        "deutan_M100": {
+          "success/danger": 19.335385753314444,
+          "success/warning": 28.940129475507835,
+          "success/info": 30.44304347941844,
+          "danger/warning": 15.613644725507852,
+          "danger/info": 49.353655147972155,
+          "warning/info": 52.458753318885655,
+          "success/panel": 31.806197961927353,
+          "danger/panel": 41.959065120136145,
+          "warning/panel": 63.11725737982621,
+          "info/panel": 51.468330414095554,
+          "chart-series/panel": 72.09338663145664
+        },
+        "normal": {
+          "success/danger": 64.37744594634877,
+          "success/warning": 45.52435450865688,
+          "success/info": 33.90501923572737,
+          "danger/warning": 32.75848254775213,
+          "danger/info": 52.76640365723914,
+          "warning/info": 47.39167978957005,
+          "success/panel": 41.122284683210864,
+          "danger/panel": 40.75018962077665,
+          "warning/panel": 60.131839523621224,
+          "info/panel": 53.52968325175392,
+          "chart-series/panel": 72.40841509062975
+        },
+        "tritan_BRETTEL": {
+          "success/danger": 59.40848998687428,
+          "success/warning": 52.59771072910327,
+          "success/info": 12.401543257872317,
+          "danger/warning": 19.673426492624593,
+          "danger/info": 61.264417538797254,
+          "warning/info": 50.60548761438161,
+          "success/panel": 38.00585930305888,
+          "danger/panel": 40.08297484000095,
+          "warning/panel": 58.09513762167546,
+          "info/panel": 53.60783480963002,
+          "chart-series/panel": 72.39999702128816
+        },
+        "protan_M80": {
+          "success/danger": 20.274389160691076,
+          "success/warning": 22.227643600699658,
+          "success/info": 35.47734364995159,
+          "danger/warning": 25.6424043567704,
+          "danger/info": 46.640901995081805,
+          "warning/info": 48.87070328364382,
+          "success/panel": 37.49289871020066,
+          "danger/panel": 30.511584665541207,
+          "warning/panel": 55.88670079874397,
+          "info/panel": 55.74399564173953,
+          "chart-series/panel": 72.50020241199398
+        },
+        "deutan_M80": {
+          "success/danger": 20.38231331245953,
+          "success/warning": 28.971628926580603,
+          "success/info": 31.644685763612046,
+          "danger/warning": 16.56781521801204,
+          "danger/info": 47.41456410100653,
+          "warning/info": 51.23400169627661,
+          "success/panel": 32.730739819078885,
+          "danger/panel": 41.060602527185445,
+          "warning/panel": 62.487741944590944,
+          "info/panel": 51.79500819977309,
+          "chart-series/panel": 72.1204212993177
+        },
+        "protan_M50": {
+          "success/danger": 32.39175159274959,
+          "success/warning": 28.22351275558755,
+          "success/info": 34.45332040557943,
+          "danger/warning": 27.985120525129503,
+          "danger/info": 45.63781793535354,
+          "warning/info": 47.7904098436157,
+          "success/panel": 37.98079784513874,
+          "danger/panel": 34.494505288500505,
+          "warning/panel": 57.46061496429942,
+          "info/panel": 54.79117995274463,
+          "chart-series/panel": 72.41506717835087
+        },
+        "deutan_M50": {
+          "success/danger": 28.989057579506287,
+          "success/warning": 31.31815476879261,
+          "success/info": 32.24918203852031,
+          "danger/warning": 20.594064296617226,
+          "danger/info": 45.216881103228154,
+          "warning/info": 49.19234464626413,
+          "success/panel": 35.2796888317479,
+          "danger/panel": 40.144553874298616,
+          "warning/panel": 61.550189947014275,
+          "info/panel": 52.29927632219292,
+          "chart-series/panel": 72.1707471370719
+        },
+        "protan_BRETTEL": {
+          "success/danger": 18.2843487308712,
+          "success/warning": 19.075468789983326,
+          "success/info": 33.86703561630816,
+          "danger/warning": 27.91120562224473,
+          "danger/info": 47.14853261683925,
+          "warning/info": 48.382882268349746,
+          "success/panel": 39.169568944272285,
+          "danger/panel": 27.11834209766623,
+          "warning/panel": 56.27162846657568,
+          "info/panel": 54.697063713240574,
+          "chart-series/panel": 72.43320353807783
+        },
+        "deutan_BRETTEL": {
+          "success/danger": 19.638789478875687,
+          "success/warning": 28.849849480538307,
+          "success/info": 30.00763291030628,
+          "danger/warning": 15.722946392803317,
+          "danger/info": 48.76404654058424,
+          "warning/info": 51.19675012840174,
+          "success/panel": 31.665806002511648,
+          "danger/panel": 41.20577465246007,
+          "warning/panel": 61.68688566232561,
+          "info/panel": 52.622495509113584,
+          "chart-series/panel": 72.1934325408316
+        }
+      },
+      "fidelity_delta_e00": 5.102568813481683,
+      "critical_failures": [],
+      "extended_critical_failures": {
+        "protan_M100": [],
+        "deutan_M100": [],
+        "normal": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "annotated_wcag_failures": [],
+      "wcag": {
+        "page-heading": {
+          "elements": 1,
+          "minimum_observed_ratio": 12.218183010872,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "page-subtitle": {
+          "elements": 1,
+          "minimum_observed_ratio": 5.5843557165241995,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "panel-headings": {
+          "elements": 2,
+          "minimum_observed_ratio": 11.172390022891951,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "service-names": {
+          "elements": 4,
+          "minimum_observed_ratio": 11.172390022891951,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "status-labels": {
+          "elements": 4,
+          "minimum_observed_ratio": 5.106373020935938,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-ticks": {
+          "elements": 5,
+          "minimum_observed_ratio": 5.106373020935938,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "button-labels": {
+          "elements": 2,
+          "minimum_observed_ratio": 7.163881058134201,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-bars": {
+          "elements": 5,
+          "minimum_observed_ratio": 11.63721145095164,
+          "required_ratio": 3.0,
+          "passes": true
+        }
+      },
+      "feasible": true,
+      "encoded": [
+        336,
+        5102568,
+        7809
+      ],
+      "outside_domain_roles": [],
+      "domain_membership": {
+        "8": false,
+        "16": true
+      },
+      "full_modeled_mW_per_pixel": 0.0002435117299260966,
+      "render_path": "renders/darkly/okabe_ito-16.png",
+      "structure_preserved": true,
+      "baseline_runtime_s": 0.04671433298790362,
+      "render_evaluation_s": 0.06375824999122415,
+      "repair": {
+        "runtime_s": 0.04671433298790362,
+        "edits": [
+          {
+            "check": "page-subtitle",
+            "role": "text-secondary",
+            "from": "#888888",
+            "to": "#999999"
+          }
+        ],
+        "target": {
+          "background": "#222222",
+          "panel": "#292929",
+          "text-primary": "#dee2e6",
+          "text-secondary": "#888888",
+          "button-background": "#375a7f",
+          "button-text": "#ffffff",
+          "success": "#009e73",
+          "danger": "#d55e00",
+          "warning": "#e69f00",
+          "info": "#56b4e9",
+          "chart-series": "#cc79a7"
+        },
+        "remaining_repair_score": [
+          0,
+          0,
+          0.0
+        ]
+      },
+      "accepted_render_reused_for_comparison": null
+    },
+    {
+      "interface": "darkly",
+      "instance": "darkly-16",
+      "method": "greedy",
+      "category": null,
+      "k": 16,
+      "comparison_setting": "candidate_domain",
+      "palette": {
+        "background": "#222222",
+        "panel": "#292929",
+        "text-primary": "#dee2e6",
+        "text-secondary": "#999999",
+        "button-background": "#375a7f",
+        "button-text": "#ffffff",
+        "success": "#00bc8c",
+        "danger": "#e74c3c",
+        "warning": "#f39c12",
+        "info": "#3498db",
+        "chart-series": "#3498db"
+      },
+      "primary_worst_delta_e00": 6.214579554183318,
+      "extended_worst_delta_e00": 6.214579554183318,
+      "scenario_separation": {
+        "protan_M100": 16.856820586062355,
+        "deutan_M100": 13.858581356899911,
+        "normal": 30.702304529193412,
+        "tritan_BRETTEL": 6.214579554183318,
+        "protan_M80": 18.90491935108905,
+        "deutan_M80": 14.73579087459906,
+        "protan_M50": 25.202575471198077,
+        "deutan_M50": 18.762973341802713,
+        "protan_BRETTEL": 16.091067002871707,
+        "deutan_BRETTEL": 13.930248676412761
+      },
+      "pair_scenario_separation": {
+        "protan_M100": {
+          "success/danger": 22.988112950086983,
+          "success/warning": 16.856820586062355,
+          "success/info": 38.25241481805787,
+          "danger/warning": 22.840515549934324,
+          "danger/info": 45.98744828199775,
+          "warning/info": 53.594628619090756,
+          "success/panel": 52.36329230824047,
+          "danger/panel": 29.35028804585387,
+          "warning/panel": 52.81179115744784,
+          "info/panel": 46.337451669077204,
+          "chart-series/panel": 46.337451669077204
+        },
+        "deutan_M100": {
+          "success/danger": 17.78232755989821,
+          "success/warning": 23.29107196477501,
+          "success/info": 33.328637471019746,
+          "danger/warning": 13.858581356899911,
+          "danger/info": 51.52920695874798,
+          "warning/info": 58.57419281963703,
+          "success/panel": 44.645604751805465,
+          "danger/panel": 43.117624348874735,
+          "warning/panel": 61.507186034771415,
+          "info/panel": 41.6780087420688,
+          "chart-series/panel": 41.6780087420688
+        },
+        "normal": {
+          "success/danger": 67.78566345086276,
+          "success/warning": 46.199674060618364,
+          "success/info": 37.46695415390916,
+          "danger/warning": 30.702304529193412,
+          "danger/info": 50.333317924149945,
+          "warning/info": 51.473066119835586,
+          "success/panel": 53.05177101736687,
+          "danger/panel": 41.90718980225762,
+          "warning/panel": 58.47890988332105,
+          "info/panel": 43.37342172249135,
+          "chart-series/panel": 43.37342172249135
+        },
+        "tritan_BRETTEL": {
+          "success/danger": 63.387561706313214,
+          "success/warning": 54.97349015029387,
+          "success/info": 6.214579554183318,
+          "danger/warning": 15.970337481165407,
+          "danger/info": 65.04720535607576,
+          "warning/info": 57.81618417175865,
+          "success/panel": 50.70669871429263,
+          "danger/panel": 41.41524041298594,
+          "warning/panel": 56.35680845328544,
+          "info/panel": 43.29870222494155,
+          "chart-series/panel": 43.29870222494155
+        },
+        "protan_M80": {
+          "success/danger": 24.442445256495546,
+          "success/warning": 18.90491935108905,
+          "success/info": 40.174577545836385,
+          "danger/warning": 22.369668791935393,
+          "danger/info": 44.00151441641574,
+          "warning/info": 53.03690103473053,
+          "success/panel": 51.736443500926384,
+          "danger/panel": 31.61683086754893,
+          "warning/panel": 53.90379129888168,
+          "info/panel": 45.71788882144108,
+          "chart-series/panel": 45.71788882144108
+        },
+        "deutan_M80": {
+          "success/danger": 19.63789562802087,
+          "success/warning": 23.833093103547743,
+          "success/info": 35.15699542481041,
+          "danger/warning": 14.73579087459906,
+          "danger/info": 48.99271282429858,
+          "warning/info": 57.1643368431287,
+          "success/panel": 45.651748026513616,
+          "danger/panel": 42.198514218868894,
+          "warning/panel": 60.85926657045707,
+          "info/panel": 41.98110318096428,
+          "chart-series/panel": 41.98110318096428
+        },
+        "protan_M50": {
+          "success/danger": 35.37212792251957,
+          "success/warning": 26.117350572845453,
+          "success/info": 38.61522385245413,
+          "danger/warning": 25.202575471198077,
+          "danger/info": 43.35665230780575,
+          "warning/info": 52.153762189202126,
+          "success/panel": 51.666591502735415,
+          "danger/panel": 35.677903747333225,
+          "warning/panel": 55.58218207871209,
+          "info/panel": 44.78197993562325,
+          "chart-series/panel": 44.78197993562325
+        },
+        "deutan_M50": {
+          "success/danger": 29.99542803363752,
+          "success/warning": 27.87673928017268,
+          "success/info": 35.60606426409166,
+          "danger/warning": 18.762973341802713,
+          "danger/info": 45.65607168696792,
+          "warning/info": 54.76925829705334,
+          "success/panel": 48.121962646317456,
+          "danger/panel": 41.30338197896612,
+          "warning/panel": 59.89964908074962,
+          "info/panel": 42.43281762185408,
+          "chart-series/panel": 42.43281762185408
+        },
+        "protan_BRETTEL": {
+          "success/danger": 23.89386422956691,
+          "success/warning": 16.091067002871707,
+          "success/info": 39.17063884238351,
+          "danger/warning": 24.42939127720074,
+          "danger/info": 44.16139753306593,
+          "warning/info": 53.40726378202262,
+          "success/panel": 54.18082961725796,
+          "danger/panel": 28.502704045222973,
+          "warning/panel": 54.28712636000014,
+          "info/panel": 44.32056453575287,
+          "chart-series/panel": 44.32056453575287
+        },
+        "deutan_BRETTEL": {
+          "success/danger": 18.340193741506823,
+          "success/warning": 23.465781655281944,
+          "success/info": 31.924258874577102,
+          "danger/warning": 13.930248676412761,
+          "danger/info": 50.05844197075016,
+          "warning/info": 56.48049435431574,
+          "success/panel": 44.44738479937695,
+          "danger/panel": 42.275060353127095,
+          "warning/panel": 60.082618468215145,
+          "info/panel": 42.902794595933756,
+          "chart-series/panel": 42.902794595933756
+        }
+      },
+      "fidelity_delta_e00": 0.5215457759209464,
+      "critical_failures": [],
+      "extended_critical_failures": {
+        "protan_M100": [],
+        "deutan_M100": [],
+        "normal": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "annotated_wcag_failures": [],
+      "wcag": {
+        "page-heading": {
+          "elements": 1,
+          "minimum_observed_ratio": 12.218183010872,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "page-subtitle": {
+          "elements": 1,
+          "minimum_observed_ratio": 5.5843557165241995,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "panel-headings": {
+          "elements": 2,
+          "minimum_observed_ratio": 11.172390022891951,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "service-names": {
+          "elements": 4,
+          "minimum_observed_ratio": 11.172390022891951,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "status-labels": {
+          "elements": 4,
+          "minimum_observed_ratio": 5.106373020935938,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-ticks": {
+          "elements": 5,
+          "minimum_observed_ratio": 5.106373020935938,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "button-labels": {
+          "elements": 2,
+          "minimum_observed_ratio": 7.163881058134201,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-bars": {
+          "elements": 5,
+          "minimum_observed_ratio": 4.6139971957353945,
+          "required_ratio": 3.0,
+          "passes": true
+        }
+      },
+      "feasible": true,
+      "encoded": [
+        121,
+        521546,
+        5959
+      ],
+      "outside_domain_roles": [],
+      "domain_membership": {
+        "8": true,
+        "16": true
+      },
+      "full_modeled_mW_per_pixel": 0.0001860322301796581,
+      "render_path": "renders/darkly/greedy-16.png",
+      "structure_preserved": true,
+      "baseline_runtime_s": 0.04929045800236054,
+      "render_evaluation_s": 0.05014599999412894,
+      "repair": {
+        "runtime_s": 0.04929045800236054,
+        "edits": [
+          {
+            "check": "page-subtitle",
+            "role": "text-secondary",
+            "from": "#888888",
+            "to": "#999999"
+          }
+        ],
+        "target": {
+          "background": "#222222",
+          "panel": "#292929",
+          "text-primary": "#dee2e6",
+          "text-secondary": "#888888",
+          "button-background": "#375a7f",
+          "button-text": "#ffffff",
+          "success": "#00bc8c",
+          "danger": "#e74c3c",
+          "warning": "#f39c12",
+          "info": "#3498db",
+          "chart-series": "#3498db"
+        },
+        "remaining_repair_score": [
+          0,
+          0,
+          0.0
+        ]
+      },
+      "accepted_render_reused_for_comparison": null
+    },
+    {
+      "interface": "darkly",
+      "instance": "darkly-8",
+      "method": "saved",
+      "category": "maximum_separation",
+      "k": 8,
+      "comparison_setting": "candidate_domain",
+      "palette": {
+        "background": "#222222",
+        "panel": "#737373",
+        "text-primary": "#ffffff",
+        "text-secondary": "#ffffff",
+        "button-background": "#375a7f",
+        "button-text": "#ffffff",
+        "success": "#70ffdb",
+        "danger": "#6d160d",
+        "warning": "#f39c12",
+        "info": "#092334",
+        "chart-series": "#badcf3"
+      },
+      "primary_worst_delta_e00": 26.080523783022237,
+      "extended_worst_delta_e00": 25.006398568374454,
+      "scenario_separation": {
+        "protan_M100": 26.080523783022237,
+        "deutan_M100": 26.537311324259687,
+        "normal": 29.964615202245923,
+        "tritan_BRETTEL": 29.982489781422128,
+        "protan_M80": 25.99532160162986,
+        "deutan_M80": 26.69939609319096,
+        "protan_M50": 28.07236588475556,
+        "deutan_M50": 27.720434340667044,
+        "protan_BRETTEL": 25.006398568374454,
+        "deutan_BRETTEL": 27.07809338480404
+      },
+      "pair_scenario_separation": {
+        "protan_M100": {
+          "success/danger": 72.13126386489164,
+          "success/warning": 28.05365648581377,
+          "success/info": 80.27758359187591,
+          "danger/warning": 47.56095209773445,
+          "danger/info": 26.080523783022237,
+          "warning/info": 61.39657979794156,
+          "success/panel": 36.527886096970235,
+          "danger/panel": 28.609422375311194,
+          "warning/panel": 31.928350539056407,
+          "info/panel": 28.944498302416278,
+          "chart-series/panel": 32.63357511912652
+        },
+        "deutan_M100": {
+          "success/danger": 59.98606280925003,
+          "success/warning": 28.5325797261064,
+          "success/info": 78.63703072640432,
+          "danger/warning": 49.600577005250194,
+          "danger/info": 33.93733752040911,
+          "warning/info": 71.20297348535843,
+          "success/panel": 32.16821595530162,
+          "danger/panel": 26.537311324259687,
+          "warning/panel": 35.493066651104144,
+          "info/panel": 30.60021701103682,
+          "chart-series/panel": 31.874308219526757
+        },
+        "normal": {
+          "success/danger": 83.82928424381792,
+          "success/warning": 47.930917099403096,
+          "success/info": 82.22304357367592,
+          "danger/warning": 52.952401135685385,
+          "danger/info": 35.20165715841264,
+          "warning/info": 66.12891749505256,
+          "success/panel": 41.6144571847113,
+          "danger/panel": 31.98078832661974,
+          "warning/panel": 34.756866591961696,
+          "info/panel": 29.964615202245923,
+          "chart-series/panel": 32.61093523527092
+        },
+        "tritan_BRETTEL": {
+          "success/danger": 85.98138083693803,
+          "success/warning": 60.65754225724252,
+          "success/info": 78.32900619842135,
+          "danger/warning": 47.111617215985625,
+          "danger/info": 37.61436407689608,
+          "warning/info": 64.3095359625916,
+          "success/panel": 39.5485934044924,
+          "danger/panel": 31.92816440043779,
+          "warning/panel": 31.400589996767877,
+          "info/panel": 29.982489781422128,
+          "chart-series/panel": 32.57930268283786
+        },
+        "protan_M80": {
+          "success/danger": 71.27931857660272,
+          "success/warning": 28.96109233099837,
+          "success/info": 80.478577980619,
+          "danger/warning": 48.10038587028302,
+          "danger/info": 25.99532160162986,
+          "warning/info": 62.23258065945547,
+          "success/panel": 36.45836984937204,
+          "danger/panel": 28.59841420069231,
+          "warning/panel": 32.438057014195486,
+          "info/panel": 29.096461545175345,
+          "chart-series/panel": 32.50145245359863
+        },
+        "deutan_M80": {
+          "success/danger": 61.29856804823299,
+          "success/warning": 29.36977525309035,
+          "success/info": 79.20273051447147,
+          "danger/warning": 49.73883578222255,
+          "danger/info": 32.48244873478546,
+          "warning/info": 70.1255967172561,
+          "success/panel": 33.01305074680982,
+          "danger/panel": 26.69939609319096,
+          "warning/panel": 35.26543071941986,
+          "info/panel": 30.422359162999477,
+          "chart-series/panel": 31.885363780824107
+        },
+        "protan_M50": {
+          "success/danger": 73.08205290771507,
+          "success/warning": 33.1687782793629,
+          "success/info": 80.9402473476257,
+          "danger/warning": 49.879705443365054,
+          "danger/info": 28.07236588475556,
+          "warning/info": 63.508122957912036,
+          "success/panel": 37.75517389299042,
+          "danger/panel": 29.712653615873545,
+          "warning/panel": 33.259142216295885,
+          "info/panel": 29.339458483341257,
+          "chart-series/panel": 32.34611413370115
+        },
+        "deutan_M50": {
+          "success/danger": 65.7565899997366,
+          "success/warning": 32.548158900081546,
+          "success/info": 80.35450656112744,
+          "danger/warning": 50.333867992471035,
+          "danger/info": 30.934656972336345,
+          "warning/info": 68.43580307593464,
+          "success/panel": 35.80190704851394,
+          "danger/panel": 27.720434340667044,
+          "warning/panel": 34.94720206193752,
+          "info/panel": 30.164740995767975,
+          "chart-series/panel": 31.938962048035844
+        },
+        "protan_BRETTEL": {
+          "success/danger": 72.72047776242434,
+          "success/warning": 27.063719744966424,
+          "success/info": 81.80983385803239,
+          "danger/warning": 49.62271546456644,
+          "danger/info": 25.006398568374454,
+          "warning/info": 62.91557107154808,
+          "success/panel": 37.22928729557093,
+          "danger/panel": 28.224025616783983,
+          "warning/panel": 32.32290696516395,
+          "info/panel": 29.413362657451383,
+          "chart-series/panel": 32.32831841480295
+        },
+        "deutan_BRETTEL": {
+          "success/danger": 60.916119912991824,
+          "success/warning": 29.174146615287125,
+          "success/info": 77.95481726975392,
+          "danger/warning": 48.919649371935186,
+          "danger/info": 33.1367995629555,
+          "warning/info": 69.13300904892718,
+          "success/panel": 32.19353552435517,
+          "danger/panel": 27.07809338480404,
+          "warning/panel": 35.16619418189045,
+          "info/panel": 30.127574634355827,
+          "chart-series/panel": 32.038524145732254
+        }
+      },
+      "fidelity_delta_e00": 15.541022127548247,
+      "critical_failures": [],
+      "extended_critical_failures": {
+        "protan_M100": [],
+        "deutan_M100": [],
+        "normal": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "annotated_wcag_failures": [],
+      "wcag": {
+        "page-heading": {
+          "elements": 1,
+          "minimum_observed_ratio": 15.909984431773273,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "page-subtitle": {
+          "elements": 1,
+          "minimum_observed_ratio": 15.909984431773273,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "panel-headings": {
+          "elements": 2,
+          "minimum_observed_ratio": 4.741667181590045,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "service-names": {
+          "elements": 4,
+          "minimum_observed_ratio": 4.741667181590045,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "status-labels": {
+          "elements": 4,
+          "minimum_observed_ratio": 4.741667181590045,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-ticks": {
+          "elements": 5,
+          "minimum_observed_ratio": 4.741667181590045,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "button-labels": {
+          "elements": 2,
+          "minimum_observed_ratio": 7.163881058134201,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-bars": {
+          "elements": 5,
+          "minimum_observed_ratio": 3.300948510165896,
+          "required_ratio": 3.0,
+          "passes": true
+        }
+      },
+      "feasible": true,
+      "encoded": [
+        257,
+        15541022,
+        14937
+      ],
+      "outside_domain_roles": [],
+      "domain_membership": {
+        "8": true,
+        "16": true
+      },
+      "full_modeled_mW_per_pixel": 0.0004801142417879006,
+      "render_path": "renders/darkly/saved-8-maximum_separation.png",
+      "structure_preserved": true,
+      "baseline_runtime_s": null,
+      "render_evaluation_s": 0.0708826250047423,
+      "repair": {},
+      "accepted_render_reused_for_comparison": "experiments/phase3a/renders/darkly-8-maximum_separation.png"
+    },
+    {
+      "interface": "darkly",
+      "instance": "darkly-8",
+      "method": "saved",
+      "category": "minimum_deviation",
+      "k": 8,
+      "comparison_setting": "candidate_domain",
+      "palette": {
+        "background": "#222222",
+        "panel": "#292929",
+        "text-primary": "#dee2e6",
+        "text-secondary": "#999999",
+        "button-background": "#375a7f",
+        "button-text": "#ffffff",
+        "success": "#00bc8c",
+        "danger": "#e74c3c",
+        "warning": "#f39c12",
+        "info": "#3498db",
+        "chart-series": "#3498db"
+      },
+      "primary_worst_delta_e00": 6.214579554183318,
+      "extended_worst_delta_e00": 6.214579554183318,
+      "scenario_separation": {
+        "protan_M100": 16.856820586062355,
+        "deutan_M100": 13.858581356899911,
+        "normal": 30.702304529193412,
+        "tritan_BRETTEL": 6.214579554183318,
+        "protan_M80": 18.90491935108905,
+        "deutan_M80": 14.73579087459906,
+        "protan_M50": 25.202575471198077,
+        "deutan_M50": 18.762973341802713,
+        "protan_BRETTEL": 16.091067002871707,
+        "deutan_BRETTEL": 13.930248676412761
+      },
+      "pair_scenario_separation": {
+        "protan_M100": {
+          "success/danger": 22.988112950086983,
+          "success/warning": 16.856820586062355,
+          "success/info": 38.25241481805787,
+          "danger/warning": 22.840515549934324,
+          "danger/info": 45.98744828199775,
+          "warning/info": 53.594628619090756,
+          "success/panel": 52.36329230824047,
+          "danger/panel": 29.35028804585387,
+          "warning/panel": 52.81179115744784,
+          "info/panel": 46.337451669077204,
+          "chart-series/panel": 46.337451669077204
+        },
+        "deutan_M100": {
+          "success/danger": 17.78232755989821,
+          "success/warning": 23.29107196477501,
+          "success/info": 33.328637471019746,
+          "danger/warning": 13.858581356899911,
+          "danger/info": 51.52920695874798,
+          "warning/info": 58.57419281963703,
+          "success/panel": 44.645604751805465,
+          "danger/panel": 43.117624348874735,
+          "warning/panel": 61.507186034771415,
+          "info/panel": 41.6780087420688,
+          "chart-series/panel": 41.6780087420688
+        },
+        "normal": {
+          "success/danger": 67.78566345086276,
+          "success/warning": 46.199674060618364,
+          "success/info": 37.46695415390916,
+          "danger/warning": 30.702304529193412,
+          "danger/info": 50.333317924149945,
+          "warning/info": 51.473066119835586,
+          "success/panel": 53.05177101736687,
+          "danger/panel": 41.90718980225762,
+          "warning/panel": 58.47890988332105,
+          "info/panel": 43.37342172249135,
+          "chart-series/panel": 43.37342172249135
+        },
+        "tritan_BRETTEL": {
+          "success/danger": 63.387561706313214,
+          "success/warning": 54.97349015029387,
+          "success/info": 6.214579554183318,
+          "danger/warning": 15.970337481165407,
+          "danger/info": 65.04720535607576,
+          "warning/info": 57.81618417175865,
+          "success/panel": 50.70669871429263,
+          "danger/panel": 41.41524041298594,
+          "warning/panel": 56.35680845328544,
+          "info/panel": 43.29870222494155,
+          "chart-series/panel": 43.29870222494155
+        },
+        "protan_M80": {
+          "success/danger": 24.442445256495546,
+          "success/warning": 18.90491935108905,
+          "success/info": 40.174577545836385,
+          "danger/warning": 22.369668791935393,
+          "danger/info": 44.00151441641574,
+          "warning/info": 53.03690103473053,
+          "success/panel": 51.736443500926384,
+          "danger/panel": 31.61683086754893,
+          "warning/panel": 53.90379129888168,
+          "info/panel": 45.71788882144108,
+          "chart-series/panel": 45.71788882144108
+        },
+        "deutan_M80": {
+          "success/danger": 19.63789562802087,
+          "success/warning": 23.833093103547743,
+          "success/info": 35.15699542481041,
+          "danger/warning": 14.73579087459906,
+          "danger/info": 48.99271282429858,
+          "warning/info": 57.1643368431287,
+          "success/panel": 45.651748026513616,
+          "danger/panel": 42.198514218868894,
+          "warning/panel": 60.85926657045707,
+          "info/panel": 41.98110318096428,
+          "chart-series/panel": 41.98110318096428
+        },
+        "protan_M50": {
+          "success/danger": 35.37212792251957,
+          "success/warning": 26.117350572845453,
+          "success/info": 38.61522385245413,
+          "danger/warning": 25.202575471198077,
+          "danger/info": 43.35665230780575,
+          "warning/info": 52.153762189202126,
+          "success/panel": 51.666591502735415,
+          "danger/panel": 35.677903747333225,
+          "warning/panel": 55.58218207871209,
+          "info/panel": 44.78197993562325,
+          "chart-series/panel": 44.78197993562325
+        },
+        "deutan_M50": {
+          "success/danger": 29.99542803363752,
+          "success/warning": 27.87673928017268,
+          "success/info": 35.60606426409166,
+          "danger/warning": 18.762973341802713,
+          "danger/info": 45.65607168696792,
+          "warning/info": 54.76925829705334,
+          "success/panel": 48.121962646317456,
+          "danger/panel": 41.30338197896612,
+          "warning/panel": 59.89964908074962,
+          "info/panel": 42.43281762185408,
+          "chart-series/panel": 42.43281762185408
+        },
+        "protan_BRETTEL": {
+          "success/danger": 23.89386422956691,
+          "success/warning": 16.091067002871707,
+          "success/info": 39.17063884238351,
+          "danger/warning": 24.42939127720074,
+          "danger/info": 44.16139753306593,
+          "warning/info": 53.40726378202262,
+          "success/panel": 54.18082961725796,
+          "danger/panel": 28.502704045222973,
+          "warning/panel": 54.28712636000014,
+          "info/panel": 44.32056453575287,
+          "chart-series/panel": 44.32056453575287
+        },
+        "deutan_BRETTEL": {
+          "success/danger": 18.340193741506823,
+          "success/warning": 23.465781655281944,
+          "success/info": 31.924258874577102,
+          "danger/warning": 13.930248676412761,
+          "danger/info": 50.05844197075016,
+          "warning/info": 56.48049435431574,
+          "success/panel": 44.44738479937695,
+          "danger/panel": 42.275060353127095,
+          "warning/panel": 60.082618468215145,
+          "info/panel": 42.902794595933756,
+          "chart-series/panel": 42.902794595933756
+        }
+      },
+      "fidelity_delta_e00": 0.5215457759209464,
+      "critical_failures": [],
+      "extended_critical_failures": {
+        "protan_M100": [],
+        "deutan_M100": [],
+        "normal": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "annotated_wcag_failures": [],
+      "wcag": {
+        "page-heading": {
+          "elements": 1,
+          "minimum_observed_ratio": 12.218183010872,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "page-subtitle": {
+          "elements": 1,
+          "minimum_observed_ratio": 5.5843557165241995,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "panel-headings": {
+          "elements": 2,
+          "minimum_observed_ratio": 11.172390022891951,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "service-names": {
+          "elements": 4,
+          "minimum_observed_ratio": 11.172390022891951,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "status-labels": {
+          "elements": 4,
+          "minimum_observed_ratio": 5.106373020935938,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-ticks": {
+          "elements": 5,
+          "minimum_observed_ratio": 5.106373020935938,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "button-labels": {
+          "elements": 2,
+          "minimum_observed_ratio": 7.163881058134201,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-bars": {
+          "elements": 5,
+          "minimum_observed_ratio": 4.6139971957353945,
+          "required_ratio": 3.0,
+          "passes": true
+        }
+      },
+      "feasible": true,
+      "encoded": [
+        21,
+        521546,
+        5959
+      ],
+      "outside_domain_roles": [],
+      "domain_membership": {
+        "8": true,
+        "16": true
+      },
+      "full_modeled_mW_per_pixel": 0.0001860322301796581,
+      "render_path": "renders/darkly/saved-8-minimum_deviation.png",
+      "structure_preserved": true,
+      "baseline_runtime_s": null,
+      "render_evaluation_s": 0.07186325000657234,
+      "repair": {},
+      "accepted_render_reused_for_comparison": "experiments/phase3a/renders/darkly-8-minimum_deviation.png"
+    },
+    {
+      "interface": "darkly",
+      "instance": "darkly-8",
+      "method": "saved",
+      "category": "minimum_power",
+      "k": 8,
+      "comparison_setting": "candidate_domain",
+      "palette": {
+        "background": "#000000",
+        "panel": "#000000",
+        "text-primary": "#8b99a7",
+        "text-secondary": "#888888",
+        "button-background": "#000000",
+        "button-text": "#999999",
+        "success": "#003d2e",
+        "danger": "#360b07",
+        "warning": "#3a2503",
+        "info": "#092334",
+        "chart-series": "#1c689c"
+      },
+      "primary_worst_delta_e00": 6.536280751902755,
+      "extended_worst_delta_e00": 6.536280751902755,
+      "scenario_separation": {
+        "protan_M100": 7.140354596362985,
+        "deutan_M100": 6.763264279871741,
+        "normal": 13.427380746853062,
+        "tritan_BRETTEL": 6.536280751902755,
+        "protan_M80": 8.321585017297815,
+        "deutan_M80": 7.38570853987751,
+        "protan_M50": 12.348149314842445,
+        "deutan_M50": 10.407248780433354,
+        "protan_BRETTEL": 6.721497304918685,
+        "deutan_BRETTEL": 6.860804333995352
+      },
+      "pair_scenario_separation": {
+        "protan_M100": {
+          "success/danger": 11.230532931327868,
+          "success/warning": 10.702845182845998,
+          "success/info": 18.326766155982746,
+          "danger/warning": 10.77877301715368,
+          "danger/info": 17.590896839246867,
+          "warning/info": 26.649920881645976,
+          "success/panel": 16.188748126024336,
+          "danger/panel": 7.140354596362985,
+          "warning/panel": 17.534607502297366,
+          "info/panel": 13.129120296214317,
+          "chart-series/panel": 36.91944153961176
+        },
+        "deutan_M100": {
+          "success/danger": 10.815711000006518,
+          "success/warning": 13.6315077137034,
+          "success/info": 15.59833715705202,
+          "danger/warning": 6.763264279871741,
+          "danger/info": 23.88542433989391,
+          "warning/info": 29.364592006942196,
+          "success/panel": 13.478396485354406,
+          "danger/panel": 12.615743871190421,
+          "warning/panel": 18.943002901344205,
+          "info/panel": 13.583169617937575,
+          "chart-series/panel": 34.63194442749007
+        },
+        "normal": {
+          "success/danger": 41.56491075425159,
+          "success/warning": 27.612277068126254,
+          "success/info": 21.77079891608878,
+          "danger/warning": 17.06651998259401,
+          "danger/info": 29.383685379968163,
+          "warning/info": 27.241958585058743,
+          "success/panel": 23.578777575017693,
+          "danger/panel": 19.726437175177725,
+          "warning/panel": 19.003599267176284,
+          "info/panel": 13.427380746853062,
+          "chart-series/panel": 35.336920192198896
+        },
+        "tritan_BRETTEL": {
+          "success/danger": 38.096002469064544,
+          "success/warning": 32.4612019050318,
+          "success/info": 6.536280751902755,
+          "danger/warning": 7.941184351547167,
+          "danger/info": 34.527879794443976,
+          "warning/info": 29.627322869863015,
+          "success/panel": 19.000645153262823,
+          "danger/panel": 20.135176617052938,
+          "warning/panel": 17.160413931264166,
+          "info/panel": 13.536162401862374,
+          "chart-series/panel": 35.12085354344678
+        },
+        "protan_M80": {
+          "success/danger": 12.866761352773846,
+          "success/warning": 11.627529252212982,
+          "success/info": 18.553155399943154,
+          "danger/warning": 11.248227872534963,
+          "danger/info": 17.36208358172183,
+          "warning/info": 26.522173387402056,
+          "success/panel": 16.168163536023755,
+          "danger/panel": 8.321585017297815,
+          "warning/panel": 17.71544250644278,
+          "info/panel": 13.08496822287822,
+          "chart-series/panel": 36.583776279211264
+        },
+        "deutan_M80": {
+          "success/danger": 11.599626013412756,
+          "success/warning": 13.74180120313686,
+          "success/info": 16.279706648405387,
+          "danger/warning": 7.38570853987751,
+          "danger/info": 22.385606102295952,
+          "warning/info": 28.688711556279117,
+          "success/panel": 14.02468762334187,
+          "danger/panel": 12.223067584602441,
+          "warning/panel": 18.80324969844202,
+          "info/panel": 13.440394766837164,
+          "chart-series/panel": 34.74623163250984
+        },
+        "protan_M50": {
+          "success/danger": 22.249504072782084,
+          "success/warning": 15.619799317252877,
+          "success/info": 18.885127047582053,
+          "danger/warning": 14.020445933306018,
+          "danger/info": 19.740177475230357,
+          "warning/info": 26.256925975245288,
+          "success/panel": 17.278304556268147,
+          "danger/panel": 12.348149314842445,
+          "warning/panel": 17.984001056838036,
+          "info/panel": 13.039042703348207,
+          "chart-series/panel": 36.07067467700993
+        },
+        "deutan_M50": {
+          "success/danger": 19.135902356382797,
+          "success/warning": 16.186370301282434,
+          "success/info": 17.750920910482456,
+          "danger/warning": 10.407248780433354,
+          "danger/info": 21.347591539489535,
+          "warning/info": 27.60177281014615,
+          "success/panel": 16.074644597437356,
+          "danger/panel": 13.045010204833059,
+          "warning/panel": 18.632865856102907,
+          "info/panel": 13.242622975851553,
+          "chart-series/panel": 34.91028881380379
+        },
+        "protan_BRETTEL": {
+          "success/danger": 11.69035595689717,
+          "success/warning": 10.237844955149146,
+          "success/info": 18.96993771801173,
+          "danger/warning": 11.133970165116613,
+          "danger/info": 17.07671024373983,
+          "warning/info": 26.381932004337674,
+          "success/panel": 16.637139454100183,
+          "danger/panel": 6.721497304918685,
+          "warning/panel": 17.517534413067395,
+          "info/panel": 13.031460723132733,
+          "chart-series/panel": 35.77475337407739
+        },
+        "deutan_BRETTEL": {
+          "success/danger": 10.836109481755784,
+          "success/warning": 13.730776376556879,
+          "success/info": 14.900255122548634,
+          "danger/warning": 6.860804333995352,
+          "danger/info": 22.86265357211058,
+          "warning/info": 28.414594280316926,
+          "success/panel": 13.456008519462475,
+          "danger/panel": 12.346359996187896,
+          "warning/panel": 18.785294504837214,
+          "info/panel": 13.37757776980647,
+          "chart-series/panel": 35.21648476634226
+        }
+      },
+      "fidelity_delta_e00": 26.463157849441355,
+      "critical_failures": [],
+      "extended_critical_failures": {
+        "protan_M100": [],
+        "deutan_M100": [],
+        "normal": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "annotated_wcag_failures": [],
+      "wcag": {
+        "page-heading": {
+          "elements": 1,
+          "minimum_observed_ratio": 7.212290707312437,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "page-subtitle": {
+          "elements": 1,
+          "minimum_observed_ratio": 5.924026534156709,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "panel-headings": {
+          "elements": 2,
+          "minimum_observed_ratio": 7.212290707312437,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "service-names": {
+          "elements": 4,
+          "minimum_observed_ratio": 7.212290707312437,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "status-labels": {
+          "elements": 4,
+          "minimum_observed_ratio": 5.924026534156709,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-ticks": {
+          "elements": 5,
+          "minimum_observed_ratio": 5.924026534156709,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "button-labels": {
+          "elements": 2,
+          "minimum_observed_ratio": 7.3709355625018365,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-bars": {
+          "elements": 5,
+          "minimum_observed_ratio": 3.5095611064123444,
+          "required_ratio": 3.0,
+          "passes": true
+        }
+      },
+      "feasible": true,
+      "encoded": [
+        24,
+        26463157,
+        2148
+      ],
+      "outside_domain_roles": [],
+      "domain_membership": {
+        "8": true,
+        "16": true
+      },
+      "full_modeled_mW_per_pixel": 5.756945507727785e-05,
+      "render_path": "renders/darkly/saved-8-minimum_power.png",
+      "structure_preserved": true,
+      "baseline_runtime_s": null,
+      "render_evaluation_s": 0.06416195900237653,
+      "repair": {},
+      "accepted_render_reused_for_comparison": "experiments/phase3a/renders/darkly-8-minimum_power.png"
+    },
+    {
+      "interface": "darkly",
+      "instance": "darkly-8",
+      "method": "saved",
+      "category": "balanced",
+      "k": 8,
+      "comparison_setting": "candidate_domain",
+      "palette": {
+        "background": "#000000",
+        "panel": "#000000",
+        "text-primary": "#dee2e6",
+        "text-secondary": "#888888",
+        "button-background": "#375a7f",
+        "button-text": "#ffffff",
+        "success": "#70ffdb",
+        "danger": "#a32214",
+        "warning": "#f39c12",
+        "info": "#258bd0",
+        "chart-series": "#1c689c"
+      },
+      "primary_worst_delta_e00": 25.80153000533019,
+      "extended_worst_delta_e00": 24.702881818419364,
+      "scenario_separation": {
+        "protan_M100": 25.80153000533019,
+        "deutan_M100": 28.5325797261064,
+        "normal": 35.336920192198896,
+        "tritan_BRETTEL": 26.9801263716805,
+        "protan_M80": 27.70820709497829,
+        "deutan_M80": 29.36977525309035,
+        "protan_M50": 31.110535813626075,
+        "deutan_M50": 32.548158900081546,
+        "protan_BRETTEL": 24.702881818419364,
+        "deutan_BRETTEL": 29.174146615287125
+      },
+      "pair_scenario_separation": {
+        "protan_M100": {
+          "success/danger": 58.31993786391388,
+          "success/warning": 28.05365648581377,
+          "success/info": 41.921612128860474,
+          "danger/warning": 39.86981444519103,
+          "danger/info": 51.77579045870176,
+          "warning/info": 54.455155354811595,
+          "success/panel": 93.6602256682276,
+          "danger/panel": 25.80153000533019,
+          "warning/panel": 60.348893787342554,
+          "info/panel": 50.00298724655068,
+          "chart-series/panel": 36.91944153961176
+        },
+        "deutan_M100": {
+          "success/danger": 45.88820607715139,
+          "success/warning": 28.5325797261064,
+          "success/info": 37.4017306286069,
+          "danger/warning": 32.31787463413503,
+          "danger/info": 52.39671035609212,
+          "warning/info": 60.15757913885403,
+          "success/panel": 84.3782088057824,
+          "danger/panel": 35.558368953082095,
+          "warning/panel": 68.59778898040389,
+          "info/panel": 45.75762759055565,
+          "chart-series/panel": 34.63194442749007
+        },
+        "normal": {
+          "success/danger": 76.79776705691917,
+          "success/warning": 47.930917099403096,
+          "success/info": 42.81100295337684,
+          "danger/warning": 42.16962286936057,
+          "danger/info": 51.5283048814792,
+          "warning/info": 52.606527581301876,
+          "success/panel": 91.4223847700065,
+          "danger/panel": 36.13350430499402,
+          "warning/panel": 65.72628819881568,
+          "info/panel": 47.26617302697031,
+          "chart-series/panel": 35.336920192198896
+        },
+        "tritan_BRETTEL": {
+          "success/danger": 79.17136628525671,
+          "success/warning": 60.65754225724252,
+          "success/info": 26.9801263716805,
+          "danger/warning": 34.62749691954309,
+          "danger/info": 63.31106704612496,
+          "warning/info": 56.94744432573804,
+          "success/panel": 89.05024220276503,
+          "danger/panel": 35.48799181452324,
+          "warning/panel": 63.832049416568026,
+          "info/panel": 47.10481572195609,
+          "chart-series/panel": 35.12085354344678
+        },
+        "protan_M80": {
+          "success/danger": 57.58505852484916,
+          "success/warning": 28.96109233099837,
+          "success/info": 42.62767357754698,
+          "danger/warning": 39.90567726390035,
+          "danger/info": 49.75754161638175,
+          "warning/info": 54.02802497782928,
+          "success/panel": 92.77719033348029,
+          "danger/panel": 27.70820709497829,
+          "warning/panel": 61.395390229460276,
+          "info/panel": 49.452663213389016,
+          "chart-series/panel": 36.583776279211264
+        },
+        "deutan_M80": {
+          "success/danger": 47.3541427647179,
+          "success/warning": 29.36977525309035,
+          "success/info": 38.18303545319783,
+          "danger/warning": 33.026919503702416,
+          "danger/info": 50.53665508282056,
+          "warning/info": 58.74235413554685,
+          "success/panel": 85.3172012226426,
+          "danger/panel": 34.988944876593486,
+          "warning/panel": 67.98678820880235,
+          "info/panel": 46.04576734377678,
+          "chart-series/panel": 34.74623163250984
+        },
+        "protan_M50": {
+          "success/danger": 60.285845177127975,
+          "success/warning": 33.1687782793629,
+          "success/info": 41.61658293919233,
+          "danger/warning": 40.89692214420958,
+          "danger/info": 48.32044823372017,
+          "warning/info": 53.32605971066029,
+          "success/panel": 91.97523631631843,
+          "danger/panel": 31.110535813626075,
+          "warning/panel": 62.99277387640149,
+          "info/panel": 48.61149081800993,
+          "chart-series/panel": 36.07067467700993
+        },
+        "deutan_M50": {
+          "success/danger": 52.54109022840907,
+          "success/warning": 32.548158900081546,
+          "success/info": 39.60385634569415,
+          "danger/warning": 35.18640011862598,
+          "danger/info": 48.087914578140946,
+          "warning/info": 56.32912399039325,
+          "success/panel": 87.34788701909723,
+          "danger/panel": 34.64984720213644,
+          "warning/panel": 67.08128809227381,
+          "info/panel": 46.46880725294149,
+          "chart-series/panel": 34.91028881380379
+        },
+        "protan_BRETTEL": {
+          "success/danger": 58.85718045341971,
+          "success/warning": 27.063719744966424,
+          "success/info": 44.15137770292725,
+          "danger/warning": 42.13483091862012,
+          "danger/info": 49.179428002979805,
+          "warning/info": 54.58778725170632,
+          "success/panel": 95.35333531577832,
+          "danger/panel": 24.702881818419364,
+          "warning/panel": 61.779866170309276,
+          "info/panel": 48.069191053038985,
+          "chart-series/panel": 35.77475337407739
+        },
+        "deutan_BRETTEL": {
+          "success/danger": 46.96881640161283,
+          "success/warning": 29.174146615287125,
+          "success/info": 35.79903943064242,
+          "danger/warning": 32.42698446318728,
+          "danger/info": 51.99737563008032,
+          "warning/info": 57.80792642474262,
+          "success/panel": 84.44292889158423,
+          "danger/panel": 35.27495142048255,
+          "warning/panel": 67.24820654233395,
+          "info/panel": 46.944751584868534,
+          "chart-series/panel": 35.21648476634226
+        }
+      },
+      "fidelity_delta_e00": 6.898012685739846,
+      "critical_failures": [],
+      "extended_critical_failures": {
+        "protan_M100": [],
+        "deutan_M100": [],
+        "normal": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "annotated_wcag_failures": [],
+      "wcag": {
+        "page-heading": {
+          "elements": 1,
+          "minimum_observed_ratio": 16.127095807579884,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "page-subtitle": {
+          "elements": 1,
+          "minimum_observed_ratio": 5.924026534156709,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "panel-headings": {
+          "elements": 2,
+          "minimum_observed_ratio": 16.127095807579884,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "service-names": {
+          "elements": 4,
+          "minimum_observed_ratio": 16.127095807579884,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "status-labels": {
+          "elements": 4,
+          "minimum_observed_ratio": 5.924026534156709,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-ticks": {
+          "elements": 5,
+          "minimum_observed_ratio": 5.924026534156709,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "button-labels": {
+          "elements": 2,
+          "minimum_observed_ratio": 7.163881058134201,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-bars": {
+          "elements": 5,
+          "minimum_observed_ratio": 3.5095611064123444,
+          "required_ratio": 3.0,
+          "passes": true
+        }
+      },
+      "feasible": true,
+      "encoded": [
+        255,
+        6898013,
+        2789
+      ],
+      "outside_domain_roles": [],
+      "domain_membership": {
+        "8": true,
+        "16": true
+      },
+      "full_modeled_mW_per_pixel": 8.489855903719094e-05,
+      "render_path": "renders/darkly/saved-8-balanced.png",
+      "structure_preserved": true,
+      "baseline_runtime_s": null,
+      "render_evaluation_s": 0.06560758300474845,
+      "repair": {},
+      "accepted_render_reused_for_comparison": "experiments/phase3a/renders/darkly-8-balanced.png"
+    },
+    {
+      "interface": "darkly",
+      "instance": "darkly-16",
+      "method": "saved",
+      "category": "maximum_separation",
+      "k": 16,
+      "comparison_setting": "candidate_domain",
+      "palette": {
+        "background": "#878787",
+        "panel": "#878787",
+        "text-primary": "#121417",
+        "text-secondary": "#141414",
+        "button-background": "#375a7f",
+        "button-text": "#ffffff",
+        "success": "#ccfff2",
+        "danger": "#881c11",
+        "warning": "#f5ae3d",
+        "info": "#124668",
+        "chart-series": "#0e344e"
+      },
+      "primary_worst_delta_e00": 27.921550409670527,
+      "extended_worst_delta_e00": 27.921550409670527,
+      "scenario_separation": {
+        "protan_M100": 28.49761215907193,
+        "deutan_M100": 28.243445382124655,
+        "normal": 30.224496108718167,
+        "tritan_BRETTEL": 27.921550409670527,
+        "protan_M80": 28.78207647641022,
+        "deutan_M80": 28.453764467366227,
+        "protan_M50": 29.225544768494757,
+        "deutan_M50": 29.37133574206438,
+        "protan_BRETTEL": 28.011507278705,
+        "deutan_BRETTEL": 28.274074881560217
+      },
+      "pair_scenario_separation": {
+        "protan_M100": {
+          "success/danger": 66.87768565232359,
+          "success/warning": 29.513095527066948,
+          "success/info": 59.61673874010189,
+          "danger/warning": 50.229367662291494,
+          "danger/info": 34.49111812600877,
+          "warning/info": 61.86334046842523,
+          "success/panel": 29.800811338562088,
+          "danger/panel": 33.50886412665576,
+          "warning/panel": 29.67505281139315,
+          "info/panel": 28.49761215907193,
+          "chart-series/panel": 32.54143538685334
+        },
+        "deutan_M100": {
+          "success/danger": 55.90198452496129,
+          "success/warning": 29.518992154952333,
+          "success/info": 61.57964572405583,
+          "danger/warning": 43.006517581300116,
+          "danger/info": 41.34597571272563,
+          "warning/info": 69.66909845974597,
+          "success/panel": 28.243445382124655,
+          "danger/panel": 29.98032737192245,
+          "warning/panel": 31.74666955130894,
+          "info/panel": 31.49404806588409,
+          "chart-series/panel": 34.80221205780514
+        },
+        "normal": {
+          "success/danger": 71.3789740042837,
+          "success/warning": 37.31826135495305,
+          "success/info": 61.81511347212049,
+          "danger/warning": 51.941289558122314,
+          "danger/info": 40.86920503340691,
+          "warning/info": 64.04969174850602,
+          "success/panel": 33.47025178895546,
+          "danger/panel": 35.272859925299926,
+          "warning/panel": 31.16072433588768,
+          "info/panel": 30.224496108718167,
+          "chart-series/panel": 33.84109893230116
+        },
+        "tritan_BRETTEL": {
+          "success/danger": 68.55037410068867,
+          "success/warning": 39.90966895548614,
+          "success/info": 58.101717118157694,
+          "danger/warning": 45.60558412001088,
+          "danger/info": 47.19318227023297,
+          "warning/info": 64.1043103569024,
+          "success/panel": 31.553374580071463,
+          "danger/panel": 34.97585603752371,
+          "warning/panel": 27.921550409670527,
+          "info/panel": 30.148035728838423,
+          "chart-series/panel": 33.7870362938814
+        },
+        "protan_M80": {
+          "success/danger": 65.7074057660711,
+          "success/warning": 29.722261683586442,
+          "success/info": 59.9274309447983,
+          "danger/warning": 50.27919731958727,
+          "danger/info": 33.716089356653946,
+          "warning/info": 62.27596254709786,
+          "success/panel": 29.748088629182856,
+          "danger/panel": 33.32003904748003,
+          "warning/panel": 29.910593076069645,
+          "info/panel": 28.78207647641022,
+          "chart-series/panel": 32.75674825380326
+        },
+        "deutan_M80": {
+          "success/danger": 56.632941743342364,
+          "success/warning": 29.407866535498368,
+          "success/info": 61.514122852063736,
+          "danger/warning": 43.727104796944005,
+          "danger/info": 39.573499901948885,
+          "warning/info": 68.57948778135331,
+          "success/panel": 28.453764467366227,
+          "danger/panel": 30.249277239151706,
+          "warning/panel": 31.56785310164112,
+          "info/panel": 31.188099494618196,
+          "chart-series/panel": 34.57011918738329
+        },
+        "protan_M50": {
+          "success/danger": 66.06599452406337,
+          "success/warning": 30.941886876634175,
+          "success/info": 60.470729201979445,
+          "danger/warning": 51.01481273034032,
+          "danger/info": 34.492921013664095,
+          "warning/info": 62.81810146783974,
+          "success/panel": 30.253567214332683,
+          "danger/panel": 33.97390057246164,
+          "warning/panel": 30.287619496490883,
+          "info/panel": 29.225544768494757,
+          "chart-series/panel": 33.09227001655039
+        },
+        "deutan_M50": {
+          "success/danger": 59.44109613546045,
+          "success/warning": 30.431099734181217,
+          "success/info": 61.56437517138113,
+          "danger/warning": 45.662248464248755,
+          "danger/info": 37.30733653439774,
+          "warning/info": 66.80593991432035,
+          "success/panel": 29.37133574206438,
+          "danger/panel": 31.334139439389904,
+          "warning/panel": 31.31433831896102,
+          "info/panel": 30.73186067197896,
+          "chart-series/panel": 34.2259598885152
+        },
+        "protan_BRETTEL": {
+          "success/danger": 67.05029624835862,
+          "success/warning": 28.011507278705,
+          "success/info": 61.43302879704127,
+          "danger/warning": 52.464665870018244,
+          "danger/info": 33.03749629647481,
+          "warning/info": 63.16229260240161,
+          "success/panel": 30.06417634019339,
+          "danger/panel": 33.043859579106766,
+          "warning/panel": 29.527947746330177,
+          "info/panel": 29.462302821457452,
+          "chart-series/panel": 33.27050459918219
+        },
+        "deutan_BRETTEL": {
+          "success/danger": 56.87417754005134,
+          "success/warning": 30.0267739574928,
+          "success/info": 60.28342444912234,
+          "danger/warning": 43.186807769178984,
+          "danger/info": 40.40834384097495,
+          "warning/info": 67.30595237508065,
+          "success/panel": 28.274074881560217,
+          "danger/panel": 30.690398044125057,
+          "warning/panel": 31.51268771366646,
+          "info/panel": 30.59263975565028,
+          "chart-series/panel": 34.118900952421974
+        }
+      },
+      "fidelity_delta_e00": 28.14579039716064,
+      "critical_failures": [],
+      "extended_critical_failures": {
+        "protan_M100": [],
+        "deutan_M100": [],
+        "normal": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "annotated_wcag_failures": [],
+      "wcag": {
+        "page-heading": {
+          "elements": 1,
+          "minimum_observed_ratio": 5.136054177979018,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "page-subtitle": {
+          "elements": 1,
+          "minimum_observed_ratio": 5.128151924957281,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "panel-headings": {
+          "elements": 2,
+          "minimum_observed_ratio": 5.136054177979018,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "service-names": {
+          "elements": 4,
+          "minimum_observed_ratio": 5.136054177979018,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "status-labels": {
+          "elements": 4,
+          "minimum_observed_ratio": 5.128151924957281,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-ticks": {
+          "elements": 5,
+          "minimum_observed_ratio": 5.128151924957281,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "button-labels": {
+          "elements": 2,
+          "minimum_observed_ratio": 7.163881058134201,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-bars": {
+          "elements": 5,
+          "minimum_observed_ratio": 3.608674671501023,
+          "required_ratio": 3.0,
+          "passes": true
+        }
+      },
+      "feasible": true,
+      "encoded": [
+        1105,
+        28145790,
+        26565
+      ],
+      "outside_domain_roles": [],
+      "domain_membership": {
+        "8": false,
+        "16": true
+      },
+      "full_modeled_mW_per_pixel": 0.0008184059904094181,
+      "render_path": "renders/darkly/saved-16-maximum_separation.png",
+      "structure_preserved": true,
+      "baseline_runtime_s": null,
+      "render_evaluation_s": 0.06802104199596215,
+      "repair": {},
+      "accepted_render_reused_for_comparison": "experiments/phase3a/renders/darkly-16-maximum_separation.png"
+    },
+    {
+      "interface": "darkly",
+      "instance": "darkly-16",
+      "method": "saved",
+      "category": "minimum_deviation",
+      "k": 16,
+      "comparison_setting": "candidate_domain",
+      "palette": {
+        "background": "#222222",
+        "panel": "#292929",
+        "text-primary": "#dee2e6",
+        "text-secondary": "#999999",
+        "button-background": "#375a7f",
+        "button-text": "#ffffff",
+        "success": "#00bc8c",
+        "danger": "#e74c3c",
+        "warning": "#f39c12",
+        "info": "#3498db",
+        "chart-series": "#3498db"
+      },
+      "primary_worst_delta_e00": 6.214579554183318,
+      "extended_worst_delta_e00": 6.214579554183318,
+      "scenario_separation": {
+        "protan_M100": 16.856820586062355,
+        "deutan_M100": 13.858581356899911,
+        "normal": 30.702304529193412,
+        "tritan_BRETTEL": 6.214579554183318,
+        "protan_M80": 18.90491935108905,
+        "deutan_M80": 14.73579087459906,
+        "protan_M50": 25.202575471198077,
+        "deutan_M50": 18.762973341802713,
+        "protan_BRETTEL": 16.091067002871707,
+        "deutan_BRETTEL": 13.930248676412761
+      },
+      "pair_scenario_separation": {
+        "protan_M100": {
+          "success/danger": 22.988112950086983,
+          "success/warning": 16.856820586062355,
+          "success/info": 38.25241481805787,
+          "danger/warning": 22.840515549934324,
+          "danger/info": 45.98744828199775,
+          "warning/info": 53.594628619090756,
+          "success/panel": 52.36329230824047,
+          "danger/panel": 29.35028804585387,
+          "warning/panel": 52.81179115744784,
+          "info/panel": 46.337451669077204,
+          "chart-series/panel": 46.337451669077204
+        },
+        "deutan_M100": {
+          "success/danger": 17.78232755989821,
+          "success/warning": 23.29107196477501,
+          "success/info": 33.328637471019746,
+          "danger/warning": 13.858581356899911,
+          "danger/info": 51.52920695874798,
+          "warning/info": 58.57419281963703,
+          "success/panel": 44.645604751805465,
+          "danger/panel": 43.117624348874735,
+          "warning/panel": 61.507186034771415,
+          "info/panel": 41.6780087420688,
+          "chart-series/panel": 41.6780087420688
+        },
+        "normal": {
+          "success/danger": 67.78566345086276,
+          "success/warning": 46.199674060618364,
+          "success/info": 37.46695415390916,
+          "danger/warning": 30.702304529193412,
+          "danger/info": 50.333317924149945,
+          "warning/info": 51.473066119835586,
+          "success/panel": 53.05177101736687,
+          "danger/panel": 41.90718980225762,
+          "warning/panel": 58.47890988332105,
+          "info/panel": 43.37342172249135,
+          "chart-series/panel": 43.37342172249135
+        },
+        "tritan_BRETTEL": {
+          "success/danger": 63.387561706313214,
+          "success/warning": 54.97349015029387,
+          "success/info": 6.214579554183318,
+          "danger/warning": 15.970337481165407,
+          "danger/info": 65.04720535607576,
+          "warning/info": 57.81618417175865,
+          "success/panel": 50.70669871429263,
+          "danger/panel": 41.41524041298594,
+          "warning/panel": 56.35680845328544,
+          "info/panel": 43.29870222494155,
+          "chart-series/panel": 43.29870222494155
+        },
+        "protan_M80": {
+          "success/danger": 24.442445256495546,
+          "success/warning": 18.90491935108905,
+          "success/info": 40.174577545836385,
+          "danger/warning": 22.369668791935393,
+          "danger/info": 44.00151441641574,
+          "warning/info": 53.03690103473053,
+          "success/panel": 51.736443500926384,
+          "danger/panel": 31.61683086754893,
+          "warning/panel": 53.90379129888168,
+          "info/panel": 45.71788882144108,
+          "chart-series/panel": 45.71788882144108
+        },
+        "deutan_M80": {
+          "success/danger": 19.63789562802087,
+          "success/warning": 23.833093103547743,
+          "success/info": 35.15699542481041,
+          "danger/warning": 14.73579087459906,
+          "danger/info": 48.99271282429858,
+          "warning/info": 57.1643368431287,
+          "success/panel": 45.651748026513616,
+          "danger/panel": 42.198514218868894,
+          "warning/panel": 60.85926657045707,
+          "info/panel": 41.98110318096428,
+          "chart-series/panel": 41.98110318096428
+        },
+        "protan_M50": {
+          "success/danger": 35.37212792251957,
+          "success/warning": 26.117350572845453,
+          "success/info": 38.61522385245413,
+          "danger/warning": 25.202575471198077,
+          "danger/info": 43.35665230780575,
+          "warning/info": 52.153762189202126,
+          "success/panel": 51.666591502735415,
+          "danger/panel": 35.677903747333225,
+          "warning/panel": 55.58218207871209,
+          "info/panel": 44.78197993562325,
+          "chart-series/panel": 44.78197993562325
+        },
+        "deutan_M50": {
+          "success/danger": 29.99542803363752,
+          "success/warning": 27.87673928017268,
+          "success/info": 35.60606426409166,
+          "danger/warning": 18.762973341802713,
+          "danger/info": 45.65607168696792,
+          "warning/info": 54.76925829705334,
+          "success/panel": 48.121962646317456,
+          "danger/panel": 41.30338197896612,
+          "warning/panel": 59.89964908074962,
+          "info/panel": 42.43281762185408,
+          "chart-series/panel": 42.43281762185408
+        },
+        "protan_BRETTEL": {
+          "success/danger": 23.89386422956691,
+          "success/warning": 16.091067002871707,
+          "success/info": 39.17063884238351,
+          "danger/warning": 24.42939127720074,
+          "danger/info": 44.16139753306593,
+          "warning/info": 53.40726378202262,
+          "success/panel": 54.18082961725796,
+          "danger/panel": 28.502704045222973,
+          "warning/panel": 54.28712636000014,
+          "info/panel": 44.32056453575287,
+          "chart-series/panel": 44.32056453575287
+        },
+        "deutan_BRETTEL": {
+          "success/danger": 18.340193741506823,
+          "success/warning": 23.465781655281944,
+          "success/info": 31.924258874577102,
+          "danger/warning": 13.930248676412761,
+          "danger/info": 50.05844197075016,
+          "warning/info": 56.48049435431574,
+          "success/panel": 44.44738479937695,
+          "danger/panel": 42.275060353127095,
+          "warning/panel": 60.082618468215145,
+          "info/panel": 42.902794595933756,
+          "chart-series/panel": 42.902794595933756
+        }
+      },
+      "fidelity_delta_e00": 0.5215457759209464,
+      "critical_failures": [],
+      "extended_critical_failures": {
+        "protan_M100": [],
+        "deutan_M100": [],
+        "normal": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "annotated_wcag_failures": [],
+      "wcag": {
+        "page-heading": {
+          "elements": 1,
+          "minimum_observed_ratio": 12.218183010872,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "page-subtitle": {
+          "elements": 1,
+          "minimum_observed_ratio": 5.5843557165241995,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "panel-headings": {
+          "elements": 2,
+          "minimum_observed_ratio": 11.172390022891951,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "service-names": {
+          "elements": 4,
+          "minimum_observed_ratio": 11.172390022891951,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "status-labels": {
+          "elements": 4,
+          "minimum_observed_ratio": 5.106373020935938,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-ticks": {
+          "elements": 5,
+          "minimum_observed_ratio": 5.106373020935938,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "button-labels": {
+          "elements": 2,
+          "minimum_observed_ratio": 7.163881058134201,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-bars": {
+          "elements": 5,
+          "minimum_observed_ratio": 4.6139971957353945,
+          "required_ratio": 3.0,
+          "passes": true
+        }
+      },
+      "feasible": true,
+      "encoded": [
+        121,
+        521546,
+        5959
+      ],
+      "outside_domain_roles": [],
+      "domain_membership": {
+        "8": true,
+        "16": true
+      },
+      "full_modeled_mW_per_pixel": 0.0001860322301796581,
+      "render_path": "renders/darkly/saved-16-minimum_deviation.png",
+      "structure_preserved": true,
+      "baseline_runtime_s": null,
+      "render_evaluation_s": 0.06421037499967497,
+      "repair": {},
+      "accepted_render_reused_for_comparison": "experiments/phase3a/renders/darkly-16-minimum_deviation.png"
+    },
+    {
+      "interface": "darkly",
+      "instance": "darkly-16",
+      "method": "saved",
+      "category": "minimum_power",
+      "k": 16,
+      "comparison_setting": "candidate_domain",
+      "palette": {
+        "background": "#000000",
+        "panel": "#000000",
+        "text-primary": "#778798",
+        "text-secondary": "#878787",
+        "button-background": "#000000",
+        "button-text": "#878787",
+        "success": "#005c44",
+        "danger": "#360b07",
+        "warning": "#3a2503",
+        "info": "#092334",
+        "chart-series": "#1c689c"
+      },
+      "primary_worst_delta_e00": 6.763264279871741,
+      "extended_worst_delta_e00": 6.721497304918685,
+      "scenario_separation": {
+        "protan_M100": 7.140354596362985,
+        "deutan_M100": 6.763264279871741,
+        "normal": 13.427380746853062,
+        "tritan_BRETTEL": 7.941184351547167,
+        "protan_M80": 8.321585017297815,
+        "deutan_M80": 7.38570853987751,
+        "protan_M50": 12.348149314842445,
+        "deutan_M50": 10.407248780433354,
+        "protan_BRETTEL": 6.721497304918685,
+        "deutan_BRETTEL": 6.860804333995352
+      },
+      "pair_scenario_separation": {
+        "protan_M100": {
+          "success/danger": 20.934853648876462,
+          "success/warning": 16.50208967578717,
+          "success/info": 25.861948813498135,
+          "danger/warning": 10.77877301715368,
+          "danger/info": 17.590896839246867,
+          "warning/info": 26.649920881645976,
+          "success/panel": 25.968206421467897,
+          "danger/panel": 7.140354596362985,
+          "warning/panel": 17.534607502297366,
+          "info/panel": 13.129120296214317,
+          "chart-series/panel": 36.91944153961176
+        },
+        "deutan_M100": {
+          "success/danger": 16.72508248806276,
+          "success/warning": 16.05136095903062,
+          "success/info": 22.383719572120082,
+          "danger/warning": 6.763264279871741,
+          "danger/info": 23.88542433989391,
+          "warning/info": 29.364592006942196,
+          "success/panel": 22.342930823395992,
+          "danger/panel": 12.615743871190421,
+          "warning/panel": 18.943002901344205,
+          "info/panel": 13.583169617937575,
+          "chart-series/panel": 34.63194442749007
+        },
+        "normal": {
+          "success/danger": 46.253618534434175,
+          "success/warning": 31.517347828187127,
+          "success/info": 28.44727078199978,
+          "danger/warning": 17.06651998259401,
+          "danger/info": 29.383685379968163,
+          "warning/info": 27.241958585058743,
+          "success/panel": 31.71741609367242,
+          "danger/panel": 19.726437175177725,
+          "warning/panel": 19.003599267176284,
+          "info/panel": 13.427380746853062,
+          "chart-series/panel": 35.336920192198896
+        },
+        "tritan_BRETTEL": {
+          "success/danger": 44.28442548425352,
+          "success/warning": 38.31527056119701,
+          "success/info": 15.979772093629233,
+          "danger/warning": 7.941184351547167,
+          "danger/info": 34.527879794443976,
+          "warning/info": 29.627322869863015,
+          "success/panel": 27.55932284906986,
+          "danger/panel": 20.135176617052938,
+          "warning/panel": 17.160413931264166,
+          "info/panel": 13.536162401862374,
+          "chart-series/panel": 35.12085354344678
+        },
+        "protan_M80": {
+          "success/danger": 21.80196262775956,
+          "success/warning": 16.982982466200067,
+          "success/info": 26.082376416879764,
+          "danger/warning": 11.248227872534963,
+          "danger/info": 17.36208358172183,
+          "warning/info": 26.522173387402056,
+          "success/panel": 25.835084537455085,
+          "danger/panel": 8.321585017297815,
+          "warning/panel": 17.71544250644278,
+          "info/panel": 13.08496822287822,
+          "chart-series/panel": 36.583776279211264
+        },
+        "deutan_M80": {
+          "success/danger": 17.90212596764911,
+          "success/warning": 16.56590490724322,
+          "success/info": 23.179396587080117,
+          "danger/warning": 7.38570853987751,
+          "danger/info": 22.385606102295952,
+          "warning/info": 28.688711556279117,
+          "success/panel": 22.980229520055424,
+          "danger/panel": 12.223067584602441,
+          "warning/panel": 18.80324969844202,
+          "info/panel": 13.440394766837164,
+          "chart-series/panel": 34.74623163250984
+        },
+        "protan_M50": {
+          "success/danger": 29.457575686895773,
+          "success/warning": 20.45675868946148,
+          "success/info": 26.256123539827673,
+          "danger/warning": 14.020445933306018,
+          "danger/info": 19.740177475230357,
+          "warning/info": 26.256925975245288,
+          "success/panel": 26.67347097236447,
+          "danger/panel": 12.348149314842445,
+          "warning/panel": 17.984001056838036,
+          "info/panel": 13.039042703348207,
+          "chart-series/panel": 36.07067467700993
+        },
+        "deutan_M50": {
+          "success/danger": 25.40184052745029,
+          "success/warning": 19.883744334584332,
+          "success/info": 24.711200302971726,
+          "danger/warning": 10.407248780433354,
+          "danger/info": 21.347591539489535,
+          "warning/info": 27.60177281014615,
+          "success/panel": 25.054781001158613,
+          "danger/panel": 13.045010204833059,
+          "warning/panel": 18.632865856102907,
+          "info/panel": 13.242622975851553,
+          "chart-series/panel": 34.91028881380379
+        },
+        "protan_BRETTEL": {
+          "success/danger": 21.720289447224374,
+          "success/warning": 16.523680023151428,
+          "success/info": 26.788947818464827,
+          "danger/warning": 11.133970165116613,
+          "danger/info": 17.07671024373983,
+          "warning/info": 26.381932004337674,
+          "success/panel": 26.646948564292067,
+          "danger/panel": 6.721497304918685,
+          "warning/panel": 17.517534413067395,
+          "info/panel": 13.031460723132733,
+          "chart-series/panel": 35.77475337407739
+        },
+        "deutan_BRETTEL": {
+          "success/danger": 16.84146956928774,
+          "success/warning": 16.28085454491505,
+          "success/info": 21.577712859420142,
+          "danger/warning": 6.860804333995352,
+          "danger/info": 22.86265357211058,
+          "warning/info": 28.414594280316926,
+          "success/panel": 22.274395676324175,
+          "danger/panel": 12.346359996187896,
+          "warning/panel": 18.785294504837214,
+          "info/panel": 13.37757776980647,
+          "chart-series/panel": 35.21648476634226
+        }
+      },
+      "fidelity_delta_e00": 26.638802580633136,
+      "critical_failures": [],
+      "extended_critical_failures": {
+        "protan_M100": [],
+        "deutan_M100": [],
+        "normal": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "annotated_wcag_failures": [],
+      "wcag": {
+        "page-heading": {
+          "elements": 1,
+          "minimum_observed_ratio": 5.703376554477707,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "page-subtitle": {
+          "elements": 1,
+          "minimum_observed_ratio": 5.845622449311096,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "panel-headings": {
+          "elements": 2,
+          "minimum_observed_ratio": 5.703376554477707,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "service-names": {
+          "elements": 4,
+          "minimum_observed_ratio": 5.703376554477707,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "status-labels": {
+          "elements": 4,
+          "minimum_observed_ratio": 5.845622449311096,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-ticks": {
+          "elements": 5,
+          "minimum_observed_ratio": 5.845622449311096,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "button-labels": {
+          "elements": 2,
+          "minimum_observed_ratio": 5.845622449311096,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-bars": {
+          "elements": 5,
+          "minimum_observed_ratio": 3.5095611064123444,
+          "required_ratio": 3.0,
+          "passes": true
+        }
+      },
+      "feasible": true,
+      "encoded": [
+        140,
+        26638802,
+        2077
+      ],
+      "outside_domain_roles": [],
+      "domain_membership": {
+        "8": false,
+        "16": true
+      },
+      "full_modeled_mW_per_pixel": 5.44166912321925e-05,
+      "render_path": "renders/darkly/saved-16-minimum_power.png",
+      "structure_preserved": true,
+      "baseline_runtime_s": null,
+      "render_evaluation_s": 0.0660620839917101,
+      "repair": {},
+      "accepted_render_reused_for_comparison": "experiments/phase3a/renders/darkly-16-minimum_power.png"
+    },
+    {
+      "interface": "darkly",
+      "instance": "darkly-16",
+      "method": "saved",
+      "category": "balanced",
+      "k": 16,
+      "comparison_setting": "candidate_domain",
+      "palette": {
+        "background": "#000000",
+        "panel": "#000000",
+        "text-primary": "#dee2e6",
+        "text-secondary": "#888888",
+        "button-background": "#375a7f",
+        "button-text": "#ffffff",
+        "success": "#ccfff2",
+        "danger": "#bf2717",
+        "warning": "#f5ae3d",
+        "info": "#3498db",
+        "chart-series": "#3498db"
+      },
+      "primary_worst_delta_e00": 27.09307779759691,
+      "extended_worst_delta_e00": 27.09307779759691,
+      "scenario_separation": {
+        "protan_M100": 29.513095527066948,
+        "deutan_M100": 27.09307779759691,
+        "normal": 35.836515238488886,
+        "tritan_BRETTEL": 27.540572891502965,
+        "protan_M80": 29.722261683586442,
+        "deutan_M80": 27.98303136008746,
+        "protan_M50": 30.941886876634175,
+        "deutan_M50": 30.431099734181217,
+        "protan_BRETTEL": 28.011507278705,
+        "deutan_BRETTEL": 27.28539883260736
+      },
+      "pair_scenario_separation": {
+        "protan_M100": {
+          "success/danger": 55.43876881932914,
+          "success/warning": 29.513095527066948,
+          "success/info": 34.50765954839837,
+          "danger/warning": 39.40853545655946,
+          "danger/info": 53.82045159249387,
+          "warning/info": 53.36362445091362,
+          "success/panel": 97.42733399252138,
+          "danger/panel": 29.632823518158673,
+          "warning/panel": 65.88520125808492,
+          "info/panel": 54.404146275737524,
+          "chart-series/panel": 54.404146275737524
+        },
+        "deutan_M100": {
+          "success/danger": 44.577539772027606,
+          "success/warning": 29.518992154952333,
+          "success/info": 34.726957920768086,
+          "danger/warning": 27.09307779759691,
+          "danger/info": 53.35422222063064,
+          "warning/info": 57.9772150518863,
+          "success/panel": 93.79999601462524,
+          "danger/panel": 41.128071633381964,
+          "warning/panel": 73.08613524381391,
+          "info/panel": 49.68798797511511,
+          "chart-series/panel": 49.68798797511511
+        },
+        "normal": {
+          "success/danger": 63.52000322705833,
+          "success/warning": 37.31826135495305,
+          "success/info": 35.836515238488886,
+          "danger/warning": 40.58139771510686,
+          "danger/info": 53.320334754115116,
+          "warning/info": 50.9883889508628,
+          "success/panel": 96.8241792184796,
+          "danger/panel": 40.633539284970276,
+          "warning/panel": 70.40945091618326,
+          "info/panel": 51.44159555063047,
+          "chart-series/panel": 51.44159555063047
+        },
+        "tritan_BRETTEL": {
+          "success/danger": 59.365090837491834,
+          "success/warning": 39.90966895548614,
+          "success/info": 27.540572891502965,
+          "danger/warning": 31.662106665150777,
+          "danger/info": 66.85312658869204,
+          "warning/info": 55.80748479726217,
+          "success/panel": 95.57940327376228,
+          "danger/panel": 39.8684206647947,
+          "warning/panel": 68.818637693906,
+          "info/panel": 51.35890467900434,
+          "chart-series/panel": 51.35890467900434
+        },
+        "protan_M80": {
+          "success/danger": 54.344671867495,
+          "success/warning": 29.722261683586442,
+          "success/info": 34.77649185993901,
+          "danger/warning": 38.02049287542888,
+          "danger/info": 51.43737567701278,
+          "warning/info": 52.87322184781366,
+          "success/panel": 97.07161843167536,
+          "danger/panel": 31.74578356144868,
+          "warning/panel": 66.75972073857241,
+          "info/panel": 53.79712542219809,
+          "chart-series/panel": 53.79712542219809
+        },
+        "deutan_M80": {
+          "success/danger": 45.26884590847716,
+          "success/warning": 29.407866535498368,
+          "success/info": 34.59206247900822,
+          "danger/warning": 27.98303136008746,
+          "danger/info": 51.36128923548441,
+          "warning/info": 56.68176187818499,
+          "success/panel": 94.13263418559109,
+          "danger/panel": 40.437340709557596,
+          "warning/panel": 72.52825434443044,
+          "info/panel": 50.012318289587206,
+          "chart-series/panel": 50.012318289587206
+        },
+        "protan_M50": {
+          "success/danger": 54.94747486870192,
+          "success/warning": 30.941886876634175,
+          "success/info": 34.85010025858285,
+          "danger/warning": 38.25583105596183,
+          "danger/info": 49.62682863363843,
+          "warning/info": 51.98567593792904,
+          "success/panel": 96.69495297642264,
+          "danger/panel": 35.23800397405484,
+          "warning/panel": 68.08697499632984,
+          "info/panel": 52.87412822153699,
+          "chart-series/panel": 52.87412822153699
+        },
+        "deutan_M50": {
+          "success/danger": 48.260678580987914,
+          "success/warning": 30.431099734181217,
+          "success/info": 35.09775018686443,
+          "danger/warning": 30.909805162012994,
+          "danger/info": 48.8167708216117,
+          "warning/info": 54.46422845433994,
+          "success/panel": 94.81296701506137,
+          "danger/panel": 39.79916264244946,
+          "warning/panel": 71.69714298597182,
+          "info/panel": 50.49269731659157,
+          "chart-series/panel": 50.49269731659157
+        },
+        "protan_BRETTEL": {
+          "success/danger": 55.47877820069756,
+          "success/warning": 28.011507278705,
+          "success/info": 36.36459154470645,
+          "danger/warning": 41.066325393871445,
+          "danger/info": 51.17948493081053,
+          "warning/info": 52.75707253179772,
+          "success/panel": 97.97220174321735,
+          "danger/panel": 28.49437295015746,
+          "warning/panel": 67.4530967993739,
+          "info/panel": 52.41787381289921,
+          "chart-series/panel": 52.41787381289921
+        },
+        "deutan_BRETTEL": {
+          "success/danger": 45.51386931992973,
+          "success/warning": 30.0267739574928,
+          "success/info": 33.35592546150262,
+          "danger/warning": 27.28539883260736,
+          "danger/info": 52.578959325080085,
+          "warning/info": 55.80902195374778,
+          "success/panel": 93.88787370340057,
+          "danger/panel": 40.57061501481118,
+          "warning/panel": 71.65360467199973,
+          "info/panel": 50.95878621398999,
+          "chart-series/panel": 50.95878621398999
+        }
+      },
+      "fidelity_delta_e00": 5.416094810789442,
+      "critical_failures": [],
+      "extended_critical_failures": {
+        "protan_M100": [],
+        "deutan_M100": [],
+        "normal": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "annotated_wcag_failures": [],
+      "wcag": {
+        "page-heading": {
+          "elements": 1,
+          "minimum_observed_ratio": 16.127095807579884,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "page-subtitle": {
+          "elements": 1,
+          "minimum_observed_ratio": 5.924026534156709,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "panel-headings": {
+          "elements": 2,
+          "minimum_observed_ratio": 16.127095807579884,
+          "required_ratio": 3.0,
+          "passes": true
+        },
+        "service-names": {
+          "elements": 4,
+          "minimum_observed_ratio": 16.127095807579884,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "status-labels": {
+          "elements": 4,
+          "minimum_observed_ratio": 5.924026534156709,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-ticks": {
+          "elements": 5,
+          "minimum_observed_ratio": 5.924026534156709,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "button-labels": {
+          "elements": 2,
+          "minimum_observed_ratio": 7.163881058134201,
+          "required_ratio": 4.5,
+          "passes": true
+        },
+        "chart-bars": {
+          "elements": 5,
+          "minimum_observed_ratio": 6.6602020408403755,
+          "required_ratio": 3.0,
+          "passes": true
+        }
+      },
+      "feasible": true,
+      "encoded": [
+        1073,
+        5416095,
+        4009
+      ],
+      "outside_domain_roles": [],
+      "domain_membership": {
+        "8": false,
+        "16": true
+      },
+      "full_modeled_mW_per_pixel": 0.00012290956570945257,
+      "render_path": "renders/darkly/saved-16-balanced.png",
+      "structure_preserved": true,
+      "baseline_runtime_s": null,
+      "render_evaluation_s": 0.06738016600138508,
+      "repair": {},
+      "accepted_render_reused_for_comparison": "experiments/phase3a/renders/darkly-16-balanced.png"
+    }
+  ]
+}

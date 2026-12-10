@@ -1,0 +1,3860 @@
+[
+  {
+    "interface": "flatly",
+    "instance": "flatly-8",
+    "method": "dark",
+    "set": "math10_coarse",
+    "kind": "complete_additive_cover",
+    "references": 42,
+    "path": "math10/state/flatly-8-coarse.json",
+    "sha256": "d386605f4372a6c6e4e7d568830e1db1c2b0cfe44c2e85d4aacdc6a4ff2be453",
+    "strictly_dominates_count": 5,
+    "exact_vector_match": false,
+    "additive_coverage_count": 10,
+    "coverage_tolerance": "coarse",
+    "coverage_tolerance_raw": [
+      2.0,
+      0.5,
+      0.0002239425548971297
+    ],
+    "nearest_Linf_medium_units": 10.820284000000001,
+    "nearest_witness": [
+      119,
+      20567980,
+      5329
+    ],
+    "nearest_separation_delta_e00_delta": 9.168594283470807,
+    "nearest_weighted_delta_e00_delta": -2.7050710000000002,
+    "nearest_encoded_modeled_mW_per_pixel_delta": -1.759512597e-05,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        226,
+        20501938,
+        12947
+      ],
+      "separation_gain_delta_e00": 18.81075138580107,
+      "encoded_fidelity_and_power_deltas": [
+        -2.7711129999999997,
+        0.00021922407834000003
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        209,
+        22404427,
+        5328
+      ],
+      "separation_gain_delta_e00": 17.2766743013238,
+      "encoded_fidelity_and_power_deltas": [
+        -0.8686240000000005,
+        -1.7626212765000005e-05
+      ]
+    }
+  },
+  {
+    "interface": "flatly",
+    "instance": "flatly-8",
+    "method": "dark",
+    "set": "math10_medium",
+    "kind": "complete_additive_cover",
+    "references": 72,
+    "path": "math10/state/flatly-8-medium.json",
+    "sha256": "72ba6613ab81f3639e11e46fe43337657b65fb80efd9fe94858ae59272e05101",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": false,
+    "additive_coverage_count": 8,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 13.538698058413708,
+    "nearest_witness": [
+      161,
+      20235639,
+      6138
+    ],
+    "nearest_separation_delta_e00_delta": 13.538698058413708,
+    "nearest_weighted_delta_e00_delta": -3.037412,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 7.55409118500001e-06,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        227,
+        21608818,
+        6138
+      ],
+      "separation_gain_delta_e00": 18.957155845779262,
+      "encoded_fidelity_and_power_deltas": [
+        -1.6642329999999994,
+        7.55409118500001e-06
+      ]
+    },
+    "best_at_no_more_encoded_power": null
+  },
+  {
+    "interface": "flatly",
+    "instance": "flatly-8",
+    "method": "dark",
+    "set": "math10_fine",
+    "kind": "complete_additive_cover",
+    "references": 137,
+    "path": "math10/state/flatly-8-fine.json",
+    "sha256": "a443f1719be2ba6cdc8f89f6a08713da7a1f282fecede145fc9a2f1c739b6410",
+    "strictly_dominates_count": 6,
+    "exact_vector_match": false,
+    "additive_coverage_count": 17,
+    "coverage_tolerance": "fine",
+    "coverage_tolerance_raw": [
+      0.5,
+      0.1,
+      5.579911795428242e-05
+    ],
+    "nearest_Linf_medium_units": 7.02524920344482,
+    "nearest_witness": [
+      93,
+      21613802,
+      4309
+    ],
+    "nearest_separation_delta_e00_delta": 7.02524920344482,
+    "nearest_weighted_delta_e00_delta": -1.659248999999999,
+    "nearest_encoded_modeled_mW_per_pixel_delta": -4.9303656870000015e-05,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        227,
+        21608818,
+        6138
+      ],
+      "separation_gain_delta_e00": 18.957155845779262,
+      "encoded_fidelity_and_power_deltas": [
+        -1.6642329999999994,
+        7.55409118500001e-06
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        229,
+        24728222,
+        4312
+      ],
+      "separation_gain_delta_e00": 19.17476295012213,
+      "encoded_fidelity_and_power_deltas": [
+        1.455171,
+        -4.921039648500002e-05
+      ]
+    }
+  },
+  {
+    "interface": "flatly",
+    "instance": "flatly-8",
+    "method": "dark",
+    "set": "math7",
+    "kind": "partial_certified_front",
+    "references": 1175,
+    "path": "math7/state/flatly-8.json",
+    "sha256": "10e134c8114b1d5580cdce33a957d4487bb9afd9bcce184e575f76250b142481",
+    "strictly_dominates_count": 336,
+    "exact_vector_match": false,
+    "additive_coverage_count": 406,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 0.7951376719882296,
+    "nearest_witness": [
+      27,
+      23353326,
+      3031
+    ],
+    "nearest_separation_delta_e00_delta": -0.0,
+    "nearest_weighted_delta_e00_delta": 0.08027500000000032,
+    "nearest_encoded_modeled_mW_per_pixel_delta": -8.903258088000001e-05,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        227,
+        21608818,
+        6138
+      ],
+      "separation_gain_delta_e00": 18.957155845779262,
+      "encoded_fidelity_and_power_deltas": [
+        -1.6642329999999994,
+        7.55409118500001e-06
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        229,
+        23463298,
+        5120
+      ],
+      "separation_gain_delta_e00": 19.17476295012213,
+      "encoded_fidelity_and_power_deltas": [
+        0.19024700000000294,
+        -2.4092266124999993e-05
+      ]
+    }
+  },
+  {
+    "interface": "flatly",
+    "instance": "flatly-8",
+    "method": "dark",
+    "set": "math5",
+    "kind": "sampled",
+    "references": 7,
+    "path": "triobjective/results/math5_results.json",
+    "sha256": "abd7be26503a9a6d121fb5a14a3b411aaaa37e0f1292a426eda5f6ac7dc59946",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": false,
+    "additive_coverage_count": 1,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 18.957155845779262,
+    "nearest_witness": [
+      227,
+      21608818,
+      6138
+    ],
+    "nearest_separation_delta_e00_delta": 18.957155845779262,
+    "nearest_weighted_delta_e00_delta": -1.6642329999999994,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 7.55409118500001e-06,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        227,
+        21608818,
+        6138
+      ],
+      "separation_gain_delta_e00": 18.957155845779262,
+      "encoded_fidelity_and_power_deltas": [
+        -1.6642329999999994,
+        7.55409118500001e-06
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        28,
+        43421838,
+        2576
+      ],
+      "separation_gain_delta_e00": 0.1364972246636773,
+      "encoded_fidelity_and_power_deltas": [
+        20.148787000000002,
+        -0.00010317707260500002
+      ]
+    }
+  },
+  {
+    "interface": "flatly",
+    "instance": "flatly-8",
+    "method": "okabe_ito",
+    "set": "math10_coarse",
+    "kind": "complete_additive_cover",
+    "references": 42,
+    "path": "math10/state/flatly-8-coarse.json",
+    "sha256": "d386605f4372a6c6e4e7d568830e1db1c2b0cfe44c2e85d4aacdc6a4ff2be453",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": false,
+    "additive_coverage_count": 3,
+    "coverage_tolerance": "coarse",
+    "coverage_tolerance_raw": [
+      2.0,
+      0.5,
+      0.0002239425548971297
+    ],
+    "nearest_Linf_medium_units": 5.5565242203814345,
+    "nearest_witness": [
+      27,
+      5559641,
+      72191
+    ],
+    "nearest_separation_delta_e00_delta": 1.520529511684333,
+    "nearest_weighted_delta_e00_delta": 0.4398080000000002,
+    "nearest_encoded_modeled_mW_per_pixel_delta": -0.0006221711151300001,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        96,
+        4157999,
+        94281
+      ],
+      "separation_gain_delta_e00": 8.75234381337618,
+      "encoded_fidelity_and_power_deltas": [
+        -0.9618339999999996,
+        6.453618642000012e-05
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        226,
+        20501938,
+        12947
+      ],
+      "separation_gain_delta_e00": 20.3312808974854,
+      "encoded_fidelity_and_power_deltas": [
+        15.382105,
+        -0.00246387719811
+      ]
+    }
+  },
+  {
+    "interface": "flatly",
+    "instance": "flatly-8",
+    "method": "okabe_ito",
+    "set": "math10_medium",
+    "kind": "complete_additive_cover",
+    "references": 72,
+    "path": "math10/state/flatly-8-medium.json",
+    "sha256": "72ba6613ab81f3639e11e46fe43337657b65fb80efd9fe94858ae59272e05101",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": false,
+    "additive_coverage_count": 4,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 5.5565242203814345,
+    "nearest_witness": [
+      27,
+      5559641,
+      72191
+    ],
+    "nearest_separation_delta_e00_delta": 1.520529511684333,
+    "nearest_weighted_delta_e00_delta": 0.4398080000000002,
+    "nearest_encoded_modeled_mW_per_pixel_delta": -0.0006221711151300001,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        110,
+        4625366,
+        94281
+      ],
+      "separation_gain_delta_e00": 10.264227172175724,
+      "encoded_fidelity_and_power_deltas": [
+        -0.4944670000000002,
+        6.453618642000012e-05
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        243,
+        24886284,
+        25500
+      ],
+      "separation_gain_delta_e00": 21.890291235012008,
+      "encoded_fidelity_and_power_deltas": [
+        19.766451,
+        -0.002073644660475
+      ]
+    }
+  },
+  {
+    "interface": "flatly",
+    "instance": "flatly-8",
+    "method": "okabe_ito",
+    "set": "math10_fine",
+    "kind": "complete_additive_cover",
+    "references": 137,
+    "path": "math10/state/flatly-8-fine.json",
+    "sha256": "a443f1719be2ba6cdc8f89f6a08713da7a1f282fecede145fc9a2f1c739b6410",
+    "strictly_dominates_count": 1,
+    "exact_vector_match": false,
+    "additive_coverage_count": 4,
+    "coverage_tolerance": "fine",
+    "coverage_tolerance_raw": [
+      0.5,
+      0.1,
+      5.579911795428242e-05
+    ],
+    "nearest_Linf_medium_units": 5.416587999999999,
+    "nearest_witness": [
+      56,
+      3765686,
+      92205
+    ],
+    "nearest_separation_delta_e00_delta": 5.372911681556841,
+    "nearest_weighted_delta_e00_delta": -1.3541469999999998,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 0.0,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        110,
+        4625366,
+        94281
+      ],
+      "separation_gain_delta_e00": 10.264227172175724,
+      "encoded_fidelity_and_power_deltas": [
+        -0.4944670000000002,
+        6.453618642000012e-05
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        243,
+        24886284,
+        25500
+      ],
+      "separation_gain_delta_e00": 21.890291235012008,
+      "encoded_fidelity_and_power_deltas": [
+        19.766451,
+        -0.002073644660475
+      ]
+    }
+  },
+  {
+    "interface": "flatly",
+    "instance": "flatly-8",
+    "method": "okabe_ito",
+    "set": "math7",
+    "kind": "partial_certified_front",
+    "references": 1175,
+    "path": "math7/state/flatly-8.json",
+    "sha256": "10e134c8114b1d5580cdce33a957d4487bb9afd9bcce184e575f76250b142481",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": false,
+    "additive_coverage_count": 0,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 17.94260173954028,
+    "nearest_witness": [
+      201,
+      9539914,
+      94273
+    ],
+    "nearest_separation_delta_e00_delta": 17.94260173954028,
+    "nearest_weighted_delta_e00_delta": 4.420081,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 6.428749206000006e-05,
+    "best_at_no_more_fidelity": null,
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        243,
+        24886284,
+        25500
+      ],
+      "separation_gain_delta_e00": 21.890291235012008,
+      "encoded_fidelity_and_power_deltas": [
+        19.766451,
+        -0.002073644660475
+      ]
+    }
+  },
+  {
+    "interface": "flatly",
+    "instance": "flatly-8",
+    "method": "okabe_ito",
+    "set": "math5",
+    "kind": "sampled",
+    "references": 7,
+    "path": "triobjective/results/math5_results.json",
+    "sha256": "abd7be26503a9a6d121fb5a14a3b411aaaa37e0f1292a426eda5f6ac7dc59946",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": false,
+    "additive_coverage_count": 1,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 8.098476,
+    "nearest_witness": [
+      27,
+      3095214,
+      94280
+    ],
+    "nearest_separation_delta_e00_delta": 1.520529511684333,
+    "nearest_weighted_delta_e00_delta": -2.024619,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 6.450509962499995e-05,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        27,
+        3095214,
+        94280
+      ],
+      "separation_gain_delta_e00": 1.520529511684333,
+      "encoded_fidelity_and_power_deltas": [
+        -2.024619,
+        6.450509962499995e-05
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        243,
+        24886284,
+        25500
+      ],
+      "separation_gain_delta_e00": 21.890291235012008,
+      "encoded_fidelity_and_power_deltas": [
+        19.766451,
+        -0.002073644660475
+      ]
+    }
+  },
+  {
+    "interface": "flatly",
+    "instance": "flatly-8",
+    "method": "greedy",
+    "set": "math10_coarse",
+    "kind": "complete_additive_cover",
+    "references": 42,
+    "path": "math10/state/flatly-8-coarse.json",
+    "sha256": "d386605f4372a6c6e4e7d568830e1db1c2b0cfe44c2e85d4aacdc6a4ff2be453",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": false,
+    "additive_coverage_count": 1,
+    "coverage_tolerance": "coarse",
+    "coverage_tolerance_raw": [
+      2.0,
+      0.5,
+      0.0002239425548971297
+    ],
+    "nearest_Linf_medium_units": 3.8523821698725085,
+    "nearest_witness": [
+      56,
+      3493094,
+      94279
+    ],
+    "nearest_separation_delta_e00_delta": 3.8523821698725085,
+    "nearest_weighted_delta_e00_delta": 0.39788000000000023,
+    "nearest_encoded_modeled_mW_per_pixel_delta": -3.1086794999735795e-08,
+    "best_at_no_more_fidelity": null,
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        226,
+        20501938,
+        12947
+      ],
+      "separation_gain_delta_e00": 18.81075138580107,
+      "encoded_fidelity_and_power_deltas": [
+        17.406724,
+        -0.002528382297735
+      ]
+    }
+  },
+  {
+    "interface": "flatly",
+    "instance": "flatly-8",
+    "method": "greedy",
+    "set": "math10_medium",
+    "kind": "complete_additive_cover",
+    "references": 72,
+    "path": "math10/state/flatly-8-medium.json",
+    "sha256": "72ba6613ab81f3639e11e46fe43337657b65fb80efd9fe94858ae59272e05101",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": true,
+    "additive_coverage_count": 1,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 0.0,
+    "nearest_witness": [
+      27,
+      3095214,
+      94280
+    ],
+    "nearest_separation_delta_e00_delta": -0.0,
+    "nearest_weighted_delta_e00_delta": 0.0,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 0.0,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        27,
+        3095214,
+        94280
+      ],
+      "separation_gain_delta_e00": 0.0,
+      "encoded_fidelity_and_power_deltas": [
+        0.0,
+        0.0
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        243,
+        24886284,
+        25500
+      ],
+      "separation_gain_delta_e00": 20.369761723327677,
+      "encoded_fidelity_and_power_deltas": [
+        21.79107,
+        -0.0021381497601
+      ]
+    }
+  },
+  {
+    "interface": "flatly",
+    "instance": "flatly-8",
+    "method": "greedy",
+    "set": "math10_fine",
+    "kind": "complete_additive_cover",
+    "references": 137,
+    "path": "math10/state/flatly-8-fine.json",
+    "sha256": "a443f1719be2ba6cdc8f89f6a08713da7a1f282fecede145fc9a2f1c739b6410",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": true,
+    "additive_coverage_count": 1,
+    "coverage_tolerance": "fine",
+    "coverage_tolerance_raw": [
+      0.5,
+      0.1,
+      5.579911795428242e-05
+    ],
+    "nearest_Linf_medium_units": 0.0,
+    "nearest_witness": [
+      27,
+      3095214,
+      94280
+    ],
+    "nearest_separation_delta_e00_delta": -0.0,
+    "nearest_weighted_delta_e00_delta": 0.0,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 0.0,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        27,
+        3095214,
+        94280
+      ],
+      "separation_gain_delta_e00": 0.0,
+      "encoded_fidelity_and_power_deltas": [
+        0.0,
+        0.0
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        243,
+        24886284,
+        25500
+      ],
+      "separation_gain_delta_e00": 20.369761723327677,
+      "encoded_fidelity_and_power_deltas": [
+        21.79107,
+        -0.0021381497601
+      ]
+    }
+  },
+  {
+    "interface": "flatly",
+    "instance": "flatly-8",
+    "method": "greedy",
+    "set": "math7",
+    "kind": "partial_certified_front",
+    "references": 1175,
+    "path": "math7/state/flatly-8.json",
+    "sha256": "10e134c8114b1d5580cdce33a957d4487bb9afd9bcce184e575f76250b142481",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": false,
+    "additive_coverage_count": 0,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 25.778799999999997,
+    "nearest_witness": [
+      201,
+      9539914,
+      94273
+    ],
+    "nearest_separation_delta_e00_delta": 16.422072227855946,
+    "nearest_weighted_delta_e00_delta": 6.444699999999999,
+    "nearest_encoded_modeled_mW_per_pixel_delta": -2.176075649998853e-07,
+    "best_at_no_more_fidelity": null,
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        243,
+        24886284,
+        25500
+      ],
+      "separation_gain_delta_e00": 20.369761723327677,
+      "encoded_fidelity_and_power_deltas": [
+        21.79107,
+        -0.0021381497601
+      ]
+    }
+  },
+  {
+    "interface": "flatly",
+    "instance": "flatly-8",
+    "method": "greedy",
+    "set": "math5",
+    "kind": "sampled",
+    "references": 7,
+    "path": "triobjective/results/math5_results.json",
+    "sha256": "abd7be26503a9a6d121fb5a14a3b411aaaa37e0f1292a426eda5f6ac7dc59946",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": true,
+    "additive_coverage_count": 1,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 0.0,
+    "nearest_witness": [
+      27,
+      3095214,
+      94280
+    ],
+    "nearest_separation_delta_e00_delta": -0.0,
+    "nearest_weighted_delta_e00_delta": 0.0,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 0.0,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        27,
+        3095214,
+        94280
+      ],
+      "separation_gain_delta_e00": 0.0,
+      "encoded_fidelity_and_power_deltas": [
+        0.0,
+        0.0
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        243,
+        24886284,
+        25500
+      ],
+      "separation_gain_delta_e00": 20.369761723327677,
+      "encoded_fidelity_and_power_deltas": [
+        21.79107,
+        -0.0021381497601
+      ]
+    }
+  },
+  {
+    "interface": "flatly",
+    "instance": "flatly-16",
+    "method": "dark",
+    "set": "math10b_coarse",
+    "kind": "complete_additive_cover",
+    "references": 102,
+    "path": "math10b/state/flatly-16-coarse.recovery.json",
+    "sha256": "90ca256437363ae0444c0c215dee4e1d0071abc9b969dae02dda23c2fdfa579b",
+    "strictly_dominates_count": 3,
+    "exact_vector_match": false,
+    "additive_coverage_count": 16,
+    "coverage_tolerance": "coarse",
+    "coverage_tolerance_raw": [
+      2.0,
+      0.5,
+      0.0002239425548971297
+    ],
+    "nearest_Linf_medium_units": 7.02524920344482,
+    "nearest_witness": [
+      391,
+      21284727,
+      3750
+    ],
+    "nearest_separation_delta_e00_delta": 7.02524920344482,
+    "nearest_weighted_delta_e00_delta": -1.2518969999999996,
+    "nearest_encoded_modeled_mW_per_pixel_delta": -6.1085552175e-05,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        1015,
+        17959661,
+        64177
+      ],
+      "separation_gain_delta_e00": 21.295588181163367,
+      "encoded_fidelity_and_power_deltas": [
+        -4.576962999999999,
+        0.0018173962092900002
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        904,
+        23802135,
+        3752
+      ],
+      "separation_gain_delta_e00": 18.90282580261265,
+      "encoded_fidelity_and_power_deltas": [
+        1.265511,
+        -6.1023378584999994e-05
+      ]
+    }
+  },
+  {
+    "interface": "flatly",
+    "instance": "flatly-16",
+    "method": "dark",
+    "set": "math10b_medium",
+    "kind": "partial_additive_cover",
+    "references": 183,
+    "path": "math10b/state/flatly-16-medium.recovery.json",
+    "sha256": "28d711c9b1d5fcc4c76b99303e1f29251ed1c22735071fefd835f2b2153773d2",
+    "strictly_dominates_count": 13,
+    "exact_vector_match": false,
+    "additive_coverage_count": 30,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 3.8523821698725085,
+    "nearest_witness": [
+      260,
+      21705684,
+      3311
+    ],
+    "nearest_separation_delta_e00_delta": 3.8523821698725085,
+    "nearest_weighted_delta_e00_delta": -0.8309399999999982,
+    "nearest_encoded_modeled_mW_per_pixel_delta": -7.473265518e-05,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        1055,
+        18311871,
+        64178
+      ],
+      "separation_gain_delta_e00": 22.24192585014522,
+      "encoded_fidelity_and_power_deltas": [
+        -4.224753,
+        0.0018174272960850004
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        975,
+        22083021,
+        5343
+      ],
+      "separation_gain_delta_e00": 20.466310742388846,
+      "encoded_fidelity_and_power_deltas": [
+        -0.4536030000000011,
+        -1.1564287739999999e-05
+      ]
+    }
+  },
+  {
+    "interface": "flatly",
+    "instance": "flatly-16",
+    "method": "dark",
+    "set": "math5",
+    "kind": "sampled",
+    "references": 9,
+    "path": "triobjective/results/math5_results.json",
+    "sha256": "abd7be26503a9a6d121fb5a14a3b411aaaa37e0f1292a426eda5f6ac7dc59946",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": false,
+    "additive_coverage_count": 1,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 20.651849577199407,
+    "nearest_witness": [
+      988,
+      21453390,
+      7735
+    ],
+    "nearest_separation_delta_e00_delta": 20.651849577199407,
+    "nearest_weighted_delta_e00_delta": -1.083234000000001,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 6.27953259e-05,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        1055,
+        21114225,
+        27992
+      ],
+      "separation_gain_delta_e00": 22.24192585014522,
+      "encoded_fidelity_and_power_deltas": [
+        -1.4223989999999986,
+        0.000692520532215
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        136,
+        44372764,
+        2503
+      ],
+      "separation_gain_delta_e00": 0.1364972246636773,
+      "encoded_fidelity_and_power_deltas": [
+        21.836139999999997,
+        -9.985078554e-05
+      ]
+    }
+  },
+  {
+    "interface": "flatly",
+    "instance": "flatly-16",
+    "method": "okabe_ito",
+    "set": "math10b_coarse",
+    "kind": "complete_additive_cover",
+    "references": 102,
+    "path": "math10b/state/flatly-16-coarse.recovery.json",
+    "sha256": "90ca256437363ae0444c0c215dee4e1d0071abc9b969dae02dda23c2fdfa579b",
+    "strictly_dominates_count": 4,
+    "exact_vector_match": false,
+    "additive_coverage_count": 6,
+    "coverage_tolerance": "coarse",
+    "coverage_tolerance_raw": [
+      2.0,
+      0.5,
+      0.0002239425548971297
+    ],
+    "nearest_Linf_medium_units": 4.261093920976029,
+    "nearest_witness": [
+      260,
+      4333180,
+      76875
+    ],
+    "nearest_separation_delta_e00_delta": 1.5861880569693927,
+    "nearest_weighted_delta_e00_delta": -0.004294000000000686,
+    "nearest_encoded_modeled_mW_per_pixel_delta": -0.0004771201296599999,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        468,
+        3572044,
+        94294
+      ],
+      "separation_gain_delta_e00": 6.720683557396672,
+      "encoded_fidelity_and_power_deltas": [
+        -0.7654300000000003,
+        6.438075244500014e-05
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        1053,
+        26099955,
+        22552
+      ],
+      "separation_gain_delta_e00": 19.957037962420472,
+      "encoded_fidelity_and_power_deltas": [
+        21.762481,
+        -0.002165848094445
+      ]
+    }
+  },
+  {
+    "interface": "flatly",
+    "instance": "flatly-16",
+    "method": "okabe_ito",
+    "set": "math10b_medium",
+    "kind": "partial_additive_cover",
+    "references": 183,
+    "path": "math10b/state/flatly-16-medium.recovery.json",
+    "sha256": "28d711c9b1d5fcc4c76b99303e1f29251ed1c22735071fefd835f2b2153773d2",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": false,
+    "additive_coverage_count": 0,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 15.800655999999996,
+    "nearest_witness": [
+      864,
+      8287638,
+      94288
+    ],
+    "nearest_separation_delta_e00_delta": 15.776716410010527,
+    "nearest_weighted_delta_e00_delta": 3.950163999999999,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 6.419423167499999e-05,
+    "best_at_no_more_fidelity": null,
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        1055,
+        18311871,
+        64178
+      ],
+      "separation_gain_delta_e00": 19.9757317372421,
+      "encoded_fidelity_and_power_deltas": [
+        13.974397,
+        -0.0008718291657749998
+      ]
+    }
+  },
+  {
+    "interface": "flatly",
+    "instance": "flatly-16",
+    "method": "okabe_ito",
+    "set": "math5",
+    "kind": "sampled",
+    "references": 9,
+    "path": "triobjective/results/math5_results.json",
+    "sha256": "abd7be26503a9a6d121fb5a14a3b411aaaa37e0f1292a426eda5f6ac7dc59946",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": false,
+    "additive_coverage_count": 0,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 8.6065,
+    "nearest_witness": [
+      130,
+      2185849,
+      94296
+    ],
+    "nearest_separation_delta_e00_delta": -2.266194112903116,
+    "nearest_weighted_delta_e00_delta": -2.151625,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 6.444292603500004e-05,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        130,
+        2185849,
+        94296
+      ],
+      "separation_gain_delta_e00": -2.266194112903116,
+      "encoded_fidelity_and_power_deltas": [
+        -2.151625,
+        6.444292603500004e-05
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        1090,
+        25648997,
+        25504
+      ],
+      "separation_gain_delta_e00": 20.698865669221156,
+      "encoded_fidelity_and_power_deltas": [
+        21.311523,
+        -0.0020740798756050003
+      ]
+    }
+  },
+  {
+    "interface": "flatly",
+    "instance": "flatly-16",
+    "method": "greedy",
+    "set": "math10b_coarse",
+    "kind": "complete_additive_cover",
+    "references": 102,
+    "path": "math10b/state/flatly-16-coarse.recovery.json",
+    "sha256": "90ca256437363ae0444c0c215dee4e1d0071abc9b969dae02dda23c2fdfa579b",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": true,
+    "additive_coverage_count": 2,
+    "coverage_tolerance": "coarse",
+    "coverage_tolerance_raw": [
+      2.0,
+      0.5,
+      0.0002239425548971297
+    ],
+    "nearest_Linf_medium_units": 0.0,
+    "nearest_witness": [
+      130,
+      2185849,
+      94296
+    ],
+    "nearest_separation_delta_e00_delta": -0.0,
+    "nearest_weighted_delta_e00_delta": 0.0,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 0.0,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        130,
+        2185849,
+        94296
+      ],
+      "separation_gain_delta_e00": 0.0,
+      "encoded_fidelity_and_power_deltas": [
+        0.0,
+        0.0
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        1053,
+        26099955,
+        22552
+      ],
+      "separation_gain_delta_e00": 22.223232075323587,
+      "encoded_fidelity_and_power_deltas": [
+        23.914106,
+        -0.00223029102048
+      ]
+    }
+  },
+  {
+    "interface": "flatly",
+    "instance": "flatly-16",
+    "method": "greedy",
+    "set": "math10b_medium",
+    "kind": "partial_additive_cover",
+    "references": 183,
+    "path": "math10b/state/flatly-16-medium.recovery.json",
+    "sha256": "28d711c9b1d5fcc4c76b99303e1f29251ed1c22735071fefd835f2b2153773d2",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": false,
+    "additive_coverage_count": 0,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 24.407155999999997,
+    "nearest_witness": [
+      864,
+      8287638,
+      94288
+    ],
+    "nearest_separation_delta_e00_delta": 18.042910522913644,
+    "nearest_weighted_delta_e00_delta": 6.101788999999999,
+    "nearest_encoded_modeled_mW_per_pixel_delta": -2.4869436000005476e-07,
+    "best_at_no_more_fidelity": null,
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        1055,
+        18311871,
+        64178
+      ],
+      "separation_gain_delta_e00": 22.24192585014522,
+      "encoded_fidelity_and_power_deltas": [
+        16.126022,
+        -0.0009362720918099999
+      ]
+    }
+  },
+  {
+    "interface": "flatly",
+    "instance": "flatly-16",
+    "method": "greedy",
+    "set": "math5",
+    "kind": "sampled",
+    "references": 9,
+    "path": "triobjective/results/math5_results.json",
+    "sha256": "abd7be26503a9a6d121fb5a14a3b411aaaa37e0f1292a426eda5f6ac7dc59946",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": true,
+    "additive_coverage_count": 1,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 0.0,
+    "nearest_witness": [
+      130,
+      2185849,
+      94296
+    ],
+    "nearest_separation_delta_e00_delta": -0.0,
+    "nearest_weighted_delta_e00_delta": 0.0,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 0.0,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        130,
+        2185849,
+        94296
+      ],
+      "separation_gain_delta_e00": 0.0,
+      "encoded_fidelity_and_power_deltas": [
+        0.0,
+        0.0
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        1090,
+        25648997,
+        25504
+      ],
+      "separation_gain_delta_e00": 22.96505978212427,
+      "encoded_fidelity_and_power_deltas": [
+        23.463148,
+        -0.0021385228016400004
+      ]
+    }
+  },
+  {
+    "interface": "darkly",
+    "instance": "darkly-8",
+    "method": "dark",
+    "set": "math10_coarse",
+    "kind": "complete_additive_cover",
+    "references": 5,
+    "path": "math10/state/darkly-8-coarse.json",
+    "sha256": "9496370637cfd99af71b3641b886e137eeac47cf34f2b6900aac2ffac7c71f23",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": false,
+    "additive_coverage_count": 1,
+    "coverage_tolerance": "coarse",
+    "coverage_tolerance_raw": [
+      2.0,
+      0.5,
+      0.0002239425548971297
+    ],
+    "nearest_Linf_medium_units": 3.831272655536006,
+    "nearest_witness": [
+      53,
+      919426,
+      5958
+    ],
+    "nearest_separation_delta_e00_delta": 3.831272655536006,
+    "nearest_weighted_delta_e00_delta": 0.39788,
+    "nearest_encoded_modeled_mW_per_pixel_delta": -3.1086795000006846e-08,
+    "best_at_no_more_fidelity": null,
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        247,
+        4906077,
+        4917
+      ],
+      "separation_gain_delta_e00": 18.922381553705115,
+      "encoded_fidelity_and_power_deltas": [
+        4.384531,
+        -3.2392440390000005e-05
+      ]
+    }
+  },
+  {
+    "interface": "darkly",
+    "instance": "darkly-8",
+    "method": "dark",
+    "set": "math10_medium",
+    "kind": "complete_additive_cover",
+    "references": 7,
+    "path": "math10/state/darkly-8-medium.json",
+    "sha256": "63b79b8412c4f8da3824606915a793c22bd76e63773818637115a5158bb68fa6",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": true,
+    "additive_coverage_count": 1,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 0.0,
+    "nearest_witness": [
+      21,
+      521546,
+      5959
+    ],
+    "nearest_separation_delta_e00_delta": -0.0,
+    "nearest_weighted_delta_e00_delta": 0.0,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 0.0,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        21,
+        521546,
+        5959
+      ],
+      "separation_gain_delta_e00": 0.0,
+      "encoded_fidelity_and_power_deltas": [
+        0.0,
+        0.0
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        247,
+        4906077,
+        4917
+      ],
+      "separation_gain_delta_e00": 18.922381553705115,
+      "encoded_fidelity_and_power_deltas": [
+        4.384531,
+        -3.2392440390000005e-05
+      ]
+    }
+  },
+  {
+    "interface": "darkly",
+    "instance": "darkly-8",
+    "method": "dark",
+    "set": "math10_fine",
+    "kind": "complete_additive_cover",
+    "references": 25,
+    "path": "math10/state/darkly-8-fine.json",
+    "sha256": "7fc6f0decaff26426b30121ed8d723597d1f8ca242fdf9f4952a0fd9b2c61bc3",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": true,
+    "additive_coverage_count": 1,
+    "coverage_tolerance": "fine",
+    "coverage_tolerance_raw": [
+      0.5,
+      0.1,
+      5.579911795428242e-05
+    ],
+    "nearest_Linf_medium_units": 0.0,
+    "nearest_witness": [
+      21,
+      521546,
+      5959
+    ],
+    "nearest_separation_delta_e00_delta": -0.0,
+    "nearest_weighted_delta_e00_delta": 0.0,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 0.0,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        21,
+        521546,
+        5959
+      ],
+      "separation_gain_delta_e00": 0.0,
+      "encoded_fidelity_and_power_deltas": [
+        0.0,
+        0.0
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        255,
+        5017736,
+        4918
+      ],
+      "separation_gain_delta_e00": 19.586950451146876,
+      "encoded_fidelity_and_power_deltas": [
+        4.49619,
+        -3.2361353595000025e-05
+      ]
+    }
+  },
+  {
+    "interface": "darkly",
+    "instance": "darkly-8",
+    "method": "dark",
+    "set": "math7",
+    "kind": "exact_encoded_front",
+    "references": 666,
+    "path": "math7/state/darkly-8.followup.json",
+    "sha256": "3af671c1ee270260bc6a290042b45163b048fdfdb87f50db75450a8940e18214",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": true,
+    "additive_coverage_count": 3,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 0.0,
+    "nearest_witness": [
+      21,
+      521546,
+      5959
+    ],
+    "nearest_separation_delta_e00_delta": -0.0,
+    "nearest_weighted_delta_e00_delta": 0.0,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 0.0,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        21,
+        521546,
+        5959
+      ],
+      "separation_gain_delta_e00": 0.0,
+      "encoded_fidelity_and_power_deltas": [
+        0.0,
+        0.0
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        255,
+        5017736,
+        4918
+      ],
+      "separation_gain_delta_e00": 19.586950451146876,
+      "encoded_fidelity_and_power_deltas": [
+        4.49619,
+        -3.2361353595000025e-05
+      ]
+    }
+  },
+  {
+    "interface": "darkly",
+    "instance": "darkly-8",
+    "method": "dark",
+    "set": "math5",
+    "kind": "sampled",
+    "references": 5,
+    "path": "triobjective/results/math5_results.json",
+    "sha256": "abd7be26503a9a6d121fb5a14a3b411aaaa37e0f1292a426eda5f6ac7dc59946",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": true,
+    "additive_coverage_count": 1,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 0.0,
+    "nearest_witness": [
+      21,
+      521546,
+      5959
+    ],
+    "nearest_separation_delta_e00_delta": -0.0,
+    "nearest_weighted_delta_e00_delta": 0.0,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 0.0,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        21,
+        521546,
+        5959
+      ],
+      "separation_gain_delta_e00": 0.0,
+      "encoded_fidelity_and_power_deltas": [
+        0.0,
+        0.0
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        255,
+        6898013,
+        2789
+      ],
+      "separation_gain_delta_e00": 19.586950451146876,
+      "encoded_fidelity_and_power_deltas": [
+        6.376467,
+        -9.854514015000002e-05
+      ]
+    }
+  },
+  {
+    "interface": "darkly",
+    "instance": "darkly-8",
+    "method": "greedy",
+    "set": "math10_coarse",
+    "kind": "complete_additive_cover",
+    "references": 5,
+    "path": "math10/state/darkly-8-coarse.json",
+    "sha256": "9496370637cfd99af71b3641b886e137eeac47cf34f2b6900aac2ffac7c71f23",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": false,
+    "additive_coverage_count": 1,
+    "coverage_tolerance": "coarse",
+    "coverage_tolerance_raw": [
+      2.0,
+      0.5,
+      0.0002239425548971297
+    ],
+    "nearest_Linf_medium_units": 3.831272655536006,
+    "nearest_witness": [
+      53,
+      919426,
+      5958
+    ],
+    "nearest_separation_delta_e00_delta": 3.831272655536006,
+    "nearest_weighted_delta_e00_delta": 0.39788,
+    "nearest_encoded_modeled_mW_per_pixel_delta": -3.1086795000006846e-08,
+    "best_at_no_more_fidelity": null,
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        247,
+        4906077,
+        4917
+      ],
+      "separation_gain_delta_e00": 18.922381553705115,
+      "encoded_fidelity_and_power_deltas": [
+        4.384531,
+        -3.2392440390000005e-05
+      ]
+    }
+  },
+  {
+    "interface": "darkly",
+    "instance": "darkly-8",
+    "method": "greedy",
+    "set": "math10_medium",
+    "kind": "complete_additive_cover",
+    "references": 7,
+    "path": "math10/state/darkly-8-medium.json",
+    "sha256": "63b79b8412c4f8da3824606915a793c22bd76e63773818637115a5158bb68fa6",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": true,
+    "additive_coverage_count": 1,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 0.0,
+    "nearest_witness": [
+      21,
+      521546,
+      5959
+    ],
+    "nearest_separation_delta_e00_delta": -0.0,
+    "nearest_weighted_delta_e00_delta": 0.0,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 0.0,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        21,
+        521546,
+        5959
+      ],
+      "separation_gain_delta_e00": 0.0,
+      "encoded_fidelity_and_power_deltas": [
+        0.0,
+        0.0
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        247,
+        4906077,
+        4917
+      ],
+      "separation_gain_delta_e00": 18.922381553705115,
+      "encoded_fidelity_and_power_deltas": [
+        4.384531,
+        -3.2392440390000005e-05
+      ]
+    }
+  },
+  {
+    "interface": "darkly",
+    "instance": "darkly-8",
+    "method": "greedy",
+    "set": "math10_fine",
+    "kind": "complete_additive_cover",
+    "references": 25,
+    "path": "math10/state/darkly-8-fine.json",
+    "sha256": "7fc6f0decaff26426b30121ed8d723597d1f8ca242fdf9f4952a0fd9b2c61bc3",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": true,
+    "additive_coverage_count": 1,
+    "coverage_tolerance": "fine",
+    "coverage_tolerance_raw": [
+      0.5,
+      0.1,
+      5.579911795428242e-05
+    ],
+    "nearest_Linf_medium_units": 0.0,
+    "nearest_witness": [
+      21,
+      521546,
+      5959
+    ],
+    "nearest_separation_delta_e00_delta": -0.0,
+    "nearest_weighted_delta_e00_delta": 0.0,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 0.0,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        21,
+        521546,
+        5959
+      ],
+      "separation_gain_delta_e00": 0.0,
+      "encoded_fidelity_and_power_deltas": [
+        0.0,
+        0.0
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        255,
+        5017736,
+        4918
+      ],
+      "separation_gain_delta_e00": 19.586950451146876,
+      "encoded_fidelity_and_power_deltas": [
+        4.49619,
+        -3.2361353595000025e-05
+      ]
+    }
+  },
+  {
+    "interface": "darkly",
+    "instance": "darkly-8",
+    "method": "greedy",
+    "set": "math7",
+    "kind": "exact_encoded_front",
+    "references": 666,
+    "path": "math7/state/darkly-8.followup.json",
+    "sha256": "3af671c1ee270260bc6a290042b45163b048fdfdb87f50db75450a8940e18214",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": true,
+    "additive_coverage_count": 3,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 0.0,
+    "nearest_witness": [
+      21,
+      521546,
+      5959
+    ],
+    "nearest_separation_delta_e00_delta": -0.0,
+    "nearest_weighted_delta_e00_delta": 0.0,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 0.0,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        21,
+        521546,
+        5959
+      ],
+      "separation_gain_delta_e00": 0.0,
+      "encoded_fidelity_and_power_deltas": [
+        0.0,
+        0.0
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        255,
+        5017736,
+        4918
+      ],
+      "separation_gain_delta_e00": 19.586950451146876,
+      "encoded_fidelity_and_power_deltas": [
+        4.49619,
+        -3.2361353595000025e-05
+      ]
+    }
+  },
+  {
+    "interface": "darkly",
+    "instance": "darkly-8",
+    "method": "greedy",
+    "set": "math5",
+    "kind": "sampled",
+    "references": 5,
+    "path": "triobjective/results/math5_results.json",
+    "sha256": "abd7be26503a9a6d121fb5a14a3b411aaaa37e0f1292a426eda5f6ac7dc59946",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": true,
+    "additive_coverage_count": 1,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 0.0,
+    "nearest_witness": [
+      21,
+      521546,
+      5959
+    ],
+    "nearest_separation_delta_e00_delta": -0.0,
+    "nearest_weighted_delta_e00_delta": 0.0,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 0.0,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        21,
+        521546,
+        5959
+      ],
+      "separation_gain_delta_e00": 0.0,
+      "encoded_fidelity_and_power_deltas": [
+        0.0,
+        0.0
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        255,
+        6898013,
+        2789
+      ],
+      "separation_gain_delta_e00": 19.586950451146876,
+      "encoded_fidelity_and_power_deltas": [
+        6.376467,
+        -9.854514015000002e-05
+      ]
+    }
+  },
+  {
+    "interface": "darkly",
+    "instance": "darkly-16",
+    "method": "dark",
+    "set": "math10_coarse",
+    "kind": "complete_additive_cover",
+    "references": 5,
+    "path": "math10/state/darkly-16-coarse.json",
+    "sha256": "f54c11f0e1de57b9a53d7ae8fd9cb26b5c7b616a52fa6545ad9f7cc59b76eaa1",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": false,
+    "additive_coverage_count": 1,
+    "coverage_tolerance": "coarse",
+    "coverage_tolerance_raw": [
+      2.0,
+      0.5,
+      0.0002239425548971297
+    ],
+    "nearest_Linf_medium_units": 3.831272655536006,
+    "nearest_witness": [
+      237,
+      919426,
+      5958
+    ],
+    "nearest_separation_delta_e00_delta": 3.831272655536006,
+    "nearest_weighted_delta_e00_delta": 0.39788,
+    "nearest_encoded_modeled_mW_per_pixel_delta": -3.1086795000006846e-08,
+    "best_at_no_more_fidelity": null,
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        1030,
+        4647005,
+        4563
+      ],
+      "separation_gain_delta_e00": 19.9610354555238,
+      "encoded_fidelity_and_power_deltas": [
+        4.125459,
+        -4.3397165820000016e-05
+      ]
+    }
+  },
+  {
+    "interface": "darkly",
+    "instance": "darkly-16",
+    "method": "dark",
+    "set": "math10_medium",
+    "kind": "complete_additive_cover",
+    "references": 7,
+    "path": "math10/state/darkly-16-medium.json",
+    "sha256": "2dc77b36bc5be57cb1faf132957c50a7c65abbd22ff896b57a9b2a5fa80f2d5c",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": true,
+    "additive_coverage_count": 1,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 0.0,
+    "nearest_witness": [
+      121,
+      521546,
+      5959
+    ],
+    "nearest_separation_delta_e00_delta": -0.0,
+    "nearest_weighted_delta_e00_delta": 0.0,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 0.0,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        121,
+        521546,
+        5959
+      ],
+      "separation_gain_delta_e00": 0.0,
+      "encoded_fidelity_and_power_deltas": [
+        0.0,
+        0.0
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        1072,
+        4742020,
+        4566
+      ],
+      "separation_gain_delta_e00": 20.81218972527288,
+      "encoded_fidelity_and_power_deltas": [
+        4.220474,
+        -4.330390543500002e-05
+      ]
+    }
+  },
+  {
+    "interface": "darkly",
+    "instance": "darkly-16",
+    "method": "dark",
+    "set": "math5",
+    "kind": "sampled",
+    "references": 4,
+    "path": "triobjective/results/math5_results.json",
+    "sha256": "abd7be26503a9a6d121fb5a14a3b411aaaa37e0f1292a426eda5f6ac7dc59946",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": true,
+    "additive_coverage_count": 1,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 0.0,
+    "nearest_witness": [
+      121,
+      521546,
+      5959
+    ],
+    "nearest_separation_delta_e00_delta": -0.0,
+    "nearest_weighted_delta_e00_delta": 0.0,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 0.0,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        121,
+        521546,
+        5959
+      ],
+      "separation_gain_delta_e00": 0.0,
+      "encoded_fidelity_and_power_deltas": [
+        0.0,
+        0.0
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        1073,
+        5416095,
+        4009
+      ],
+      "separation_gain_delta_e00": 20.87849824341359,
+      "encoded_fidelity_and_power_deltas": [
+        4.8945490000000005,
+        -6.061925025000001e-05
+      ]
+    }
+  },
+  {
+    "interface": "darkly",
+    "instance": "darkly-16",
+    "method": "okabe_ito",
+    "set": "math10_coarse",
+    "kind": "complete_additive_cover",
+    "references": 5,
+    "path": "math10/state/darkly-16-coarse.json",
+    "sha256": "f54c11f0e1de57b9a53d7ae8fd9cb26b5c7b616a52fa6545ad9f7cc59b76eaa1",
+    "strictly_dominates_count": 4,
+    "exact_vector_match": false,
+    "additive_coverage_count": 4,
+    "coverage_tolerance": "coarse",
+    "coverage_tolerance_raw": [
+      2.0,
+      0.5,
+      0.0002239425548971297
+    ],
+    "nearest_Linf_medium_units": 10.787711999999999,
+    "nearest_witness": [
+      599,
+      2405640,
+      5962
+    ],
+    "nearest_separation_delta_e00_delta": 5.655465539033276,
+    "nearest_weighted_delta_e00_delta": -2.6969279999999998,
+    "nearest_encoded_modeled_mW_per_pixel_delta": -5.741731036500001e-05,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        1030,
+        4647005,
+        4563
+      ],
+      "separation_gain_delta_e00": 13.774071751834796,
+      "encoded_fidelity_and_power_deltas": [
+        -0.4555629999999997,
+        -0.00010090773657000002
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        1030,
+        4647005,
+        4563
+      ],
+      "separation_gain_delta_e00": 13.774071751834796,
+      "encoded_fidelity_and_power_deltas": [
+        -0.4555629999999997,
+        -0.00010090773657000002
+      ]
+    }
+  },
+  {
+    "interface": "darkly",
+    "instance": "darkly-16",
+    "method": "okabe_ito",
+    "set": "math10_medium",
+    "kind": "complete_additive_cover",
+    "references": 7,
+    "path": "math10/state/darkly-16-medium.json",
+    "sha256": "2dc77b36bc5be57cb1faf132957c50a7c65abbd22ff896b57a9b2a5fa80f2d5c",
+    "strictly_dominates_count": 6,
+    "exact_vector_match": false,
+    "additive_coverage_count": 6,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 10.344763078206938,
+    "nearest_witness": [
+      840,
+      3128025,
+      5963
+    ],
+    "nearest_separation_delta_e00_delta": 10.344763078206938,
+    "nearest_weighted_delta_e00_delta": -1.9745429999999997,
+    "nearest_encoded_modeled_mW_per_pixel_delta": -5.7386223570000006e-05,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        1072,
+        4742020,
+        4566
+      ],
+      "separation_gain_delta_e00": 14.625226021583877,
+      "encoded_fidelity_and_power_deltas": [
+        -0.36054799999999965,
+        -0.00010081447618500003
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        1072,
+        4742020,
+        4566
+      ],
+      "separation_gain_delta_e00": 14.625226021583877,
+      "encoded_fidelity_and_power_deltas": [
+        -0.36054799999999965,
+        -0.00010081447618500003
+      ]
+    }
+  },
+  {
+    "interface": "darkly",
+    "instance": "darkly-16",
+    "method": "okabe_ito",
+    "set": "math5",
+    "kind": "sampled",
+    "references": 4,
+    "path": "triobjective/results/math5_results.json",
+    "sha256": "abd7be26503a9a6d121fb5a14a3b411aaaa37e0f1292a426eda5f6ac7dc59946",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": false,
+    "additive_coverage_count": 0,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 14.69153453972459,
+    "nearest_witness": [
+      1073,
+      5416095,
+      4009
+    ],
+    "nearest_separation_delta_e00_delta": 14.69153453972459,
+    "nearest_weighted_delta_e00_delta": 0.31352700000000056,
+    "nearest_encoded_modeled_mW_per_pixel_delta": -0.00011812982100000002,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        121,
+        521546,
+        5959
+      ],
+      "separation_gain_delta_e00": -6.186963703689001,
+      "encoded_fidelity_and_power_deltas": [
+        -4.581022,
+        -5.7510570750000006e-05
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        1073,
+        5416095,
+        4009
+      ],
+      "separation_gain_delta_e00": 14.69153453972459,
+      "encoded_fidelity_and_power_deltas": [
+        0.31352700000000056,
+        -0.00011812982100000002
+      ]
+    }
+  },
+  {
+    "interface": "darkly",
+    "instance": "darkly-16",
+    "method": "greedy",
+    "set": "math10_coarse",
+    "kind": "complete_additive_cover",
+    "references": 5,
+    "path": "math10/state/darkly-16-coarse.json",
+    "sha256": "f54c11f0e1de57b9a53d7ae8fd9cb26b5c7b616a52fa6545ad9f7cc59b76eaa1",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": false,
+    "additive_coverage_count": 1,
+    "coverage_tolerance": "coarse",
+    "coverage_tolerance_raw": [
+      2.0,
+      0.5,
+      0.0002239425548971297
+    ],
+    "nearest_Linf_medium_units": 3.831272655536006,
+    "nearest_witness": [
+      237,
+      919426,
+      5958
+    ],
+    "nearest_separation_delta_e00_delta": 3.831272655536006,
+    "nearest_weighted_delta_e00_delta": 0.39788,
+    "nearest_encoded_modeled_mW_per_pixel_delta": -3.1086795000006846e-08,
+    "best_at_no_more_fidelity": null,
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        1030,
+        4647005,
+        4563
+      ],
+      "separation_gain_delta_e00": 19.9610354555238,
+      "encoded_fidelity_and_power_deltas": [
+        4.125459,
+        -4.3397165820000016e-05
+      ]
+    }
+  },
+  {
+    "interface": "darkly",
+    "instance": "darkly-16",
+    "method": "greedy",
+    "set": "math10_medium",
+    "kind": "complete_additive_cover",
+    "references": 7,
+    "path": "math10/state/darkly-16-medium.json",
+    "sha256": "2dc77b36bc5be57cb1faf132957c50a7c65abbd22ff896b57a9b2a5fa80f2d5c",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": true,
+    "additive_coverage_count": 1,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 0.0,
+    "nearest_witness": [
+      121,
+      521546,
+      5959
+    ],
+    "nearest_separation_delta_e00_delta": -0.0,
+    "nearest_weighted_delta_e00_delta": 0.0,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 0.0,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        121,
+        521546,
+        5959
+      ],
+      "separation_gain_delta_e00": 0.0,
+      "encoded_fidelity_and_power_deltas": [
+        0.0,
+        0.0
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        1072,
+        4742020,
+        4566
+      ],
+      "separation_gain_delta_e00": 20.81218972527288,
+      "encoded_fidelity_and_power_deltas": [
+        4.220474,
+        -4.330390543500002e-05
+      ]
+    }
+  },
+  {
+    "interface": "darkly",
+    "instance": "darkly-16",
+    "method": "greedy",
+    "set": "math5",
+    "kind": "sampled",
+    "references": 4,
+    "path": "triobjective/results/math5_results.json",
+    "sha256": "abd7be26503a9a6d121fb5a14a3b411aaaa37e0f1292a426eda5f6ac7dc59946",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": true,
+    "additive_coverage_count": 1,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 0.0,
+    "nearest_witness": [
+      121,
+      521546,
+      5959
+    ],
+    "nearest_separation_delta_e00_delta": -0.0,
+    "nearest_weighted_delta_e00_delta": 0.0,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 0.0,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        121,
+        521546,
+        5959
+      ],
+      "separation_gain_delta_e00": 0.0,
+      "encoded_fidelity_and_power_deltas": [
+        0.0,
+        0.0
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        1073,
+        5416095,
+        4009
+      ],
+      "separation_gain_delta_e00": 20.87849824341359,
+      "encoded_fidelity_and_power_deltas": [
+        4.8945490000000005,
+        -6.061925025000001e-05
+      ]
+    }
+  },
+  {
+    "interface": "lux",
+    "instance": "lux-8",
+    "method": "dark",
+    "set": "math10_coarse",
+    "kind": "complete_additive_cover",
+    "references": 33,
+    "path": "math10/state/lux-8-coarse.json",
+    "sha256": "a862ae6ea44fd99432428f5025f92c4e58ef28574b24771f9f233ae972e67a7f",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": false,
+    "additive_coverage_count": 3,
+    "coverage_tolerance": "coarse",
+    "coverage_tolerance_raw": [
+      2.0,
+      0.5,
+      0.0002239425548971297
+    ],
+    "nearest_Linf_medium_units": 13.349956000000006,
+    "nearest_witness": [
+      147,
+      17436995,
+      5875
+    ],
+    "nearest_separation_delta_e00_delta": 9.135799270868933,
+    "nearest_weighted_delta_e00_delta": -3.3374890000000015,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 7.1188760549999956e-06,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        222,
+        15549119,
+        53469
+      ],
+      "separation_gain_delta_e00": 16.147344426673722,
+      "encoded_fidelity_and_power_deltas": [
+        -5.225365000000002,
+        0.0014866637972850002
+      ]
+    },
+    "best_at_no_more_encoded_power": null
+  },
+  {
+    "interface": "lux",
+    "instance": "lux-8",
+    "method": "dark",
+    "set": "math10_medium",
+    "kind": "complete_additive_cover",
+    "references": 61,
+    "path": "math10/state/lux-8-medium.json",
+    "sha256": "834d24909d9541d49f23b8aec85fcb8a0b1dd8a1174ca1cce3ff48fddea72280",
+    "strictly_dominates_count": 5,
+    "exact_vector_match": false,
+    "additive_coverage_count": 5,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 10.396980489362203,
+    "nearest_witness": [
+      173,
+      18732195,
+      4978
+    ],
+    "nearest_separation_delta_e00_delta": 10.396980489362203,
+    "nearest_weighted_delta_e00_delta": -2.0422890000000002,
+    "nearest_encoded_modeled_mW_per_pixel_delta": -2.076597906000002e-05,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        222,
+        14242207,
+        75539
+      ],
+      "separation_gain_delta_e00": 16.147344426673722,
+      "encoded_fidelity_and_power_deltas": [
+        -6.5322770000000006,
+        0.002172749362935
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        211,
+        20157479,
+        4980
+      ],
+      "separation_gain_delta_e00": 15.214534130768516,
+      "encoded_fidelity_and_power_deltas": [
+        -0.6170050000000025,
+        -2.0703805470000006e-05
+      ]
+    }
+  },
+  {
+    "interface": "lux",
+    "instance": "lux-8",
+    "method": "dark",
+    "set": "math10_fine",
+    "kind": "complete_additive_cover",
+    "references": 124,
+    "path": "math10/state/lux-8-fine.json",
+    "sha256": "97999337c375b9dd40a10d1ddcdf7a73b050dced99e3bb4740af086a989ca979",
+    "strictly_dominates_count": 6,
+    "exact_vector_match": false,
+    "additive_coverage_count": 14,
+    "coverage_tolerance": "fine",
+    "coverage_tolerance_raw": [
+      0.5,
+      0.1,
+      5.579911795428242e-05
+    ],
+    "nearest_Linf_medium_units": 3.9397320000000065,
+    "nearest_witness": [
+      75,
+      19789551,
+      3957
+    ],
+    "nearest_separation_delta_e00_delta": 3.2873646477565623,
+    "nearest_weighted_delta_e00_delta": -0.9849330000000016,
+    "nearest_encoded_modeled_mW_per_pixel_delta": -5.2505596755000015e-05,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        223,
+        18718256,
+        13086
+      ],
+      "separation_gain_delta_e00": 16.159440699487,
+      "encoded_fidelity_and_power_deltas": [
+        -2.056228000000001,
+        0.0002312857548
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        220,
+        22146913,
+        3962
+      ],
+      "separation_gain_delta_e00": 16.064115948369373,
+      "encoded_fidelity_and_power_deltas": [
+        1.3724290000000003,
+        -5.235016278000001e-05
+      ]
+    }
+  },
+  {
+    "interface": "lux",
+    "instance": "lux-8",
+    "method": "dark",
+    "set": "math7",
+    "kind": "partial_certified_front",
+    "references": 714,
+    "path": "math7/state/lux-8.json",
+    "sha256": "5ea708b4228fb841cd22acf8fd1a64cb9a2f3603a4ca36d2131f9028f39a5347",
+    "strictly_dominates_count": 76,
+    "exact_vector_match": false,
+    "additive_coverage_count": 119,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 0.6935244080400131,
+    "nearest_witness": [
+      41,
+      20652530,
+      3148
+    ],
+    "nearest_separation_delta_e00_delta": -0.0,
+    "nearest_weighted_delta_e00_delta": -0.12195400000000234,
+    "nearest_encoded_modeled_mW_per_pixel_delta": -7.765481391000001e-05,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        227,
+        19398194,
+        13085
+      ],
+      "separation_gain_delta_e00": 16.57024912942966,
+      "encoded_fidelity_and_power_deltas": [
+        -1.376290000000001,
+        0.000231254668005
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        220,
+        20292433,
+        4980
+      ],
+      "separation_gain_delta_e00": 16.064115948369373,
+      "encoded_fidelity_and_power_deltas": [
+        -0.482051000000002,
+        -2.0703805470000006e-05
+      ]
+    }
+  },
+  {
+    "interface": "lux",
+    "instance": "lux-8",
+    "method": "dark",
+    "set": "math5",
+    "kind": "sampled",
+    "references": 7,
+    "path": "triobjective/results/math5_results.json",
+    "sha256": "abd7be26503a9a6d121fb5a14a3b411aaaa37e0f1292a426eda5f6ac7dc59946",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": false,
+    "additive_coverage_count": 0,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 16.57024912942966,
+    "nearest_witness": [
+      227,
+      19398194,
+      13085
+    ],
+    "nearest_separation_delta_e00_delta": 16.57024912942966,
+    "nearest_weighted_delta_e00_delta": -1.376290000000001,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 0.000231254668005,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        227,
+        19398194,
+        13085
+      ],
+      "separation_gain_delta_e00": 16.57024912942966,
+      "encoded_fidelity_and_power_deltas": [
+        -1.376290000000001,
+        0.000231254668005
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        31,
+        39956130,
+        2762
+      ],
+      "separation_gain_delta_e00": -0.8798484060416047,
+      "encoded_fidelity_and_power_deltas": [
+        19.181646,
+        -8.965431678000001e-05
+      ]
+    }
+  },
+  {
+    "interface": "lux",
+    "instance": "lux-8",
+    "method": "okabe_ito",
+    "set": "math10_coarse",
+    "kind": "complete_additive_cover",
+    "references": 33,
+    "path": "math10/state/lux-8-coarse.json",
+    "sha256": "a862ae6ea44fd99432428f5025f92c4e58ef28574b24771f9f233ae972e67a7f",
+    "strictly_dominates_count": 1,
+    "exact_vector_match": false,
+    "additive_coverage_count": 4,
+    "coverage_tolerance": "coarse",
+    "coverage_tolerance_raw": [
+      2.0,
+      0.5,
+      0.0002239425548971297
+    ],
+    "nearest_Linf_medium_units": 5.388556939811294,
+    "nearest_witness": [
+      75,
+      4591153,
+      72049
+    ],
+    "nearest_separation_delta_e00_delta": -0.28365038118084485,
+    "nearest_weighted_delta_e00_delta": -1.199491,
+    "nearest_encoded_modeled_mW_per_pixel_delta": -0.0006033636041549999,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        147,
+        2454300,
+        94153
+      ],
+      "separation_gain_delta_e00": 5.564784241931525,
+      "encoded_fidelity_and_power_deltas": [
+        -3.3363440000000004,
+        8.377891252500007e-05
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        243,
+        22231489,
+        13082
+      ],
+      "separation_gain_delta_e00": 14.405992073287512,
+      "encoded_fidelity_and_power_deltas": [
+        16.440845,
+        -0.00243645864492
+      ]
+    }
+  },
+  {
+    "interface": "lux",
+    "instance": "lux-8",
+    "method": "okabe_ito",
+    "set": "math10_medium",
+    "kind": "complete_additive_cover",
+    "references": 61,
+    "path": "math10/state/lux-8-medium.json",
+    "sha256": "834d24909d9541d49f23b8aec85fcb8a0b1dd8a1174ca1cce3ff48fddea72280",
+    "strictly_dominates_count": 3,
+    "exact_vector_match": false,
+    "additive_coverage_count": 6,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 5.388556939811294,
+    "nearest_witness": [
+      92,
+      4726107,
+      72049
+    ],
+    "nearest_separation_delta_e00_delta": 1.0432653197831083,
+    "nearest_weighted_delta_e00_delta": -1.0645370000000005,
+    "nearest_encoded_modeled_mW_per_pixel_delta": -0.0006033636041549999,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        163,
+        4600524,
+        94145
+      ],
+      "separation_gain_delta_e00": 6.271411036700057,
+      "encoded_fidelity_and_power_deltas": [
+        -1.1901200000000003,
+        8.353021816500002e-05
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        243,
+        22231489,
+        13082
+      ],
+      "separation_gain_delta_e00": 14.405992073287512,
+      "encoded_fidelity_and_power_deltas": [
+        16.440845,
+        -0.00243645864492
+      ]
+    }
+  },
+  {
+    "interface": "lux",
+    "instance": "lux-8",
+    "method": "okabe_ito",
+    "set": "math10_fine",
+    "kind": "complete_additive_cover",
+    "references": 124,
+    "path": "math10/state/lux-8-fine.json",
+    "sha256": "97999337c375b9dd40a10d1ddcdf7a73b050dced99e3bb4740af086a989ca979",
+    "strictly_dominates_count": 4,
+    "exact_vector_match": false,
+    "additive_coverage_count": 9,
+    "coverage_tolerance": "fine",
+    "coverage_tolerance_raw": [
+      0.5,
+      0.1,
+      5.579911795428242e-05
+    ],
+    "nearest_Linf_medium_units": 5.388556939811294,
+    "nearest_witness": [
+      92,
+      4726107,
+      72049
+    ],
+    "nearest_separation_delta_e00_delta": 1.0432653197831083,
+    "nearest_weighted_delta_e00_delta": -1.0645370000000005,
+    "nearest_encoded_modeled_mW_per_pixel_delta": -0.0006033636041549999,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        163,
+        4600524,
+        94145
+      ],
+      "separation_gain_delta_e00": 6.271411036700057,
+      "encoded_fidelity_and_power_deltas": [
+        -1.1901200000000003,
+        8.353021816500002e-05
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        249,
+        23799705,
+        25525
+      ],
+      "separation_gain_delta_e00": 15.1594352702137,
+      "encoded_fidelity_and_power_deltas": [
+        18.009061,
+        -0.002049645654735
+      ]
+    }
+  },
+  {
+    "interface": "lux",
+    "instance": "lux-8",
+    "method": "okabe_ito",
+    "set": "math7",
+    "kind": "partial_certified_front",
+    "references": 714,
+    "path": "math7/state/lux-8.json",
+    "sha256": "5ea708b4228fb841cd22acf8fd1a64cb9a2f3603a4ca36d2131f9028f39a5347",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": false,
+    "additive_coverage_count": 0,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 11.220704438269989,
+    "nearest_witness": [
+      207,
+      7428459,
+      94141
+    ],
+    "nearest_separation_delta_e00_delta": 11.220704438269989,
+    "nearest_weighted_delta_e00_delta": 1.6378149999999998,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 8.34058709850002e-05,
+    "best_at_no_more_fidelity": null,
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        249,
+        23799705,
+        25525
+      ],
+      "separation_gain_delta_e00": 15.1594352702137,
+      "encoded_fidelity_and_power_deltas": [
+        18.009061,
+        -0.002049645654735
+      ]
+    }
+  },
+  {
+    "interface": "lux",
+    "instance": "lux-8",
+    "method": "okabe_ito",
+    "set": "math5",
+    "kind": "sampled",
+    "references": 7,
+    "path": "triobjective/results/math5_results.json",
+    "sha256": "abd7be26503a9a6d121fb5a14a3b411aaaa37e0f1292a426eda5f6ac7dc59946",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": false,
+    "additive_coverage_count": 0,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 17.601836000000002,
+    "nearest_witness": [
+      41,
+      1390185,
+      94149
+    ],
+    "nearest_separation_delta_e00_delta": -3.571015028937407,
+    "nearest_weighted_delta_e00_delta": -4.400459000000001,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 8.365456534500026e-05,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        41,
+        1390185,
+        94149
+      ],
+      "separation_gain_delta_e00": -3.571015028937407,
+      "encoded_fidelity_and_power_deltas": [
+        -4.400459000000001,
+        8.365456534500026e-05
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        249,
+        23799705,
+        25525
+      ],
+      "separation_gain_delta_e00": 15.1594352702137,
+      "encoded_fidelity_and_power_deltas": [
+        18.009061,
+        -0.002049645654735
+      ]
+    }
+  },
+  {
+    "interface": "lux",
+    "instance": "lux-8",
+    "method": "greedy",
+    "set": "math10_coarse",
+    "kind": "complete_additive_cover",
+    "references": 33,
+    "path": "math10/state/lux-8-coarse.json",
+    "sha256": "a862ae6ea44fd99432428f5025f92c4e58ef28574b24771f9f233ae972e67a7f",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": false,
+    "additive_coverage_count": 1,
+    "coverage_tolerance": "coarse",
+    "coverage_tolerance_raw": [
+      2.0,
+      0.5,
+      0.0002239425548971297
+    ],
+    "nearest_Linf_medium_units": 3.2873646477565623,
+    "nearest_witness": [
+      75,
+      1792130,
+      94150
+    ],
+    "nearest_separation_delta_e00_delta": 3.2873646477565623,
+    "nearest_weighted_delta_e00_delta": 0.401945,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 3.1086794999735795e-08,
+    "best_at_no_more_fidelity": null,
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        243,
+        22231489,
+        13082
+      ],
+      "separation_gain_delta_e00": 17.97700710222492,
+      "encoded_fidelity_and_power_deltas": [
+        20.841304,
+        -0.0025201132102650003
+      ]
+    }
+  },
+  {
+    "interface": "lux",
+    "instance": "lux-8",
+    "method": "greedy",
+    "set": "math10_medium",
+    "kind": "complete_additive_cover",
+    "references": 61,
+    "path": "math10/state/lux-8-medium.json",
+    "sha256": "834d24909d9541d49f23b8aec85fcb8a0b1dd8a1174ca1cce3ff48fddea72280",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": false,
+    "additive_coverage_count": 1,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 1.072683764633358,
+    "nearest_witness": [
+      53,
+      1525139,
+      94149
+    ],
+    "nearest_separation_delta_e00_delta": 1.072683764633358,
+    "nearest_weighted_delta_e00_delta": 0.13495400000000002,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 0.0,
+    "best_at_no_more_fidelity": null,
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        243,
+        22231489,
+        13082
+      ],
+      "separation_gain_delta_e00": 17.97700710222492,
+      "encoded_fidelity_and_power_deltas": [
+        20.841304,
+        -0.0025201132102650003
+      ]
+    }
+  },
+  {
+    "interface": "lux",
+    "instance": "lux-8",
+    "method": "greedy",
+    "set": "math10_fine",
+    "kind": "complete_additive_cover",
+    "references": 124,
+    "path": "math10/state/lux-8-fine.json",
+    "sha256": "97999337c375b9dd40a10d1ddcdf7a73b050dced99e3bb4740af086a989ca979",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": true,
+    "additive_coverage_count": 1,
+    "coverage_tolerance": "fine",
+    "coverage_tolerance_raw": [
+      0.5,
+      0.1,
+      5.579911795428242e-05
+    ],
+    "nearest_Linf_medium_units": 0.0,
+    "nearest_witness": [
+      41,
+      1390185,
+      94149
+    ],
+    "nearest_separation_delta_e00_delta": -0.0,
+    "nearest_weighted_delta_e00_delta": 0.0,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 0.0,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        41,
+        1390185,
+        94149
+      ],
+      "separation_gain_delta_e00": 0.0,
+      "encoded_fidelity_and_power_deltas": [
+        0.0,
+        0.0
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        249,
+        23799705,
+        25525
+      ],
+      "separation_gain_delta_e00": 18.73045029915111,
+      "encoded_fidelity_and_power_deltas": [
+        22.40952,
+        -0.0021333002200800005
+      ]
+    }
+  },
+  {
+    "interface": "lux",
+    "instance": "lux-8",
+    "method": "greedy",
+    "set": "math7",
+    "kind": "partial_certified_front",
+    "references": 714,
+    "path": "math7/state/lux-8.json",
+    "sha256": "5ea708b4228fb841cd22acf8fd1a64cb9a2f3603a4ca36d2131f9028f39a5347",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": false,
+    "additive_coverage_count": 0,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 24.153096,
+    "nearest_witness": [
+      207,
+      7428459,
+      94141
+    ],
+    "nearest_separation_delta_e00_delta": 14.791719467207397,
+    "nearest_weighted_delta_e00_delta": 6.038274,
+    "nearest_encoded_modeled_mW_per_pixel_delta": -2.4869436000005476e-07,
+    "best_at_no_more_fidelity": null,
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        249,
+        23799705,
+        25525
+      ],
+      "separation_gain_delta_e00": 18.73045029915111,
+      "encoded_fidelity_and_power_deltas": [
+        22.40952,
+        -0.0021333002200800005
+      ]
+    }
+  },
+  {
+    "interface": "lux",
+    "instance": "lux-8",
+    "method": "greedy",
+    "set": "math5",
+    "kind": "sampled",
+    "references": 7,
+    "path": "triobjective/results/math5_results.json",
+    "sha256": "abd7be26503a9a6d121fb5a14a3b411aaaa37e0f1292a426eda5f6ac7dc59946",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": true,
+    "additive_coverage_count": 1,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 0.0,
+    "nearest_witness": [
+      41,
+      1390185,
+      94149
+    ],
+    "nearest_separation_delta_e00_delta": -0.0,
+    "nearest_weighted_delta_e00_delta": 0.0,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 0.0,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        41,
+        1390185,
+        94149
+      ],
+      "separation_gain_delta_e00": 0.0,
+      "encoded_fidelity_and_power_deltas": [
+        0.0,
+        0.0
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        249,
+        23799705,
+        25525
+      ],
+      "separation_gain_delta_e00": 18.73045029915111,
+      "encoded_fidelity_and_power_deltas": [
+        22.40952,
+        -0.0021333002200800005
+      ]
+    }
+  },
+  {
+    "interface": "lux",
+    "instance": "lux-16",
+    "method": "dark",
+    "set": "math10b_coarse",
+    "kind": "complete_additive_cover",
+    "references": 78,
+    "path": "math10b/state/lux-16-coarse.recovery.json",
+    "sha256": "a67b82fded2a38f5b9782aacd647ffcca4f0cf1c2d28aaf82e6f5e1a5b877bb3",
+    "strictly_dominates_count": 1,
+    "exact_vector_match": false,
+    "additive_coverage_count": 8,
+    "coverage_tolerance": "coarse",
+    "coverage_tolerance_raw": [
+      2.0,
+      0.5,
+      0.0002239425548971297
+    ],
+    "nearest_Linf_medium_units": 2.2355479999999943,
+    "nearest_witness": [
+      160,
+      19348538,
+      3368
+    ],
+    "nearest_separation_delta_e00_delta": -0.0,
+    "nearest_weighted_delta_e00_delta": -0.5588869999999986,
+    "nearest_encoded_modeled_mW_per_pixel_delta": -6.518900911499999e-05,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        1046,
+        17475118,
+        71565
+      ],
+      "separation_gain_delta_e00": 19.493754729062875,
+      "encoded_fidelity_and_power_deltas": [
+        -2.4323070000000016,
+        0.0020548371495000004
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        160,
+        19348538,
+        3368
+      ],
+      "separation_gain_delta_e00": 0.0,
+      "encoded_fidelity_and_power_deltas": [
+        -0.5588869999999986,
+        -6.518900911499999e-05
+      ]
+    }
+  },
+  {
+    "interface": "lux",
+    "instance": "lux-16",
+    "method": "dark",
+    "set": "math10b_medium",
+    "kind": "partial_additive_cover",
+    "references": 149,
+    "path": "math10b/state/lux-16-medium.recovery.json",
+    "sha256": "fc64954e1fa1d902ba9b2d8e6fa4da02513077b22376056dd42e8e6689b49fcf",
+    "strictly_dominates_count": 11,
+    "exact_vector_match": false,
+    "additive_coverage_count": 26,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 1.4883800000000065,
+    "nearest_witness": [
+      207,
+      20279520,
+      3075
+    ],
+    "nearest_separation_delta_e00_delta": 1.072683764633358,
+    "nearest_weighted_delta_e00_delta": 0.3720950000000016,
+    "nearest_encoded_modeled_mW_per_pixel_delta": -7.429744005e-05,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        1094,
+        18602300,
+        68137
+      ],
+      "separation_gain_delta_e00": 20.51713250482565,
+      "encoded_fidelity_and_power_deltas": [
+        -1.3051250000000003,
+        0.0019482716162400003
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        1014,
+        23725691,
+        3066
+      ],
+      "separation_gain_delta_e00": 18.85201344108132,
+      "encoded_fidelity_and_power_deltas": [
+        3.8182660000000013,
+        -7.4577221205e-05
+      ]
+    }
+  },
+  {
+    "interface": "lux",
+    "instance": "lux-16",
+    "method": "dark",
+    "set": "math5",
+    "kind": "sampled",
+    "references": 8,
+    "path": "triobjective/results/math5_results.json",
+    "sha256": "abd7be26503a9a6d121fb5a14a3b411aaaa37e0f1292a426eda5f6ac7dc59946",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": false,
+    "additive_coverage_count": 0,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 19.612741138212687,
+    "nearest_witness": [
+      1053,
+      21468242,
+      4792
+    ],
+    "nearest_separation_delta_e00_delta": 19.612741138212687,
+    "nearest_weighted_delta_e00_delta": 1.5608170000000001,
+    "nearest_encoded_modeled_mW_per_pixel_delta": -2.0921413035e-05,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        1112,
+        19279581,
+        64149
+      ],
+      "separation_gain_delta_e00": 20.894780124583068,
+      "encoded_fidelity_and_power_deltas": [
+        -0.6278439999999996,
+        0.0018242974777800001
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        1053,
+        21468242,
+        4792
+      ],
+      "separation_gain_delta_e00": 19.612741138212687,
+      "encoded_fidelity_and_power_deltas": [
+        1.5608170000000001,
+        -2.0921413035e-05
+      ]
+    }
+  },
+  {
+    "interface": "lux",
+    "instance": "lux-16",
+    "method": "okabe_ito",
+    "set": "math10b_coarse",
+    "kind": "complete_additive_cover",
+    "references": 78,
+    "path": "math10b/state/lux-16-coarse.recovery.json",
+    "sha256": "a67b82fded2a38f5b9782aacd647ffcca4f0cf1c2d28aaf82e6f5e1a5b877bb3",
+    "strictly_dominates_count": 3,
+    "exact_vector_match": false,
+    "additive_coverage_count": 11,
+    "coverage_tolerance": "coarse",
+    "coverage_tolerance_raw": [
+      2.0,
+      0.5,
+      0.0002239425548971297
+    ],
+    "nearest_Linf_medium_units": 4.125887200913787,
+    "nearest_witness": [
+      377,
+      3907083,
+      77062
+    ],
+    "nearest_separation_delta_e00_delta": 3.7405802263482117,
+    "nearest_weighted_delta_e00_delta": -0.3849830000000001,
+    "nearest_encoded_modeled_mW_per_pixel_delta": -0.0004619808604950002,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        588,
+        2454300,
+        94153
+      ],
+      "separation_gain_delta_e00": 8.262099148496628,
+      "encoded_fidelity_and_power_deltas": [
+        -1.8377660000000002,
+        6.932355284999976e-05
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        1046,
+        17475118,
+        71565
+      ],
+      "separation_gain_delta_e00": 18.62005460669057,
+      "encoded_fidelity_and_power_deltas": [
+        13.183051999999998,
+        -0.0006328649726100003
+      ]
+    }
+  },
+  {
+    "interface": "lux",
+    "instance": "lux-16",
+    "method": "okabe_ito",
+    "set": "math10b_medium",
+    "kind": "partial_additive_cover",
+    "references": 149,
+    "path": "math10b/state/lux-16-medium.recovery.json",
+    "sha256": "fc64954e1fa1d902ba9b2d8e6fa4da02513077b22376056dd42e8e6689b49fcf",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": false,
+    "additive_coverage_count": 0,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 17.039584296930546,
+    "nearest_witness": [
+      970,
+      7682058,
+      94144
+    ],
+    "nearest_separation_delta_e00_delta": 17.039584296930546,
+    "nearest_weighted_delta_e00_delta": 3.3899919999999995,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 6.904377169499997e-05,
+    "best_at_no_more_fidelity": null,
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        1112,
+        22081935,
+        27963
+      ],
+      "separation_gain_delta_e00": 20.021080002210763,
+      "encoded_fidelity_and_power_deltas": [
+        17.789869000000003,
+        -0.0019883114082000003
+      ]
+    }
+  },
+  {
+    "interface": "lux",
+    "instance": "lux-16",
+    "method": "okabe_ito",
+    "set": "math5",
+    "kind": "sampled",
+    "references": 8,
+    "path": "triobjective/results/math5_results.json",
+    "sha256": "abd7be26503a9a6d121fb5a14a3b411aaaa37e0f1292a426eda5f6ac7dc59946",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": false,
+    "additive_coverage_count": 1,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 11.607524000000002,
+    "nearest_witness": [
+      160,
+      1390185,
+      94149
+    ],
+    "nearest_separation_delta_e00_delta": -0.8737001223723038,
+    "nearest_weighted_delta_e00_delta": -2.9018810000000004,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 6.919920566999995e-05,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        160,
+        1390185,
+        94149
+      ],
+      "separation_gain_delta_e00": -0.8737001223723038,
+      "encoded_fidelity_and_power_deltas": [
+        -2.9018810000000004,
+        6.919920566999995e-05
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        1112,
+        19279581,
+        64149
+      ],
+      "separation_gain_delta_e00": 20.021080002210763,
+      "encoded_fidelity_and_power_deltas": [
+        14.987515,
+        -0.0008634046443300003
+      ]
+    }
+  },
+  {
+    "interface": "lux",
+    "instance": "lux-16",
+    "method": "greedy",
+    "set": "math10b_coarse",
+    "kind": "complete_additive_cover",
+    "references": 78,
+    "path": "math10b/state/lux-16-coarse.recovery.json",
+    "sha256": "a67b82fded2a38f5b9782aacd647ffcca4f0cf1c2d28aaf82e6f5e1a5b877bb3",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": false,
+    "additive_coverage_count": 1,
+    "coverage_tolerance": "coarse",
+    "coverage_tolerance_raw": [
+      2.0,
+      0.5,
+      0.0002239425548971297
+    ],
+    "nearest_Linf_medium_units": 3.2873646477565623,
+    "nearest_witness": [
+      301,
+      1792130,
+      94150
+    ],
+    "nearest_separation_delta_e00_delta": 3.2873646477565623,
+    "nearest_weighted_delta_e00_delta": 0.401945,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 3.1086794999735795e-08,
+    "best_at_no_more_fidelity": null,
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        1046,
+        17475118,
+        71565
+      ],
+      "separation_gain_delta_e00": 19.493754729062875,
+      "encoded_fidelity_and_power_deltas": [
+        16.084933,
+        -0.0007020641782800002
+      ]
+    }
+  },
+  {
+    "interface": "lux",
+    "instance": "lux-16",
+    "method": "greedy",
+    "set": "math10b_medium",
+    "kind": "partial_additive_cover",
+    "references": 149,
+    "path": "math10b/state/lux-16-medium.recovery.json",
+    "sha256": "fc64954e1fa1d902ba9b2d8e6fa4da02513077b22376056dd42e8e6689b49fcf",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": false,
+    "additive_coverage_count": 0,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 25.167492,
+    "nearest_witness": [
+      970,
+      7682058,
+      94144
+    ],
+    "nearest_separation_delta_e00_delta": 17.91328441930285,
+    "nearest_weighted_delta_e00_delta": 6.291873,
+    "nearest_encoded_modeled_mW_per_pixel_delta": -1.5543397499998002e-07,
+    "best_at_no_more_fidelity": null,
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        1112,
+        22081935,
+        27963
+      ],
+      "separation_gain_delta_e00": 20.894780124583068,
+      "encoded_fidelity_and_power_deltas": [
+        20.691750000000003,
+        -0.00205751061387
+      ]
+    }
+  },
+  {
+    "interface": "lux",
+    "instance": "lux-16",
+    "method": "greedy",
+    "set": "math5",
+    "kind": "sampled",
+    "references": 8,
+    "path": "triobjective/results/math5_results.json",
+    "sha256": "abd7be26503a9a6d121fb5a14a3b411aaaa37e0f1292a426eda5f6ac7dc59946",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": true,
+    "additive_coverage_count": 1,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 0.0,
+    "nearest_witness": [
+      160,
+      1390185,
+      94149
+    ],
+    "nearest_separation_delta_e00_delta": -0.0,
+    "nearest_weighted_delta_e00_delta": 0.0,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 0.0,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        160,
+        1390185,
+        94149
+      ],
+      "separation_gain_delta_e00": 0.0,
+      "encoded_fidelity_and_power_deltas": [
+        0.0,
+        0.0
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        1112,
+        19279581,
+        64149
+      ],
+      "separation_gain_delta_e00": 20.894780124583068,
+      "encoded_fidelity_and_power_deltas": [
+        17.889396,
+        -0.0009326038500000002
+      ]
+    }
+  },
+  {
+    "interface": "shop",
+    "instance": "shop-8",
+    "method": "dark",
+    "set": "phase4d_certified_samples",
+    "kind": "sampled",
+    "references": 5,
+    "path": "experiments/phase4d_real_interfaces/results/solves/shop-8.json",
+    "sha256": "bfee98d202f4713753be0158e28bab41c2f5d8dc88d2d27e59c9d7a31c9fa097",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": false,
+    "additive_coverage_count": 1,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 21.396627999999993,
+    "nearest_witness": [
+      0,
+      41279315,
+      21312
+    ],
+    "nearest_separation_delta_e00_delta": -2.8809605468415245,
+    "nearest_weighted_delta_e00_delta": 5.349156999999998,
+    "nearest_encoded_modeled_mW_per_pixel_delta": -3.080701384500001e-05,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        123,
+        2617606,
+        64701
+      ],
+      "separation_gain_delta_e00": 31.41634919716655,
+      "encoded_fidelity_and_power_deltas": [
+        -33.312552,
+        0.00131801793441
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        0,
+        41279315,
+        21312
+      ],
+      "separation_gain_delta_e00": -2.8809605468415245,
+      "encoded_fidelity_and_power_deltas": [
+        5.349156999999998,
+        -3.080701384500001e-05
+      ]
+    }
+  },
+  {
+    "interface": "shop",
+    "instance": "shop-8",
+    "method": "okabe_ito",
+    "set": "phase4d_certified_samples",
+    "kind": "sampled",
+    "references": 5,
+    "path": "experiments/phase4d_real_interfaces/results/solves/shop-8.json",
+    "sha256": "bfee98d202f4713753be0158e28bab41c2f5d8dc88d2d27e59c9d7a31c9fa097",
+    "strictly_dominates_count": 2,
+    "exact_vector_match": false,
+    "additive_coverage_count": 2,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 7.337903007568755,
+    "nearest_witness": [
+      123,
+      2617606,
+      64701
+    ],
+    "nearest_separation_delta_e00_delta": 7.337903007568755,
+    "nearest_weighted_delta_e00_delta": -1.7096430000000002,
+    "nearest_encoded_modeled_mW_per_pixel_delta": -1.2745585950000096e-06,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        123,
+        2617606,
+        64701
+      ],
+      "separation_gain_delta_e00": 7.337903007568755,
+      "encoded_fidelity_and_power_deltas": [
+        -1.7096430000000002,
+        -1.2745585950000096e-06
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        123,
+        2617606,
+        64701
+      ],
+      "separation_gain_delta_e00": 7.337903007568755,
+      "encoded_fidelity_and_power_deltas": [
+        -1.7096430000000002,
+        -1.2745585950000096e-06
+      ]
+    }
+  },
+  {
+    "interface": "shop",
+    "instance": "shop-8",
+    "method": "greedy",
+    "set": "phase4d_certified_samples",
+    "kind": "sampled",
+    "references": 5,
+    "path": "experiments/phase4d_real_interfaces/results/solves/shop-8.json",
+    "sha256": "bfee98d202f4713753be0158e28bab41c2f5d8dc88d2d27e59c9d7a31c9fa097",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": true,
+    "additive_coverage_count": 1,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 0.0,
+    "nearest_witness": [
+      100,
+      1680428,
+      64704
+    ],
+    "nearest_separation_delta_e00_delta": -0.0,
+    "nearest_weighted_delta_e00_delta": 0.0,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 0.0,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        100,
+        1680428,
+        64704
+      ],
+      "separation_gain_delta_e00": 0.0,
+      "encoded_fidelity_and_power_deltas": [
+        0.0,
+        0.0
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        123,
+        2617606,
+        64701
+      ],
+      "separation_gain_delta_e00": 7.337903007568755,
+      "encoded_fidelity_and_power_deltas": [
+        0.9371779999999998,
+        -9.326038500007475e-08
+      ]
+    }
+  },
+  {
+    "interface": "shop",
+    "instance": "shop-16",
+    "method": "dark",
+    "set": "phase4d_certified_samples",
+    "kind": "sampled",
+    "references": 5,
+    "path": "experiments/phase4d_real_interfaces/results/solves/shop-16.json",
+    "sha256": "4e85cb205fcced090f0f0a39f617a9f5677b8921a4ba7640b579e0d99f73e9a2",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": false,
+    "additive_coverage_count": 1,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 15.042523999999986,
+    "nearest_witness": [
+      0,
+      39833146,
+      21246
+    ],
+    "nearest_separation_delta_e00_delta": -7.733080505951683,
+    "nearest_weighted_delta_e00_delta": 3.7606309999999965,
+    "nearest_encoded_modeled_mW_per_pixel_delta": -3.4910470785000044e-05,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        573,
+        3510825,
+        64698
+      ],
+      "separation_gain_delta_e00": 27.763235208678303,
+      "encoded_fidelity_and_power_deltas": [
+        -32.561690000000006,
+        0.0013158729455549998
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        0,
+        39833146,
+        21246
+      ],
+      "separation_gain_delta_e00": -7.733080505951683,
+      "encoded_fidelity_and_power_deltas": [
+        3.7606309999999965,
+        -3.4910470785000044e-05
+      ]
+    }
+  },
+  {
+    "interface": "shop",
+    "instance": "shop-16",
+    "method": "okabe_ito",
+    "set": "phase4d_certified_samples",
+    "kind": "sampled",
+    "references": 5,
+    "path": "experiments/phase4d_real_interfaces/results/solves/shop-16.json",
+    "sha256": "4e85cb205fcced090f0f0a39f617a9f5677b8921a4ba7640b579e0d99f73e9a2",
+    "strictly_dominates_count": 2,
+    "exact_vector_match": false,
+    "additive_coverage_count": 2,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 8.536908978190667,
+    "nearest_witness": [
+      573,
+      3510825,
+      64698
+    ],
+    "nearest_separation_delta_e00_delta": 8.536908978190667,
+    "nearest_weighted_delta_e00_delta": -0.816424,
+    "nearest_encoded_modeled_mW_per_pixel_delta": -1.3678189800000844e-06,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        573,
+        3510825,
+        64698
+      ],
+      "separation_gain_delta_e00": 8.536908978190667,
+      "encoded_fidelity_and_power_deltas": [
+        -0.816424,
+        -1.3678189800000844e-06
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        573,
+        3510825,
+        64698
+      ],
+      "separation_gain_delta_e00": 8.536908978190667,
+      "encoded_fidelity_and_power_deltas": [
+        -0.816424,
+        -1.3678189800000844e-06
+      ]
+    }
+  },
+  {
+    "interface": "shop",
+    "instance": "shop-16",
+    "method": "greedy",
+    "set": "phase4d_certified_samples",
+    "kind": "sampled",
+    "references": 5,
+    "path": "experiments/phase4d_real_interfaces/results/solves/shop-16.json",
+    "sha256": "4e85cb205fcced090f0f0a39f617a9f5677b8921a4ba7640b579e0d99f73e9a2",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": true,
+    "additive_coverage_count": 1,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 0.0,
+    "nearest_witness": [
+      430,
+      1680428,
+      64704
+    ],
+    "nearest_separation_delta_e00_delta": -0.0,
+    "nearest_weighted_delta_e00_delta": 0.0,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 0.0,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        430,
+        1680428,
+        64704
+      ],
+      "separation_gain_delta_e00": 0.0,
+      "encoded_fidelity_and_power_deltas": [
+        0.0,
+        0.0
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        573,
+        3510825,
+        64698
+      ],
+      "separation_gain_delta_e00": 8.536908978190667,
+      "encoded_fidelity_and_power_deltas": [
+        1.830397,
+        -1.865207700001495e-07
+      ]
+    }
+  },
+  {
+    "interface": "admin",
+    "instance": "admin-8",
+    "method": "dark",
+    "set": "phase4d_certified_samples",
+    "kind": "sampled",
+    "references": 6,
+    "path": "experiments/phase4d_real_interfaces/results/solves/admin-8.json",
+    "sha256": "24c34eeac1e659ebd95c83d3fe4763c51190f5dfae845b699802281c6294c25b",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": false,
+    "additive_coverage_count": 1,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 14.950678048862603,
+    "nearest_witness": [
+      191,
+      17970922,
+      55691
+    ],
+    "nearest_separation_delta_e00_delta": 14.950678048862603,
+    "nearest_weighted_delta_e00_delta": -1.166795999999998,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 0.00012456478756499995,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        191,
+        17970922,
+        55691
+      ],
+      "separation_gain_delta_e00": 14.950678048862603,
+      "encoded_fidelity_and_power_deltas": [
+        -1.166795999999998,
+        0.00012456478756499995
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        15,
+        35342304,
+        50111
+      ],
+      "separation_gain_delta_e00": -1.1123358082542554,
+      "encoded_fidelity_and_power_deltas": [
+        16.204586,
+        -4.889952853500009e-05
+      ]
+    }
+  },
+  {
+    "interface": "admin",
+    "instance": "admin-8",
+    "method": "okabe_ito",
+    "set": "phase4d_certified_samples",
+    "kind": "sampled",
+    "references": 6,
+    "path": "experiments/phase4d_real_interfaces/results/solves/admin-8.json",
+    "sha256": "24c34eeac1e659ebd95c83d3fe4763c51190f5dfae845b699802281c6294c25b",
+    "strictly_dominates_count": 3,
+    "exact_vector_match": false,
+    "additive_coverage_count": 3,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 7.1383211292186655,
+    "nearest_witness": [
+      92,
+      10728067,
+      54824
+    ],
+    "nearest_separation_delta_e00_delta": 7.1383211292186655,
+    "nearest_weighted_delta_e00_delta": -1.553381,
+    "nearest_encoded_modeled_mW_per_pixel_delta": -0.00047559687670500027,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        180,
+        10223257,
+        61341
+      ],
+      "separation_gain_delta_e00": 14.815340988893242,
+      "encoded_fidelity_and_power_deltas": [
+        -2.058190999999999,
+        -0.00027300423369000016
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        259,
+        22253922,
+        51945
+      ],
+      "separation_gain_delta_e00": 20.298373763539708,
+      "encoded_fidelity_and_power_deltas": [
+        9.972474,
+        -0.0005650957595100003
+      ]
+    }
+  },
+  {
+    "interface": "admin",
+    "instance": "admin-8",
+    "method": "greedy",
+    "set": "phase4d_certified_samples",
+    "kind": "sampled",
+    "references": 6,
+    "path": "experiments/phase4d_real_interfaces/results/solves/admin-8.json",
+    "sha256": "24c34eeac1e659ebd95c83d3fe4763c51190f5dfae845b699802281c6294c25b",
+    "strictly_dominates_count": 1,
+    "exact_vector_match": false,
+    "additive_coverage_count": 1,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 5.738912000000001,
+    "nearest_witness": [
+      25,
+      2785624,
+      69881
+    ],
+    "nearest_separation_delta_e00_delta": -0.0,
+    "nearest_weighted_delta_e00_delta": -1.4347280000000002,
+    "nearest_encoded_modeled_mW_per_pixel_delta": -9.108430935000217e-06,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        25,
+        2785624,
+        69881
+      ],
+      "separation_gain_delta_e00": 0.0,
+      "encoded_fidelity_and_power_deltas": [
+        -1.4347280000000002,
+        -9.108430935000217e-06
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        259,
+        22253922,
+        51945
+      ],
+      "separation_gain_delta_e00": 19.7126128381115,
+      "encoded_fidelity_and_power_deltas": [
+        18.033569999999997,
+        -0.0005666811860550003
+      ]
+    }
+  },
+  {
+    "interface": "admin",
+    "instance": "admin-16",
+    "method": "dark",
+    "set": "phase4d_certified_samples",
+    "kind": "sampled",
+    "references": 7,
+    "path": "experiments/phase4d_real_interfaces/results/solves/admin-16.json",
+    "sha256": "d4642289a3bf67e04cacd7368345390bc6d5329d865aed0f44a659348459ad96",
+    "strictly_dominates_count": 0,
+    "exact_vector_match": false,
+    "additive_coverage_count": 1,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 21.666382958519836,
+    "nearest_witness": [
+      1119,
+      19861014,
+      56794
+    ],
+    "nearest_separation_delta_e00_delta": 21.666382958519836,
+    "nearest_weighted_delta_e00_delta": 1.356179000000001,
+    "nearest_encoded_modeled_mW_per_pixel_delta": 0.00015972395270999994,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        901,
+        10215458,
+        59875
+      ],
+      "separation_gain_delta_e00": 17.153090331215548,
+      "encoded_fidelity_and_power_deltas": [
+        -8.289377,
+        0.00025550236810499994
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        5,
+        38007111,
+        50062
+      ],
+      "separation_gain_delta_e00": -4.311382113431007,
+      "encoded_fidelity_and_power_deltas": [
+        19.502276000000002,
+        -4.955235122999996e-05
+      ]
+    }
+  },
+  {
+    "interface": "admin",
+    "instance": "admin-16",
+    "method": "greedy",
+    "set": "phase4d_certified_samples",
+    "kind": "sampled",
+    "references": 7,
+    "path": "experiments/phase4d_real_interfaces/results/solves/admin-16.json",
+    "sha256": "d4642289a3bf67e04cacd7368345390bc6d5329d865aed0f44a659348459ad96",
+    "strictly_dominates_count": 1,
+    "exact_vector_match": false,
+    "additive_coverage_count": 1,
+    "coverage_tolerance": "medium",
+    "coverage_tolerance_raw": [
+      1.0,
+      0.25,
+      0.00011197127744856484
+    ],
+    "nearest_Linf_medium_units": 5.738912000000001,
+    "nearest_witness": [
+      107,
+      2785624,
+      69881
+    ],
+    "nearest_separation_delta_e00_delta": -0.0,
+    "nearest_weighted_delta_e00_delta": -1.4347280000000002,
+    "nearest_encoded_modeled_mW_per_pixel_delta": -9.108430935000217e-06,
+    "best_at_no_more_fidelity": {
+      "witness": [
+        107,
+        2785624,
+        69881
+      ],
+      "separation_gain_delta_e00": 0.0,
+      "encoded_fidelity_and_power_deltas": [
+        -1.4347280000000002,
+        -9.108430935000217e-06
+      ]
+    },
+    "best_at_no_more_encoded_power": {
+      "witness": [
+        1130,
+        23348736,
+        55143
+      ],
+      "separation_gain_delta_e00": 21.89054292277328,
+      "encoded_fidelity_and_power_deltas": [
+        19.128383999999997,
+        -0.00046726561564500017
+      ]
+    }
+  }
+]

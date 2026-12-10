@@ -1,0 +1,3622 @@
+{
+  "layout_signature": {
+    "dom": "2ba2fa1d0ef708e6e8b420b3d1463e1d0443fee6f59574efcd9ed5348941679d",
+    "text": "f47f0accce1cad36e0bb40b0093c29e70c8139cfc68cfeb95c0bf0a24319d169",
+    "nodes": "960221643c4714392dad92bd0298bbe1ff2f8163ff39f3080a14ceccb8ddd07d",
+    "canvases": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "rows": [
+    {
+      "interface": "shop",
+      "instance": "shop-rgb",
+      "method": "original",
+      "category": null,
+      "k": null,
+      "comparison_setting": "practical_rgb",
+      "palette": {
+        "canvas": "#ffffff",
+        "product_surface": "#ffffff",
+        "hero_surface": "#212529",
+        "hero_ink": "#ffffff",
+        "product_ink": "#212529",
+        "action_ink": "#212529",
+        "sale_surface": "#212529",
+        "sale_ink": "#ffffff",
+        "review_mark": "#ffc107",
+        "old_price": "#6c757d"
+      },
+      "primary_worst_delta_e00": 24.769341278570174,
+      "extended_worst_delta_e00": 24.769341278570174,
+      "scenario_separation": {
+        "protan_M100": 27.382681428632193,
+        "deutan_M100": 26.95940673643932,
+        "normal": 27.141122534166094,
+        "tritan_BRETTEL": 24.769341278570174,
+        "protan_M80": 27.330146937437974,
+        "deutan_M80": 26.990340652887248,
+        "protan_M50": 27.252187977496124,
+        "deutan_M50": 27.038129284281624,
+        "protan_BRETTEL": 27.262293098310966,
+        "deutan_BRETTEL": 27.052773474693307
+      },
+      "pair_scenario_separation": {
+        "protan_M100": {
+          "sale_surface/product_surface": 78.03782836122612,
+          "review_mark/product_surface": 31.70941063913435,
+          "action_ink/product_surface": 78.03782836122612,
+          "sale_surface/review_mark": 69.22607513588181,
+          "action_ink/old_price": 27.382681428632193
+        },
+        "deutan_M100": {
+          "sale_surface/product_surface": 78.65169880177113,
+          "review_mark/product_surface": 30.366427880437435,
+          "action_ink/product_surface": 78.65169880177113,
+          "sale_surface/review_mark": 76.47192193897999,
+          "action_ink/old_price": 26.95940673643932
+        },
+        "normal": {
+          "sale_surface/product_surface": 78.41559914076083,
+          "review_mark/product_surface": 31.172659566646853,
+          "action_ink/product_surface": 78.41559914076083,
+          "sale_surface/review_mark": 74.17147397421044,
+          "action_ink/old_price": 27.141122534166094
+        },
+        "tritan_BRETTEL": {
+          "sale_surface/product_surface": 78.39226258032372,
+          "review_mark/product_surface": 24.769341278570174,
+          "action_ink/product_surface": 78.39226258032372,
+          "sale_surface/review_mark": 68.50625296437686,
+          "action_ink/old_price": 27.142243502475964
+        },
+        "protan_M80": {
+          "sale_surface/product_surface": 78.10979399706297,
+          "review_mark/product_surface": 31.569216122215842,
+          "action_ink/product_surface": 78.10979399706297,
+          "sale_surface/review_mark": 70.12335224629274,
+          "action_ink/old_price": 27.330146937437974
+        },
+        "deutan_M80": {
+          "sale_surface/product_surface": 78.60241882123401,
+          "review_mark/product_surface": 30.50749662764629,
+          "action_ink/product_surface": 78.60241882123401,
+          "sale_surface/review_mark": 75.93661405188945,
+          "action_ink/old_price": 26.990340652887248
+        },
+        "protan_M50": {
+          "sale_surface/product_surface": 78.2200745796212,
+          "review_mark/product_surface": 31.38933968406514,
+          "action_ink/product_surface": 78.2200745796212,
+          "sale_surface/review_mark": 71.45364716177961,
+          "action_ink/old_price": 27.252187977496124
+        },
+        "deutan_M50": {
+          "sale_surface/product_surface": 78.52931367626303,
+          "review_mark/product_surface": 30.72659270835119,
+          "action_ink/product_surface": 78.52931367626303,
+          "sale_surface/review_mark": 75.09225816408136,
+          "action_ink/old_price": 27.038129284281624
+        },
+        "protan_BRETTEL": {
+          "sale_surface/product_surface": 78.23287265589545,
+          "review_mark/product_surface": 31.214767216807147,
+          "action_ink/product_surface": 78.23287265589545,
+          "sale_surface/review_mark": 71.80134210775311,
+          "action_ink/old_price": 27.262293098310966
+        },
+        "deutan_BRETTEL": {
+          "sale_surface/product_surface": 78.50008020581207,
+          "review_mark/product_surface": 30.98724707268361,
+          "action_ink/product_surface": 78.50008020581207,
+          "sale_surface/review_mark": 74.81905545227694,
+          "action_ink/old_price": 27.052773474693307
+        }
+      },
+      "fidelity_delta_e00": 0.0,
+      "critical_failures": [],
+      "extended_critical_failures": {
+        "protan_M100": [],
+        "deutan_M100": [],
+        "normal": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "annotated_wcag_failures": [
+        "rating-stars"
+      ],
+      "wcag": {
+        "hero-title": {
+          "minimum_observed": 15.426285095510265,
+          "required": 3,
+          "samples": 1,
+          "passes": true
+        },
+        "hero-subtitle": {
+          "minimum_observed": 4.9401104641470726,
+          "required": 4.5,
+          "samples": 1,
+          "passes": true
+        },
+        "footer": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 1,
+          "passes": true
+        },
+        "product-title-price": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 16,
+          "passes": true
+        },
+        "struck-price": {
+          "minimum_observed": 4.689301797380369,
+          "required": 4.5,
+          "samples": 4,
+          "passes": true
+        },
+        "product-action": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 8,
+          "passes": true
+        },
+        "rating-stars": {
+          "minimum_observed": 1.6300483126171652,
+          "required": 3,
+          "samples": 4,
+          "passes": false
+        },
+        "sale-label": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 4,
+          "passes": true
+        }
+      },
+      "feasible": false,
+      "encoded": null,
+      "outside_domain_roles": [],
+      "domain_membership": {
+        "8": true,
+        "16": true
+      },
+      "full_modeled_mW_per_pixel": 0.002011726693013053,
+      "render_path": "renders/shop/original-rgb.png",
+      "structure_preserved": true,
+      "baseline_runtime_s": 0.0,
+      "render_evaluation_s": 0.09863900000345893,
+      "repair": {
+        "runtime_s": 0.0
+      },
+      "accepted_render_reused_for_comparison": null
+    },
+    {
+      "interface": "shop",
+      "instance": "shop-rgb",
+      "method": "dark",
+      "category": null,
+      "k": null,
+      "comparison_setting": "practical_rgb",
+      "palette": {
+        "canvas": "#121212",
+        "product_surface": "#242424",
+        "hero_surface": "#161616",
+        "hero_ink": "#e6e6e6",
+        "product_ink": "#e6e6e6",
+        "action_ink": "#dadada",
+        "sale_surface": "#363636",
+        "sale_ink": "#e6e6e6",
+        "review_mark": "#ffc107",
+        "old_price": "#b0b0b0"
+      },
+      "primary_worst_delta_e00": 5.7292255192532515,
+      "extended_worst_delta_e00": 5.7292255192532515,
+      "scenario_separation": {
+        "protan_M100": 5.729250346591291,
+        "deutan_M100": 5.729248133428377,
+        "normal": 5.72924979595882,
+        "tritan_BRETTEL": 5.7292255192532515,
+        "protan_M80": 5.729249245329266,
+        "deutan_M80": 5.729249432252735,
+        "protan_M50": 5.72924979595882,
+        "deutan_M50": 5.729249982883135,
+        "protan_BRETTEL": 5.729249177912725,
+        "deutan_BRETTEL": 5.7292670731736814
+      },
+      "pair_scenario_separation": {
+        "protan_M100": {
+          "sale_surface/product_surface": 5.729250346591291,
+          "review_mark/product_surface": 67.84417135555258,
+          "action_ink/product_surface": 72.75900980774077,
+          "sale_surface/review_mark": 62.351314636163295,
+          "action_ink/old_price": 10.590585823297928
+        },
+        "deutan_M100": {
+          "sale_surface/product_surface": 5.729248133428377,
+          "review_mark/product_surface": 74.85036152589754,
+          "action_ink/product_surface": 72.7589947304567,
+          "sale_surface/review_mark": 65.95819808099098,
+          "action_ink/old_price": 10.590585846286265
+        },
+        "normal": {
+          "sale_surface/product_surface": 5.72924979595882,
+          "review_mark/product_surface": 72.44703597234893,
+          "action_ink/product_surface": 72.75900605719119,
+          "sale_surface/review_mark": 64.96684982421702,
+          "action_ink/old_price": 10.59058582776599
+        },
+        "tritan_BRETTEL": {
+          "sale_surface/product_surface": 5.7292255192532515,
+          "review_mark/product_surface": 68.12858487475425,
+          "action_ink/product_surface": 72.75902132451549,
+          "sale_surface/review_mark": 61.165840351810424,
+          "action_ink/old_price": 10.590588204281618
+        },
+        "protan_M80": {
+          "sale_surface/product_surface": 5.729249245329266,
+          "review_mark/product_surface": 68.77689420631134,
+          "action_ink/product_surface": 72.75900230664811,
+          "sale_surface/review_mark": 62.946248712061426,
+          "action_ink/old_price": 10.590585832239274
+        },
+        "deutan_M80": {
+          "sale_surface/product_surface": 5.729249432252735,
+          "review_mark/product_surface": 74.39375998462596,
+          "action_ink/product_surface": 72.75900357992157,
+          "sale_surface/review_mark": 65.77068787597821,
+          "action_ink/old_price": 10.590585830591172
+        },
+        "protan_M50": {
+          "sale_surface/product_surface": 5.72924979595882,
+          "review_mark/product_surface": 70.17146796322271,
+          "action_ink/product_surface": 72.75900605719119,
+          "sale_surface/review_mark": 63.76639966872065,
+          "action_ink/old_price": 10.59058582776599
+        },
+        "deutan_M50": {
+          "sale_surface/product_surface": 5.729249982883135,
+          "review_mark/product_surface": 73.68267527078702,
+          "action_ink/product_surface": 72.759007330466,
+          "sale_surface/review_mark": 65.47698623308032,
+          "action_ink/old_price": 10.590585826119392
+        },
+        "protan_BRETTEL": {
+          "sale_surface/product_surface": 5.729249177912725,
+          "review_mark/product_surface": 70.45868759054271,
+          "action_ink/product_surface": 72.75900757773123,
+          "sale_surface/review_mark": 63.892973866157625,
+          "action_ink/old_price": 10.590586532726366
+        },
+        "deutan_BRETTEL": {
+          "sale_surface/product_surface": 5.7292670731736814,
+          "review_mark/product_surface": 73.31689762320188,
+          "action_ink/product_surface": 72.75892319542635,
+          "sale_surface/review_mark": 65.36227315247798,
+          "action_ink/old_price": 10.590585467734705
+        }
+      },
+      "fidelity_delta_e00": 36.22412365824597,
+      "critical_failures": [],
+      "extended_critical_failures": {
+        "protan_M100": [],
+        "deutan_M100": [],
+        "normal": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "annotated_wcag_failures": [],
+      "wcag": {
+        "hero-title": {
+          "minimum_observed": 14.499338920292411,
+          "required": 3,
+          "samples": 1,
+          "passes": true
+        },
+        "hero-subtitle": {
+          "minimum_observed": 5.276559823352547,
+          "required": 4.5,
+          "samples": 1,
+          "passes": true
+        },
+        "footer": {
+          "minimum_observed": 14.499338920292411,
+          "required": 4.5,
+          "samples": 1,
+          "passes": true
+        },
+        "product-title-price": {
+          "minimum_observed": 12.437516726059467,
+          "required": 4.5,
+          "samples": 16,
+          "passes": true
+        },
+        "struck-price": {
+          "minimum_observed": 7.157593831176048,
+          "required": 4.5,
+          "samples": 4,
+          "passes": true
+        },
+        "product-action": {
+          "minimum_observed": 11.104083221929331,
+          "required": 4.5,
+          "samples": 8,
+          "passes": true
+        },
+        "rating-stars": {
+          "minimum_observed": 9.522975667363617,
+          "required": 3,
+          "samples": 4,
+          "passes": true
+        },
+        "sale-label": {
+          "minimum_observed": 9.682394542133958,
+          "required": 4.5,
+          "samples": 4,
+          "passes": true
+        }
+      },
+      "feasible": true,
+      "encoded": null,
+      "outside_domain_roles": [],
+      "domain_membership": {
+        "8": false,
+        "16": false
+      },
+      "full_modeled_mW_per_pixel": 0.0006800189017986237,
+      "render_path": "renders/shop/dark-rgb.png",
+      "structure_preserved": true,
+      "baseline_runtime_s": 0.04457754200848285,
+      "render_evaluation_s": 0.2885630829987349,
+      "repair": {
+        "runtime_s": 0.04457754200848285,
+        "edits": [],
+        "target": {
+          "canvas": "#121212",
+          "product_surface": "#242424",
+          "hero_surface": "#161616",
+          "hero_ink": "#e6e6e6",
+          "product_ink": "#e6e6e6",
+          "action_ink": "#dadada",
+          "sale_surface": "#363636",
+          "sale_ink": "#e6e6e6",
+          "review_mark": "#ffc107",
+          "old_price": "#b0b0b0"
+        },
+        "remaining_repair_score": [
+          0,
+          0,
+          0.0
+        ]
+      },
+      "accepted_render_reused_for_comparison": null
+    },
+    {
+      "interface": "shop",
+      "instance": "shop-rgb",
+      "method": "okabe_ito",
+      "category": null,
+      "k": null,
+      "comparison_setting": "practical_rgb",
+      "palette": {
+        "canvas": "#ffffff",
+        "product_surface": "#ffffff",
+        "hero_surface": "#212529",
+        "hero_ink": "#ffffff",
+        "product_ink": "#212529",
+        "action_ink": "#212529",
+        "sale_surface": "#0072b2",
+        "sale_ink": "#ffffff",
+        "review_mark": "#b27b00",
+        "old_price": "#6c757d"
+      },
+      "primary_worst_delta_e00": 26.95940673643932,
+      "extended_worst_delta_e00": 26.95940673643932,
+      "scenario_separation": {
+        "protan_M100": 27.382681428632193,
+        "deutan_M100": 26.95940673643932,
+        "normal": 27.141122534166094,
+        "tritan_BRETTEL": 27.142243502475964,
+        "protan_M80": 27.330146937437974,
+        "deutan_M80": 26.990340652887248,
+        "protan_M50": 27.252187977496124,
+        "deutan_M50": 27.038129284281624,
+        "protan_BRETTEL": 27.262293098310966,
+        "deutan_BRETTEL": 27.052773474693307
+      },
+      "pair_scenario_separation": {
+        "protan_M100": {
+          "sale_surface/product_surface": 42.61524673283428,
+          "review_mark/product_surface": 42.42540389929899,
+          "action_ink/product_surface": 78.03782836122612,
+          "sale_surface/review_mark": 51.07236336635856,
+          "action_ink/old_price": 27.382681428632193
+        },
+        "deutan_M100": {
+          "sale_surface/product_surface": 48.11513462893401,
+          "review_mark/product_surface": 39.232124317662155,
+          "action_ink/product_surface": 78.65169880177113,
+          "sale_surface/review_mark": 56.155826081577,
+          "action_ink/old_price": 26.95940673643932
+        },
+        "normal": {
+          "sale_surface/product_surface": 45.7252775811078,
+          "review_mark/product_surface": 40.798573698263986,
+          "action_ink/product_surface": 78.41559914076083,
+          "sale_surface/review_mark": 49.71865298896332,
+          "action_ink/old_price": 27.141122534166094
+        },
+        "tritan_BRETTEL": {
+          "sale_surface/product_surface": 44.091776598505696,
+          "review_mark/product_surface": 38.12416070794087,
+          "action_ink/product_surface": 78.39226258032372,
+          "sale_surface/review_mark": 48.2562539684654,
+          "action_ink/old_price": 27.142243502475964
+        },
+        "protan_M80": {
+          "sale_surface/product_surface": 43.18055917944191,
+          "review_mark/product_surface": 42.018611909567824,
+          "action_ink/product_surface": 78.10979399706297,
+          "sale_surface/review_mark": 50.83992473753541,
+          "action_ink/old_price": 27.330146937437974
+        },
+        "deutan_M80": {
+          "sale_surface/product_surface": 47.61184954165373,
+          "review_mark/product_surface": 39.49982216246578,
+          "action_ink/product_surface": 78.60241882123401,
+          "sale_surface/review_mark": 55.06433700843252,
+          "action_ink/old_price": 26.990340652887248
+        },
+        "protan_M50": {
+          "sale_surface/product_surface": 44.065530083714876,
+          "review_mark/product_surface": 41.4597004400535,
+          "action_ink/product_surface": 78.2200745796212,
+          "sale_surface/review_mark": 50.386241731852444,
+          "action_ink/old_price": 27.252187977496124
+        },
+        "deutan_M50": {
+          "sale_surface/product_surface": 46.866191361069596,
+          "review_mark/product_surface": 39.91889553577266,
+          "action_ink/product_surface": 78.52931367626303,
+          "sale_surface/review_mark": 53.180860412990555,
+          "action_ink/old_price": 27.038129284281624
+        },
+        "protan_BRETTEL": {
+          "sale_surface/product_surface": 44.77075935846845,
+          "review_mark/product_surface": 41.536162257953016,
+          "action_ink/product_surface": 78.23287265589545,
+          "sale_surface/review_mark": 51.68522829041629,
+          "action_ink/old_price": 27.262293098310966
+        },
+        "deutan_BRETTEL": {
+          "sale_surface/product_surface": 46.31893574366024,
+          "review_mark/product_surface": 40.00948163071042,
+          "action_ink/product_surface": 78.50008020581207,
+          "sale_surface/review_mark": 53.77979568815406,
+          "action_ink/old_price": 27.052773474693307
+        }
+      },
+      "fidelity_delta_e00": 5.186899898452862,
+      "critical_failures": [],
+      "extended_critical_failures": {
+        "protan_M100": [],
+        "deutan_M100": [],
+        "normal": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "annotated_wcag_failures": [],
+      "wcag": {
+        "hero-title": {
+          "minimum_observed": 15.426285095510265,
+          "required": 3,
+          "samples": 1,
+          "passes": true
+        },
+        "hero-subtitle": {
+          "minimum_observed": 4.9401104641470726,
+          "required": 4.5,
+          "samples": 1,
+          "passes": true
+        },
+        "footer": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 1,
+          "passes": true
+        },
+        "product-title-price": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 16,
+          "passes": true
+        },
+        "struck-price": {
+          "minimum_observed": 4.689301797380369,
+          "required": 4.5,
+          "samples": 4,
+          "passes": true
+        },
+        "product-action": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 8,
+          "passes": true
+        },
+        "rating-stars": {
+          "minimum_observed": 3.667367000646891,
+          "required": 3,
+          "samples": 4,
+          "passes": true
+        },
+        "sale-label": {
+          "minimum_observed": 5.185446345779855,
+          "required": 4.5,
+          "samples": 4,
+          "passes": true
+        }
+      },
+      "feasible": true,
+      "encoded": null,
+      "outside_domain_roles": [],
+      "domain_membership": {
+        "8": false,
+        "16": false
+      },
+      "full_modeled_mW_per_pixel": 0.0020132372257445842,
+      "render_path": "renders/shop/okabe_ito-rgb.png",
+      "structure_preserved": true,
+      "baseline_runtime_s": 0.04480066600081045,
+      "render_evaluation_s": 0.2863792080024723,
+      "repair": {
+        "runtime_s": 0.04480066600081045,
+        "edits": [
+          {
+            "check": "rating-stars",
+            "role": "review_mark",
+            "from": "#e69f00",
+            "to": "#b27b00"
+          }
+        ],
+        "target": {
+          "canvas": "#ffffff",
+          "product_surface": "#ffffff",
+          "hero_surface": "#212529",
+          "hero_ink": "#ffffff",
+          "product_ink": "#212529",
+          "action_ink": "#212529",
+          "sale_surface": "#0072b2",
+          "sale_ink": "#ffffff",
+          "review_mark": "#e69f00",
+          "old_price": "#6c757d"
+        },
+        "remaining_repair_score": [
+          0,
+          0,
+          0.0
+        ]
+      },
+      "accepted_render_reused_for_comparison": null
+    },
+    {
+      "interface": "shop",
+      "instance": "shop-rgb",
+      "method": "greedy",
+      "category": null,
+      "k": null,
+      "comparison_setting": "practical_rgb",
+      "palette": {
+        "canvas": "#ffffff",
+        "product_surface": "#ffffff",
+        "hero_surface": "#212529",
+        "hero_ink": "#ffffff",
+        "product_ink": "#212529",
+        "action_ink": "#212529",
+        "sale_surface": "#212529",
+        "sale_ink": "#ffffff",
+        "review_mark": "#b28600",
+        "old_price": "#6c757d"
+      },
+      "primary_worst_delta_e00": 26.95940673643932,
+      "extended_worst_delta_e00": 26.95940673643932,
+      "scenario_separation": {
+        "protan_M100": 27.382681428632193,
+        "deutan_M100": 26.95940673643932,
+        "normal": 27.141122534166094,
+        "tritan_BRETTEL": 27.142243502475964,
+        "protan_M80": 27.330146937437974,
+        "deutan_M80": 26.990340652887248,
+        "protan_M50": 27.252187977496124,
+        "deutan_M50": 27.038129284281624,
+        "protan_BRETTEL": 27.262293098310966,
+        "deutan_BRETTEL": 27.052773474693307
+      },
+      "pair_scenario_separation": {
+        "protan_M100": {
+          "sale_surface/product_surface": 78.03782836122612,
+          "review_mark/product_surface": 40.39474581506755,
+          "action_ink/product_surface": 78.03782836122612,
+          "sale_surface/review_mark": 44.9379910186978,
+          "action_ink/old_price": 27.382681428632193
+        },
+        "deutan_M100": {
+          "sale_surface/product_surface": 78.65169880177113,
+          "review_mark/product_surface": 37.82324582086781,
+          "action_ink/product_surface": 78.65169880177113,
+          "sale_surface/review_mark": 49.07250064425275,
+          "action_ink/old_price": 26.95940673643932
+        },
+        "normal": {
+          "sale_surface/product_surface": 78.41559914076083,
+          "review_mark/product_surface": 39.06161518540252,
+          "action_ink/product_surface": 78.41559914076083,
+          "sale_surface/review_mark": 47.973921935746745,
+          "action_ink/old_price": 27.141122534166094
+        },
+        "tritan_BRETTEL": {
+          "sale_surface/product_surface": 78.39226258032372,
+          "review_mark/product_surface": 35.270939060336445,
+          "action_ink/product_surface": 78.39226258032372,
+          "sale_surface/review_mark": 43.14616488274381,
+          "action_ink/old_price": 27.142243502475964
+        },
+        "protan_M80": {
+          "sale_surface/product_surface": 78.10979399706297,
+          "review_mark/product_surface": 40.08953020887297,
+          "action_ink/product_surface": 78.10979399706297,
+          "sale_surface/review_mark": 45.39095002910204,
+          "action_ink/old_price": 27.330146937437974
+        },
+        "deutan_M80": {
+          "sale_surface/product_surface": 78.60241882123401,
+          "review_mark/product_surface": 38.05382798703625,
+          "action_ink/product_surface": 78.60241882123401,
+          "sale_surface/review_mark": 48.72138708880175,
+          "action_ink/old_price": 26.990340652887248
+        },
+        "protan_M50": {
+          "sale_surface/product_surface": 78.2200745796212,
+          "review_mark/product_surface": 39.65553390644525,
+          "action_ink/product_surface": 78.2200745796212,
+          "sale_surface/review_mark": 46.0685130229372,
+          "action_ink/old_price": 27.252187977496124
+        },
+        "deutan_M50": {
+          "sale_surface/product_surface": 78.52931367626303,
+          "review_mark/product_surface": 38.40603681787098,
+          "action_ink/product_surface": 78.52931367626303,
+          "sale_surface/review_mark": 48.17270700863486,
+          "action_ink/old_price": 27.038129284281624
+        },
+        "protan_BRETTEL": {
+          "sale_surface/product_surface": 78.23287265589545,
+          "review_mark/product_surface": 39.504631363768866,
+          "action_ink/product_surface": 78.23287265589545,
+          "sale_surface/review_mark": 46.31102525158746,
+          "action_ink/old_price": 27.262293098310966
+        },
+        "deutan_BRETTEL": {
+          "sale_surface/product_surface": 78.50008020581207,
+          "review_mark/product_surface": 38.658833432181005,
+          "action_ink/product_surface": 78.50008020581207,
+          "sale_surface/review_mark": 48.11465932394878,
+          "action_ink/old_price": 27.052773474693307
+        }
+      },
+      "fidelity_delta_e00": 1.8330134130919742,
+      "critical_failures": [],
+      "extended_critical_failures": {
+        "protan_M100": [],
+        "deutan_M100": [],
+        "normal": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "annotated_wcag_failures": [],
+      "wcag": {
+        "hero-title": {
+          "minimum_observed": 15.426285095510265,
+          "required": 3,
+          "samples": 1,
+          "passes": true
+        },
+        "hero-subtitle": {
+          "minimum_observed": 4.9401104641470726,
+          "required": 4.5,
+          "samples": 1,
+          "passes": true
+        },
+        "footer": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 1,
+          "passes": true
+        },
+        "product-title-price": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 16,
+          "passes": true
+        },
+        "struck-price": {
+          "minimum_observed": 4.689301797380369,
+          "required": 4.5,
+          "samples": 4,
+          "passes": true
+        },
+        "product-action": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 8,
+          "passes": true
+        },
+        "rating-stars": {
+          "minimum_observed": 3.3317286168781335,
+          "required": 3,
+          "samples": 4,
+          "passes": true
+        },
+        "sale-label": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 4,
+          "passes": true
+        }
+      },
+      "feasible": true,
+      "encoded": null,
+      "outside_domain_roles": [],
+      "domain_membership": {
+        "8": false,
+        "16": false
+      },
+      "full_modeled_mW_per_pixel": 0.002011230287200976,
+      "render_path": "renders/shop/greedy-rgb.png",
+      "structure_preserved": true,
+      "baseline_runtime_s": 0.049158833993715234,
+      "render_evaluation_s": 0.29398695900454186,
+      "repair": {
+        "runtime_s": 0.049158833993715234,
+        "edits": [
+          {
+            "check": "rating-stars",
+            "role": "review_mark",
+            "from": "#ffc107",
+            "to": "#b28600"
+          }
+        ],
+        "target": {
+          "canvas": "#ffffff",
+          "product_surface": "#ffffff",
+          "hero_surface": "#212529",
+          "hero_ink": "#ffffff",
+          "product_ink": "#212529",
+          "action_ink": "#212529",
+          "sale_surface": "#212529",
+          "sale_ink": "#ffffff",
+          "review_mark": "#ffc107",
+          "old_price": "#6c757d"
+        },
+        "remaining_repair_score": [
+          0,
+          0,
+          0.0
+        ]
+      },
+      "accepted_render_reused_for_comparison": null
+    },
+    {
+      "interface": "shop",
+      "instance": "shop-8",
+      "method": "dark",
+      "category": null,
+      "k": 8,
+      "comparison_setting": "candidate_domain",
+      "palette": {
+        "canvas": "#141414",
+        "product_surface": "#262626",
+        "hero_surface": "#000000",
+        "hero_ink": "#ffffff",
+        "product_ink": "#ffffff",
+        "action_ink": "#ffffff",
+        "sale_surface": "#22262a",
+        "sale_ink": "#ffffff",
+        "review_mark": "#ffc107",
+        "old_price": "#bbc0c4"
+      },
+      "primary_worst_delta_e00": 2.8809605468415245,
+      "extended_worst_delta_e00": 2.8809605468415245,
+      "scenario_separation": {
+        "protan_M100": 2.8809605468415245,
+        "deutan_M100": 3.2599150239814714,
+        "normal": 3.1845095144976927,
+        "tritan_BRETTEL": 2.8852152027398548,
+        "protan_M80": 2.8951212951051053,
+        "deutan_M80": 3.198641533909165,
+        "protan_M50": 2.930166709302203,
+        "deutan_M50": 3.114713158091489,
+        "protan_BRETTEL": 2.897886014003281,
+        "deutan_BRETTEL": 3.163632894126595
+      },
+      "pair_scenario_separation": {
+        "protan_M100": {
+          "sale_surface/product_surface": 2.8809605468415245,
+          "review_mark/product_surface": 67.39185634500028,
+          "action_ink/product_surface": 77.27333199876944,
+          "sale_surface/review_mark": 68.99740703786799,
+          "action_ink/old_price": 14.341973951396207
+        },
+        "deutan_M100": {
+          "sale_surface/product_surface": 3.2599150239814714,
+          "review_mark/product_surface": 74.131803532483,
+          "action_ink/product_surface": 77.27333581453166,
+          "sale_surface/review_mark": 76.12167907086891,
+          "action_ink/old_price": 14.65728554607975
+        },
+        "normal": {
+          "sale_surface/product_surface": 3.1845095144976927,
+          "review_mark/product_surface": 71.88726116719405,
+          "action_ink/product_surface": 77.27333527488025,
+          "sale_surface/review_mark": 73.89217671836964,
+          "action_ink/old_price": 14.584499048766398
+        },
+        "tritan_BRETTEL": {
+          "sale_surface/product_surface": 2.8852152027398548,
+          "review_mark/product_surface": 67.60642514294838,
+          "action_ink/product_surface": 77.27332280855079,
+          "sale_surface/review_mark": 68.24430031036134,
+          "action_ink/old_price": 14.558467751993682
+        },
+        "protan_M80": {
+          "sale_surface/product_surface": 2.8951212951051053,
+          "review_mark/product_surface": 68.31389428245856,
+          "action_ink/product_surface": 77.2733357594884,
+          "sale_surface/review_mark": 69.88929870007028,
+          "action_ink/old_price": 14.374791586649701
+        },
+        "deutan_M80": {
+          "sale_surface/product_surface": 3.198641533909165,
+          "review_mark/product_surface": 73.7122669354531,
+          "action_ink/product_surface": 77.27333464711413,
+          "sale_surface/review_mark": 75.6028308008417,
+          "action_ink/old_price": 14.627024261694235
+        },
+        "protan_M50": {
+          "sale_surface/product_surface": 2.930166709302203,
+          "review_mark/product_surface": 69.68369328437979,
+          "action_ink/product_surface": 77.27333527488025,
+          "sale_surface/review_mark": 71.20763418569929,
+          "action_ink/old_price": 14.429875318804198
+        },
+        "deutan_M50": {
+          "sale_surface/product_surface": 3.114713158091489,
+          "review_mark/product_surface": 73.05192518224173,
+          "action_ink/product_surface": 77.2733341625039,
+          "sale_surface/review_mark": 74.78105086205875,
+          "action_ink/old_price": 14.586018061725003
+        },
+        "protan_BRETTEL": {
+          "sale_surface/product_surface": 2.897886014003281,
+          "review_mark/product_surface": 69.9623180018176,
+          "action_ink/product_surface": 77.27333481789746,
+          "sale_surface/review_mark": 71.55092277467752,
+          "action_ink/old_price": 14.404704749368767
+        },
+        "deutan_BRETTEL": {
+          "sale_surface/product_surface": 3.163632894126595,
+          "review_mark/product_surface": 72.71281950739117,
+          "action_ink/product_surface": 77.27322597458287,
+          "sale_surface/review_mark": 74.52041212582968,
+          "action_ink/old_price": 14.59216168988912
+        }
+      },
+      "fidelity_delta_e00": 35.93015746180028,
+      "critical_failures": [],
+      "extended_critical_failures": {
+        "protan_M100": [],
+        "deutan_M100": [],
+        "normal": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "annotated_wcag_failures": [],
+      "wcag": {
+        "hero-title": {
+          "minimum_observed": 21.0,
+          "required": 3,
+          "samples": 1,
+          "passes": true
+        },
+        "hero-subtitle": {
+          "minimum_observed": 5.280822809644651,
+          "required": 4.5,
+          "samples": 1,
+          "passes": true
+        },
+        "footer": {
+          "minimum_observed": 21.0,
+          "required": 4.5,
+          "samples": 1,
+          "passes": true
+        },
+        "product-title-price": {
+          "minimum_observed": 15.133529408889883,
+          "required": 4.5,
+          "samples": 16,
+          "passes": true
+        },
+        "struck-price": {
+          "minimum_observed": 8.25131788466008,
+          "required": 4.5,
+          "samples": 4,
+          "passes": true
+        },
+        "product-action": {
+          "minimum_observed": 15.133529408889883,
+          "required": 4.5,
+          "samples": 8,
+          "passes": true
+        },
+        "rating-stars": {
+          "minimum_observed": 9.284098693119018,
+          "required": 3,
+          "samples": 4,
+          "passes": true
+        },
+        "sale-label": {
+          "minimum_observed": 15.231795381016978,
+          "required": 4.5,
+          "samples": 4,
+          "passes": true
+        }
+      },
+      "feasible": true,
+      "encoded": [
+        8,
+        35930158,
+        22303
+      ],
+      "outside_domain_roles": [],
+      "domain_membership": {
+        "8": true,
+        "16": true
+      },
+      "full_modeled_mW_per_pixel": 0.0006815978603209118,
+      "render_path": "renders/shop/dark-8.png",
+      "structure_preserved": true,
+      "baseline_runtime_s": 0.04283683300309349,
+      "render_evaluation_s": 0.2933515000040643,
+      "repair": {
+        "runtime_s": 0.04283683300309349,
+        "edits": [],
+        "target": {
+          "canvas": "#121212",
+          "product_surface": "#242424",
+          "hero_surface": "#161616",
+          "hero_ink": "#e6e6e6",
+          "product_ink": "#e6e6e6",
+          "action_ink": "#dadada",
+          "sale_surface": "#363636",
+          "sale_ink": "#e6e6e6",
+          "review_mark": "#ffc107",
+          "old_price": "#b0b0b0"
+        },
+        "remaining_repair_score": [
+          0,
+          0,
+          0.0
+        ]
+      },
+      "accepted_render_reused_for_comparison": null
+    },
+    {
+      "interface": "shop",
+      "instance": "shop-8",
+      "method": "okabe_ito",
+      "category": null,
+      "k": 8,
+      "comparison_setting": "candidate_domain",
+      "palette": {
+        "canvas": "#ffffff",
+        "product_surface": "#ffffff",
+        "hero_surface": "#212529",
+        "hero_ink": "#ffffff",
+        "product_ink": "#212529",
+        "action_ink": "#212529",
+        "sale_surface": "#66737f",
+        "sale_ink": "#ffffff",
+        "review_mark": "#b88a00",
+        "old_price": "#6c757d"
+      },
+      "primary_worst_delta_e00": 26.95940673643932,
+      "extended_worst_delta_e00": 26.95940673643932,
+      "scenario_separation": {
+        "protan_M100": 27.382681428632193,
+        "deutan_M100": 26.95940673643932,
+        "normal": 27.141122534166094,
+        "tritan_BRETTEL": 27.142243502475964,
+        "protan_M80": 27.330146937437974,
+        "deutan_M80": 26.990340652887248,
+        "protan_M50": 27.252187977496124,
+        "deutan_M50": 27.038129284281624,
+        "protan_BRETTEL": 27.262293098310966,
+        "deutan_BRETTEL": 27.052773474693307
+      },
+      "pair_scenario_separation": {
+        "protan_M100": {
+          "sale_surface/product_surface": 38.57760985455843,
+          "review_mark/product_surface": 39.48850694802631,
+          "action_ink/product_surface": 78.03782836122612,
+          "sale_surface/review_mark": 35.239084755042306,
+          "action_ink/old_price": 27.382681428632193
+        },
+        "deutan_M100": {
+          "sale_surface/product_surface": 39.716701319914925,
+          "review_mark/product_surface": 36.954872939256774,
+          "action_ink/product_surface": 78.65169880177113,
+          "sale_surface/review_mark": 38.037436799626946,
+          "action_ink/old_price": 26.95940673643932
+        },
+        "normal": {
+          "sale_surface/product_surface": 39.31489345375136,
+          "review_mark/product_surface": 38.1895804435453,
+          "action_ink/product_surface": 78.41559914076083,
+          "sale_surface/review_mark": 38.03820584302728,
+          "action_ink/old_price": 27.141122534166094
+        },
+        "tritan_BRETTEL": {
+          "sale_surface/product_surface": 39.21093971758803,
+          "review_mark/product_surface": 34.297309744008075,
+          "action_ink/product_surface": 78.39226258032372,
+          "sale_surface/review_mark": 30.637988693265957,
+          "action_ink/old_price": 27.142243502475964
+        },
+        "protan_M80": {
+          "sale_surface/product_surface": 38.700734948741975,
+          "review_mark/product_surface": 39.18731491829612,
+          "action_ink/product_surface": 78.10979399706297,
+          "sale_surface/review_mark": 35.333894301239646,
+          "action_ink/old_price": 27.330146937437974
+        },
+        "deutan_M80": {
+          "sale_surface/product_surface": 39.614194006595135,
+          "review_mark/product_surface": 37.183325926633046,
+          "action_ink/product_surface": 78.60241882123401,
+          "sale_surface/review_mark": 37.627186689599405,
+          "action_ink/old_price": 26.990340652887248
+        },
+        "protan_M50": {
+          "sale_surface/product_surface": 38.8949578810028,
+          "review_mark/product_surface": 38.76113336967671,
+          "action_ink/product_surface": 78.2200745796212,
+          "sale_surface/review_mark": 35.45200651475204,
+          "action_ink/old_price": 27.252187977496124
+        },
+        "deutan_M50": {
+          "sale_surface/product_surface": 39.46582362417869,
+          "review_mark/product_surface": 37.5328509110962,
+          "action_ink/product_surface": 78.52931367626303,
+          "sale_surface/review_mark": 36.93448568482636,
+          "action_ink/old_price": 27.038129284281624
+        },
+        "protan_BRETTEL": {
+          "sale_surface/product_surface": 38.890234207315615,
+          "review_mark/product_surface": 38.62320607913472,
+          "action_ink/product_surface": 78.23287265589545,
+          "sale_surface/review_mark": 35.775830599765484,
+          "action_ink/old_price": 27.262293098310966
+        },
+        "deutan_BRETTEL": {
+          "sale_surface/product_surface": 39.44118073541068,
+          "review_mark/product_surface": 37.77548545166241,
+          "action_ink/product_surface": 78.50008020581207,
+          "sale_surface/review_mark": 37.34872659865796,
+          "action_ink/old_price": 27.052773474693307
+        }
+      },
+      "fidelity_delta_e00": 4.327249054204946,
+      "critical_failures": [],
+      "extended_critical_failures": {
+        "protan_M100": [],
+        "deutan_M100": [],
+        "normal": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "annotated_wcag_failures": [],
+      "wcag": {
+        "hero-title": {
+          "minimum_observed": 15.426285095510265,
+          "required": 3,
+          "samples": 1,
+          "passes": true
+        },
+        "hero-subtitle": {
+          "minimum_observed": 4.9401104641470726,
+          "required": 4.5,
+          "samples": 1,
+          "passes": true
+        },
+        "footer": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 1,
+          "passes": true
+        },
+        "product-title-price": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 16,
+          "passes": true
+        },
+        "struck-price": {
+          "minimum_observed": 4.689301797380369,
+          "required": 4.5,
+          "samples": 4,
+          "passes": true
+        },
+        "product-action": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 8,
+          "passes": true
+        },
+        "rating-stars": {
+          "minimum_observed": 3.146792957355418,
+          "required": 3,
+          "samples": 4,
+          "passes": true
+        },
+        "sale-label": {
+          "minimum_observed": 4.856939065847933,
+          "required": 4.5,
+          "samples": 4,
+          "passes": true
+        }
+      },
+      "feasible": true,
+      "encoded": [
+        100,
+        4327249,
+        64742
+      ],
+      "outside_domain_roles": [],
+      "domain_membership": {
+        "8": true,
+        "16": true
+      },
+      "full_modeled_mW_per_pixel": 0.002012687706248926,
+      "render_path": "renders/shop/okabe_ito-8.png",
+      "structure_preserved": true,
+      "baseline_runtime_s": 0.04346545800217427,
+      "render_evaluation_s": 0.2886916249990463,
+      "repair": {
+        "runtime_s": 0.04346545800217427,
+        "edits": [
+          {
+            "check": "rating-stars",
+            "role": "review_mark",
+            "from": "#f5b800",
+            "to": "#b88a00"
+          }
+        ],
+        "target": {
+          "canvas": "#ffffff",
+          "product_surface": "#ffffff",
+          "hero_surface": "#212529",
+          "hero_ink": "#ffffff",
+          "product_ink": "#212529",
+          "action_ink": "#212529",
+          "sale_surface": "#0072b2",
+          "sale_ink": "#ffffff",
+          "review_mark": "#e69f00",
+          "old_price": "#6c757d"
+        },
+        "remaining_repair_score": [
+          0,
+          0,
+          0.0
+        ]
+      },
+      "accepted_render_reused_for_comparison": null
+    },
+    {
+      "interface": "shop",
+      "instance": "shop-8",
+      "method": "greedy",
+      "category": null,
+      "k": 8,
+      "comparison_setting": "candidate_domain",
+      "palette": {
+        "canvas": "#ffffff",
+        "product_surface": "#ffffff",
+        "hero_surface": "#212529",
+        "hero_ink": "#ffffff",
+        "product_ink": "#212529",
+        "action_ink": "#212529",
+        "sale_surface": "#212529",
+        "sale_ink": "#ffffff",
+        "review_mark": "#b88a00",
+        "old_price": "#6c757d"
+      },
+      "primary_worst_delta_e00": 26.95940673643932,
+      "extended_worst_delta_e00": 26.95940673643932,
+      "scenario_separation": {
+        "protan_M100": 27.382681428632193,
+        "deutan_M100": 26.95940673643932,
+        "normal": 27.141122534166094,
+        "tritan_BRETTEL": 27.142243502475964,
+        "protan_M80": 27.330146937437974,
+        "deutan_M80": 26.990340652887248,
+        "protan_M50": 27.252187977496124,
+        "deutan_M50": 27.038129284281624,
+        "protan_BRETTEL": 27.262293098310966,
+        "deutan_BRETTEL": 27.052773474693307
+      },
+      "pair_scenario_separation": {
+        "protan_M100": {
+          "sale_surface/product_surface": 78.03782836122612,
+          "review_mark/product_surface": 39.48850694802631,
+          "action_ink/product_surface": 78.03782836122612,
+          "sale_surface/review_mark": 46.38456338877337,
+          "action_ink/old_price": 27.382681428632193
+        },
+        "deutan_M100": {
+          "sale_surface/product_surface": 78.65169880177113,
+          "review_mark/product_surface": 36.954872939256774,
+          "action_ink/product_surface": 78.65169880177113,
+          "sale_surface/review_mark": 50.786826764569895,
+          "action_ink/old_price": 26.95940673643932
+        },
+        "normal": {
+          "sale_surface/product_surface": 78.41559914076083,
+          "review_mark/product_surface": 38.1895804435453,
+          "action_ink/product_surface": 78.41559914076083,
+          "sale_surface/review_mark": 49.57421623813967,
+          "action_ink/old_price": 27.141122534166094
+        },
+        "tritan_BRETTEL": {
+          "sale_surface/product_surface": 78.39226258032372,
+          "review_mark/product_surface": 34.297309744008075,
+          "action_ink/product_surface": 78.39226258032372,
+          "sale_surface/review_mark": 44.80350148991012,
+          "action_ink/old_price": 27.142243502475964
+        },
+        "protan_M80": {
+          "sale_surface/product_surface": 78.10979399706297,
+          "review_mark/product_surface": 39.18731491829612,
+          "action_ink/product_surface": 78.10979399706297,
+          "sale_surface/review_mark": 46.86963098622098,
+          "action_ink/old_price": 27.330146937437974
+        },
+        "deutan_M80": {
+          "sale_surface/product_surface": 78.60241882123401,
+          "review_mark/product_surface": 37.183325926633046,
+          "action_ink/product_surface": 78.60241882123401,
+          "sale_surface/review_mark": 50.41457709443491,
+          "action_ink/old_price": 26.990340652887248
+        },
+        "protan_M50": {
+          "sale_surface/product_surface": 78.2200745796212,
+          "review_mark/product_surface": 38.76113336967671,
+          "action_ink/product_surface": 78.2200745796212,
+          "sale_surface/review_mark": 47.59630144219074,
+          "action_ink/old_price": 27.252187977496124
+        },
+        "deutan_M50": {
+          "sale_surface/product_surface": 78.52931367626303,
+          "review_mark/product_surface": 37.5328509110962,
+          "action_ink/product_surface": 78.52931367626303,
+          "sale_surface/review_mark": 49.8347238006727,
+          "action_ink/old_price": 27.038129284281624
+        },
+        "protan_BRETTEL": {
+          "sale_surface/product_surface": 78.23287265589545,
+          "review_mark/product_surface": 38.62320607913472,
+          "action_ink/product_surface": 78.23287265589545,
+          "sale_surface/review_mark": 47.82565548287575,
+          "action_ink/old_price": 27.262293098310966
+        },
+        "deutan_BRETTEL": {
+          "sale_surface/product_surface": 78.50008020581207,
+          "review_mark/product_surface": 37.77548545166241,
+          "action_ink/product_surface": 78.50008020581207,
+          "sale_surface/review_mark": 49.764273712891104,
+          "action_ink/old_price": 27.052773474693307
+        }
+      },
+      "fidelity_delta_e00": 1.680427885270312,
+      "critical_failures": [],
+      "extended_critical_failures": {
+        "protan_M100": [],
+        "deutan_M100": [],
+        "normal": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "annotated_wcag_failures": [],
+      "wcag": {
+        "hero-title": {
+          "minimum_observed": 15.426285095510265,
+          "required": 3,
+          "samples": 1,
+          "passes": true
+        },
+        "hero-subtitle": {
+          "minimum_observed": 4.9401104641470726,
+          "required": 4.5,
+          "samples": 1,
+          "passes": true
+        },
+        "footer": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 1,
+          "passes": true
+        },
+        "product-title-price": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 16,
+          "passes": true
+        },
+        "struck-price": {
+          "minimum_observed": 4.689301797380369,
+          "required": 4.5,
+          "samples": 4,
+          "passes": true
+        },
+        "product-action": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 8,
+          "passes": true
+        },
+        "rating-stars": {
+          "minimum_observed": 3.146792957355418,
+          "required": 3,
+          "samples": 4,
+          "passes": true
+        },
+        "sale-label": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 4,
+          "passes": true
+        }
+      },
+      "feasible": true,
+      "encoded": [
+        100,
+        1680428,
+        64704
+      ],
+      "outside_domain_roles": [],
+      "domain_membership": {
+        "8": true,
+        "16": true
+      },
+      "full_modeled_mW_per_pixel": 0.0020112611286167334,
+      "render_path": "renders/shop/greedy-8.png",
+      "structure_preserved": true,
+      "baseline_runtime_s": 0.04465133299527224,
+      "render_evaluation_s": 0.29529379100131337,
+      "repair": {
+        "runtime_s": 0.04465133299527224,
+        "edits": [
+          {
+            "check": "rating-stars",
+            "role": "review_mark",
+            "from": "#ffc107",
+            "to": "#b88a00"
+          }
+        ],
+        "target": {
+          "canvas": "#ffffff",
+          "product_surface": "#ffffff",
+          "hero_surface": "#212529",
+          "hero_ink": "#ffffff",
+          "product_ink": "#212529",
+          "action_ink": "#212529",
+          "sale_surface": "#212529",
+          "sale_ink": "#ffffff",
+          "review_mark": "#ffc107",
+          "old_price": "#6c757d"
+        },
+        "remaining_repair_score": [
+          0,
+          0,
+          0.0
+        ]
+      },
+      "accepted_render_reused_for_comparison": null
+    },
+    {
+      "interface": "shop",
+      "instance": "shop-16",
+      "method": "dark",
+      "category": null,
+      "k": 16,
+      "comparison_setting": "candidate_domain",
+      "palette": {
+        "canvas": "#141414",
+        "product_surface": "#262626",
+        "hero_surface": "#121417",
+        "hero_ink": "#e6e6e6",
+        "product_ink": "#e3e6e8",
+        "action_ink": "#e3e6e8",
+        "sale_surface": "#343b41",
+        "sale_ink": "#e6e6e6",
+        "review_mark": "#ffc107",
+        "old_price": "#a7aeb3"
+      },
+      "primary_worst_delta_e00": 7.733080505951683,
+      "extended_worst_delta_e00": 7.6809612466642365,
+      "scenario_separation": {
+        "protan_M100": 7.791834852904257,
+        "deutan_M100": 7.733080505951683,
+        "normal": 7.892852352170369,
+        "tritan_BRETTEL": 7.759618375733804,
+        "protan_M80": 7.75684457333725,
+        "deutan_M80": 7.706438424234207,
+        "protan_M50": 7.721121775149627,
+        "deutan_M50": 7.6809612466642365,
+        "protan_BRETTEL": 7.688198741796871,
+        "deutan_BRETTEL": 7.742616650689934
+      },
+      "pair_scenario_separation": {
+        "protan_M100": {
+          "sale_surface/product_surface": 7.791834852904257,
+          "review_mark/product_surface": 67.39185634500028,
+          "action_ink/product_surface": 74.02548011212957,
+          "sale_surface/review_mark": 62.61483172102521,
+          "action_ink/old_price": 13.956394415814085
+        },
+        "deutan_M100": {
+          "sale_surface/product_surface": 7.733080505951683,
+          "review_mark/product_surface": 74.131803532483,
+          "action_ink/product_surface": 73.93604381373568,
+          "sale_surface/review_mark": 66.76037016013295,
+          "action_ink/old_price": 14.251128564683347
+        },
+        "normal": {
+          "sale_surface/product_surface": 7.892852352170369,
+          "review_mark/product_surface": 71.88726116719405,
+          "action_ink/product_surface": 73.97607623449265,
+          "sale_surface/review_mark": 65.7217709110057,
+          "action_ink/old_price": 14.168232140202761
+        },
+        "tritan_BRETTEL": {
+          "sale_surface/product_surface": 7.759618375733804,
+          "review_mark/product_surface": 67.60642514294838,
+          "action_ink/product_surface": 73.97604374792338,
+          "sale_surface/review_mark": 60.312782235280785,
+          "action_ink/old_price": 14.155570712165044
+        },
+        "protan_M80": {
+          "sale_surface/product_surface": 7.75684457333725,
+          "review_mark/product_surface": 68.31389428245856,
+          "action_ink/product_surface": 74.0144781674581,
+          "sale_surface/review_mark": 63.10733066219059,
+          "action_ink/old_price": 13.98855202324841
+        },
+        "deutan_M80": {
+          "sale_surface/product_surface": 7.706438424234207,
+          "review_mark/product_surface": 73.7122669354531,
+          "action_ink/product_surface": 73.94263403300288,
+          "sale_surface/review_mark": 66.4023895532482,
+          "action_ink/old_price": 14.224620663557493
+        },
+        "protan_M50": {
+          "sale_surface/product_surface": 7.721121775149627,
+          "review_mark/product_surface": 69.68369328437979,
+          "action_ink/product_surface": 73.99822498983164,
+          "sale_surface/review_mark": 64.74956108799014,
+          "action_ink/old_price": 14.040850610654427
+        },
+        "deutan_M50": {
+          "sale_surface/product_surface": 7.6809612466642365,
+          "review_mark/product_surface": 73.05192518224173,
+          "action_ink/product_surface": 73.95290496869087,
+          "sale_surface/review_mark": 66.81529054995434,
+          "action_ink/old_price": 14.187722930847007
+        },
+        "protan_BRETTEL": {
+          "sale_surface/product_surface": 7.688198741796871,
+          "review_mark/product_surface": 69.9623180018176,
+          "action_ink/product_surface": 74.0058720864489,
+          "sale_surface/review_mark": 63.990897914888365,
+          "action_ink/old_price": 14.01714656173588
+        },
+        "deutan_BRETTEL": {
+          "sale_surface/product_surface": 7.742616650689934,
+          "review_mark/product_surface": 72.71281950739117,
+          "action_ink/product_surface": 73.953331962511,
+          "sale_surface/review_mark": 65.89713212523077,
+          "action_ink/old_price": 14.191077558396245
+        }
+      },
+      "fidelity_delta_e00": 36.07251461151238,
+      "critical_failures": [],
+      "extended_critical_failures": {
+        "protan_M100": [],
+        "deutan_M100": [],
+        "normal": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "annotated_wcag_failures": [],
+      "wcag": {
+        "hero-title": {
+          "minimum_observed": 14.783547308566842,
+          "required": 3,
+          "samples": 1,
+          "passes": true
+        },
+        "hero-subtitle": {
+          "minimum_observed": 5.302285072159837,
+          "required": 4.5,
+          "samples": 1,
+          "passes": true
+        },
+        "footer": {
+          "minimum_observed": 14.783547308566842,
+          "required": 4.5,
+          "samples": 1,
+          "passes": true
+        },
+        "product-title-price": {
+          "minimum_observed": 12.070894709885435,
+          "required": 4.5,
+          "samples": 16,
+          "passes": true
+        },
+        "struck-price": {
+          "minimum_observed": 6.73690924135898,
+          "required": 4.5,
+          "samples": 4,
+          "passes": true
+        },
+        "product-action": {
+          "minimum_observed": 12.070894709885435,
+          "required": 4.5,
+          "samples": 8,
+          "passes": true
+        },
+        "rating-stars": {
+          "minimum_observed": 9.284098693119018,
+          "required": 3,
+          "samples": 4,
+          "passes": true
+        },
+        "sale-label": {
+          "minimum_observed": 9.105303468271114,
+          "required": 4.5,
+          "samples": 4,
+          "passes": true
+        }
+      },
+      "feasible": true,
+      "encoded": [
+        86,
+        36072515,
+        22369
+      ],
+      "outside_domain_roles": [],
+      "domain_membership": {
+        "8": false,
+        "16": true
+      },
+      "full_modeled_mW_per_pixel": 0.0006821585070862707,
+      "render_path": "renders/shop/dark-16.png",
+      "structure_preserved": true,
+      "baseline_runtime_s": 0.040852582998923026,
+      "render_evaluation_s": 0.2908881250041304,
+      "repair": {
+        "runtime_s": 0.040852582998923026,
+        "edits": [],
+        "target": {
+          "canvas": "#121212",
+          "product_surface": "#242424",
+          "hero_surface": "#161616",
+          "hero_ink": "#e6e6e6",
+          "product_ink": "#e6e6e6",
+          "action_ink": "#dadada",
+          "sale_surface": "#363636",
+          "sale_ink": "#e6e6e6",
+          "review_mark": "#ffc107",
+          "old_price": "#b0b0b0"
+        },
+        "remaining_repair_score": [
+          0,
+          0,
+          0.0
+        ]
+      },
+      "accepted_render_reused_for_comparison": null
+    },
+    {
+      "interface": "shop",
+      "instance": "shop-16",
+      "method": "okabe_ito",
+      "category": null,
+      "k": 16,
+      "comparison_setting": "candidate_domain",
+      "palette": {
+        "canvas": "#ffffff",
+        "product_surface": "#ffffff",
+        "hero_surface": "#212529",
+        "hero_ink": "#ffffff",
+        "product_ink": "#212529",
+        "action_ink": "#212529",
+        "sale_surface": "#66737f",
+        "sale_ink": "#ffffff",
+        "review_mark": "#b88a00",
+        "old_price": "#6c757d"
+      },
+      "primary_worst_delta_e00": 26.95940673643932,
+      "extended_worst_delta_e00": 26.95940673643932,
+      "scenario_separation": {
+        "protan_M100": 27.382681428632193,
+        "deutan_M100": 26.95940673643932,
+        "normal": 27.141122534166094,
+        "tritan_BRETTEL": 27.142243502475964,
+        "protan_M80": 27.330146937437974,
+        "deutan_M80": 26.990340652887248,
+        "protan_M50": 27.252187977496124,
+        "deutan_M50": 27.038129284281624,
+        "protan_BRETTEL": 27.262293098310966,
+        "deutan_BRETTEL": 27.052773474693307
+      },
+      "pair_scenario_separation": {
+        "protan_M100": {
+          "sale_surface/product_surface": 38.57760985455843,
+          "review_mark/product_surface": 39.48850694802631,
+          "action_ink/product_surface": 78.03782836122612,
+          "sale_surface/review_mark": 35.239084755042306,
+          "action_ink/old_price": 27.382681428632193
+        },
+        "deutan_M100": {
+          "sale_surface/product_surface": 39.716701319914925,
+          "review_mark/product_surface": 36.954872939256774,
+          "action_ink/product_surface": 78.65169880177113,
+          "sale_surface/review_mark": 38.037436799626946,
+          "action_ink/old_price": 26.95940673643932
+        },
+        "normal": {
+          "sale_surface/product_surface": 39.31489345375136,
+          "review_mark/product_surface": 38.1895804435453,
+          "action_ink/product_surface": 78.41559914076083,
+          "sale_surface/review_mark": 38.03820584302728,
+          "action_ink/old_price": 27.141122534166094
+        },
+        "tritan_BRETTEL": {
+          "sale_surface/product_surface": 39.21093971758803,
+          "review_mark/product_surface": 34.297309744008075,
+          "action_ink/product_surface": 78.39226258032372,
+          "sale_surface/review_mark": 30.637988693265957,
+          "action_ink/old_price": 27.142243502475964
+        },
+        "protan_M80": {
+          "sale_surface/product_surface": 38.700734948741975,
+          "review_mark/product_surface": 39.18731491829612,
+          "action_ink/product_surface": 78.10979399706297,
+          "sale_surface/review_mark": 35.333894301239646,
+          "action_ink/old_price": 27.330146937437974
+        },
+        "deutan_M80": {
+          "sale_surface/product_surface": 39.614194006595135,
+          "review_mark/product_surface": 37.183325926633046,
+          "action_ink/product_surface": 78.60241882123401,
+          "sale_surface/review_mark": 37.627186689599405,
+          "action_ink/old_price": 26.990340652887248
+        },
+        "protan_M50": {
+          "sale_surface/product_surface": 38.8949578810028,
+          "review_mark/product_surface": 38.76113336967671,
+          "action_ink/product_surface": 78.2200745796212,
+          "sale_surface/review_mark": 35.45200651475204,
+          "action_ink/old_price": 27.252187977496124
+        },
+        "deutan_M50": {
+          "sale_surface/product_surface": 39.46582362417869,
+          "review_mark/product_surface": 37.5328509110962,
+          "action_ink/product_surface": 78.52931367626303,
+          "sale_surface/review_mark": 36.93448568482636,
+          "action_ink/old_price": 27.038129284281624
+        },
+        "protan_BRETTEL": {
+          "sale_surface/product_surface": 38.890234207315615,
+          "review_mark/product_surface": 38.62320607913472,
+          "action_ink/product_surface": 78.23287265589545,
+          "sale_surface/review_mark": 35.775830599765484,
+          "action_ink/old_price": 27.262293098310966
+        },
+        "deutan_BRETTEL": {
+          "sale_surface/product_surface": 39.44118073541068,
+          "review_mark/product_surface": 37.77548545166241,
+          "action_ink/product_surface": 78.50008020581207,
+          "sale_surface/review_mark": 37.34872659865796,
+          "action_ink/old_price": 27.052773474693307
+        }
+      },
+      "fidelity_delta_e00": 4.327249054204946,
+      "critical_failures": [],
+      "extended_critical_failures": {
+        "protan_M100": [],
+        "deutan_M100": [],
+        "normal": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "annotated_wcag_failures": [],
+      "wcag": {
+        "hero-title": {
+          "minimum_observed": 15.426285095510265,
+          "required": 3,
+          "samples": 1,
+          "passes": true
+        },
+        "hero-subtitle": {
+          "minimum_observed": 4.9401104641470726,
+          "required": 4.5,
+          "samples": 1,
+          "passes": true
+        },
+        "footer": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 1,
+          "passes": true
+        },
+        "product-title-price": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 16,
+          "passes": true
+        },
+        "struck-price": {
+          "minimum_observed": 4.689301797380369,
+          "required": 4.5,
+          "samples": 4,
+          "passes": true
+        },
+        "product-action": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 8,
+          "passes": true
+        },
+        "rating-stars": {
+          "minimum_observed": 3.146792957355418,
+          "required": 3,
+          "samples": 4,
+          "passes": true
+        },
+        "sale-label": {
+          "minimum_observed": 4.856939065847933,
+          "required": 4.5,
+          "samples": 4,
+          "passes": true
+        }
+      },
+      "feasible": true,
+      "encoded": [
+        430,
+        4327249,
+        64742
+      ],
+      "outside_domain_roles": [],
+      "domain_membership": {
+        "8": true,
+        "16": true
+      },
+      "full_modeled_mW_per_pixel": 0.002012687706248926,
+      "render_path": "renders/shop/okabe_ito-16.png",
+      "structure_preserved": true,
+      "baseline_runtime_s": 0.0421291660022689,
+      "render_evaluation_s": 0.298877374996664,
+      "repair": {
+        "runtime_s": 0.0421291660022689,
+        "edits": [
+          {
+            "check": "rating-stars",
+            "role": "review_mark",
+            "from": "#d6a100",
+            "to": "#b88a00"
+          }
+        ],
+        "target": {
+          "canvas": "#ffffff",
+          "product_surface": "#ffffff",
+          "hero_surface": "#212529",
+          "hero_ink": "#ffffff",
+          "product_ink": "#212529",
+          "action_ink": "#212529",
+          "sale_surface": "#0072b2",
+          "sale_ink": "#ffffff",
+          "review_mark": "#e69f00",
+          "old_price": "#6c757d"
+        },
+        "remaining_repair_score": [
+          0,
+          0,
+          0.0
+        ]
+      },
+      "accepted_render_reused_for_comparison": null
+    },
+    {
+      "interface": "shop",
+      "instance": "shop-16",
+      "method": "greedy",
+      "category": null,
+      "k": 16,
+      "comparison_setting": "candidate_domain",
+      "palette": {
+        "canvas": "#ffffff",
+        "product_surface": "#ffffff",
+        "hero_surface": "#212529",
+        "hero_ink": "#ffffff",
+        "product_ink": "#212529",
+        "action_ink": "#212529",
+        "sale_surface": "#212529",
+        "sale_ink": "#ffffff",
+        "review_mark": "#b88a00",
+        "old_price": "#6c757d"
+      },
+      "primary_worst_delta_e00": 26.95940673643932,
+      "extended_worst_delta_e00": 26.95940673643932,
+      "scenario_separation": {
+        "protan_M100": 27.382681428632193,
+        "deutan_M100": 26.95940673643932,
+        "normal": 27.141122534166094,
+        "tritan_BRETTEL": 27.142243502475964,
+        "protan_M80": 27.330146937437974,
+        "deutan_M80": 26.990340652887248,
+        "protan_M50": 27.252187977496124,
+        "deutan_M50": 27.038129284281624,
+        "protan_BRETTEL": 27.262293098310966,
+        "deutan_BRETTEL": 27.052773474693307
+      },
+      "pair_scenario_separation": {
+        "protan_M100": {
+          "sale_surface/product_surface": 78.03782836122612,
+          "review_mark/product_surface": 39.48850694802631,
+          "action_ink/product_surface": 78.03782836122612,
+          "sale_surface/review_mark": 46.38456338877337,
+          "action_ink/old_price": 27.382681428632193
+        },
+        "deutan_M100": {
+          "sale_surface/product_surface": 78.65169880177113,
+          "review_mark/product_surface": 36.954872939256774,
+          "action_ink/product_surface": 78.65169880177113,
+          "sale_surface/review_mark": 50.786826764569895,
+          "action_ink/old_price": 26.95940673643932
+        },
+        "normal": {
+          "sale_surface/product_surface": 78.41559914076083,
+          "review_mark/product_surface": 38.1895804435453,
+          "action_ink/product_surface": 78.41559914076083,
+          "sale_surface/review_mark": 49.57421623813967,
+          "action_ink/old_price": 27.141122534166094
+        },
+        "tritan_BRETTEL": {
+          "sale_surface/product_surface": 78.39226258032372,
+          "review_mark/product_surface": 34.297309744008075,
+          "action_ink/product_surface": 78.39226258032372,
+          "sale_surface/review_mark": 44.80350148991012,
+          "action_ink/old_price": 27.142243502475964
+        },
+        "protan_M80": {
+          "sale_surface/product_surface": 78.10979399706297,
+          "review_mark/product_surface": 39.18731491829612,
+          "action_ink/product_surface": 78.10979399706297,
+          "sale_surface/review_mark": 46.86963098622098,
+          "action_ink/old_price": 27.330146937437974
+        },
+        "deutan_M80": {
+          "sale_surface/product_surface": 78.60241882123401,
+          "review_mark/product_surface": 37.183325926633046,
+          "action_ink/product_surface": 78.60241882123401,
+          "sale_surface/review_mark": 50.41457709443491,
+          "action_ink/old_price": 26.990340652887248
+        },
+        "protan_M50": {
+          "sale_surface/product_surface": 78.2200745796212,
+          "review_mark/product_surface": 38.76113336967671,
+          "action_ink/product_surface": 78.2200745796212,
+          "sale_surface/review_mark": 47.59630144219074,
+          "action_ink/old_price": 27.252187977496124
+        },
+        "deutan_M50": {
+          "sale_surface/product_surface": 78.52931367626303,
+          "review_mark/product_surface": 37.5328509110962,
+          "action_ink/product_surface": 78.52931367626303,
+          "sale_surface/review_mark": 49.8347238006727,
+          "action_ink/old_price": 27.038129284281624
+        },
+        "protan_BRETTEL": {
+          "sale_surface/product_surface": 78.23287265589545,
+          "review_mark/product_surface": 38.62320607913472,
+          "action_ink/product_surface": 78.23287265589545,
+          "sale_surface/review_mark": 47.82565548287575,
+          "action_ink/old_price": 27.262293098310966
+        },
+        "deutan_BRETTEL": {
+          "sale_surface/product_surface": 78.50008020581207,
+          "review_mark/product_surface": 37.77548545166241,
+          "action_ink/product_surface": 78.50008020581207,
+          "sale_surface/review_mark": 49.764273712891104,
+          "action_ink/old_price": 27.052773474693307
+        }
+      },
+      "fidelity_delta_e00": 1.680427885270312,
+      "critical_failures": [],
+      "extended_critical_failures": {
+        "protan_M100": [],
+        "deutan_M100": [],
+        "normal": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "annotated_wcag_failures": [],
+      "wcag": {
+        "hero-title": {
+          "minimum_observed": 15.426285095510265,
+          "required": 3,
+          "samples": 1,
+          "passes": true
+        },
+        "hero-subtitle": {
+          "minimum_observed": 4.9401104641470726,
+          "required": 4.5,
+          "samples": 1,
+          "passes": true
+        },
+        "footer": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 1,
+          "passes": true
+        },
+        "product-title-price": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 16,
+          "passes": true
+        },
+        "struck-price": {
+          "minimum_observed": 4.689301797380369,
+          "required": 4.5,
+          "samples": 4,
+          "passes": true
+        },
+        "product-action": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 8,
+          "passes": true
+        },
+        "rating-stars": {
+          "minimum_observed": 3.146792957355418,
+          "required": 3,
+          "samples": 4,
+          "passes": true
+        },
+        "sale-label": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 4,
+          "passes": true
+        }
+      },
+      "feasible": true,
+      "encoded": [
+        430,
+        1680428,
+        64704
+      ],
+      "outside_domain_roles": [],
+      "domain_membership": {
+        "8": true,
+        "16": true
+      },
+      "full_modeled_mW_per_pixel": 0.0020112611286167334,
+      "render_path": "renders/shop/greedy-16.png",
+      "structure_preserved": true,
+      "baseline_runtime_s": 0.043056417009211145,
+      "render_evaluation_s": 0.29212737499619834,
+      "repair": {
+        "runtime_s": 0.043056417009211145,
+        "edits": [
+          {
+            "check": "rating-stars",
+            "role": "review_mark",
+            "from": "#ffc107",
+            "to": "#b88a00"
+          }
+        ],
+        "target": {
+          "canvas": "#ffffff",
+          "product_surface": "#ffffff",
+          "hero_surface": "#212529",
+          "hero_ink": "#ffffff",
+          "product_ink": "#212529",
+          "action_ink": "#212529",
+          "sale_surface": "#212529",
+          "sale_ink": "#ffffff",
+          "review_mark": "#ffc107",
+          "old_price": "#6c757d"
+        },
+        "remaining_repair_score": [
+          0,
+          0,
+          0.0
+        ]
+      },
+      "accepted_render_reused_for_comparison": null
+    },
+    {
+      "interface": "shop",
+      "instance": "shop-8",
+      "method": "saved",
+      "category": "minimum_deviation",
+      "k": 8,
+      "comparison_setting": "candidate_domain",
+      "palette": {
+        "canvas": "#ffffff",
+        "product_surface": "#ffffff",
+        "hero_surface": "#212529",
+        "hero_ink": "#ffffff",
+        "product_ink": "#212529",
+        "action_ink": "#212529",
+        "sale_surface": "#212529",
+        "sale_ink": "#ffffff",
+        "review_mark": "#b88a00",
+        "old_price": "#6c757d"
+      },
+      "primary_worst_delta_e00": 26.95940673643932,
+      "extended_worst_delta_e00": 26.95940673643932,
+      "scenario_separation": {
+        "protan_M100": 27.382681428632193,
+        "deutan_M100": 26.95940673643932,
+        "normal": 27.141122534166094,
+        "tritan_BRETTEL": 27.142243502475964,
+        "protan_M80": 27.330146937437974,
+        "deutan_M80": 26.990340652887248,
+        "protan_M50": 27.252187977496124,
+        "deutan_M50": 27.038129284281624,
+        "protan_BRETTEL": 27.262293098310966,
+        "deutan_BRETTEL": 27.052773474693307
+      },
+      "pair_scenario_separation": {
+        "protan_M100": {
+          "sale_surface/product_surface": 78.03782836122612,
+          "review_mark/product_surface": 39.48850694802631,
+          "action_ink/product_surface": 78.03782836122612,
+          "sale_surface/review_mark": 46.38456338877337,
+          "action_ink/old_price": 27.382681428632193
+        },
+        "deutan_M100": {
+          "sale_surface/product_surface": 78.65169880177113,
+          "review_mark/product_surface": 36.954872939256774,
+          "action_ink/product_surface": 78.65169880177113,
+          "sale_surface/review_mark": 50.786826764569895,
+          "action_ink/old_price": 26.95940673643932
+        },
+        "normal": {
+          "sale_surface/product_surface": 78.41559914076083,
+          "review_mark/product_surface": 38.1895804435453,
+          "action_ink/product_surface": 78.41559914076083,
+          "sale_surface/review_mark": 49.57421623813967,
+          "action_ink/old_price": 27.141122534166094
+        },
+        "tritan_BRETTEL": {
+          "sale_surface/product_surface": 78.39226258032372,
+          "review_mark/product_surface": 34.297309744008075,
+          "action_ink/product_surface": 78.39226258032372,
+          "sale_surface/review_mark": 44.80350148991012,
+          "action_ink/old_price": 27.142243502475964
+        },
+        "protan_M80": {
+          "sale_surface/product_surface": 78.10979399706297,
+          "review_mark/product_surface": 39.18731491829612,
+          "action_ink/product_surface": 78.10979399706297,
+          "sale_surface/review_mark": 46.86963098622098,
+          "action_ink/old_price": 27.330146937437974
+        },
+        "deutan_M80": {
+          "sale_surface/product_surface": 78.60241882123401,
+          "review_mark/product_surface": 37.183325926633046,
+          "action_ink/product_surface": 78.60241882123401,
+          "sale_surface/review_mark": 50.41457709443491,
+          "action_ink/old_price": 26.990340652887248
+        },
+        "protan_M50": {
+          "sale_surface/product_surface": 78.2200745796212,
+          "review_mark/product_surface": 38.76113336967671,
+          "action_ink/product_surface": 78.2200745796212,
+          "sale_surface/review_mark": 47.59630144219074,
+          "action_ink/old_price": 27.252187977496124
+        },
+        "deutan_M50": {
+          "sale_surface/product_surface": 78.52931367626303,
+          "review_mark/product_surface": 37.5328509110962,
+          "action_ink/product_surface": 78.52931367626303,
+          "sale_surface/review_mark": 49.8347238006727,
+          "action_ink/old_price": 27.038129284281624
+        },
+        "protan_BRETTEL": {
+          "sale_surface/product_surface": 78.23287265589545,
+          "review_mark/product_surface": 38.62320607913472,
+          "action_ink/product_surface": 78.23287265589545,
+          "sale_surface/review_mark": 47.82565548287575,
+          "action_ink/old_price": 27.262293098310966
+        },
+        "deutan_BRETTEL": {
+          "sale_surface/product_surface": 78.50008020581207,
+          "review_mark/product_surface": 37.77548545166241,
+          "action_ink/product_surface": 78.50008020581207,
+          "sale_surface/review_mark": 49.764273712891104,
+          "action_ink/old_price": 27.052773474693307
+        }
+      },
+      "fidelity_delta_e00": 1.680427885270312,
+      "critical_failures": [],
+      "extended_critical_failures": {
+        "protan_M100": [],
+        "deutan_M100": [],
+        "normal": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "annotated_wcag_failures": [],
+      "wcag": {
+        "hero-title": {
+          "minimum_observed": 15.426285095510265,
+          "required": 3,
+          "samples": 1,
+          "passes": true
+        },
+        "hero-subtitle": {
+          "minimum_observed": 4.9401104641470726,
+          "required": 4.5,
+          "samples": 1,
+          "passes": true
+        },
+        "footer": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 1,
+          "passes": true
+        },
+        "product-title-price": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 16,
+          "passes": true
+        },
+        "struck-price": {
+          "minimum_observed": 4.689301797380369,
+          "required": 4.5,
+          "samples": 4,
+          "passes": true
+        },
+        "product-action": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 8,
+          "passes": true
+        },
+        "rating-stars": {
+          "minimum_observed": 3.146792957355418,
+          "required": 3,
+          "samples": 4,
+          "passes": true
+        },
+        "sale-label": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 4,
+          "passes": true
+        }
+      },
+      "feasible": true,
+      "encoded": [
+        100,
+        1680428,
+        64704
+      ],
+      "outside_domain_roles": [],
+      "domain_membership": {
+        "8": true,
+        "16": true
+      },
+      "full_modeled_mW_per_pixel": 0.0020112611286167334,
+      "render_path": "renders/shop/saved-8-minimum_deviation.png",
+      "structure_preserved": true,
+      "baseline_runtime_s": null,
+      "render_evaluation_s": 0.3470645420020446,
+      "repair": {},
+      "accepted_render_reused_for_comparison": "experiments/phase4d_real_interfaces/results/renders/shop/k8-minimum_deviation.png"
+    },
+    {
+      "interface": "shop",
+      "instance": "shop-8",
+      "method": "saved",
+      "category": "maximum_separation",
+      "k": 8,
+      "comparison_setting": "candidate_domain",
+      "palette": {
+        "canvas": "#ffffff",
+        "product_surface": "#ffffff",
+        "hero_surface": "#212529",
+        "hero_ink": "#ffffff",
+        "product_ink": "#212529",
+        "action_ink": "#000000",
+        "sale_surface": "#212529",
+        "sale_ink": "#ffffff",
+        "review_mark": "#b88a00",
+        "old_price": "#6c757d"
+      },
+      "primary_worst_delta_e00": 34.297309744008075,
+      "extended_worst_delta_e00": 34.297309744008075,
+      "scenario_separation": {
+        "protan_M100": 36.07140696025712,
+        "deutan_M100": 35.496315714629986,
+        "normal": 35.757385906377124,
+        "tritan_BRETTEL": 34.297309744008075,
+        "protan_M80": 35.9948093285605,
+        "deutan_M80": 35.53245574409419,
+        "protan_M50": 35.88306611493753,
+        "deutan_M50": 35.590330072504464,
+        "protan_BRETTEL": 35.87986807421953,
+        "deutan_BRETTEL": 35.6276524375298
+      },
+      "pair_scenario_separation": {
+        "protan_M100": {
+          "sale_surface/product_surface": 78.03782836122612,
+          "review_mark/product_surface": 39.48850694802631,
+          "action_ink/product_surface": 100.00000073400935,
+          "sale_surface/review_mark": 46.38456338877337,
+          "action_ink/old_price": 36.07140696025712
+        },
+        "deutan_M100": {
+          "sale_surface/product_surface": 78.65169880177113,
+          "review_mark/product_surface": 36.954872939256774,
+          "action_ink/product_surface": 99.99997308797205,
+          "sale_surface/review_mark": 50.786826764569895,
+          "action_ink/old_price": 35.496315714629986
+        },
+        "normal": {
+          "sale_surface/product_surface": 78.41559914076083,
+          "review_mark/product_surface": 38.1895804435453,
+          "action_ink/product_surface": 100.00000073400935,
+          "sale_surface/review_mark": 49.57421623813967,
+          "action_ink/old_price": 35.757385906377124
+        },
+        "tritan_BRETTEL": {
+          "sale_surface/product_surface": 78.39226258032372,
+          "review_mark/product_surface": 34.297309744008075,
+          "action_ink/product_surface": 100.00000073400935,
+          "sale_surface/review_mark": 44.80350148991012,
+          "action_ink/old_price": 35.720656888049724
+        },
+        "protan_M80": {
+          "sale_surface/product_surface": 78.10979399706297,
+          "review_mark/product_surface": 39.18731491829612,
+          "action_ink/product_surface": 99.99999250661925,
+          "sale_surface/review_mark": 46.86963098622098,
+          "action_ink/old_price": 35.9948093285605
+        },
+        "deutan_M80": {
+          "sale_surface/product_surface": 78.60241882123401,
+          "review_mark/product_surface": 37.183325926633046,
+          "action_ink/product_surface": 99.99999250661925,
+          "sale_surface/review_mark": 50.41457709443491,
+          "action_ink/old_price": 35.53245574409419
+        },
+        "protan_M50": {
+          "sale_surface/product_surface": 78.2200745796212,
+          "review_mark/product_surface": 38.76113336967671,
+          "action_ink/product_surface": 100.00000073400935,
+          "sale_surface/review_mark": 47.59630144219074,
+          "action_ink/old_price": 35.88306611493753
+        },
+        "deutan_M50": {
+          "sale_surface/product_surface": 78.52931367626303,
+          "review_mark/product_surface": 37.5328509110962,
+          "action_ink/product_surface": 100.00000073400935,
+          "sale_surface/review_mark": 49.8347238006727,
+          "action_ink/old_price": 35.590330072504464
+        },
+        "protan_BRETTEL": {
+          "sale_surface/product_surface": 78.23287265589545,
+          "review_mark/product_surface": 38.62320607913472,
+          "action_ink/product_surface": 100.00000024361813,
+          "sale_surface/review_mark": 47.82565548287575,
+          "action_ink/old_price": 35.87986807421953
+        },
+        "deutan_BRETTEL": {
+          "sale_surface/product_surface": 78.50008020581207,
+          "review_mark/product_surface": 37.77548545166241,
+          "action_ink/product_surface": 100.00000073400935,
+          "sale_surface/review_mark": 49.764273712891104,
+          "action_ink/old_price": 35.6276524375298
+        }
+      },
+      "fidelity_delta_e00": 2.6176055454372884,
+      "critical_failures": [],
+      "extended_critical_failures": {
+        "protan_M100": [],
+        "deutan_M100": [],
+        "normal": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "annotated_wcag_failures": [],
+      "wcag": {
+        "hero-title": {
+          "minimum_observed": 15.426285095510265,
+          "required": 3,
+          "samples": 1,
+          "passes": true
+        },
+        "hero-subtitle": {
+          "minimum_observed": 4.9401104641470726,
+          "required": 4.5,
+          "samples": 1,
+          "passes": true
+        },
+        "footer": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 1,
+          "passes": true
+        },
+        "product-title-price": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 16,
+          "passes": true
+        },
+        "struck-price": {
+          "minimum_observed": 4.689301797380369,
+          "required": 4.5,
+          "samples": 4,
+          "passes": true
+        },
+        "product-action": {
+          "minimum_observed": 21.0,
+          "required": 4.5,
+          "samples": 8,
+          "passes": true
+        },
+        "rating-stars": {
+          "minimum_observed": 3.146792957355418,
+          "required": 3,
+          "samples": 4,
+          "passes": true
+        },
+        "sale-label": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 4,
+          "passes": true
+        }
+      },
+      "feasible": true,
+      "encoded": [
+        123,
+        2617606,
+        64701
+      ],
+      "outside_domain_roles": [],
+      "domain_membership": {
+        "8": true,
+        "16": true
+      },
+      "full_modeled_mW_per_pixel": 0.002010923989924153,
+      "render_path": "renders/shop/saved-8-maximum_separation.png",
+      "structure_preserved": true,
+      "baseline_runtime_s": null,
+      "render_evaluation_s": 0.3093587499897694,
+      "repair": {},
+      "accepted_render_reused_for_comparison": "experiments/phase4d_real_interfaces/results/renders/shop/k8-maximum_separation.png"
+    },
+    {
+      "interface": "shop",
+      "instance": "shop-8",
+      "method": "saved",
+      "category": "minimum_modeled_power",
+      "k": 8,
+      "comparison_setting": "candidate_domain",
+      "palette": {
+        "canvas": "#000000",
+        "product_surface": "#000000",
+        "hero_surface": "#000000",
+        "hero_ink": "#999999",
+        "product_ink": "#8e99a4",
+        "action_ink": "#8e99a4",
+        "sale_surface": "#000000",
+        "sale_ink": "#999999",
+        "review_mark": "#7a5c00",
+        "old_price": "#bbc0c4"
+      },
+      "primary_worst_delta_e00": 0.0,
+      "extended_worst_delta_e00": 0.0,
+      "scenario_separation": {
+        "protan_M100": 0.0,
+        "deutan_M100": 0.0,
+        "normal": 0.0,
+        "tritan_BRETTEL": 0.0,
+        "protan_M80": 0.0,
+        "deutan_M80": 0.0,
+        "protan_M50": 0.0,
+        "deutan_M50": 0.0,
+        "protan_BRETTEL": 0.0,
+        "deutan_BRETTEL": 0.0
+      },
+      "pair_scenario_separation": {
+        "protan_M100": {
+          "sale_surface/product_surface": 0.0,
+          "review_mark/product_surface": 35.15738961280613,
+          "action_ink/product_surface": 50.19712759652563,
+          "sale_surface/review_mark": 35.15738961280613,
+          "action_ink/old_price": 11.664505520405713
+        },
+        "deutan_M100": {
+          "sale_surface/product_surface": 0.0,
+          "review_mark/product_surface": 37.2892459785074,
+          "action_ink/product_surface": 49.34449173403133,
+          "sale_surface/review_mark": 37.2892459785074,
+          "action_ink/old_price": 12.216525425419738
+        },
+        "normal": {
+          "sale_surface/product_surface": 0.0,
+          "review_mark/product_surface": 36.73737739429923,
+          "action_ink/product_surface": 49.692318591717736,
+          "sale_surface/review_mark": 36.73737739429923,
+          "action_ink/old_price": 11.989004360593922
+        },
+        "tritan_BRETTEL": {
+          "sale_surface/product_surface": 0.0,
+          "review_mark/product_surface": 32.96629516458788,
+          "action_ink/product_surface": 49.64048002597916,
+          "sale_surface/review_mark": 32.96629516458788,
+          "action_ink/old_price": 11.826463187773523
+        },
+        "protan_M80": {
+          "sale_surface/product_surface": 0.0,
+          "review_mark/product_surface": 35.45195777547676,
+          "action_ink/product_surface": 50.087255521173915,
+          "sale_surface/review_mark": 35.45195777547676,
+          "action_ink/old_price": 11.722138916707097
+        },
+        "deutan_M80": {
+          "sale_surface/product_surface": 0.0,
+          "review_mark/product_surface": 37.16732704426782,
+          "action_ink/product_surface": 49.40249210276285,
+          "sale_surface/review_mark": 37.16732704426782,
+          "action_ink/old_price": 12.165089601390777
+        },
+        "protan_M50": {
+          "sale_surface/product_surface": 0.0,
+          "review_mark/product_surface": 35.90378182791032,
+          "action_ink/product_surface": 49.923272607077855,
+          "sale_surface/review_mark": 35.90378182791032,
+          "action_ink/old_price": 11.81112599782748
+        },
+        "deutan_M50": {
+          "sale_surface/product_surface": 0.0,
+          "review_mark/product_surface": 36.98707105986386,
+          "action_ink/product_surface": 49.49148572511907,
+          "sale_surface/review_mark": 36.98707105986386,
+          "action_ink/old_price": 12.08849836510376
+        },
+        "protan_BRETTEL": {
+          "sale_surface/product_surface": 0.0,
+          "review_mark/product_surface": 36.03260240493483,
+          "action_ink/product_surface": 49.89773236230561,
+          "sale_surface/review_mark": 36.03260240493483,
+          "action_ink/old_price": 11.834607213042688
+        },
+        "deutan_BRETTEL": {
+          "sale_surface/product_surface": 0.0,
+          "review_mark/product_surface": 36.921182342282606,
+          "action_ink/product_surface": 49.55017496898789,
+          "sale_surface/review_mark": 36.921182342282606,
+          "action_ink/old_price": 12.066262042340098
+        }
+      },
+      "fidelity_delta_e00": 41.27931512461704,
+      "critical_failures": [],
+      "extended_critical_failures": {
+        "protan_M100": [],
+        "deutan_M100": [],
+        "normal": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "annotated_wcag_failures": [],
+      "wcag": {
+        "hero-title": {
+          "minimum_observed": 7.3709355625018365,
+          "required": 3,
+          "samples": 1,
+          "passes": true
+        },
+        "hero-subtitle": {
+          "minimum_observed": 5.280822809644651,
+          "required": 4.5,
+          "samples": 1,
+          "passes": true
+        },
+        "footer": {
+          "minimum_observed": 7.3709355625018365,
+          "required": 4.5,
+          "samples": 1,
+          "passes": true
+        },
+        "product-title-price": {
+          "minimum_observed": 7.242716932293541,
+          "required": 4.5,
+          "samples": 16,
+          "passes": true
+        },
+        "struck-price": {
+          "minimum_observed": 11.4499183168781,
+          "required": 4.5,
+          "samples": 4,
+          "passes": true
+        },
+        "product-action": {
+          "minimum_observed": 7.242716932293541,
+          "required": 4.5,
+          "samples": 8,
+          "passes": true
+        },
+        "rating-stars": {
+          "minimum_observed": 3.3583734800387197,
+          "required": 3,
+          "samples": 4,
+          "passes": true
+        },
+        "sale-label": {
+          "minimum_observed": 7.3709355625018365,
+          "required": 4.5,
+          "samples": 4,
+          "passes": true
+        }
+      },
+      "feasible": true,
+      "encoded": [
+        0,
+        41279315,
+        21312
+      ],
+      "outside_domain_roles": [],
+      "domain_membership": {
+        "8": true,
+        "16": true
+      },
+      "full_modeled_mW_per_pixel": 0.0006435072634900119,
+      "render_path": "renders/shop/saved-8-minimum_modeled_power.png",
+      "structure_preserved": true,
+      "baseline_runtime_s": null,
+      "render_evaluation_s": 0.3007184169982793,
+      "repair": {},
+      "accepted_render_reused_for_comparison": "experiments/phase4d_real_interfaces/results/renders/shop/k8-minimum_modeled_power.png"
+    },
+    {
+      "interface": "shop",
+      "instance": "shop-8",
+      "method": "saved",
+      "category": "balanced",
+      "k": 8,
+      "comparison_setting": "candidate_domain",
+      "palette": {
+        "canvas": "#4c4c4c",
+        "product_surface": "#ffffff",
+        "hero_surface": "#212529",
+        "hero_ink": "#ffffff",
+        "product_ink": "#212529",
+        "action_ink": "#000000",
+        "sale_surface": "#212529",
+        "sale_ink": "#ffffff",
+        "review_mark": "#b88a00",
+        "old_price": "#6c757d"
+      },
+      "primary_worst_delta_e00": 34.297309744008075,
+      "extended_worst_delta_e00": 34.297309744008075,
+      "scenario_separation": {
+        "protan_M100": 36.07140696025712,
+        "deutan_M100": 35.496315714629986,
+        "normal": 35.757385906377124,
+        "tritan_BRETTEL": 34.297309744008075,
+        "protan_M80": 35.9948093285605,
+        "deutan_M80": 35.53245574409419,
+        "protan_M50": 35.88306611493753,
+        "deutan_M50": 35.590330072504464,
+        "protan_BRETTEL": 35.87986807421953,
+        "deutan_BRETTEL": 35.6276524375298
+      },
+      "pair_scenario_separation": {
+        "protan_M100": {
+          "sale_surface/product_surface": 78.03782836122612,
+          "review_mark/product_surface": 39.48850694802631,
+          "action_ink/product_surface": 100.00000073400935,
+          "sale_surface/review_mark": 46.38456338877337,
+          "action_ink/old_price": 36.07140696025712
+        },
+        "deutan_M100": {
+          "sale_surface/product_surface": 78.65169880177113,
+          "review_mark/product_surface": 36.954872939256774,
+          "action_ink/product_surface": 99.99997308797205,
+          "sale_surface/review_mark": 50.786826764569895,
+          "action_ink/old_price": 35.496315714629986
+        },
+        "normal": {
+          "sale_surface/product_surface": 78.41559914076083,
+          "review_mark/product_surface": 38.1895804435453,
+          "action_ink/product_surface": 100.00000073400935,
+          "sale_surface/review_mark": 49.57421623813967,
+          "action_ink/old_price": 35.757385906377124
+        },
+        "tritan_BRETTEL": {
+          "sale_surface/product_surface": 78.39226258032372,
+          "review_mark/product_surface": 34.297309744008075,
+          "action_ink/product_surface": 100.00000073400935,
+          "sale_surface/review_mark": 44.80350148991012,
+          "action_ink/old_price": 35.720656888049724
+        },
+        "protan_M80": {
+          "sale_surface/product_surface": 78.10979399706297,
+          "review_mark/product_surface": 39.18731491829612,
+          "action_ink/product_surface": 99.99999250661925,
+          "sale_surface/review_mark": 46.86963098622098,
+          "action_ink/old_price": 35.9948093285605
+        },
+        "deutan_M80": {
+          "sale_surface/product_surface": 78.60241882123401,
+          "review_mark/product_surface": 37.183325926633046,
+          "action_ink/product_surface": 99.99999250661925,
+          "sale_surface/review_mark": 50.41457709443491,
+          "action_ink/old_price": 35.53245574409419
+        },
+        "protan_M50": {
+          "sale_surface/product_surface": 78.2200745796212,
+          "review_mark/product_surface": 38.76113336967671,
+          "action_ink/product_surface": 100.00000073400935,
+          "sale_surface/review_mark": 47.59630144219074,
+          "action_ink/old_price": 35.88306611493753
+        },
+        "deutan_M50": {
+          "sale_surface/product_surface": 78.52931367626303,
+          "review_mark/product_surface": 37.5328509110962,
+          "action_ink/product_surface": 100.00000073400935,
+          "sale_surface/review_mark": 49.8347238006727,
+          "action_ink/old_price": 35.590330072504464
+        },
+        "protan_BRETTEL": {
+          "sale_surface/product_surface": 78.23287265589545,
+          "review_mark/product_surface": 38.62320607913472,
+          "action_ink/product_surface": 100.00000024361813,
+          "sale_surface/review_mark": 47.82565548287575,
+          "action_ink/old_price": 35.87986807421953
+        },
+        "deutan_BRETTEL": {
+          "sale_surface/product_surface": 78.50008020581207,
+          "review_mark/product_surface": 37.77548545166241,
+          "action_ink/product_surface": 100.00000073400935,
+          "sale_surface/review_mark": 49.764273712891104,
+          "action_ink/old_price": 35.6276524375298
+        }
+      },
+      "fidelity_delta_e00": 8.104063213742759,
+      "critical_failures": [],
+      "extended_critical_failures": {
+        "protan_M100": [],
+        "deutan_M100": [],
+        "normal": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "annotated_wcag_failures": [],
+      "wcag": {
+        "hero-title": {
+          "minimum_observed": 15.426285095510265,
+          "required": 3,
+          "samples": 1,
+          "passes": true
+        },
+        "hero-subtitle": {
+          "minimum_observed": 4.9401104641470726,
+          "required": 4.5,
+          "samples": 1,
+          "passes": true
+        },
+        "footer": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 1,
+          "passes": true
+        },
+        "product-title-price": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 16,
+          "passes": true
+        },
+        "struck-price": {
+          "minimum_observed": 4.689301797380369,
+          "required": 4.5,
+          "samples": 4,
+          "passes": true
+        },
+        "product-action": {
+          "minimum_observed": 21.0,
+          "required": 4.5,
+          "samples": 8,
+          "passes": true
+        },
+        "rating-stars": {
+          "minimum_observed": 3.146792957355418,
+          "required": 3,
+          "samples": 4,
+          "passes": true
+        },
+        "sale-label": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 4,
+          "passes": true
+        }
+      },
+      "feasible": true,
+      "encoded": [
+        123,
+        8104064,
+        37978
+      ],
+      "outside_domain_roles": [],
+      "domain_membership": {
+        "8": true,
+        "16": true
+      },
+      "full_modeled_mW_per_pixel": 0.0011799924469893435,
+      "render_path": "renders/shop/saved-8-balanced.png",
+      "structure_preserved": true,
+      "baseline_runtime_s": null,
+      "render_evaluation_s": 0.3052234579954529,
+      "repair": {},
+      "accepted_render_reused_for_comparison": "experiments/phase4d_real_interfaces/results/renders/shop/k8-balanced.png"
+    },
+    {
+      "interface": "shop",
+      "instance": "shop-16",
+      "method": "saved",
+      "category": "minimum_deviation",
+      "k": 16,
+      "comparison_setting": "candidate_domain",
+      "palette": {
+        "canvas": "#ffffff",
+        "product_surface": "#ffffff",
+        "hero_surface": "#212529",
+        "hero_ink": "#ffffff",
+        "product_ink": "#212529",
+        "action_ink": "#212529",
+        "sale_surface": "#212529",
+        "sale_ink": "#ffffff",
+        "review_mark": "#b88a00",
+        "old_price": "#6c757d"
+      },
+      "primary_worst_delta_e00": 26.95940673643932,
+      "extended_worst_delta_e00": 26.95940673643932,
+      "scenario_separation": {
+        "protan_M100": 27.382681428632193,
+        "deutan_M100": 26.95940673643932,
+        "normal": 27.141122534166094,
+        "tritan_BRETTEL": 27.142243502475964,
+        "protan_M80": 27.330146937437974,
+        "deutan_M80": 26.990340652887248,
+        "protan_M50": 27.252187977496124,
+        "deutan_M50": 27.038129284281624,
+        "protan_BRETTEL": 27.262293098310966,
+        "deutan_BRETTEL": 27.052773474693307
+      },
+      "pair_scenario_separation": {
+        "protan_M100": {
+          "sale_surface/product_surface": 78.03782836122612,
+          "review_mark/product_surface": 39.48850694802631,
+          "action_ink/product_surface": 78.03782836122612,
+          "sale_surface/review_mark": 46.38456338877337,
+          "action_ink/old_price": 27.382681428632193
+        },
+        "deutan_M100": {
+          "sale_surface/product_surface": 78.65169880177113,
+          "review_mark/product_surface": 36.954872939256774,
+          "action_ink/product_surface": 78.65169880177113,
+          "sale_surface/review_mark": 50.786826764569895,
+          "action_ink/old_price": 26.95940673643932
+        },
+        "normal": {
+          "sale_surface/product_surface": 78.41559914076083,
+          "review_mark/product_surface": 38.1895804435453,
+          "action_ink/product_surface": 78.41559914076083,
+          "sale_surface/review_mark": 49.57421623813967,
+          "action_ink/old_price": 27.141122534166094
+        },
+        "tritan_BRETTEL": {
+          "sale_surface/product_surface": 78.39226258032372,
+          "review_mark/product_surface": 34.297309744008075,
+          "action_ink/product_surface": 78.39226258032372,
+          "sale_surface/review_mark": 44.80350148991012,
+          "action_ink/old_price": 27.142243502475964
+        },
+        "protan_M80": {
+          "sale_surface/product_surface": 78.10979399706297,
+          "review_mark/product_surface": 39.18731491829612,
+          "action_ink/product_surface": 78.10979399706297,
+          "sale_surface/review_mark": 46.86963098622098,
+          "action_ink/old_price": 27.330146937437974
+        },
+        "deutan_M80": {
+          "sale_surface/product_surface": 78.60241882123401,
+          "review_mark/product_surface": 37.183325926633046,
+          "action_ink/product_surface": 78.60241882123401,
+          "sale_surface/review_mark": 50.41457709443491,
+          "action_ink/old_price": 26.990340652887248
+        },
+        "protan_M50": {
+          "sale_surface/product_surface": 78.2200745796212,
+          "review_mark/product_surface": 38.76113336967671,
+          "action_ink/product_surface": 78.2200745796212,
+          "sale_surface/review_mark": 47.59630144219074,
+          "action_ink/old_price": 27.252187977496124
+        },
+        "deutan_M50": {
+          "sale_surface/product_surface": 78.52931367626303,
+          "review_mark/product_surface": 37.5328509110962,
+          "action_ink/product_surface": 78.52931367626303,
+          "sale_surface/review_mark": 49.8347238006727,
+          "action_ink/old_price": 27.038129284281624
+        },
+        "protan_BRETTEL": {
+          "sale_surface/product_surface": 78.23287265589545,
+          "review_mark/product_surface": 38.62320607913472,
+          "action_ink/product_surface": 78.23287265589545,
+          "sale_surface/review_mark": 47.82565548287575,
+          "action_ink/old_price": 27.262293098310966
+        },
+        "deutan_BRETTEL": {
+          "sale_surface/product_surface": 78.50008020581207,
+          "review_mark/product_surface": 37.77548545166241,
+          "action_ink/product_surface": 78.50008020581207,
+          "sale_surface/review_mark": 49.764273712891104,
+          "action_ink/old_price": 27.052773474693307
+        }
+      },
+      "fidelity_delta_e00": 1.680427885270312,
+      "critical_failures": [],
+      "extended_critical_failures": {
+        "protan_M100": [],
+        "deutan_M100": [],
+        "normal": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "annotated_wcag_failures": [],
+      "wcag": {
+        "hero-title": {
+          "minimum_observed": 15.426285095510265,
+          "required": 3,
+          "samples": 1,
+          "passes": true
+        },
+        "hero-subtitle": {
+          "minimum_observed": 4.9401104641470726,
+          "required": 4.5,
+          "samples": 1,
+          "passes": true
+        },
+        "footer": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 1,
+          "passes": true
+        },
+        "product-title-price": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 16,
+          "passes": true
+        },
+        "struck-price": {
+          "minimum_observed": 4.689301797380369,
+          "required": 4.5,
+          "samples": 4,
+          "passes": true
+        },
+        "product-action": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 8,
+          "passes": true
+        },
+        "rating-stars": {
+          "minimum_observed": 3.146792957355418,
+          "required": 3,
+          "samples": 4,
+          "passes": true
+        },
+        "sale-label": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 4,
+          "passes": true
+        }
+      },
+      "feasible": true,
+      "encoded": [
+        430,
+        1680428,
+        64704
+      ],
+      "outside_domain_roles": [],
+      "domain_membership": {
+        "8": true,
+        "16": true
+      },
+      "full_modeled_mW_per_pixel": 0.0020112611286167334,
+      "render_path": "renders/shop/saved-16-minimum_deviation.png",
+      "structure_preserved": true,
+      "baseline_runtime_s": null,
+      "render_evaluation_s": 0.29911691599409096,
+      "repair": {},
+      "accepted_render_reused_for_comparison": "experiments/phase4d_real_interfaces/results/renders/shop/k16-minimum_deviation.png"
+    },
+    {
+      "interface": "shop",
+      "instance": "shop-16",
+      "method": "saved",
+      "category": "maximum_separation",
+      "k": 16,
+      "comparison_setting": "candidate_domain",
+      "palette": {
+        "canvas": "#ffffff",
+        "product_surface": "#ffffff",
+        "hero_surface": "#212529",
+        "hero_ink": "#ffffff",
+        "product_ink": "#212529",
+        "action_ink": "#000000",
+        "sale_surface": "#212529",
+        "sale_ink": "#ffffff",
+        "review_mark": "#997300",
+        "old_price": "#6c757d"
+      },
+      "primary_worst_delta_e00": 35.496315714629986,
+      "extended_worst_delta_e00": 35.496315714629986,
+      "scenario_separation": {
+        "protan_M100": 36.07140696025712,
+        "deutan_M100": 35.496315714629986,
+        "normal": 35.757385906377124,
+        "tritan_BRETTEL": 35.720656888049724,
+        "protan_M80": 35.9948093285605,
+        "deutan_M80": 35.53245574409419,
+        "protan_M50": 35.88306611493753,
+        "deutan_M50": 35.590330072504464,
+        "protan_BRETTEL": 35.87986807421953,
+        "deutan_BRETTEL": 35.6276524375298
+      },
+      "pair_scenario_separation": {
+        "protan_M100": {
+          "sale_surface/product_surface": 78.03782836122612,
+          "review_mark/product_surface": 45.22181863384779,
+          "action_ink/product_surface": 100.00000073400935,
+          "sale_surface/review_mark": 38.69180712804727,
+          "action_ink/old_price": 36.07140696025712
+        },
+        "deutan_M100": {
+          "sale_surface/product_surface": 78.65169880177113,
+          "review_mark/product_surface": 42.449116310956065,
+          "action_ink/product_surface": 99.99997308797205,
+          "sale_surface/review_mark": 41.93449501859149,
+          "action_ink/old_price": 35.496315714629986
+        },
+        "normal": {
+          "sale_surface/product_surface": 78.41559914076083,
+          "review_mark/product_surface": 43.72983806316775,
+          "action_ink/product_surface": 100.00000073400935,
+          "sale_surface/review_mark": 41.22094594145587,
+          "action_ink/old_price": 35.757385906377124
+        },
+        "tritan_BRETTEL": {
+          "sale_surface/product_surface": 78.39226258032372,
+          "review_mark/product_surface": 40.608896814942554,
+          "action_ink/product_surface": 100.00000073400935,
+          "sale_surface/review_mark": 36.21357585062948,
+          "action_ink/old_price": 35.720656888049724
+        },
+        "protan_M80": {
+          "sale_surface/product_surface": 78.10979399706297,
+          "review_mark/product_surface": 44.889232021785915,
+          "action_ink/product_surface": 99.99999250661925,
+          "sale_surface/review_mark": 39.032548022947964,
+          "action_ink/old_price": 35.9948093285605
+        },
+        "deutan_M80": {
+          "sale_surface/product_surface": 78.60241882123401,
+          "review_mark/product_surface": 42.68931113808967,
+          "action_ink/product_surface": 99.99999250661925,
+          "sale_surface/review_mark": 41.65073622388421,
+          "action_ink/old_price": 35.53245574409419
+        },
+        "protan_M50": {
+          "sale_surface/product_surface": 78.2200745796212,
+          "review_mark/product_surface": 44.41125744474765,
+          "action_ink/product_surface": 100.00000073400935,
+          "sale_surface/review_mark": 39.5414387556283,
+          "action_ink/old_price": 35.88306611493753
+        },
+        "deutan_M50": {
+          "sale_surface/product_surface": 78.52931367626303,
+          "review_mark/product_surface": 43.055535446447465,
+          "action_ink/product_surface": 100.00000073400935,
+          "sale_surface/review_mark": 41.201522809044725,
+          "action_ink/old_price": 35.590330072504464
+        },
+        "protan_BRETTEL": {
+          "sale_surface/product_surface": 78.23287265589545,
+          "review_mark/product_surface": 44.24726789138251,
+          "action_ink/product_surface": 100.00000024361813,
+          "sale_surface/review_mark": 39.75386097929894,
+          "action_ink/old_price": 35.87986807421953
+        },
+        "deutan_BRETTEL": {
+          "sale_surface/product_surface": 78.50008020581207,
+          "review_mark/product_surface": 43.31612773433899,
+          "action_ink/product_surface": 100.00000073400935,
+          "sale_surface/review_mark": 41.22540971732199,
+          "action_ink/old_price": 35.6276524375298
+        }
+      },
+      "fidelity_delta_e00": 3.5108249737891626,
+      "critical_failures": [],
+      "extended_critical_failures": {
+        "protan_M100": [],
+        "deutan_M100": [],
+        "normal": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "annotated_wcag_failures": [],
+      "wcag": {
+        "hero-title": {
+          "minimum_observed": 15.426285095510265,
+          "required": 3,
+          "samples": 1,
+          "passes": true
+        },
+        "hero-subtitle": {
+          "minimum_observed": 4.9401104641470726,
+          "required": 4.5,
+          "samples": 1,
+          "passes": true
+        },
+        "footer": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 1,
+          "passes": true
+        },
+        "product-title-price": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 16,
+          "passes": true
+        },
+        "struck-price": {
+          "minimum_observed": 4.689301797380369,
+          "required": 4.5,
+          "samples": 4,
+          "passes": true
+        },
+        "product-action": {
+          "minimum_observed": 21.0,
+          "required": 4.5,
+          "samples": 8,
+          "passes": true
+        },
+        "rating-stars": {
+          "minimum_observed": 4.368852291704684,
+          "required": 3,
+          "samples": 4,
+          "passes": true
+        },
+        "sale-label": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 4,
+          "passes": true
+        }
+      },
+      "feasible": true,
+      "encoded": [
+        573,
+        3510825,
+        64698
+      ],
+      "outside_domain_roles": [],
+      "domain_membership": {
+        "8": false,
+        "16": true
+      },
+      "full_modeled_mW_per_pixel": 0.0020107670153898666,
+      "render_path": "renders/shop/saved-16-maximum_separation.png",
+      "structure_preserved": true,
+      "baseline_runtime_s": null,
+      "render_evaluation_s": 0.2936791669926606,
+      "repair": {},
+      "accepted_render_reused_for_comparison": "experiments/phase4d_real_interfaces/results/renders/shop/k16-maximum_separation.png"
+    },
+    {
+      "interface": "shop",
+      "instance": "shop-16",
+      "method": "saved",
+      "category": "minimum_modeled_power",
+      "k": 16,
+      "comparison_setting": "candidate_domain",
+      "palette": {
+        "canvas": "#000000",
+        "product_surface": "#000000",
+        "hero_surface": "#000000",
+        "hero_ink": "#878787",
+        "product_ink": "#7a8794",
+        "action_ink": "#7a8794",
+        "sale_surface": "#000000",
+        "sale_ink": "#878787",
+        "review_mark": "#7a5c00",
+        "old_price": "#9299a0"
+      },
+      "primary_worst_delta_e00": 0.0,
+      "extended_worst_delta_e00": 0.0,
+      "scenario_separation": {
+        "protan_M100": 0.0,
+        "deutan_M100": 0.0,
+        "normal": 0.0,
+        "tritan_BRETTEL": 0.0,
+        "protan_M80": 0.0,
+        "deutan_M80": 0.0,
+        "protan_M50": 0.0,
+        "deutan_M50": 0.0,
+        "protan_BRETTEL": 0.0,
+        "deutan_BRETTEL": 0.0
+      },
+      "pair_scenario_separation": {
+        "protan_M100": {
+          "sale_surface/product_surface": 0.0,
+          "review_mark/product_surface": 35.15738961280613,
+          "action_ink/product_surface": 43.1916346397102,
+          "sale_surface/review_mark": 35.15738961280613,
+          "action_ink/old_price": 6.763048249510543
+        },
+        "deutan_M100": {
+          "sale_surface/product_surface": 0.0,
+          "review_mark/product_surface": 37.2892459785074,
+          "action_ink/product_surface": 42.295151384143196,
+          "sale_surface/review_mark": 37.2892459785074,
+          "action_ink/old_price": 7.36150831300181
+        },
+        "normal": {
+          "sale_surface/product_surface": 0.0,
+          "review_mark/product_surface": 36.73737739429923,
+          "action_ink/product_surface": 42.6637567028345,
+          "sale_surface/review_mark": 36.73737739429923,
+          "action_ink/old_price": 7.132134595626655
+        },
+        "tritan_BRETTEL": {
+          "sale_surface/product_surface": 0.0,
+          "review_mark/product_surface": 32.96629516458788,
+          "action_ink/product_surface": 42.57757381996964,
+          "sale_surface/review_mark": 32.96629516458788,
+          "action_ink/old_price": 7.015408416520126
+        },
+        "protan_M80": {
+          "sale_surface/product_surface": 0.0,
+          "review_mark/product_surface": 35.45195777547676,
+          "action_ink/product_surface": 43.07262992772876,
+          "sale_surface/review_mark": 35.45195777547676,
+          "action_ink/old_price": 6.822465322531002
+        },
+        "deutan_M80": {
+          "sale_surface/product_surface": 0.0,
+          "review_mark/product_surface": 37.16732704426782,
+          "action_ink/product_surface": 42.352262417945504,
+          "sale_surface/review_mark": 37.16732704426782,
+          "action_ink/old_price": 7.302786275369227
+        },
+        "protan_M50": {
+          "sale_surface/product_surface": 0.0,
+          "review_mark/product_surface": 35.90378182791032,
+          "action_ink/product_surface": 42.89577593243578,
+          "sale_surface/review_mark": 35.90378182791032,
+          "action_ink/old_price": 6.916342405786966
+        },
+        "deutan_M50": {
+          "sale_surface/product_surface": 0.0,
+          "review_mark/product_surface": 36.98707105986386,
+          "action_ink/product_surface": 42.44070360285419,
+          "sale_surface/review_mark": 36.98707105986386,
+          "action_ink/old_price": 7.21656893071759
+        },
+        "protan_BRETTEL": {
+          "sale_surface/product_surface": 0.0,
+          "review_mark/product_surface": 36.03260240493483,
+          "action_ink/product_surface": 42.858094381459,
+          "sale_surface/review_mark": 36.03260240493483,
+          "action_ink/old_price": 6.932115326592636
+        },
+        "deutan_BRETTEL": {
+          "sale_surface/product_surface": 0.0,
+          "review_mark/product_surface": 36.921182342282606,
+          "action_ink/product_surface": 42.51344921538747,
+          "sale_surface/review_mark": 36.921182342282606,
+          "action_ink/old_price": 7.2026871898489215
+        }
+      },
+      "fidelity_delta_e00": 39.83314502704367,
+      "critical_failures": [],
+      "extended_critical_failures": {
+        "protan_M100": [],
+        "deutan_M100": [],
+        "normal": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "annotated_wcag_failures": [],
+      "wcag": {
+        "hero-title": {
+          "minimum_observed": 5.845622449311096,
+          "required": 3,
+          "samples": 1,
+          "passes": true
+        },
+        "hero-subtitle": {
+          "minimum_observed": 5.280822809644651,
+          "required": 4.5,
+          "samples": 1,
+          "passes": true
+        },
+        "footer": {
+          "minimum_observed": 5.845622449311096,
+          "required": 4.5,
+          "samples": 1,
+          "passes": true
+        },
+        "product-title-price": {
+          "minimum_observed": 5.720727853817651,
+          "required": 4.5,
+          "samples": 16,
+          "passes": true
+        },
+        "struck-price": {
+          "minimum_observed": 7.286304629994801,
+          "required": 4.5,
+          "samples": 4,
+          "passes": true
+        },
+        "product-action": {
+          "minimum_observed": 5.720727853817651,
+          "required": 4.5,
+          "samples": 8,
+          "passes": true
+        },
+        "rating-stars": {
+          "minimum_observed": 3.3583734800387197,
+          "required": 3,
+          "samples": 4,
+          "passes": true
+        },
+        "sale-label": {
+          "minimum_observed": 5.845622449311096,
+          "required": 4.5,
+          "samples": 4,
+          "passes": true
+        }
+      },
+      "feasible": true,
+      "encoded": [
+        0,
+        39833146,
+        21246
+      ],
+      "outside_domain_roles": [],
+      "domain_membership": {
+        "8": false,
+        "16": true
+      },
+      "full_modeled_mW_per_pixel": 0.0006406433449370131,
+      "render_path": "renders/shop/saved-16-minimum_modeled_power.png",
+      "structure_preserved": true,
+      "baseline_runtime_s": null,
+      "render_evaluation_s": 0.30801824999798555,
+      "repair": {},
+      "accepted_render_reused_for_comparison": "experiments/phase4d_real_interfaces/results/renders/shop/k16-minimum_modeled_power.png"
+    },
+    {
+      "interface": "shop",
+      "instance": "shop-16",
+      "method": "saved",
+      "category": "balanced",
+      "k": 16,
+      "comparison_setting": "candidate_domain",
+      "palette": {
+        "canvas": "#3b3b3b",
+        "product_surface": "#ffffff",
+        "hero_surface": "#212529",
+        "hero_ink": "#ffffff",
+        "product_ink": "#212529",
+        "action_ink": "#000000",
+        "sale_surface": "#212529",
+        "sale_ink": "#ffffff",
+        "review_mark": "#997300",
+        "old_price": "#6c757d"
+      },
+      "primary_worst_delta_e00": 35.496315714629986,
+      "extended_worst_delta_e00": 35.496315714629986,
+      "scenario_separation": {
+        "protan_M100": 36.07140696025712,
+        "deutan_M100": 35.496315714629986,
+        "normal": 35.757385906377124,
+        "tritan_BRETTEL": 35.720656888049724,
+        "protan_M80": 35.9948093285605,
+        "deutan_M80": 35.53245574409419,
+        "protan_M50": 35.88306611493753,
+        "deutan_M50": 35.590330072504464,
+        "protan_BRETTEL": 35.87986807421953,
+        "deutan_BRETTEL": 35.6276524375298
+      },
+      "pair_scenario_separation": {
+        "protan_M100": {
+          "sale_surface/product_surface": 78.03782836122612,
+          "review_mark/product_surface": 45.22181863384779,
+          "action_ink/product_surface": 100.00000073400935,
+          "sale_surface/review_mark": 38.69180712804727,
+          "action_ink/old_price": 36.07140696025712
+        },
+        "deutan_M100": {
+          "sale_surface/product_surface": 78.65169880177113,
+          "review_mark/product_surface": 42.449116310956065,
+          "action_ink/product_surface": 99.99997308797205,
+          "sale_surface/review_mark": 41.93449501859149,
+          "action_ink/old_price": 35.496315714629986
+        },
+        "normal": {
+          "sale_surface/product_surface": 78.41559914076083,
+          "review_mark/product_surface": 43.72983806316775,
+          "action_ink/product_surface": 100.00000073400935,
+          "sale_surface/review_mark": 41.22094594145587,
+          "action_ink/old_price": 35.757385906377124
+        },
+        "tritan_BRETTEL": {
+          "sale_surface/product_surface": 78.39226258032372,
+          "review_mark/product_surface": 40.608896814942554,
+          "action_ink/product_surface": 100.00000073400935,
+          "sale_surface/review_mark": 36.21357585062948,
+          "action_ink/old_price": 35.720656888049724
+        },
+        "protan_M80": {
+          "sale_surface/product_surface": 78.10979399706297,
+          "review_mark/product_surface": 44.889232021785915,
+          "action_ink/product_surface": 99.99999250661925,
+          "sale_surface/review_mark": 39.032548022947964,
+          "action_ink/old_price": 35.9948093285605
+        },
+        "deutan_M80": {
+          "sale_surface/product_surface": 78.60241882123401,
+          "review_mark/product_surface": 42.68931113808967,
+          "action_ink/product_surface": 99.99999250661925,
+          "sale_surface/review_mark": 41.65073622388421,
+          "action_ink/old_price": 35.53245574409419
+        },
+        "protan_M50": {
+          "sale_surface/product_surface": 78.2200745796212,
+          "review_mark/product_surface": 44.41125744474765,
+          "action_ink/product_surface": 100.00000073400935,
+          "sale_surface/review_mark": 39.5414387556283,
+          "action_ink/old_price": 35.88306611493753
+        },
+        "deutan_M50": {
+          "sale_surface/product_surface": 78.52931367626303,
+          "review_mark/product_surface": 43.055535446447465,
+          "action_ink/product_surface": 100.00000073400935,
+          "sale_surface/review_mark": 41.201522809044725,
+          "action_ink/old_price": 35.590330072504464
+        },
+        "protan_BRETTEL": {
+          "sale_surface/product_surface": 78.23287265589545,
+          "review_mark/product_surface": 44.24726789138251,
+          "action_ink/product_surface": 100.00000024361813,
+          "sale_surface/review_mark": 39.75386097929894,
+          "action_ink/old_price": 35.87986807421953
+        },
+        "deutan_BRETTEL": {
+          "sale_surface/product_surface": 78.50008020581207,
+          "review_mark/product_surface": 43.31612773433899,
+          "action_ink/product_surface": 100.00000073400935,
+          "sale_surface/review_mark": 41.22540971732199,
+          "action_ink/old_price": 35.6276524375298
+        }
+      },
+      "fidelity_delta_e00": 9.902086236225824,
+      "critical_failures": [],
+      "extended_critical_failures": {
+        "protan_M100": [],
+        "deutan_M100": [],
+        "normal": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "annotated_wcag_failures": [],
+      "wcag": {
+        "hero-title": {
+          "minimum_observed": 15.426285095510265,
+          "required": 3,
+          "samples": 1,
+          "passes": true
+        },
+        "hero-subtitle": {
+          "minimum_observed": 4.9401104641470726,
+          "required": 4.5,
+          "samples": 1,
+          "passes": true
+        },
+        "footer": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 1,
+          "passes": true
+        },
+        "product-title-price": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 16,
+          "passes": true
+        },
+        "struck-price": {
+          "minimum_observed": 4.689301797380369,
+          "required": 4.5,
+          "samples": 4,
+          "passes": true
+        },
+        "product-action": {
+          "minimum_observed": 21.0,
+          "required": 4.5,
+          "samples": 8,
+          "passes": true
+        },
+        "rating-stars": {
+          "minimum_observed": 4.368852291704684,
+          "required": 3,
+          "samples": 4,
+          "passes": true
+        },
+        "sale-label": {
+          "minimum_observed": 15.426285095510265,
+          "required": 4.5,
+          "samples": 4,
+          "passes": true
+        }
+      },
+      "feasible": true,
+      "encoded": [
+        573,
+        9902086,
+        36940
+      ],
+      "outside_domain_roles": [],
+      "domain_membership": {
+        "8": false,
+        "16": true
+      },
+      "full_modeled_mW_per_pixel": 0.0011476435134511092,
+      "render_path": "renders/shop/saved-16-balanced.png",
+      "structure_preserved": true,
+      "baseline_runtime_s": null,
+      "render_evaluation_s": 0.2979537499923026,
+      "repair": {},
+      "accepted_render_reused_for_comparison": "experiments/phase4d_real_interfaces/results/renders/shop/k16-balanced.png"
+    }
+  ]
+}

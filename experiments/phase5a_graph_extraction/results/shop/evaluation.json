@@ -1,0 +1,565 @@
+{
+  "extract_s": 0.08783024999138433,
+  "visible_elements": 90,
+  "nodes": 19,
+  "fixed_nodes": 5,
+  "ambiguous_edges": 2,
+  "ambiguous_contexts": 0,
+  "warning_count": 9,
+  "correction": true,
+  "original_modeled_power": 0.002011726693013053,
+  "coverage": {
+    "solid": 0.7923909505208333,
+    "counts": {
+      "r000": 360380,
+      "r001": 68648,
+      "r006": 140,
+      "r007": 286,
+      "r008": 18,
+      "r009": 370701,
+      "r010": 5405,
+      "r012": 162248,
+      "r013": 492,
+      "r014": 2033,
+      "r015": 502,
+      "r016": 2370,
+      "r017": 212,
+      "r018": 255,
+      "blended": 20310,
+      "unmapped": 234800
+    }
+  },
+  "reference_before": {
+    "status": "evaluated",
+    "contrast": [
+      {
+        "id": "hero-title",
+        "ratio": 15.426285095510265,
+        "required": 3,
+        "passes": true
+      },
+      {
+        "id": "hero-subtitle",
+        "ratio": 4.9401104641470726,
+        "required": 4.5,
+        "passes": true
+      },
+      {
+        "id": "footer",
+        "ratio": 15.426285095510265,
+        "required": 4.5,
+        "passes": true
+      },
+      {
+        "id": "product-title-price",
+        "ratio": 15.426285095510265,
+        "required": 4.5,
+        "passes": true
+      },
+      {
+        "id": "struck-price",
+        "ratio": 4.689301797380369,
+        "required": 4.5,
+        "passes": true
+      },
+      {
+        "id": "product-action",
+        "ratio": 15.426285095510265,
+        "required": 4.5,
+        "passes": true
+      },
+      {
+        "id": "rating-stars",
+        "ratio": 1.6300483126171652,
+        "required": 3,
+        "passes": false
+      },
+      {
+        "id": "sale-label",
+        "ratio": 15.426285095510265,
+        "required": 4.5,
+        "passes": true
+      }
+    ],
+    "edges": [
+      {
+        "pair": [
+          "sale_surface",
+          "product_surface"
+        ],
+        "delta_e00": 78.03782836122612,
+        "critical": false
+      },
+      {
+        "pair": [
+          "review_mark",
+          "product_surface"
+        ],
+        "delta_e00": 24.769341278570174,
+        "critical": false
+      },
+      {
+        "pair": [
+          "action_ink",
+          "product_surface"
+        ],
+        "delta_e00": 78.03782836122612,
+        "critical": false
+      },
+      {
+        "pair": [
+          "sale_surface",
+          "review_mark"
+        ],
+        "delta_e00": 68.50625296437686,
+        "critical": true
+      },
+      {
+        "pair": [
+          "action_ink",
+          "old_price"
+        ],
+        "delta_e00": 26.95940673643932,
+        "critical": true
+      }
+    ],
+    "raw_worst": 24.769341278570174,
+    "split_roles": [],
+    "critical_violations": [],
+    "failed_wcag": [
+      "rating-stars"
+    ]
+  },
+  "automatic_match": {
+    "role_matching": {
+      "tp": 9,
+      "fp": 10,
+      "fn": 1,
+      "precision": 0.47368421052631576,
+      "recall": 0.9,
+      "f1": 0.6206896551724138
+    },
+    "mapping": {
+      "r000": "canvas",
+      "r009": "hero_surface",
+      "r010": "hero_ink",
+      "r012": "product_surface",
+      "r013": "product_ink",
+      "r015": "action_ink",
+      "r016": "sale_surface",
+      "r017": "sale_ink",
+      "r018": "old_price"
+    },
+    "splits": {
+      "product_ink": [
+        "r013",
+        "r014"
+      ]
+    },
+    "merges": {},
+    "reference_roles_without_visible_atoms": [
+      "review_mark"
+    ],
+    "separation": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 5,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "contrast": {
+      "tp": 5,
+      "fp": 8,
+      "fn": 3,
+      "precision": 0.38461538461538464,
+      "recall": 0.625,
+      "f1": 0.47619047619047616
+    }
+  },
+  "automatic_compile": "No supported separation edge. Confirm an edge or provide a correction.",
+  "corrected_match": {
+    "role_matching": {
+      "tp": 9,
+      "fp": 10,
+      "fn": 1,
+      "precision": 0.47368421052631576,
+      "recall": 0.9,
+      "f1": 0.6206896551724138
+    },
+    "mapping": {
+      "r000": "canvas",
+      "r009": "hero_surface",
+      "r010": "hero_ink",
+      "r012": "product_surface",
+      "r013": "product_ink",
+      "r015": "action_ink",
+      "r016": "sale_surface",
+      "r017": "sale_ink",
+      "r018": "old_price"
+    },
+    "splits": {
+      "product_ink": [
+        "r013",
+        "r014"
+      ]
+    },
+    "merges": {},
+    "reference_roles_without_visible_atoms": [
+      "review_mark"
+    ],
+    "separation": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 4,
+      "precision": 1.0,
+      "recall": 0.2,
+      "f1": 0.3333333333333333
+    },
+    "contrast": {
+      "tp": 5,
+      "fp": 8,
+      "fn": 3,
+      "precision": 0.38461538461538464,
+      "recall": 0.625,
+      "f1": 0.47619047619047616
+    }
+  },
+  "optimization": {
+    "status": "OPTIMAL",
+    "certified": true,
+    "solve_s": 0.02203666699642781,
+    "solver_stages": [
+      {
+        "status": "OPTIMAL",
+        "incumbent": 61,
+        "bound": 61,
+        "gap_abs": 0,
+        "gap_rel": 0.0,
+        "calls": 2,
+        "raw_statuses": [
+          0,
+          0
+        ],
+        "runtime_s": 0.014337166008772328,
+        "notes": []
+      },
+      {
+        "status": "OPTIMAL",
+        "incumbent": 1338825,
+        "bound": 1338825,
+        "gap_abs": 0,
+        "gap_rel": 0.0,
+        "calls": 1,
+        "raw_statuses": [
+          0
+        ],
+        "runtime_s": 0.003339292001328431,
+        "notes": []
+      },
+      {
+        "status": "OPTIMAL",
+        "incumbent": 64710,
+        "bound": 64710,
+        "gap_abs": 0,
+        "gap_rel": 0.0,
+        "calls": 1,
+        "raw_statuses": [
+          0
+        ],
+        "runtime_s": 0.004228374993545003,
+        "notes": []
+      }
+    ],
+    "editable_roles": 7,
+    "coverage": 0.13680989583333333,
+    "point": {
+      "assignment": {
+        "r012": "c00",
+        "r013": "c00",
+        "r014": "c00",
+        "r015": "c00",
+        "r016": "c01",
+        "r017": "c00",
+        "r018": "c00"
+      },
+      "hex": {
+        "r012": "#ffffff",
+        "r013": "#212529",
+        "r014": "#212529",
+        "r015": "#212529",
+        "r016": "#000000",
+        "r017": "#ffffff",
+        "r018": "#6c757d"
+      },
+      "objectives": [
+        61,
+        1338825,
+        64710
+      ],
+      "feasible": true,
+      "raw_worst_delta_e00": 99.99997308797205,
+      "scenario_worst_delta_e00": {
+        "normal": 100.00000073400935,
+        "protan_M100": 100.00000073400935,
+        "deutan_M100": 99.99997308797205,
+        "tritan_BRETTEL": 100.00000073400935,
+        "protan_M80": 99.99999250661925,
+        "deutan_M80": 99.99999250661925,
+        "protan_M50": 100.00000073400935,
+        "deutan_M50": 100.00000073400935,
+        "protan_BRETTEL": 100.00000024361813,
+        "deutan_BRETTEL": 100.00000073400935
+      },
+      "extended_worst_delta_e00": 99.99997308797205,
+      "scenario_floor_violations": {
+        "normal": [],
+        "protan_M100": [],
+        "deutan_M100": [],
+        "tritan_BRETTEL": [],
+        "protan_M80": [],
+        "deutan_M80": [],
+        "protan_M50": [],
+        "deutan_M50": [],
+        "protan_BRETTEL": [],
+        "deutan_BRETTEL": []
+      },
+      "contrast_ratios": {
+        "c8": 15.426285095510265,
+        "c9": 15.426285095510265,
+        "c10": 15.426285095510265,
+        "c11": 21.0,
+        "c12": 15.426285095510265,
+        "c13": 15.426285095510265,
+        "c14": 4.689301797380369,
+        "c15": 15.426285095510265,
+        "c16": 21.0,
+        "c17": 15.426285095510265,
+        "c18": 15.426285095510265,
+        "c19": 4.689301797380369,
+        "c20": 15.426285095510265,
+        "c21": 15.426285095510265,
+        "c22": 15.426285095510265,
+        "c23": 15.426285095510265,
+        "c24": 21.0,
+        "c25": 21.0
+      },
+      "failed_wcag_contexts": [],
+      "fidelity_delta_e00": 1.3388252288099667,
+      "approximated_power_mW_per_pixel": 0.0020115918388293537
+    },
+    "observed_compiled_contexts": [
+      {
+        "id": "c8",
+        "observed_ratio": 15.426285095510265,
+        "threshold": 4.5,
+        "passes": true
+      },
+      {
+        "id": "c9",
+        "observed_ratio": 15.426285095510265,
+        "threshold": 3.0,
+        "passes": true
+      },
+      {
+        "id": "c10",
+        "observed_ratio": 15.426285095510265,
+        "threshold": 4.5,
+        "passes": true
+      },
+      {
+        "id": "c11",
+        "observed_ratio": 21.0,
+        "threshold": 4.5,
+        "passes": true
+      },
+      {
+        "id": "c12",
+        "observed_ratio": 15.426285095510265,
+        "threshold": 4.5,
+        "passes": true
+      },
+      {
+        "id": "c13",
+        "observed_ratio": 15.426285095510265,
+        "threshold": 3.0,
+        "passes": true
+      },
+      {
+        "id": "c14",
+        "observed_ratio": 4.689301797380369,
+        "threshold": 4.5,
+        "passes": true
+      },
+      {
+        "id": "c15",
+        "observed_ratio": 15.426285095510265,
+        "threshold": 4.5,
+        "passes": true
+      },
+      {
+        "id": "c16",
+        "observed_ratio": 21.0,
+        "threshold": 4.5,
+        "passes": true
+      },
+      {
+        "id": "c17",
+        "observed_ratio": 15.426285095510265,
+        "threshold": 4.5,
+        "passes": true
+      },
+      {
+        "id": "c18",
+        "observed_ratio": 15.426285095510265,
+        "threshold": 3.0,
+        "passes": true
+      },
+      {
+        "id": "c19",
+        "observed_ratio": 4.689301797380369,
+        "threshold": 4.5,
+        "passes": true
+      },
+      {
+        "id": "c20",
+        "observed_ratio": 15.426285095510265,
+        "threshold": 4.5,
+        "passes": true
+      },
+      {
+        "id": "c21",
+        "observed_ratio": 15.426285095510265,
+        "threshold": 4.5,
+        "passes": true
+      },
+      {
+        "id": "c22",
+        "observed_ratio": 15.426285095510265,
+        "threshold": 3.0,
+        "passes": true
+      },
+      {
+        "id": "c23",
+        "observed_ratio": 15.426285095510265,
+        "threshold": 4.5,
+        "passes": true
+      },
+      {
+        "id": "c24",
+        "observed_ratio": 21.0,
+        "threshold": 4.5,
+        "passes": true
+      },
+      {
+        "id": "c25",
+        "observed_ratio": 21.0,
+        "threshold": 4.5,
+        "passes": true
+      }
+    ],
+    "full_render_modeled_power": 0.002011510105384292,
+    "structure_preserved": true,
+    "reference_after": {
+      "status": "evaluated",
+      "contrast": [
+        {
+          "id": "hero-title",
+          "ratio": 15.426285095510265,
+          "required": 3,
+          "passes": true
+        },
+        {
+          "id": "hero-subtitle",
+          "ratio": 4.9401104641470726,
+          "required": 4.5,
+          "passes": true
+        },
+        {
+          "id": "footer",
+          "ratio": 15.426285095510265,
+          "required": 4.5,
+          "passes": true
+        },
+        {
+          "id": "product-title-price",
+          "ratio": 15.426285095510265,
+          "required": 4.5,
+          "passes": true
+        },
+        {
+          "id": "struck-price",
+          "ratio": 4.689301797380369,
+          "required": 4.5,
+          "passes": true
+        },
+        {
+          "id": "product-action",
+          "ratio": 15.426285095510265,
+          "required": 4.5,
+          "passes": true
+        },
+        {
+          "id": "rating-stars",
+          "ratio": 1.6300483126171652,
+          "required": 3,
+          "passes": false
+        },
+        {
+          "id": "sale-label",
+          "ratio": 21.0,
+          "required": 4.5,
+          "passes": true
+        }
+      ],
+      "edges": [
+        {
+          "pair": [
+            "sale_surface",
+            "product_surface"
+          ],
+          "delta_e00": 99.99997308797205,
+          "critical": false
+        },
+        {
+          "pair": [
+            "review_mark",
+            "product_surface"
+          ],
+          "delta_e00": 24.769341278570174,
+          "critical": false
+        },
+        {
+          "pair": [
+            "action_ink",
+            "product_surface"
+          ],
+          "delta_e00": 78.03782836122612,
+          "critical": false
+        },
+        {
+          "pair": [
+            "sale_surface",
+            "review_mark"
+          ],
+          "delta_e00": 73.52681240359904,
+          "critical": true
+        },
+        {
+          "pair": [
+            "action_ink",
+            "old_price"
+          ],
+          "delta_e00": 26.95940673643932,
+          "critical": true
+        }
+      ],
+      "raw_worst": 24.769341278570174,
+      "split_roles": [],
+      "critical_violations": [],
+      "failed_wcag": [
+        "rating-stars"
+      ]
+    }
+  }
+}

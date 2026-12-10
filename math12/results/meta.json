@@ -1,0 +1,19 @@
+{
+ "budget_s": 300.0,
+ "wall_s": 245.7922117499984,
+ "run_budget_s": 15.0,
+ "call_limit_s": 10.0,
+ "order": [
+  32,
+  64,
+  16
+ ],
+ "forms": [
+  "full_pairwise",
+  "full_aggregated",
+  "dynamic_A",
+  "dynamic_B"
+ ],
+ "initial_subset": "empty conflict subset (assignment and budget rows only)",
+ "presolve": true
+}

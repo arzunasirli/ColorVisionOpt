@@ -1,0 +1,29 @@
+[  13.9s] witnesses verified
+[  14.2s] darkly-8 coarse math10: complete reps=5 calls=103 wall=0.3s
+[  14.6s] darkly-8 coarse internal: complete reps=5 calls=102 wall=0.3s
+[  14.9s] darkly-8 coarse hybrid_ea: complete reps=5 calls=97 wall=0.3s
+[  15.3s] darkly-8 medium math10: complete reps=7 calls=145 wall=0.4s
+[  15.7s] darkly-8 medium internal: complete reps=7 calls=142 wall=0.4s
+[  16.2s] darkly-8 medium hybrid_ea: complete reps=7 calls=136 wall=0.4s
+[  21.6s] flatly-8 coarse math10: complete reps=42 calls=951 wall=5.3s
+[  26.8s] flatly-8 coarse internal: complete reps=42 calls=946 wall=5.2s
+[  30.9s] flatly-8 coarse hybrid_ea: complete reps=42 calls=885 wall=4.0s
+[  42.4s] flatly-8 medium math10: complete reps=72 calls=1841 wall=11.4s
+[  53.0s] flatly-8 medium internal: complete reps=72 calls=1797 wall=10.4s
+[  60.9s] flatly-8 medium hybrid_ea: complete reps=72 calls=1700 wall=7.9s
+[  64.8s] lux-8 coarse math10: complete reps=33 calls=853 wall=3.9s
+[  68.9s] lux-8 coarse internal: complete reps=33 calls=835 wall=4.1s
+[  72.9s] lux-8 coarse hybrid_ea: complete reps=33 calls=804 wall=3.9s
+[  79.6s] lux-8 medium math10: complete reps=61 calls=1376 wall=6.6s
+[  88.2s] lux-8 medium internal: complete reps=61 calls=1355 wall=8.5s
+[  95.5s] lux-8 medium hybrid_ea: complete reps=61 calls=1325 wall=7.3s
+[  96.6s] darkly-16 coarse math10: complete reps=5 calls=124 wall=1.0s
+[  97.7s] darkly-16 coarse internal: complete reps=5 calls=120 wall=1.1s
+[  98.8s] darkly-16 coarse hybrid_ea: complete reps=5 calls=112 wall=1.1s
+[ 115.9s] flatly-16 coarse math10 (matched 20.0s): time_limit reps=38 pending=24 known_uncovered=307
+[ 133.3s] flatly-16 coarse internal (matched 20.0s): time_limit reps=35 pending=21 known_uncovered=309
+[ 148.9s] flatly-16 coarse hybrid_ea (matched 20.0s): time_limit reps=35 pending=21 known_uncovered=309
+[ 166.2s] lux-16 coarse math10 (matched 20.0s): time_limit reps=25 pending=20 known_uncovered=277
+[ 183.3s] lux-16 coarse internal (matched 20.0s): time_limit reps=21 pending=17 known_uncovered=301
+[ 198.7s] lux-16 coarse hybrid_ea (matched 20.0s): time_limit reps=18 pending=16 known_uncovered=322
+total 198.7s of 300.0s

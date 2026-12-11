@@ -1,0 +1,744 @@
+{
+ "meta": {
+  "solver": "OR-Tools CP-SAT 9.15.6755",
+  "python": "3.13.11",
+  "budget_s": 300.0,
+  "call_limit_s": 30.0,
+  "workers": 8,
+  "inputs_sha256": {
+   "math13b/results/inputs.json": "ba94b8724753cc3628756fd24f539bb8bd995218517965021a013c928842fc97",
+   "math10/state/darkly-8-coarse.json": "9496370637cfd99af71b3641b886e137eeac47cf34f2b6900aac2ffac7c71f23",
+   "math10/state/darkly-8-medium.json": "63b79b8412c4f8da3824606915a793c22bd76e63773818637115a5158bb68fa6",
+   "math10/state/darkly-8-fine.json": "7fc6f0decaff26426b30121ed8d723597d1f8ca242fdf9f4952a0fd9b2c61bc3",
+   "math10/state/flatly-8-coarse.json": "d386605f4372a6c6e4e7d568830e1db1c2b0cfe44c2e85d4aacdc6a4ff2be453",
+   "math10/state/lux-8-coarse.json": "a862ae6ea44fd99432428f5025f92c4e58ef28574b24771f9f233ae972e67a7f",
+   "math10/state/darkly-16-coarse.json": "f54c11f0e1de57b9a53d7ae8fd9cb26b5c7b616a52fa6545ad9f7cc59b76eaa1",
+   "math10b/state/flatly-16-coarse.recovery.json": "90ca256437363ae0444c0c215dee4e1d0071abc9b969dae02dda23c2fdfa579b",
+   "math10b/state/lux-16-coarse.recovery.json": "a67b82fded2a38f5b9782aacd647ffcca4f0cf1c2d28aaf82e6f5e1a5b877bb3",
+   "math10/state/darkly-16-medium.json": "2dc77b36bc5be57cb1faf132957c50a7c65abbd22ff896b57a9b2a5fa80f2d5c",
+   "math10/state/flatly-8-medium.json": "72ba6613ab81f3639e11e46fe43337657b65fb80efd9fe94858ae59272e05101",
+   "math10/state/lux-8-medium.json": "834d24909d9541d49f23b8aec85fcb8a0b1dd8a1174ca1cce3ff48fddea72280",
+   "math10/state/flatly-8-fine.json": "a443f1719be2ba6cdc8f89f6a08713da7a1f282fecede145fc9a2f1c739b6410",
+   "math10/state/lux-8-fine.json": "97999337c375b9dd40a10d1ddcdf7a73b050dced99e3bb4740af086a989ca979",
+   "math10b/state/flatly-16-medium.recovery.json": "28d711c9b1d5fcc4c76b99303e1f29251ed1c22735071fefd835f2b2153773d2",
+   "math10b/state/lux-16-medium.recovery.json": "fc64954e1fa1d902ba9b2d8e6fa4da02513077b22376056dd42e8e6689b49fcf",
+   "triobjective/instances/darkly-8.json": "5d9252cfcbb1afc033e714a5c3e764f8d3517050eeca419bf57f1a21f6c838ca",
+   "triobjective/instances/flatly-8.json": "0c67b0cfb9c80fe95c68661027552e689b0b4b9aa05d29aea6196ecde001d4df",
+   "triobjective/instances/lux-8.json": "19879747c3017a707535717eefa522cae8e163cffe702cf8cde1184104df7d16",
+   "triobjective/instances/darkly-16.json": "de0ea93887f2867ac283432edf74a05d7e77c67e3cd42c1403fa6879597bb3ce",
+   "triobjective/instances/flatly-16.json": "f81d45ed614e450f712c5aa5c66a3c9095b230a3b970c5b585130dfbf21ce23f",
+   "triobjective/instances/lux-16.json": "3395d0cfd71cec93afc40bf2a02b062489d21394831f002be6b512e5a74cc829"
+  },
+  "total_wall_s": 12.289896416012198,
+  "within_budget": true,
+  "peak_rss_mb": 211.375
+ },
+ "covers": [
+  {
+   "instance": "darkly-8",
+   "tolerance": "coarse",
+   "source": "math10/state/darkly-8-coarse.json",
+   "representatives": 5,
+   "pending_boxes": 0,
+   "unresolved_boxes": 0,
+   "accepted_claim": "complete",
+   "witnesses_verified": 5,
+   "E2": 500000,
+   "E3": 7203,
+   "encoded": {
+    "cpsat": [
+     "INFEASIBLE"
+    ],
+    "runtime_s": 0.0478147919930052,
+    "note": "",
+    "verdict": "CERTIFIED_COVERED"
+   },
+   "raw_exact_eps": {
+    "cpsat": [
+     "INFEASIBLE"
+    ],
+    "runtime_s": 0.04585954200592823,
+    "note": "",
+    "verdict": "CERTIFIED_COVERED"
+   }
+  },
+  {
+   "instance": "darkly-8",
+   "tolerance": "medium",
+   "source": "math10/state/darkly-8-medium.json",
+   "representatives": 7,
+   "pending_boxes": 0,
+   "unresolved_boxes": 0,
+   "accepted_claim": "complete",
+   "witnesses_verified": 7,
+   "E2": 250000,
+   "E3": 3601,
+   "encoded": {
+    "cpsat": [
+     "INFEASIBLE"
+    ],
+    "runtime_s": 0.05968316597864032,
+    "note": "",
+    "verdict": "CERTIFIED_COVERED"
+   },
+   "raw_exact_eps": {
+    "cpsat": [
+     "INFEASIBLE"
+    ],
+    "runtime_s": 0.05933562500285916,
+    "note": "",
+    "verdict": "CERTIFIED_COVERED"
+   }
+  },
+  {
+   "instance": "darkly-8",
+   "tolerance": "fine",
+   "source": "math10/state/darkly-8-fine.json",
+   "representatives": 25,
+   "pending_boxes": 0,
+   "unresolved_boxes": 0,
+   "accepted_claim": "complete",
+   "witnesses_verified": 25,
+   "E2": 100000,
+   "E3": 1794,
+   "encoded": {
+    "cpsat": [
+     "INFEASIBLE"
+    ],
+    "runtime_s": 0.0962947080261074,
+    "note": "",
+    "verdict": "CERTIFIED_COVERED"
+   },
+   "raw_exact_eps": {
+    "cpsat": [
+     "INFEASIBLE"
+    ],
+    "runtime_s": 0.08500950000598095,
+    "note": "",
+    "verdict": "CERTIFIED_COVERED"
+   }
+  },
+  {
+   "instance": "flatly-8",
+   "tolerance": "coarse",
+   "source": "math10/state/flatly-8-coarse.json",
+   "representatives": 42,
+   "pending_boxes": 0,
+   "unresolved_boxes": 0,
+   "accepted_claim": "complete",
+   "witnesses_verified": 42,
+   "E2": 500000,
+   "E3": 7203,
+   "encoded": {
+    "cpsat": [
+     "INFEASIBLE"
+    ],
+    "runtime_s": 0.11394149999250658,
+    "note": "",
+    "verdict": "CERTIFIED_COVERED"
+   },
+   "raw_exact_eps": {
+    "cpsat": [
+     "INFEASIBLE"
+    ],
+    "runtime_s": 0.11482704200898297,
+    "note": "",
+    "verdict": "CERTIFIED_COVERED"
+   }
+  },
+  {
+   "instance": "lux-8",
+   "tolerance": "coarse",
+   "source": "math10/state/lux-8-coarse.json",
+   "representatives": 33,
+   "pending_boxes": 0,
+   "unresolved_boxes": 0,
+   "accepted_claim": "complete",
+   "witnesses_verified": 33,
+   "E2": 500000,
+   "E3": 7203,
+   "encoded": {
+    "cpsat": [
+     "INFEASIBLE"
+    ],
+    "runtime_s": 0.10547016697819345,
+    "note": "",
+    "verdict": "CERTIFIED_COVERED"
+   },
+   "raw_exact_eps": {
+    "cpsat": [
+     "INFEASIBLE"
+    ],
+    "runtime_s": 0.10977695800829679,
+    "note": "",
+    "verdict": "CERTIFIED_COVERED"
+   }
+  },
+  {
+   "instance": "darkly-16",
+   "tolerance": "coarse",
+   "source": "math10/state/darkly-16-coarse.json",
+   "representatives": 5,
+   "pending_boxes": 0,
+   "unresolved_boxes": 0,
+   "accepted_claim": "complete",
+   "witnesses_verified": 5,
+   "E2": 500000,
+   "E3": 7203,
+   "encoded": {
+    "cpsat": [
+     "INFEASIBLE"
+    ],
+    "runtime_s": 0.31060174998128787,
+    "note": "",
+    "verdict": "CERTIFIED_COVERED"
+   },
+   "raw_exact_eps": {
+    "cpsat": [
+     "INFEASIBLE"
+    ],
+    "runtime_s": 0.3111529170128051,
+    "note": "",
+    "verdict": "CERTIFIED_COVERED"
+   }
+  },
+  {
+   "instance": "flatly-16",
+   "tolerance": "coarse",
+   "source": "math10b/state/flatly-16-coarse.recovery.json",
+   "representatives": 102,
+   "pending_boxes": 0,
+   "unresolved_boxes": 0,
+   "accepted_claim": "complete",
+   "witnesses_verified": 102,
+   "E2": 500000,
+   "E3": 7203,
+   "encoded": {
+    "cpsat": [
+     "INFEASIBLE"
+    ],
+    "runtime_s": 1.164457000006223,
+    "note": "",
+    "verdict": "CERTIFIED_COVERED"
+   },
+   "raw_exact_eps": {
+    "cpsat": [
+     "INFEASIBLE"
+    ],
+    "runtime_s": 1.2118497079936787,
+    "note": "",
+    "verdict": "CERTIFIED_COVERED"
+   }
+  },
+  {
+   "instance": "lux-16",
+   "tolerance": "coarse",
+   "source": "math10b/state/lux-16-coarse.recovery.json",
+   "representatives": 78,
+   "pending_boxes": 0,
+   "unresolved_boxes": 0,
+   "accepted_claim": "complete",
+   "witnesses_verified": 78,
+   "E2": 500000,
+   "E3": 7203,
+   "encoded": {
+    "cpsat": [
+     "INFEASIBLE"
+    ],
+    "runtime_s": 1.2500063749903347,
+    "note": "",
+    "verdict": "CERTIFIED_COVERED"
+   },
+   "raw_exact_eps": {
+    "cpsat": [
+     "INFEASIBLE"
+    ],
+    "runtime_s": 1.1982352920167614,
+    "note": "",
+    "verdict": "CERTIFIED_COVERED"
+   }
+  },
+  {
+   "instance": "darkly-16",
+   "tolerance": "medium",
+   "source": "math10/state/darkly-16-medium.json",
+   "representatives": 7,
+   "pending_boxes": 0,
+   "unresolved_boxes": 0,
+   "accepted_claim": "complete",
+   "witnesses_verified": 7,
+   "E2": 250000,
+   "E3": 3601,
+   "encoded": {
+    "cpsat": [
+     "INFEASIBLE"
+    ],
+    "runtime_s": 0.48986750000040047,
+    "note": "",
+    "verdict": "CERTIFIED_COVERED"
+   },
+   "raw_exact_eps": {
+    "cpsat": [
+     "INFEASIBLE"
+    ],
+    "runtime_s": 0.4802464589884039,
+    "note": "",
+    "verdict": "CERTIFIED_COVERED"
+   }
+  },
+  {
+   "instance": "flatly-8",
+   "tolerance": "medium",
+   "source": "math10/state/flatly-8-medium.json",
+   "representatives": 72,
+   "pending_boxes": 0,
+   "unresolved_boxes": 0,
+   "accepted_claim": "complete",
+   "witnesses_verified": 72,
+   "E2": 250000,
+   "E3": 3601,
+   "encoded": {
+    "cpsat": [
+     "INFEASIBLE"
+    ],
+    "runtime_s": 0.15061749998130836,
+    "note": "",
+    "verdict": "CERTIFIED_COVERED"
+   },
+   "raw_exact_eps": {
+    "cpsat": [
+     "INFEASIBLE"
+    ],
+    "runtime_s": 0.1457593750092201,
+    "note": "",
+    "verdict": "CERTIFIED_COVERED"
+   }
+  },
+  {
+   "instance": "lux-8",
+   "tolerance": "medium",
+   "source": "math10/state/lux-8-medium.json",
+   "representatives": 61,
+   "pending_boxes": 0,
+   "unresolved_boxes": 0,
+   "accepted_claim": "complete",
+   "witnesses_verified": 61,
+   "E2": 250000,
+   "E3": 3601,
+   "encoded": {
+    "cpsat": [
+     "INFEASIBLE"
+    ],
+    "runtime_s": 0.13673329100129195,
+    "note": "",
+    "verdict": "CERTIFIED_COVERED"
+   },
+   "raw_exact_eps": {
+    "cpsat": [
+     "INFEASIBLE"
+    ],
+    "runtime_s": 0.151901542005362,
+    "note": "",
+    "verdict": "CERTIFIED_COVERED"
+   }
+  },
+  {
+   "instance": "flatly-8",
+   "tolerance": "fine",
+   "source": "math10/state/flatly-8-fine.json",
+   "representatives": 137,
+   "pending_boxes": 0,
+   "unresolved_boxes": 0,
+   "accepted_claim": "complete",
+   "witnesses_verified": 137,
+   "E2": 100000,
+   "E3": 1794,
+   "encoded": {
+    "cpsat": [
+     "INFEASIBLE"
+    ],
+    "runtime_s": 0.22912408300908282,
+    "note": "",
+    "verdict": "CERTIFIED_COVERED"
+   },
+   "raw_exact_eps": {
+    "cpsat": [
+     "INFEASIBLE"
+    ],
+    "runtime_s": 0.22051920800004154,
+    "note": "",
+    "verdict": "CERTIFIED_COVERED"
+   }
+  },
+  {
+   "instance": "lux-8",
+   "tolerance": "fine",
+   "source": "math10/state/lux-8-fine.json",
+   "representatives": 124,
+   "pending_boxes": 0,
+   "unresolved_boxes": 0,
+   "accepted_claim": "complete",
+   "witnesses_verified": 124,
+   "E2": 100000,
+   "E3": 1794,
+   "encoded": {
+    "cpsat": [
+     "INFEASIBLE"
+    ],
+    "runtime_s": 0.22861462499713525,
+    "note": "",
+    "verdict": "CERTIFIED_COVERED"
+   },
+   "raw_exact_eps": {
+    "cpsat": [
+     "INFEASIBLE"
+    ],
+    "runtime_s": 0.230932375008706,
+    "note": "",
+    "verdict": "CERTIFIED_COVERED"
+   }
+  }
+ ],
+ "negative_controls": [
+  {
+   "instance": "darkly-8",
+   "tolerance": "coarse",
+   "removed": [
+    247,
+    4906077,
+    4917
+   ],
+   "cpsat": [
+    "OPTIMAL"
+   ],
+   "runtime_s": 0.04912712500663474,
+   "verdict": "COUNTEREXAMPLE",
+   "counterexample": {
+    "assignment": [
+     "c00",
+     "c04",
+     "c07",
+     "c07",
+     "c02",
+     "c00",
+     "c07",
+     "c01",
+     "c03",
+     "c00",
+     "c01"
+    ],
+    "vector": [
+     209,
+     18040836,
+     11001
+    ],
+    "violates_every_cut": true,
+    "encoded_uncovered_by_set": true,
+    "covered_by_removed_rep": true,
+    "covered_by_full_set": true
+   }
+  },
+  {
+   "instance": "darkly-8",
+   "tolerance": "coarse",
+   "removed": [
+    180,
+    3072446,
+    5963
+   ],
+   "cpsat": [
+    "OPTIMAL"
+   ],
+   "runtime_s": 0.047766667004907504,
+   "verdict": "COUNTEREXAMPLE",
+   "counterexample": {
+    "assignment": [
+     "c00",
+     "c02",
+     "c00",
+     "c05",
+     "c00",
+     "c00",
+     "c05",
+     "c03",
+     "c04",
+     "c00",
+     "c04"
+    ],
+    "vector": [
+     178,
+     4303714,
+     5532
+    ],
+    "violates_every_cut": true,
+    "encoded_uncovered_by_set": true,
+    "covered_by_removed_rep": true,
+    "covered_by_full_set": true
+   }
+  },
+  {
+   "instance": "darkly-8",
+   "tolerance": "coarse",
+   "removed": [
+    150,
+    2405640,
+    5962
+   ],
+   "cpsat": [
+    "OPTIMAL"
+   ],
+   "runtime_s": 0.0396068750123959,
+   "verdict": "COUNTEREXAMPLE",
+   "counterexample": {
+    "assignment": [
+     "c00",
+     "c00",
+     "c00",
+     "c05",
+     "c00",
+     "c00",
+     "c04",
+     "c04",
+     "c00",
+     "c00",
+     "c00"
+    ],
+    "vector": [
+     150,
+     2405640,
+     5962
+    ],
+    "violates_every_cut": true,
+    "encoded_uncovered_by_set": true,
+    "covered_by_removed_rep": true,
+    "covered_by_full_set": true
+   }
+  },
+  {
+   "instance": "darkly-8",
+   "tolerance": "coarse",
+   "removed": [
+    97,
+    1754803,
+    5963
+   ],
+   "cpsat": [
+    "OPTIMAL"
+   ],
+   "runtime_s": 0.04677587500191294,
+   "verdict": "COUNTEREXAMPLE",
+   "counterexample": {
+    "assignment": [
+     "c00",
+     "c02",
+     "c00",
+     "c05",
+     "c00",
+     "c00",
+     "c04",
+     "c00",
+     "c00",
+     "c00",
+     "c00"
+    ],
+    "vector": [
+     97,
+     1840997,
+     5816
+    ],
+    "violates_every_cut": true,
+    "encoded_uncovered_by_set": true,
+    "covered_by_removed_rep": true,
+    "covered_by_full_set": true
+   }
+  },
+  {
+   "instance": "darkly-8",
+   "tolerance": "coarse",
+   "removed": [
+    53,
+    919426,
+    5958
+   ],
+   "cpsat": [
+    "OPTIMAL"
+   ],
+   "runtime_s": 0.045209540985524654,
+   "verdict": "COUNTEREXAMPLE",
+   "counterexample": {
+    "assignment": [
+     "c00",
+     "c00",
+     "c00",
+     "c05",
+     "c03",
+     "c00",
+     "c00",
+     "c00",
+     "c00",
+     "c00",
+     "c00"
+    ],
+    "vector": [
+     21,
+     975191,
+     5893
+    ],
+    "violates_every_cut": true,
+    "encoded_uncovered_by_set": true,
+    "covered_by_removed_rep": true,
+    "covered_by_full_set": true
+   }
+  }
+ ],
+ "partial_covers": [
+  {
+   "instance": "flatly-16",
+   "tolerance": "medium",
+   "source": "math10b/state/flatly-16-medium.recovery.json",
+   "representatives": 183,
+   "pending_boxes": 49,
+   "unresolved_boxes": 0,
+   "accepted_claim": "partial",
+   "witnesses_verified": 183,
+   "E2": 250000,
+   "E3": 3601,
+   "encoded": {
+    "cpsat": [
+     "OPTIMAL"
+    ],
+    "runtime_s": 0.7494160829810426,
+    "note": "",
+    "verdict": "COUNTEREXAMPLE",
+    "counterexample": {
+     "assignment": [
+      "c00",
+      "c13",
+      "c00",
+      "c09",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c12",
+      "c08"
+     ],
+     "vector": [
+      102,
+      8749334,
+      79897
+     ],
+     "violates_every_cut": true,
+     "encoded_uncovered_by_set": true,
+     "inside_pending_box": true
+    }
+   },
+   "raw_exact_eps": {
+    "cpsat": [
+     "OPTIMAL"
+    ],
+    "runtime_s": 0.7409767499775626,
+    "note": "",
+    "verdict": "COUNTEREXAMPLE",
+    "counterexample": {
+     "assignment": [
+      "c00",
+      "c13",
+      "c00",
+      "c09",
+      "c00",
+      "c00",
+      "c11",
+      "c00",
+      "c00",
+      "c12",
+      "c08"
+     ],
+     "vector": [
+      124,
+      8798788,
+      79897
+     ],
+     "violates_every_cut": true,
+     "encoded_uncovered_by_set": true,
+     "inside_pending_box": true
+    }
+   }
+  },
+  {
+   "instance": "lux-16",
+   "tolerance": "medium",
+   "source": "math10b/state/lux-16-medium.recovery.json",
+   "representatives": 149,
+   "pending_boxes": 53,
+   "unresolved_boxes": 0,
+   "accepted_claim": "partial",
+   "witnesses_verified": 149,
+   "E2": 250000,
+   "E3": 3601,
+   "encoded": {
+    "cpsat": [
+     "OPTIMAL"
+    ],
+    "runtime_s": 0.7074752920016181,
+    "note": "",
+    "verdict": "COUNTEREXAMPLE",
+    "counterexample": {
+     "assignment": [
+      "c14",
+      "c14",
+      "c00",
+      "c09",
+      "c00",
+      "c00",
+      "c04",
+      "c12",
+      "c10",
+      "c07",
+      "c11"
+     ],
+     "vector": [
+      168,
+      8575170,
+      81441
+     ],
+     "violates_every_cut": true,
+     "encoded_uncovered_by_set": true,
+     "inside_pending_box": true
+    }
+   },
+   "raw_exact_eps": {
+    "cpsat": [
+     "OPTIMAL"
+    ],
+    "runtime_s": 0.7072346250060946,
+    "note": "",
+    "verdict": "COUNTEREXAMPLE",
+    "counterexample": {
+     "assignment": [
+      "c00",
+      "c00",
+      "c00",
+      "c02",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c08"
+     ],
+     "vector": [
+      160,
+      7997987,
+      90115
+     ],
+     "violates_every_cut": true,
+     "encoded_uncovered_by_set": true,
+     "inside_pending_box": true
+    }
+   }
+  }
+ ]
+}

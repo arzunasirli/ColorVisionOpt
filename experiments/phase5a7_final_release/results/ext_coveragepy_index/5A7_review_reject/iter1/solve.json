@@ -1,0 +1,131 @@
+{
+  "status": "OPTIMAL",
+  "certified": true,
+  "solve_s": 0.02031916700070724,
+  "editable_roles": 10,
+  "solver_attempts": [
+    {
+      "presolve": false,
+      "status": "OPTIMAL",
+      "certified": true
+    }
+  ],
+  "coverage": 0.09793619791666666,
+  "quarantined": [],
+  "domain_log": [],
+  "domain_sizes": {
+    "r001": 8,
+    "r002": 8,
+    "r003": 8,
+    "r005": 8,
+    "r006": 8,
+    "r007": 8,
+    "r008": 8,
+    "r009": 8,
+    "r010": 8,
+    "r011": 8
+  },
+  "rgba_roles": [],
+  "point": {
+    "assignment": {
+      "r001": "c00",
+      "r002": "c00",
+      "r003": "c00",
+      "r005": "c00",
+      "r006": "c00",
+      "r007": "c00",
+      "r008": "c00",
+      "r009": "c00",
+      "r010": "c00",
+      "r011": "c00"
+    },
+    "palette": {
+      "r001": {
+        "hex": "#f8f8f8",
+        "alpha": 1.0
+      },
+      "r002": {
+        "hex": "#000000",
+        "alpha": 1.0
+      },
+      "r003": {
+        "hex": "#000000",
+        "alpha": 1.0
+      },
+      "r005": {
+        "hex": "#666666",
+        "alpha": 1.0
+      },
+      "r006": {
+        "hex": "#ffffff",
+        "alpha": 1.0
+      },
+      "r007": {
+        "hex": "#000000",
+        "alpha": 1.0
+      },
+      "r008": {
+        "hex": "#eeeeee",
+        "alpha": 1.0
+      },
+      "r009": {
+        "hex": "#000000",
+        "alpha": 1.0
+      },
+      "r010": {
+        "hex": "#666666",
+        "alpha": 1.0
+      },
+      "r011": {
+        "hex": "#666666",
+        "alpha": 1.0
+      }
+    },
+    "objectives": [
+      1,
+      0,
+      95564
+    ],
+    "raw_worst_delta_e00": 1.4003853317825699,
+    "extended_worst_delta_e00": 1.4003853317825699,
+    "scenario_worst_delta_e00": {
+      "normal": 1.4004005450042982,
+      "protan_M100": 1.4003958311447753,
+      "deutan_M100": 1.400398946453439,
+      "tritan_BRETTEL": 1.4003853317825699,
+      "protan_M80": 1.4004005448001862,
+      "deutan_M80": 1.4003989460397774,
+      "protan_M50": 1.4004005450042982,
+      "deutan_M50": 1.400398946230625,
+      "protan_BRETTEL": 1.400400977557627,
+      "deutan_BRETTEL": 1.4004008576080464
+    },
+    "contrast_ratios": {
+      "c0": 19.77371456915776,
+      "c1": 19.77371456915776,
+      "c2": 5.40654455652626,
+      "c3": 21.0,
+      "c4": 18.099852162484677,
+      "c5": 18.099852162484677,
+      "c6": 5.40654455652626,
+      "c7": 5.40654455652626
+    },
+    "fidelity_delta_e00": 0.0,
+    "approximated_power_mW_per_pixel": 0.0029707668948578264,
+    "expanded_choice": {
+      "r001": false,
+      "r002": false,
+      "r003": false,
+      "r005": false,
+      "r006": false,
+      "r007": false,
+      "r008": false,
+      "r009": false,
+      "r010": false,
+      "r011": false
+    }
+  },
+  "full_render_modeled_power": 0.0029707668948578264,
+  "structure_preserved": true,
+  "design_property_changes": []
+}

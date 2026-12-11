@@ -1,0 +1,7 @@
+{"note": "Hand-authored after the Phase 5A7 freeze from a load-only view; never read by the algorithm. Spectre.css docs, components/pagination.html.",
+ "roles": {"canvas": ["body", "background-color"], "active_page": [".pagination .page-item.active a", "background-color"]},
+ "contexts": [
+  {"id": "active-page-label", "selector": ".pagination .page-item.active a", "foreground": "#ffffff", "background": "active_page", "minimum_ratio": 4.5},
+  {"id": "other-pages", "selector": ".pagination .page-item:not(.active):not(.disabled) a", "foreground": "#66758c", "background": "canvas", "minimum_ratio": 4.5},
+  {"id": "body-text", "selector": ".docs-content p", "foreground": "#3b4351", "background": "canvas", "minimum_ratio": 4.5}],
+ "edges": [["active_page", "canvas", true]]}

@@ -1,0 +1,340 @@
+{
+  "policy": "F5",
+  "high_confidence": 0,
+  "uncertain": 3,
+  "compiled_critical": [],
+  "not_compiled_critical": [],
+  "suggestions_for_review": [
+    {
+      "a": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(4) > :nth-child(1)",
+      "b": "body > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+      "property": "color",
+      "states": [
+        "new",
+        "default"
+      ],
+      "evidence": [
+        [
+          "text"
+        ],
+        [
+          "sibling of a selected member without a selection marker"
+        ]
+      ],
+      "original_robust_de00": 10.71979605072024,
+      "reason": "different states from text/title only",
+      "family": "a|||li",
+      "roles": [
+        "r012",
+        "r016"
+      ],
+      "added_as_noncritical_edge": true,
+      "requires_human_review": true
+    },
+    {
+      "a": "body > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1) > :nth-child(4)",
+      "b": "body > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+      "property": "color",
+      "states": [
+        null,
+        null
+      ],
+      "evidence": [
+        [],
+        []
+      ],
+      "original_robust_de00": 48.42398409140781,
+      "reason": "repeated component with different paints, no state evidence",
+      "family": "p|||div",
+      "roles": [
+        "r021",
+        "r034"
+      ],
+      "added_as_noncritical_edge": true,
+      "requires_human_review": true
+    },
+    {
+      "a": "body > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+      "b": "body > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(3)",
+      "property": "background-color",
+      "states": [
+        null,
+        "primary"
+      ],
+      "evidence": [
+        [],
+        [
+          "class:btn-primary"
+        ]
+      ],
+      "original_robust_de00": 45.738724248433485,
+      "family": "a|btn|div",
+      "reason": "variant within a base component; state word on one member only",
+      "roles": [
+        "r002",
+        "r004"
+      ],
+      "added_as_noncritical_edge": true,
+      "requires_human_review": true
+    }
+  ],
+  "families": [
+    {
+      "key": "label|accordion-header.c-hand||div",
+      "members": 6,
+      "states": []
+    },
+    {
+      "key": "a|||li",
+      "members": 70,
+      "states": [
+        "default",
+        "new",
+        "selected"
+      ]
+    },
+    {
+      "key": "li|page-item||ul",
+      "members": 15,
+      "states": [
+        "active",
+        "default"
+      ]
+    },
+    {
+      "key": "span|||li",
+      "members": 3,
+      "states": []
+    },
+    {
+      "key": "p|||div",
+      "members": 4,
+      "states": []
+    },
+    {
+      "key": "code|||p",
+      "members": 6,
+      "states": [
+        "active",
+        "disabled"
+      ]
+    },
+    {
+      "key": "code|||pre",
+      "members": 2,
+      "states": []
+    },
+    {
+      "key": "span|hljs-tag||code",
+      "members": 48,
+      "states": []
+    },
+    {
+      "key": "span|hljs-name||span",
+      "members": 48,
+      "states": []
+    },
+    {
+      "key": "span|hljs-attr||span",
+      "members": 24,
+      "states": []
+    },
+    {
+      "key": "span|hljs-string||span",
+      "members": 24,
+      "states": [
+        "active",
+        "disabled"
+      ]
+    },
+    {
+      "key": "div|page-item-subtitle||a",
+      "members": 2,
+      "states": []
+    },
+    {
+      "key": "div|h5.page-item-title||a",
+      "members": 2,
+      "states": []
+    },
+    {
+      "key": "a|||p",
+      "members": 6,
+      "states": []
+    }
+  ],
+  "individually_infeasible_relations": [],
+  "audit_high": [],
+  "audit_uncertain": [
+    {
+      "a": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(4) > :nth-child(1)",
+      "b": "body > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+      "property": "color",
+      "states": [
+        "new",
+        "default"
+      ],
+      "evidence": [
+        [
+          "text"
+        ],
+        [
+          "sibling of a selected member without a selection marker"
+        ]
+      ],
+      "original_robust_de00": 10.71979605072024,
+      "reason": "different states from text/title only",
+      "family": "a|||li",
+      "rendered_robust_de00": 10.71979605072024,
+      "required": 5.0,
+      "status": "preserved"
+    },
+    {
+      "a": "body > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1) > :nth-child(4)",
+      "b": "body > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+      "property": "color",
+      "states": [
+        null,
+        null
+      ],
+      "evidence": [
+        [],
+        []
+      ],
+      "original_robust_de00": 48.42398409140781,
+      "reason": "repeated component with different paints, no state evidence",
+      "family": "p|||div",
+      "rendered_robust_de00": 15.51527808317128,
+      "required": 5.0,
+      "status": "preserved"
+    },
+    {
+      "a": "body > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+      "b": "body > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(3)",
+      "property": "background-color",
+      "states": [
+        null,
+        "primary"
+      ],
+      "evidence": [
+        [],
+        [
+          "class:btn-primary"
+        ]
+      ],
+      "original_robust_de00": 45.738724248433485,
+      "family": "a|btn|div",
+      "reason": "variant within a base component; state word on one member only",
+      "rendered_robust_de00": 45.738724248433485,
+      "required": 5.0,
+      "status": "preserved"
+    }
+  ],
+  "critical_regressions": 0,
+  "uncertain_regressions": 0,
+  "audit_unsupported": 0,
+  "review_queue": [
+    {
+      "review_id": "743224c03e06",
+      "approval": "pending",
+      "members": [
+        "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(4) > :nth-child(1)",
+        "body > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1)"
+      ],
+      "property": "color",
+      "states": [
+        "new",
+        "default"
+      ],
+      "evidence": [
+        [
+          "text"
+        ],
+        [
+          "sibling of a selected member without a selection marker"
+        ]
+      ],
+      "family": "a|||li",
+      "reason": "different states from text/title only",
+      "original_robust_de00": 10.71979605072024,
+      "roles": [
+        "r012",
+        "r016"
+      ],
+      "added_as_noncritical_edge": true
+    },
+    {
+      "review_id": "77c39458555d",
+      "approval": "pending",
+      "members": [
+        "body > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1) > :nth-child(4)",
+        "body > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(2) > :nth-child(1)"
+      ],
+      "property": "color",
+      "states": [
+        null,
+        null
+      ],
+      "evidence": [
+        [],
+        []
+      ],
+      "family": "p|||div",
+      "reason": "repeated component with different paints, no state evidence",
+      "original_robust_de00": 48.42398409140781,
+      "roles": [
+        "r021",
+        "r034"
+      ],
+      "added_as_noncritical_edge": true
+    },
+    {
+      "review_id": "3d7de2ca7dc6",
+      "approval": "pending",
+      "members": [
+        "body > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+        "body > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(3)"
+      ],
+      "property": "background-color",
+      "states": [
+        null,
+        "primary"
+      ],
+      "evidence": [
+        [],
+        [
+          "class:btn-primary"
+        ]
+      ],
+      "family": "a|btn|div",
+      "reason": "variant within a base component; state word on one member only",
+      "original_robust_de00": 45.738724248433485,
+      "roles": [
+        "r002",
+        "r004"
+      ],
+      "added_as_noncritical_edge": true
+    }
+  ],
+  "review_decisions": {
+    "accepted": [],
+    "rejected": [],
+    "unknown_ids": []
+  },
+  "non_collapse_guard": {
+    "enabled": false,
+    "floor": 3.0,
+    "rules": [
+      "R3_graphic_boundary",
+      "R3_outline_control_boundary",
+      "R4_component_surface"
+    ],
+    "guards": 0,
+    "audit": []
+  },
+  "role_budget": {
+    "budget": 48,
+    "grouping": false,
+    "groups": []
+  }
+}

@@ -1,0 +1,12 @@
+{"note": "Hand-authored after the Phase 5A7 freeze from a load-only view; never read by the algorithm. Spectre.css docs, elements/labels.html (pinned commit in SOURCES.json).",
+ "roles": {"canvas": ["body", "background-color"], "primary": ["span.label.label-primary.mr-1", "background-color"],
+           "success": ["span.label.label-success", "background-color"], "warning": ["span.label.label-warning", "background-color"],
+           "error": ["span.label.label-error", "background-color"]},
+ "contexts": [
+  {"id": "label-primary", "selector": "span.label.label-primary.mr-1", "foreground": "#ffffff", "background": "primary", "minimum_ratio": 4.5},
+  {"id": "label-success", "selector": "span.label.label-success", "foreground": "#ffffff", "background": "success", "minimum_ratio": 4.5},
+  {"id": "label-warning", "selector": "span.label.label-warning", "foreground": "#ffffff", "background": "warning", "minimum_ratio": 4.5},
+  {"id": "label-error", "selector": "span.label.label-error", "foreground": "#ffffff", "background": "error", "minimum_ratio": 4.5},
+  {"id": "body-text", "selector": ".docs-content p", "foreground": "#3b4351", "background": "canvas", "minimum_ratio": 4.5}],
+ "edges": [["success", "warning", true], ["success", "error", true], ["warning", "error", true], ["primary", "success", true],
+           ["primary", "warning", true], ["primary", "error", true], ["primary", "canvas", false]]}

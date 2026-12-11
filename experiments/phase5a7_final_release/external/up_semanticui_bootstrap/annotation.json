@@ -1,0 +1,14 @@
+{"note": "Hand-authored after the Phase 5A7 freeze from a load-only view; never read by the algorithm. Semantic UI examples/bootstrap.html (pinned commit in SOURCES.json).",
+ "roles": {"canvas": ["body", "background-color"], "positive_button": ["a.ui.positive.button", "background-color"],
+           "negative_button": ["a.ui.negative.button", "background-color"], "primary_button": ["a.ui.primary.button", "background-color"],
+           "positive_ink": ["div.ui.positive.message", "color"], "warning_ink": ["div.ui.warning.message", "color"],
+           "error_ink": ["div.ui.error.message:not(.attached)", "color"]},
+ "contexts": [
+  {"id": "positive-button", "selector": "a.ui.positive.button", "foreground": "#ffffff", "background": "positive_button", "minimum_ratio": 4.5},
+  {"id": "negative-button", "selector": "a.ui.negative.button", "foreground": "#ffffff", "background": "negative_button", "minimum_ratio": 4.5},
+  {"id": "primary-button", "selector": "a.ui.primary.button", "foreground": "#ffffff", "background": "primary_button", "minimum_ratio": 4.5},
+  {"id": "positive-message", "selector": "div.ui.positive.message", "foreground": "positive_ink", "background": "#fcfff5", "minimum_ratio": 4.5},
+  {"id": "warning-message", "selector": "div.ui.warning.message", "foreground": "warning_ink", "background": "#fffaf3", "minimum_ratio": 4.5},
+  {"id": "error-message", "selector": "div.ui.error.message:not(.attached)", "foreground": "error_ink", "background": "#fff6f6", "minimum_ratio": 4.5}],
+ "edges": [["positive_button", "negative_button", true], ["positive_ink", "warning_ink", true], ["positive_ink", "error_ink", true],
+           ["warning_ink", "error_ink", true], ["primary_button", "canvas", false]]}

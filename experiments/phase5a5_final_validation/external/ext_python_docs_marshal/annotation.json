@@ -1,0 +1,20 @@
+{
+ "note": "Hand-authored after the Phase 5A5 freeze from a load-only view; never read by the algorithm. Page: Python 3.10 documentation (Sphinx, python-docs-theme), library/marshal.html.",
+ "roles": {
+  "canvas": ["div.body", "background-color"],
+  "warning_box": ["div.admonition.warning", "background-color"],
+  "note_box": ["div.admonition.note", "background-color"],
+  "inline_code": ["div.body section > p > code.literal:not(.xref)", "background-color"],
+  "link_ink": ["a.reference.internal", "color"]
+ },
+ "contexts": [
+  {"id": "body-text", "selector": "div.body section > p", "foreground": "#222222", "background": "canvas", "minimum_ratio": 4.5},
+  {"id": "title", "selector": "div.body h1", "foreground": "#1a1a1a", "background": "canvas", "minimum_ratio": 3},
+  {"id": "links", "selector": "div.body a.reference.internal", "foreground": "link_ink", "background": "canvas", "minimum_ratio": 4.5},
+  {"id": "warning-text", "selector": "div.admonition.warning", "foreground": "#222222", "background": "warning_box", "minimum_ratio": 4.5},
+  {"id": "note-text", "selector": "div.admonition.note", "foreground": "#222222", "background": "note_box", "minimum_ratio": 4.5},
+  {"id": "related-nav", "selector": "div.related a", "foreground": "#444444", "background": "#ffffff", "minimum_ratio": 4.5},
+  {"id": "inline-code", "selector": "div.body section > p > code.literal:not(.xref)", "foreground": "#222222", "background": "inline_code", "minimum_ratio": 4.5}
+ ],
+ "edges": [["warning_box", "note_box", true], ["warning_box", "canvas", false], ["note_box", "canvas", false], ["inline_code", "canvas", false]]
+}

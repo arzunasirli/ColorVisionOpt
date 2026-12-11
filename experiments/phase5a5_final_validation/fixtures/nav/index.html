@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Navigation states</title>
+<style>body{margin:0;font:16px system-ui,sans-serif;background:#fff;color:#222}
+.tabs{display:flex;gap:4px;padding:16px}.tab{padding:8px 14px;border-radius:6px 6px 0 0;background:#e0e0e0;color:#333}
+.tab[aria-selected="true"]{background:#1565c0;color:#fff}
+.pager{display:flex;gap:6px;list-style:none;padding:16px}.pager li a{display:block;padding:6px 10px;background:#eeeeee;color:#555}
+.pager li.is-current a{background:#2e7d32;color:#fff}
+.stars span{color:#fbc02d}</style></head><body>
+<div class="tabs" role="tablist"><button class="tab" role="tab" aria-selected="true">Overview</button><button class="tab" role="tab" aria-selected="false">Billing</button><button class="tab" role="tab" aria-selected="false">Team</button></div>
+<ul class="pager"><li><a href="#">1</a></li><li class="is-current"><a href="#" aria-current="page">2</a></li><li><a href="#">3</a></li></ul>
+<p class="stars"><span class="star-filled">&#9733;</span><span class="star-filled">&#9733;</span><span class="star-empty">&#9734;</span></p>
+</body></html>

@@ -1,0 +1,49 @@
+{
+  "policy": "F5",
+  "high_confidence": 0,
+  "uncertain": 0,
+  "compiled_critical": [],
+  "not_compiled_critical": [],
+  "suggestions_for_review": [],
+  "families": [
+    {
+      "key": "div|card.h-100||div",
+      "members": 8,
+      "states": []
+    },
+    {
+      "key": "div|text-center||div",
+      "members": 16,
+      "states": []
+    },
+    {
+      "key": "h5|fw-bolder||div",
+      "members": 8,
+      "states": []
+    },
+    {
+      "key": "a|btn.btn-outline-dark.mt-auto||div",
+      "members": 8,
+      "states": [
+        "rating-outline"
+      ]
+    },
+    {
+      "key": "div|badge.bg-dark.position-absolute.text-white||div",
+      "members": 4,
+      "states": []
+    },
+    {
+      "key": "span|text-decoration-line-through.text-muted||div",
+      "members": 4,
+      "states": []
+    }
+  ],
+  "individually_infeasible_relations": [],
+  "audit_high": [],
+  "audit_uncertain": [],
+  "critical_regressions": 0,
+  "uncertain_regressions": 0,
+  "audit_unsupported": 0,
+  "review_queue": []
+}

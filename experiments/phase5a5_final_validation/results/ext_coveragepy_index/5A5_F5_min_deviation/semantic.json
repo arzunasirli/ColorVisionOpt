@@ -1,0 +1,55 @@
+{
+  "policy": "F5",
+  "high_confidence": 0,
+  "uncertain": 0,
+  "compiled_critical": [],
+  "not_compiled_critical": [],
+  "suggestions_for_review": [],
+  "families": [
+    {
+      "key": "a|button||h2",
+      "members": 2,
+      "states": []
+    },
+    {
+      "key": "a|nav||p",
+      "members": 2,
+      "states": []
+    },
+    {
+      "key": "th||data-default-sort-order,data-shortcut|tr",
+      "members": 3,
+      "states": [
+        "excluded",
+        "missing"
+      ]
+    },
+    {
+      "key": "td|left.name||tr",
+      "members": 601,
+      "states": []
+    },
+    {
+      "key": "a|||td",
+      "members": 600,
+      "states": []
+    },
+    {
+      "key": "td|||tr",
+      "members": 1803,
+      "states": []
+    },
+    {
+      "key": "td|right|data-ratio|tr",
+      "members": 601,
+      "states": []
+    }
+  ],
+  "individually_infeasible_relations": [],
+  "audit_high": [],
+  "audit_uncertain": [],
+  "critical_regressions": 0,
+  "uncertain_regressions": 0,
+  "audit_unsupported": 0,
+  "review_queue": []
+}

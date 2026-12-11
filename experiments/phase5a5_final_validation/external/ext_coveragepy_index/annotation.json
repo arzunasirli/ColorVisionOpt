@@ -1,0 +1,21 @@
+{
+ "note": "Hand-authored after the Phase 5A5 freeze from a load-only view; never read by the algorithm. Page: coverage.py 7.11 report index bundled in colour-science.",
+ "roles": {
+  "canvas": ["body", "background-color"],
+  "header_surface": ["header", "background-color"],
+  "current_filter": ["a.button.current", "background-color"],
+  "other_filter": ["a.button:not(.current)", "background-color"],
+  "sorted_head": ["th.name", "background-color"]
+ },
+ "contexts": [
+  {"id": "title", "selector": "header h1", "foreground": "#000000", "background": "header_surface", "minimum_ratio": 4.5},
+  {"id": "filter-current", "selector": "a.button.current", "foreground": "#000000", "background": "current_filter", "minimum_ratio": 4.5},
+  {"id": "filter-other", "selector": "a.button:not(.current)", "foreground": "#000000", "background": "other_filter", "minimum_ratio": 4.5},
+  {"id": "nav-links", "selector": "header a.nav", "foreground": "#666666", "background": "header_surface", "minimum_ratio": 4.5},
+  {"id": "header-meta", "selector": "header p.text", "foreground": "#666666", "background": "header_surface", "minimum_ratio": 4.5},
+  {"id": "table-head", "selector": "thead th", "foreground": "#333333", "background": "canvas", "minimum_ratio": 4.5},
+  {"id": "table-body", "selector": "table.index tbody td", "foreground": "#000000", "background": "canvas", "minimum_ratio": 4.5},
+  {"id": "footer", "selector": "footer p", "foreground": "#666666", "background": "canvas", "minimum_ratio": 4.5}
+ ],
+ "edges": [["current_filter", "other_filter", true], ["header_surface", "canvas", false], ["sorted_head", "canvas", false]]
+}

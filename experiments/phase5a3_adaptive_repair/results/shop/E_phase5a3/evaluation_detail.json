@@ -1,0 +1,527 @@
+{
+  "review": null,
+  "quarantined": [],
+  "domain_log": [],
+  "design_property_changes": [],
+  "generic_edges": [
+    {
+      "left": "r001",
+      "right": "r006",
+      "kind": "R3_outline_control_boundary",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1)",
+        "border painted in text colour"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "g000",
+      "right": "r001",
+      "kind": "R3_graphic_boundary",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+        "glyph"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r012",
+      "right": "r015",
+      "kind": "R3_outline_control_boundary",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+        "border painted in text colour"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "g001",
+      "right": "r012",
+      "kind": "R3_graphic_boundary",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+        "glyph"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r001",
+      "right": "r007",
+      "kind": "R4_component_surface",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(2)",
+        "opaque surface over opaque backing"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r000",
+      "right": "r009",
+      "kind": "R4_component_surface",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(2)",
+        "opaque surface over opaque backing"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r012",
+      "right": "r016",
+      "kind": "R4_component_surface",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+        "opaque surface over opaque backing"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r000",
+      "right": "r019",
+      "kind": "R4_component_surface",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(4)",
+        "opaque surface over opaque backing"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "g000",
+      "right": "r002",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "g000",
+      "right": "r003",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "g000",
+      "right": "r004",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "g000",
+      "right": "r005",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "g000",
+      "right": "r008",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r002",
+      "right": "r006",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r002",
+      "right": "r007",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r002",
+      "right": "r008",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r003",
+      "right": "r006",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r003",
+      "right": "r007",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r003",
+      "right": "r008",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r004",
+      "right": "r006",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r004",
+      "right": "r007",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r004",
+      "right": "r008",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r005",
+      "right": "r006",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r005",
+      "right": "r007",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r005",
+      "right": "r008",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r006",
+      "right": "r008",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r007",
+      "right": "r008",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "g001",
+      "right": "r013",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "g001",
+      "right": "r014",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "g001",
+      "right": "r015",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "g001",
+      "right": "r016",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "g001",
+      "right": "r017",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "g001",
+      "right": "r018",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r013",
+      "right": "r017",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r013",
+      "right": "r018",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r014",
+      "right": "r017",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r014",
+      "right": "r018",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r015",
+      "right": "r017",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r015",
+      "right": "r018",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r016",
+      "right": "r017",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r016",
+      "right": "r018",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r017",
+      "right": "r018",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    }
+  ],
+  "history": [
+    {
+      "iteration": 1,
+      "solver": "OPTIMAL",
+      "certified": true,
+      "solve_s": 0.24207187499268912,
+      "quarantined": 0,
+      "expanded_roles": [],
+      "rgba_roles": [],
+      "detected_violations": 0,
+      "supported": 62,
+      "unsupported": 0,
+      "added": 0
+    }
+  ]
+}

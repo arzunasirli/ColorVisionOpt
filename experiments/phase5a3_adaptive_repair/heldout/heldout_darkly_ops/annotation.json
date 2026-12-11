@@ -1,0 +1,209 @@
+{
+ "note": "Hand-authored held-out annotation (designer intent). Never read by the repair algorithm. Pre-run correction (before any method ran on this page): translucent or transparent role paints removed from 'roles' (the legacy audit needs opaque roles); their contexts keep a hex placeholder and are measured from the DOM. The chart surface role points at .chart-card because its card body is transparent.",
+ "roles": {
+  "canvas": [
+   "body",
+   "background-color"
+  ],
+  "nav_item": [
+   ".side-nav .list-group-item:not(.active)",
+   "background-color"
+  ],
+  "nav_active": [
+   ".side-nav .list-group-item.active",
+   "background-color"
+  ],
+  "kpi_success": [
+   ".kpi.text-bg-success",
+   "background-color"
+  ],
+  "kpi_warning": [
+   ".kpi.text-bg-warning",
+   "background-color"
+  ],
+  "kpi_danger": [
+   ".kpi.text-bg-danger",
+   "background-color"
+  ],
+  "kpi_info": [
+   ".kpi.text-bg-info",
+   "background-color"
+  ],
+  "chart_surface": [
+   ".chart-card",
+   "background-color"
+  ],
+  "banner": [
+   ".incident-banner",
+   "background-color"
+  ],
+  "log_error": [
+   ".log-table .bg-danger",
+   "background-color"
+  ],
+  "log_warn": [
+   ".log-table .bg-warning",
+   "background-color"
+  ],
+  "log_ok": [
+   ".log-table .bg-success",
+   "background-color"
+  ],
+  "log_info": [
+   ".log-table .bg-info",
+   "background-color"
+  ]
+ },
+ "contexts": [
+  {
+   "id": "nav-items",
+   "selector": ".side-nav .list-group-item",
+   "foreground": "#ffffff",
+   "background": "nav_item",
+   "minimum_ratio": 4.5
+  },
+  {
+   "id": "nav-icons",
+   "selector": ".side-nav .nav-icon",
+   "foreground": "#dee2e6",
+   "background": "nav_item",
+   "minimum_ratio": 3
+  },
+  {
+   "id": "side-note",
+   "selector": ".side-note",
+   "foreground": "#dee2e6",
+   "background": "canvas",
+   "minimum_ratio": 4.5
+  },
+  {
+   "id": "banner-text",
+   "selector": ".incident-banner > span",
+   "foreground": "#ffffff",
+   "background": "banner",
+   "minimum_ratio": 4.5
+  },
+  {
+   "id": "kpi-success",
+   "selector": ".kpi.text-bg-success",
+   "foreground": "#ffffff",
+   "background": "kpi_success",
+   "minimum_ratio": 4.5
+  },
+  {
+   "id": "kpi-warning",
+   "selector": ".kpi.text-bg-warning",
+   "foreground": "#000000",
+   "background": "kpi_warning",
+   "minimum_ratio": 4.5
+  },
+  {
+   "id": "kpi-danger",
+   "selector": ".kpi.text-bg-danger",
+   "foreground": "#ffffff",
+   "background": "kpi_danger",
+   "minimum_ratio": 4.5
+  },
+  {
+   "id": "kpi-info",
+   "selector": ".kpi.text-bg-info",
+   "foreground": "#ffffff",
+   "background": "kpi_info",
+   "minimum_ratio": 4.5
+  },
+  {
+   "id": "chart-axis",
+   "selector": ".latency-chart",
+   "foreground": "#6c757d",
+   "background": "chart_surface",
+   "minimum_ratio": 4.5
+  },
+  {
+   "id": "chart-note",
+   "selector": ".chart-note",
+   "foreground": "#dee2e6",
+   "background": "chart_surface",
+   "minimum_ratio": 4.5
+  },
+  {
+   "id": "progress-labels",
+   "selector": ".progress-bar",
+   "foreground": "#ffffff",
+   "background": "log_ok",
+   "minimum_ratio": 4.5
+  },
+  {
+   "id": "form-help",
+   "selector": ".search-form .form-text",
+   "foreground": "#ffffff",
+   "background": "canvas",
+   "minimum_ratio": 4.5
+  },
+  {
+   "id": "log-timestamps",
+   "selector": ".log-table .ts",
+   "foreground": "#dee2e6",
+   "background": "canvas",
+   "minimum_ratio": 4.5
+  },
+  {
+   "id": "log-badges",
+   "selector": ".log-table .badge",
+   "foreground": "#ffffff",
+   "background": "log_error",
+   "minimum_ratio": 4.5
+  }
+ ],
+ "edges": [
+  [
+   "kpi_success",
+   "kpi_warning",
+   true
+  ],
+  [
+   "kpi_success",
+   "kpi_danger",
+   true
+  ],
+  [
+   "kpi_warning",
+   "kpi_danger",
+   true
+  ],
+  [
+   "kpi_info",
+   "kpi_danger",
+   true
+  ],
+  [
+   "log_error",
+   "log_warn",
+   true
+  ],
+  [
+   "log_error",
+   "log_ok",
+   true
+  ],
+  [
+   "log_warn",
+   "log_ok",
+   true
+  ],
+  [
+   "nav_active",
+   "nav_item",
+   false
+  ],
+  [
+   "banner",
+   "canvas",
+   false
+  ],
+  [
+   "chart_surface",
+   "canvas",
+   false
+  ]
+ ]
+}

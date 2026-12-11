@@ -1,0 +1,68 @@
+{
+  "extract_s": 0.12436999999044929,
+  "visible_elements": 89,
+  "nodes": 33,
+  "fixed_nodes": 5,
+  "ambiguous_edges": 22,
+  "ambiguous_contexts": 3,
+  "warning_count": 0,
+  "correction": false,
+  "original_modeled_power": 0.0026931895459618676,
+  "coverage": {
+    "solid": 0.9457039388020834,
+    "counts": {
+      "r000": 389756,
+      "r001": 115192,
+      "r002": 587,
+      "r003": 130,
+      "r006": 2516,
+      "r008": 60011,
+      "r009": 177,
+      "r010": 658,
+      "r011": 212096,
+      "r013": 191,
+      "r014": 1503,
+      "r016": 749,
+      "r017": 548,
+      "r018": 1070,
+      "r019": 75,
+      "r020": 14853,
+      "r021": 238,
+      "r022": 645,
+      "r023": 75522,
+      "r024": 575,
+      "r025": 281008,
+      "r026": 843,
+      "r027": 1270,
+      "r028": 92,
+      "r029": 945,
+      "r030": 59,
+      "r031": 732,
+      "r032": 40,
+      "blended": 62885,
+      "unmapped": 3834
+    }
+  },
+  "optimization": {
+    "status": "INFEASIBLE",
+    "certified": false,
+    "solve_s": 0.015258125000400469,
+    "solver_stages": [
+      {
+        "status": "INFEASIBLE",
+        "incumbent": null,
+        "bound": null,
+        "gap_abs": null,
+        "gap_rel": null,
+        "calls": 1,
+        "raw_statuses": [
+          2
+        ],
+        "runtime_s": 0.015206625001155771,
+        "notes": []
+      }
+    ],
+    "editable_roles": 10,
+    "coverage": 0.18908935546875
+  }
+}

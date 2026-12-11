@@ -1,0 +1,208 @@
+{
+ "note": "Hand-authored held-out annotation (designer intent). Never read by the repair algorithm. Pre-run correction (before any method ran on this page): translucent or transparent role paints removed from 'roles' (the legacy audit needs opaque roles); their contexts keep a hex placeholder and are measured from the DOM.",
+ "roles": {
+  "canvas": [
+   "body",
+   "background-color"
+  ],
+  "nav_surface": [
+   ".navbar",
+   "background-color"
+  ],
+  "title_ink": [
+   ".page-title, .section-title",
+   "color"
+  ],
+  "card_surface": [
+   ".plan-card",
+   "background-color"
+  ],
+  "check_icon": [
+   ".plan-features .bi",
+   "color"
+  ],
+  "primary_button": [
+   ".plans .btn-primary",
+   "background-color"
+  ],
+  "primary_button_ink": [
+   ".plans .btn-primary",
+   "color"
+  ],
+  "outline_ink": [
+   ".plans .btn-outline-primary",
+   "color"
+  ],
+  "popular_badge": [
+   ".badge-popular",
+   "background-color"
+  ],
+  "alert_surface": [
+   ".alert-info",
+   "background-color"
+  ],
+  "alert_ink": [
+   ".alert-info",
+   "color"
+  ],
+  "paid": [
+   ".invoices .badge.bg-success",
+   "background-color"
+  ],
+  "failed": [
+   ".invoices .badge.bg-danger",
+   "background-color"
+  ],
+  "void": [
+   ".invoices .badge.bg-secondary",
+   "background-color"
+  ]
+ },
+ "contexts": [
+  {
+   "id": "nav-links",
+   "selector": ".navbar .nav-link",
+   "foreground": "#ffffff",
+   "background": "nav_surface",
+   "minimum_ratio": 4.5
+  },
+  {
+   "id": "brand",
+   "selector": ".navbar-brand",
+   "foreground": "#ffffff",
+   "background": "nav_surface",
+   "minimum_ratio": 4.5
+  },
+  {
+   "id": "page-title",
+   "selector": ".page-title",
+   "foreground": "title_ink",
+   "background": "canvas",
+   "minimum_ratio": 3
+  },
+  {
+   "id": "lead",
+   "selector": ".lead.text-muted",
+   "foreground": "#55595c",
+   "background": "canvas",
+   "minimum_ratio": 4.5
+  },
+  {
+   "id": "alert-text",
+   "selector": ".alert-info",
+   "foreground": "alert_ink",
+   "background": "alert_surface",
+   "minimum_ratio": 4.5
+  },
+  {
+   "id": "plan-header",
+   "selector": ".plan-card .card-header",
+   "foreground": "#000000",
+   "background": "card_surface",
+   "minimum_ratio": 4.5
+  },
+  {
+   "id": "plan-body",
+   "selector": ".plan-card .card-body",
+   "foreground": "#000000",
+   "background": "card_surface",
+   "minimum_ratio": 4.5
+  },
+  {
+   "id": "check-icons",
+   "selector": ".plan-features .bi",
+   "foreground": "check_icon",
+   "background": "card_surface",
+   "minimum_ratio": 3
+  },
+  {
+   "id": "primary-button",
+   "selector": ".plans .btn-primary",
+   "foreground": "primary_button_ink",
+   "background": "primary_button",
+   "minimum_ratio": 4.5
+  },
+  {
+   "id": "outline-button",
+   "selector": ".plans .btn-outline-primary",
+   "foreground": "outline_ink",
+   "background": "card_surface",
+   "minimum_ratio": 4.5
+  },
+  {
+   "id": "popular-badge",
+   "selector": ".badge-popular",
+   "foreground": "#ffffff",
+   "background": "popular_badge",
+   "minimum_ratio": 4.5
+  },
+  {
+   "id": "invoice-table",
+   "selector": ".invoices",
+   "foreground": "#000000",
+   "background": "canvas",
+   "minimum_ratio": 4.5
+  },
+  {
+   "id": "status-badges",
+   "selector": ".invoices .badge",
+   "foreground": "#ffffff",
+   "background": "paid",
+   "minimum_ratio": 4.5
+  },
+  {
+   "id": "footer-note",
+   "selector": ".footer-note",
+   "foreground": "#55595c",
+   "background": "canvas",
+   "minimum_ratio": 4.5
+  }
+ ],
+ "edges": [
+  [
+   "paid",
+   "failed",
+   true
+  ],
+  [
+   "paid",
+   "void",
+   true
+  ],
+  [
+   "failed",
+   "void",
+   true
+  ],
+  [
+   "primary_button",
+   "card_surface",
+   false
+  ],
+  [
+   "outline_ink",
+   "card_surface",
+   false
+  ],
+  [
+   "check_icon",
+   "card_surface",
+   false
+  ],
+  [
+   "popular_badge",
+   "card_surface",
+   false
+  ],
+  [
+   "alert_surface",
+   "canvas",
+   false
+  ],
+  [
+   "nav_surface",
+   "canvas",
+   false
+  ]
+ ]
+}

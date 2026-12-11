@@ -1,0 +1,6612 @@
+{
+  "heldout_lux_billing/original": {
+    "legacy": {
+      "status": "evaluated",
+      "failed_wcag": [
+        "lead",
+        "check-icons",
+        "popular-badge",
+        "status-badges",
+        "footer-note"
+      ],
+      "critical_violations": [],
+      "raw_worst": 7.222196326955704
+    },
+    "corrected": {
+      "failed": [
+        "lead",
+        "plan-header",
+        "plan-body",
+        "check-icons",
+        "popular-badge",
+        "invoice-table",
+        "status-badges",
+        "footer-note"
+      ],
+      "unsupported": [],
+      "passed": [
+        "nav-links",
+        "brand",
+        "page-title",
+        "alert-text",
+        "primary-button",
+        "outline-button"
+      ],
+      "contexts": [
+        {
+          "id": "nav-links",
+          "status": "passed",
+          "min_ratio": 6.0295521739503135,
+          "required": 4.5,
+          "carriers": 3,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "brand",
+          "status": "passed",
+          "min_ratio": 17.40432753274219,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "page-title",
+          "status": "passed",
+          "min_ratio": 17.40432753274219,
+          "required": 3,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "lead",
+          "status": "failed",
+          "min_ratio": 3.84113435998825,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 1,
+          "failing_paths": [
+            "body > :nth-child(2) > :nth-child(2)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "alert-text",
+          "status": "passed",
+          "min_ratio": 9.260098765747424,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "plan-header",
+          "status": "failed",
+          "min_ratio": 1.9457970012520498,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 1,
+          "failing_paths": [
+            "body > :nth-child(2) > :nth-child(4) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "plan-body",
+          "status": "failed",
+          "min_ratio": 2.333578941097237,
+          "required": 4.5,
+          "carriers": 21,
+          "unsupported_carriers": 0,
+          "failing_carriers": 9,
+          "failing_paths": [
+            "body > :nth-child(2) > :nth-child(4) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+            "body > :nth-child(2) > :nth-child(4) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+            "body > :nth-child(2) > :nth-child(4) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(3) > :nth-child(2) > :nth-child(1)",
+            "body > :nth-child(2) > :nth-child(4) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+            "body > :nth-child(2) > :nth-child(4) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(3) > :nth-child(1) > :nth-child(1)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "check-icons",
+          "status": "failed",
+          "min_ratio": 2.333578941097237,
+          "required": 3,
+          "carriers": 6,
+          "unsupported_carriers": 0,
+          "failing_carriers": 6,
+          "failing_paths": [
+            "body > :nth-child(2) > :nth-child(4) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+            "body > :nth-child(2) > :nth-child(4) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(3) > :nth-child(2) > :nth-child(1)",
+            "body > :nth-child(2) > :nth-child(4) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+            "body > :nth-child(2) > :nth-child(4) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(3) > :nth-child(2) > :nth-child(1)",
+            "body > :nth-child(2) > :nth-child(4) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(3) > :nth-child(1) > :nth-child(1)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "primary-button",
+          "status": "passed",
+          "min_ratio": 17.40432753274219,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "outline-button",
+          "status": "passed",
+          "min_ratio": 17.40432753274219,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "popular-badge",
+          "status": "failed",
+          "min_ratio": 1.9457970012520498,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 1,
+          "failing_paths": [
+            "body > :nth-child(2) > :nth-child(4) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "invoice-table",
+          "status": "failed",
+          "min_ratio": 2.333578941097237,
+          "required": 4.5,
+          "carriers": 20,
+          "unsupported_carriers": 0,
+          "failing_carriers": 3,
+          "failing_paths": [
+            "body > :nth-child(2) > :nth-child(6) > :nth-child(2) > :nth-child(1) > :nth-child(4) > :nth-child(1)",
+            "body > :nth-child(2) > :nth-child(6) > :nth-child(2) > :nth-child(2) > :nth-child(4) > :nth-child(1)",
+            "body > :nth-child(2) > :nth-child(6) > :nth-child(2) > :nth-child(4) > :nth-child(4) > :nth-child(1)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "status-badges",
+          "status": "failed",
+          "min_ratio": 2.333578941097237,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 3,
+          "failing_paths": [
+            "body > :nth-child(2) > :nth-child(6) > :nth-child(2) > :nth-child(1) > :nth-child(4) > :nth-child(1)",
+            "body > :nth-child(2) > :nth-child(6) > :nth-child(2) > :nth-child(2) > :nth-child(4) > :nth-child(1)",
+            "body > :nth-child(2) > :nth-child(6) > :nth-child(2) > :nth-child(4) > :nth-child(4) > :nth-child(1)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "footer-note",
+          "status": "failed",
+          "min_ratio": 3.84113435998825,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 1,
+          "failing_paths": [
+            "body > :nth-child(2) > :nth-child(7)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        }
+      ]
+    },
+    "corrected_edges": {
+      "status": "evaluated",
+      "raw_worst": 7.222142593962862,
+      "critical_violations": [],
+      "edges": [
+        {
+          "pair": [
+            "paid",
+            "failed"
+          ],
+          "delta_e00": 9.720762387836075,
+          "critical": true
+        },
+        {
+          "pair": [
+            "paid",
+            "void"
+          ],
+          "delta_e00": 26.852764466689347,
+          "critical": true
+        },
+        {
+          "pair": [
+            "failed",
+            "void"
+          ],
+          "delta_e00": 35.75927269088697,
+          "critical": true
+        },
+        {
+          "pair": [
+            "primary_button",
+            "card_surface"
+          ],
+          "delta_e00": 86.41767055893514,
+          "critical": false
+        },
+        {
+          "pair": [
+            "outline_ink",
+            "card_surface"
+          ],
+          "delta_e00": 86.41767055893514,
+          "critical": false
+        },
+        {
+          "pair": [
+            "check_icon",
+            "card_surface"
+          ],
+          "delta_e00": 26.852764466689347,
+          "critical": false
+        },
+        {
+          "pair": [
+            "popular_badge",
+            "card_surface"
+          ],
+          "delta_e00": 27.52575629237262,
+          "critical": false
+        },
+        {
+          "pair": [
+            "alert_surface",
+            "canvas"
+          ],
+          "delta_e00": 7.222142593962862,
+          "critical": false
+        },
+        {
+          "pair": [
+            "nav_surface",
+            "canvas"
+          ],
+          "delta_e00": 86.41767055893514,
+          "critical": false
+        }
+      ]
+    }
+  },
+  "heldout_lux_billing/B_phase5a2_v13": {
+    "legacy": {
+      "status": "evaluated",
+      "failed_wcag": [
+        "lead",
+        "footer-note"
+      ],
+      "critical_violations": [],
+      "raw_worst": 7.222196326955704
+    },
+    "corrected": {
+      "failed": [
+        "lead",
+        "plan-body",
+        "footer-note"
+      ],
+      "unsupported": [],
+      "passed": [
+        "nav-links",
+        "brand",
+        "page-title",
+        "alert-text",
+        "plan-header",
+        "check-icons",
+        "primary-button",
+        "outline-button",
+        "popular-badge",
+        "invoice-table",
+        "status-badges"
+      ],
+      "contexts": [
+        {
+          "id": "nav-links",
+          "status": "passed",
+          "min_ratio": 6.0295521739503135,
+          "required": 4.5,
+          "carriers": 3,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "brand",
+          "status": "passed",
+          "min_ratio": 17.40432753274219,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "page-title",
+          "status": "passed",
+          "min_ratio": 17.40432753274219,
+          "required": 3,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "lead",
+          "status": "failed",
+          "min_ratio": 3.84113435998825,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 1,
+          "failing_paths": [
+            "body > :nth-child(2) > :nth-child(2)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "alert-text",
+          "status": "passed",
+          "min_ratio": 9.260098765747424,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "plan-header",
+          "status": "passed",
+          "min_ratio": 6.7748558810215584,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "plan-body",
+          "status": "failed",
+          "min_ratio": 3.84113435998825,
+          "required": 4.5,
+          "carriers": 21,
+          "unsupported_carriers": 0,
+          "failing_carriers": 3,
+          "failing_paths": [
+            "body > :nth-child(2) > :nth-child(4) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+            "body > :nth-child(2) > :nth-child(4) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+            "body > :nth-child(2) > :nth-child(4) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(2)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "check-icons",
+          "status": "passed",
+          "min_ratio": 5.95136052250381,
+          "required": 3,
+          "carriers": 6,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "primary-button",
+          "status": "passed",
+          "min_ratio": 17.40432753274219,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "outline-button",
+          "status": "passed",
+          "min_ratio": 17.40432753274219,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "popular-badge",
+          "status": "passed",
+          "min_ratio": 8.13137646446484,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "invoice-table",
+          "status": "passed",
+          "min_ratio": 6.542945516988165,
+          "required": 4.5,
+          "carriers": 20,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "status-badges",
+          "status": "passed",
+          "min_ratio": 6.542945516988165,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "footer-note",
+          "status": "failed",
+          "min_ratio": 3.84113435998825,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 1,
+          "failing_paths": [
+            "body > :nth-child(2) > :nth-child(7)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        }
+      ]
+    },
+    "corrected_edges": {
+      "status": "evaluated",
+      "raw_worst": 7.222142593962862,
+      "critical_violations": [],
+      "edges": [
+        {
+          "pair": [
+            "paid",
+            "failed"
+          ],
+          "delta_e00": 78.49198828208695,
+          "critical": true
+        },
+        {
+          "pair": [
+            "paid",
+            "void"
+          ],
+          "delta_e00": 9.19382028908316,
+          "critical": true
+        },
+        {
+          "pair": [
+            "failed",
+            "void"
+          ],
+          "delta_e00": 85.42941969860117,
+          "critical": true
+        },
+        {
+          "pair": [
+            "primary_button",
+            "card_surface"
+          ],
+          "delta_e00": 86.41767055893514,
+          "critical": false
+        },
+        {
+          "pair": [
+            "outline_ink",
+            "card_surface"
+          ],
+          "delta_e00": 86.41767055893514,
+          "critical": false
+        },
+        {
+          "pair": [
+            "check_icon",
+            "card_surface"
+          ],
+          "delta_e00": 45.46098624650278,
+          "critical": false
+        },
+        {
+          "pair": [
+            "popular_badge",
+            "card_surface"
+          ],
+          "delta_e00": 55.533825790283366,
+          "critical": false
+        },
+        {
+          "pair": [
+            "alert_surface",
+            "canvas"
+          ],
+          "delta_e00": 7.222142593962862,
+          "critical": false
+        },
+        {
+          "pair": [
+            "nav_surface",
+            "canvas"
+          ],
+          "delta_e00": 86.41767055893514,
+          "critical": false
+        }
+      ]
+    }
+  },
+  "heldout_lux_billing/E_phase5a3": {
+    "legacy": {
+      "status": "evaluated",
+      "failed_wcag": [],
+      "critical_violations": [],
+      "raw_worst": 17.044368763662565
+    },
+    "corrected": {
+      "failed": [],
+      "unsupported": [],
+      "passed": [
+        "nav-links",
+        "brand",
+        "page-title",
+        "lead",
+        "alert-text",
+        "plan-header",
+        "plan-body",
+        "check-icons",
+        "primary-button",
+        "outline-button",
+        "popular-badge",
+        "invoice-table",
+        "status-badges",
+        "footer-note"
+      ],
+      "contexts": [
+        {
+          "id": "nav-links",
+          "status": "passed",
+          "min_ratio": 6.0295521739503135,
+          "required": 4.5,
+          "carriers": 3,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "brand",
+          "status": "passed",
+          "min_ratio": 17.40432753274219,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "page-title",
+          "status": "passed",
+          "min_ratio": 17.40432753274219,
+          "required": 3,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "lead",
+          "status": "passed",
+          "min_ratio": 5.485978610816759,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "alert-text",
+          "status": "passed",
+          "min_ratio": 6.4246439925220615,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "plan-header",
+          "status": "passed",
+          "min_ratio": 6.7748558810215584,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "plan-body",
+          "status": "passed",
+          "min_ratio": 5.485978610816759,
+          "required": 4.5,
+          "carriers": 21,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "check-icons",
+          "status": "passed",
+          "min_ratio": 12.984002430120666,
+          "required": 3,
+          "carriers": 6,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "primary-button",
+          "status": "passed",
+          "min_ratio": 17.40432753274219,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "outline-button",
+          "status": "passed",
+          "min_ratio": 21.0,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "popular-badge",
+          "status": "passed",
+          "min_ratio": 8.13137646446484,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "invoice-table",
+          "status": "passed",
+          "min_ratio": 5.3283723461001715,
+          "required": 4.5,
+          "carriers": 20,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "status-badges",
+          "status": "passed",
+          "min_ratio": 5.3283723461001715,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "footer-note",
+          "status": "passed",
+          "min_ratio": 5.485978610816759,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        }
+      ]
+    },
+    "corrected_edges": {
+      "status": "evaluated",
+      "raw_worst": 17.044325229355987,
+      "critical_violations": [],
+      "edges": [
+        {
+          "pair": [
+            "paid",
+            "failed"
+          ],
+          "delta_e00": 17.044325229355987,
+          "critical": true
+        },
+        {
+          "pair": [
+            "paid",
+            "void"
+          ],
+          "delta_e00": 75.71749176604543,
+          "critical": true
+        },
+        {
+          "pair": [
+            "failed",
+            "void"
+          ],
+          "delta_e00": 42.99460356243577,
+          "critical": true
+        },
+        {
+          "pair": [
+            "primary_button",
+            "card_surface"
+          ],
+          "delta_e00": 86.41767055893514,
+          "critical": false
+        },
+        {
+          "pair": [
+            "outline_ink",
+            "card_surface"
+          ],
+          "delta_e00": 99.99997308797205,
+          "critical": false
+        },
+        {
+          "pair": [
+            "check_icon",
+            "card_surface"
+          ],
+          "delta_e00": 69.33557437268308,
+          "critical": false
+        },
+        {
+          "pair": [
+            "popular_badge",
+            "card_surface"
+          ],
+          "delta_e00": 55.533825790283366,
+          "critical": false
+        },
+        {
+          "pair": [
+            "alert_surface",
+            "canvas"
+          ],
+          "delta_e00": 17.205205669674463,
+          "critical": false
+        },
+        {
+          "pair": [
+            "nav_surface",
+            "canvas"
+          ],
+          "delta_e00": 86.41767055893514,
+          "critical": false
+        }
+      ]
+    }
+  },
+  "heldout_lux_billing/E_phase5a3_min_deviation": {
+    "legacy": {
+      "status": "evaluated",
+      "failed_wcag": [],
+      "critical_violations": [],
+      "raw_worst": 6.361570305175598
+    },
+    "corrected": {
+      "failed": [],
+      "unsupported": [],
+      "passed": [
+        "nav-links",
+        "brand",
+        "page-title",
+        "lead",
+        "alert-text",
+        "plan-header",
+        "plan-body",
+        "check-icons",
+        "primary-button",
+        "outline-button",
+        "popular-badge",
+        "invoice-table",
+        "status-badges",
+        "footer-note"
+      ],
+      "contexts": [
+        {
+          "id": "nav-links",
+          "status": "passed",
+          "min_ratio": 6.0295521739503135,
+          "required": 4.5,
+          "carriers": 3,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "brand",
+          "status": "passed",
+          "min_ratio": 17.40432753274219,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "page-title",
+          "status": "passed",
+          "min_ratio": 17.40432753274219,
+          "required": 3,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "lead",
+          "status": "passed",
+          "min_ratio": 5.485978610816759,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "alert-text",
+          "status": "passed",
+          "min_ratio": 9.260098765747424,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "plan-header",
+          "status": "passed",
+          "min_ratio": 6.7748558810215584,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "plan-body",
+          "status": "passed",
+          "min_ratio": 5.485978610816759,
+          "required": 4.5,
+          "carriers": 21,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "check-icons",
+          "status": "passed",
+          "min_ratio": 5.95136052250381,
+          "required": 3,
+          "carriers": 6,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "primary-button",
+          "status": "passed",
+          "min_ratio": 17.40432753274219,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "outline-button",
+          "status": "passed",
+          "min_ratio": 17.40432753274219,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "popular-badge",
+          "status": "passed",
+          "min_ratio": 8.13137646446484,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "invoice-table",
+          "status": "passed",
+          "min_ratio": 7.071298189571761,
+          "required": 4.5,
+          "carriers": 20,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "status-badges",
+          "status": "passed",
+          "min_ratio": 8.107565083906927,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "footer-note",
+          "status": "passed",
+          "min_ratio": 5.485978610816759,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        }
+      ]
+    },
+    "corrected_edges": {
+      "status": "evaluated",
+      "raw_worst": 6.361570517902089,
+      "critical_violations": [],
+      "edges": [
+        {
+          "pair": [
+            "paid",
+            "failed"
+          ],
+          "delta_e00": 6.361570517902089,
+          "critical": true
+        },
+        {
+          "pair": [
+            "paid",
+            "void"
+          ],
+          "delta_e00": 53.67572334146976,
+          "critical": true
+        },
+        {
+          "pair": [
+            "failed",
+            "void"
+          ],
+          "delta_e00": 52.82036071288769,
+          "critical": true
+        },
+        {
+          "pair": [
+            "primary_button",
+            "card_surface"
+          ],
+          "delta_e00": 86.41767055893514,
+          "critical": false
+        },
+        {
+          "pair": [
+            "outline_ink",
+            "card_surface"
+          ],
+          "delta_e00": 86.41767055893514,
+          "critical": false
+        },
+        {
+          "pair": [
+            "check_icon",
+            "card_surface"
+          ],
+          "delta_e00": 45.46098624650278,
+          "critical": false
+        },
+        {
+          "pair": [
+            "popular_badge",
+            "card_surface"
+          ],
+          "delta_e00": 55.533825790283366,
+          "critical": false
+        },
+        {
+          "pair": [
+            "alert_surface",
+            "canvas"
+          ],
+          "delta_e00": 7.222142593962862,
+          "critical": false
+        },
+        {
+          "pair": [
+            "nav_surface",
+            "canvas"
+          ],
+          "delta_e00": 86.41767055893514,
+          "critical": false
+        }
+      ]
+    }
+  },
+  "heldout_darkly_ops/original": {
+    "legacy": {
+      "status": "evaluated",
+      "failed_wcag": [
+        "banner-text",
+        "kpi-success",
+        "kpi-warning",
+        "kpi-danger",
+        "kpi-info",
+        "progress-labels",
+        "log-badges"
+      ],
+      "critical_violations": [],
+      "raw_worst": 4.432818224730403
+    },
+    "corrected": {
+      "failed": [
+        "banner-text",
+        "kpi-success",
+        "kpi-warning",
+        "kpi-danger",
+        "kpi-info",
+        "chart-axis",
+        "progress-labels",
+        "log-badges"
+      ],
+      "unsupported": [],
+      "passed": [
+        "nav-items",
+        "nav-icons",
+        "side-note",
+        "chart-note",
+        "form-help",
+        "log-timestamps"
+      ],
+      "contexts": [
+        {
+          "id": "nav-items",
+          "status": "passed",
+          "min_ratio": 6.442864501093526,
+          "required": 4.5,
+          "carriers": 8,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "nav-icons",
+          "status": "passed",
+          "min_ratio": 6.442864501093526,
+          "required": 3,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "side-note",
+          "status": "passed",
+          "min_ratio": 7.468744502714309,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "banner-text",
+          "status": "failed",
+          "min_ratio": 3.820397458848053,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 2,
+          "failing_paths": [
+            "body > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+            "body > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "kpi-success",
+          "status": "failed",
+          "min_ratio": 2.44984300931563,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 2,
+          "failing_paths": [
+            "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+            "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(2)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "kpi-warning",
+          "status": "failed",
+          "min_ratio": 2.193198069926287,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 2,
+          "failing_paths": [
+            "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+            "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(2)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "kpi-danger",
+          "status": "failed",
+          "min_ratio": 3.820397458848053,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 2,
+          "failing_paths": [
+            "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+            "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "kpi-info",
+          "status": "failed",
+          "min_ratio": 3.153057500542468,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 2,
+          "failing_paths": [
+            "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(4) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+            "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(4) > :nth-child(1) > :nth-child(1) > :nth-child(2)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "chart-axis",
+          "status": "failed",
+          "min_ratio": 2.814515343337923,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 2,
+          "failing_paths": [
+            "body > :nth-child(1) > :nth-child(2) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(3)",
+            "body > :nth-child(1) > :nth-child(2) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(4)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "chart-note",
+          "status": "passed",
+          "min_ratio": 6.442864501093526,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "progress-labels",
+          "status": "failed",
+          "min_ratio": 2.193198069926287,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 2,
+          "failing_paths": [
+            "body > :nth-child(1) > :nth-child(2) > :nth-child(4) > :nth-child(2) > :nth-child(1)",
+            "body > :nth-child(1) > :nth-child(2) > :nth-child(4) > :nth-child(3) > :nth-child(1)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "form-help",
+          "status": "passed",
+          "min_ratio": 7.468744502714309,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "log-timestamps",
+          "status": "passed",
+          "min_ratio": 7.468744502714309,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "log-badges",
+          "status": "failed",
+          "min_ratio": 2.193198069926287,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 4,
+          "failing_paths": [
+            "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1)",
+            "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(2) > :nth-child(3) > :nth-child(1)",
+            "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(3) > :nth-child(1)",
+            "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(4) > :nth-child(3) > :nth-child(1)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        }
+      ]
+    },
+    "corrected_edges": {
+      "status": "evaluated",
+      "raw_worst": 4.432842137882082,
+      "critical_violations": [],
+      "edges": [
+        {
+          "pair": [
+            "kpi_success",
+            "kpi_warning"
+          ],
+          "delta_e00": 16.8568414037812,
+          "critical": true
+        },
+        {
+          "pair": [
+            "kpi_success",
+            "kpi_danger"
+          ],
+          "delta_e00": 17.782355866533692,
+          "critical": true
+        },
+        {
+          "pair": [
+            "kpi_warning",
+            "kpi_danger"
+          ],
+          "delta_e00": 13.858608958538746,
+          "critical": true
+        },
+        {
+          "pair": [
+            "kpi_info",
+            "kpi_danger"
+          ],
+          "delta_e00": 45.98748008045735,
+          "critical": true
+        },
+        {
+          "pair": [
+            "log_error",
+            "log_warn"
+          ],
+          "delta_e00": 13.858608958538746,
+          "critical": true
+        },
+        {
+          "pair": [
+            "log_error",
+            "log_ok"
+          ],
+          "delta_e00": 17.782355866533692,
+          "critical": true
+        },
+        {
+          "pair": [
+            "log_warn",
+            "log_ok"
+          ],
+          "delta_e00": 16.8568414037812,
+          "critical": true
+        },
+        {
+          "pair": [
+            "nav_active",
+            "nav_item"
+          ],
+          "delta_e00": 19.67977528729025,
+          "critical": false
+        },
+        {
+          "pair": [
+            "banner",
+            "canvas"
+          ],
+          "delta_e00": 31.05127718181115,
+          "critical": false
+        },
+        {
+          "pair": [
+            "chart_surface",
+            "canvas"
+          ],
+          "delta_e00": 4.432842137882082,
+          "critical": false
+        }
+      ]
+    }
+  },
+  "heldout_darkly_ops/A_phase5a": {
+    "legacy": {
+      "status": "evaluated",
+      "failed_wcag": [
+        "kpi-success",
+        "kpi-warning",
+        "kpi-danger",
+        "kpi-info",
+        "progress-labels"
+      ],
+      "critical_violations": [],
+      "raw_worst": 12.436933473565515
+    },
+    "corrected": {
+      "failed": [
+        "kpi-success",
+        "kpi-warning",
+        "kpi-danger",
+        "kpi-info",
+        "chart-axis",
+        "progress-labels"
+      ],
+      "unsupported": [],
+      "passed": [
+        "nav-items",
+        "nav-icons",
+        "side-note",
+        "banner-text",
+        "chart-note",
+        "form-help",
+        "log-timestamps",
+        "log-badges"
+      ],
+      "contexts": [
+        {
+          "id": "nav-items",
+          "status": "passed",
+          "min_ratio": 4.526035470021798,
+          "required": 4.5,
+          "carriers": 8,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "nav-icons",
+          "status": "passed",
+          "min_ratio": 4.526035470021798,
+          "required": 3,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "side-note",
+          "status": "passed",
+          "min_ratio": 8.944255849481685,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "banner-text",
+          "status": "passed",
+          "min_ratio": 4.803001400264616,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "kpi-success",
+          "status": "failed",
+          "min_ratio": 2.44984300931563,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 2,
+          "failing_paths": [
+            "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+            "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(2)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "kpi-warning",
+          "status": "failed",
+          "min_ratio": 2.193198069926287,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 2,
+          "failing_paths": [
+            "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+            "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(2)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "kpi-danger",
+          "status": "failed",
+          "min_ratio": 3.820397458848053,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 2,
+          "failing_paths": [
+            "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+            "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "kpi-info",
+          "status": "failed",
+          "min_ratio": 3.153057500542468,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 2,
+          "failing_paths": [
+            "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(4) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+            "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(4) > :nth-child(1) > :nth-child(1) > :nth-child(2)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "chart-axis",
+          "status": "failed",
+          "min_ratio": 2.814515343337923,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 2,
+          "failing_paths": [
+            "body > :nth-child(1) > :nth-child(2) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(3)",
+            "body > :nth-child(1) > :nth-child(2) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(4)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "chart-note",
+          "status": "passed",
+          "min_ratio": 6.442864501093526,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "progress-labels",
+          "status": "failed",
+          "min_ratio": 2.193198069926287,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 2,
+          "failing_paths": [
+            "body > :nth-child(1) > :nth-child(2) > :nth-child(4) > :nth-child(2) > :nth-child(1)",
+            "body > :nth-child(1) > :nth-child(2) > :nth-child(4) > :nth-child(3) > :nth-child(1)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "form-help",
+          "status": "passed",
+          "min_ratio": 8.944255849481685,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "log-timestamps",
+          "status": "passed",
+          "min_ratio": 7.468744502714309,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "log-badges",
+          "status": "passed",
+          "min_ratio": 5.983654184459347,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        }
+      ]
+    },
+    "corrected_edges": {
+      "status": "evaluated",
+      "raw_worst": 12.43692192345777,
+      "critical_violations": [],
+      "edges": [
+        {
+          "pair": [
+            "kpi_success",
+            "kpi_warning"
+          ],
+          "delta_e00": 16.8568414037812,
+          "critical": true
+        },
+        {
+          "pair": [
+            "kpi_success",
+            "kpi_danger"
+          ],
+          "delta_e00": 17.782355866533692,
+          "critical": true
+        },
+        {
+          "pair": [
+            "kpi_warning",
+            "kpi_danger"
+          ],
+          "delta_e00": 13.858608958538746,
+          "critical": true
+        },
+        {
+          "pair": [
+            "kpi_info",
+            "kpi_danger"
+          ],
+          "delta_e00": 45.98748008045735,
+          "critical": true
+        },
+        {
+          "pair": [
+            "log_error",
+            "log_warn"
+          ],
+          "delta_e00": 32.31786482971163,
+          "critical": true
+        },
+        {
+          "pair": [
+            "log_error",
+            "log_ok"
+          ],
+          "delta_e00": 40.08012845409163,
+          "critical": true
+        },
+        {
+          "pair": [
+            "log_warn",
+            "log_ok"
+          ],
+          "delta_e00": 21.694709934326404,
+          "critical": true
+        },
+        {
+          "pair": [
+            "nav_active",
+            "nav_item"
+          ],
+          "delta_e00": 15.097290211267557,
+          "critical": false
+        },
+        {
+          "pair": [
+            "banner",
+            "canvas"
+          ],
+          "delta_e00": 33.41478535377039,
+          "critical": false
+        },
+        {
+          "pair": [
+            "chart_surface",
+            "canvas"
+          ],
+          "delta_e00": 12.43692192345777,
+          "critical": false
+        }
+      ]
+    }
+  },
+  "heldout_darkly_ops/B_phase5a2_v13": {
+    "legacy": {
+      "status": "evaluated",
+      "failed_wcag": [],
+      "critical_violations": [
+        [
+          "kpi_warning",
+          "kpi_danger"
+        ]
+      ],
+      "raw_worst": 4.214657508564391
+    },
+    "corrected": {
+      "failed": [
+        "chart-axis"
+      ],
+      "unsupported": [],
+      "passed": [
+        "nav-items",
+        "nav-icons",
+        "side-note",
+        "banner-text",
+        "kpi-success",
+        "kpi-warning",
+        "kpi-danger",
+        "kpi-info",
+        "chart-note",
+        "progress-labels",
+        "form-help",
+        "log-timestamps",
+        "log-badges"
+      ],
+      "contexts": [
+        {
+          "id": "nav-items",
+          "status": "passed",
+          "min_ratio": 4.526035470021798,
+          "required": 4.5,
+          "carriers": 8,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "nav-icons",
+          "status": "passed",
+          "min_ratio": 4.526035470021798,
+          "required": 3,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "side-note",
+          "status": "passed",
+          "min_ratio": 8.944255849481685,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "banner-text",
+          "status": "passed",
+          "min_ratio": 4.803001400264616,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "kpi-success",
+          "status": "passed",
+          "min_ratio": 10.034125120659644,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "kpi-warning",
+          "status": "passed",
+          "min_ratio": 5.590868311391763,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "kpi-danger",
+          "status": "passed",
+          "min_ratio": 5.36714185277232,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "kpi-info",
+          "status": "passed",
+          "min_ratio": 7.714771402081991,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "chart-axis",
+          "status": "failed",
+          "min_ratio": 2.814515343337923,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 2,
+          "failing_paths": [
+            "body > :nth-child(1) > :nth-child(2) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(3)",
+            "body > :nth-child(1) > :nth-child(2) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(4)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "chart-note",
+          "status": "passed",
+          "min_ratio": 6.442864501093526,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "progress-labels",
+          "status": "passed",
+          "min_ratio": 5.33688495448494,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "form-help",
+          "status": "passed",
+          "min_ratio": 8.944255849481685,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "log-timestamps",
+          "status": "passed",
+          "min_ratio": 7.468744502714309,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "log-badges",
+          "status": "passed",
+          "min_ratio": 5.983654184459347,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        }
+      ]
+    },
+    "corrected_edges": {
+      "status": "evaluated",
+      "raw_worst": 4.214679373976337,
+      "critical_violations": [
+        [
+          "kpi_warning",
+          "kpi_danger"
+        ]
+      ],
+      "edges": [
+        {
+          "pair": [
+            "kpi_success",
+            "kpi_warning"
+          ],
+          "delta_e00": 19.42609136022535,
+          "critical": true
+        },
+        {
+          "pair": [
+            "kpi_success",
+            "kpi_danger"
+          ],
+          "delta_e00": 14.617215939854246,
+          "critical": true
+        },
+        {
+          "pair": [
+            "kpi_warning",
+            "kpi_danger"
+          ],
+          "delta_e00": 4.214679373976337,
+          "critical": true
+        },
+        {
+          "pair": [
+            "kpi_info",
+            "kpi_danger"
+          ],
+          "delta_e00": 40.754667974320824,
+          "critical": true
+        },
+        {
+          "pair": [
+            "log_error",
+            "log_warn"
+          ],
+          "delta_e00": 32.31786482971163,
+          "critical": true
+        },
+        {
+          "pair": [
+            "log_error",
+            "log_ok"
+          ],
+          "delta_e00": 40.08012845409163,
+          "critical": true
+        },
+        {
+          "pair": [
+            "log_warn",
+            "log_ok"
+          ],
+          "delta_e00": 21.694709934326404,
+          "critical": true
+        },
+        {
+          "pair": [
+            "nav_active",
+            "nav_item"
+          ],
+          "delta_e00": 15.097290211267557,
+          "critical": false
+        },
+        {
+          "pair": [
+            "banner",
+            "canvas"
+          ],
+          "delta_e00": 33.41478535377039,
+          "critical": false
+        },
+        {
+          "pair": [
+            "chart_surface",
+            "canvas"
+          ],
+          "delta_e00": 12.43692192345777,
+          "critical": false
+        }
+      ]
+    }
+  },
+  "heldout_darkly_ops/E_phase5a3": {
+    "legacy": {
+      "status": "evaluated",
+      "failed_wcag": [
+        "kpi-success",
+        "kpi-warning",
+        "kpi-danger",
+        "kpi-info"
+      ],
+      "critical_violations": [
+        [
+          "kpi_success",
+          "kpi_danger"
+        ],
+        [
+          "kpi_warning",
+          "kpi_danger"
+        ]
+      ],
+      "raw_worst": 0.0
+    },
+    "corrected": {
+      "failed": [
+        "kpi-success",
+        "kpi-warning",
+        "kpi-danger",
+        "kpi-info"
+      ],
+      "unsupported": [],
+      "passed": [
+        "nav-items",
+        "nav-icons",
+        "side-note",
+        "banner-text",
+        "chart-axis",
+        "chart-note",
+        "progress-labels",
+        "form-help",
+        "log-timestamps",
+        "log-badges"
+      ],
+      "contexts": [
+        {
+          "id": "nav-items",
+          "status": "passed",
+          "min_ratio": 4.526035470021798,
+          "required": 4.5,
+          "carriers": 8,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "nav-icons",
+          "status": "passed",
+          "min_ratio": 4.526035470021798,
+          "required": 3,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "side-note",
+          "status": "passed",
+          "min_ratio": 8.944255849481685,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "banner-text",
+          "status": "passed",
+          "min_ratio": 4.803001400264616,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "kpi-success",
+          "status": "failed",
+          "min_ratio": 3.505294880766204,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 1,
+          "failing_paths": [
+            "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(2)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "kpi-warning",
+          "status": "failed",
+          "min_ratio": 3.915479535108094,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 1,
+          "failing_paths": [
+            "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(2)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "kpi-danger",
+          "status": "failed",
+          "min_ratio": 3.9058112491076113,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 1,
+          "failing_paths": [
+            "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "kpi-info",
+          "status": "failed",
+          "min_ratio": 3.256112468453671,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 1,
+          "failing_paths": [
+            "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(4) > :nth-child(1) > :nth-child(1) > :nth-child(2)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "chart-axis",
+          "status": "passed",
+          "min_ratio": 7.286304629994801,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "chart-note",
+          "status": "passed",
+          "min_ratio": 8.944255849481685,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "progress-labels",
+          "status": "passed",
+          "min_ratio": 5.33688495448494,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "form-help",
+          "status": "passed",
+          "min_ratio": 8.944255849481685,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "log-timestamps",
+          "status": "passed",
+          "min_ratio": 7.468744502714309,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "log-badges",
+          "status": "passed",
+          "min_ratio": 5.983654184459347,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        }
+      ]
+    },
+    "corrected_edges": {
+      "status": "evaluated",
+      "raw_worst": 0.0,
+      "critical_violations": [
+        [
+          "kpi_success",
+          "kpi_danger"
+        ],
+        [
+          "kpi_warning",
+          "kpi_danger"
+        ]
+      ],
+      "edges": [
+        {
+          "pair": [
+            "kpi_success",
+            "kpi_warning"
+          ],
+          "delta_e00": 16.8568414037812,
+          "critical": true
+        },
+        {
+          "pair": [
+            "kpi_success",
+            "kpi_danger"
+          ],
+          "delta_e00": 4.748990031702361,
+          "critical": true
+        },
+        {
+          "pair": [
+            "kpi_warning",
+            "kpi_danger"
+          ],
+          "delta_e00": 1.615178198403605,
+          "critical": true
+        },
+        {
+          "pair": [
+            "kpi_info",
+            "kpi_danger"
+          ],
+          "delta_e00": 31.805927706001324,
+          "critical": true
+        },
+        {
+          "pair": [
+            "log_error",
+            "log_warn"
+          ],
+          "delta_e00": 32.31786482971163,
+          "critical": true
+        },
+        {
+          "pair": [
+            "log_error",
+            "log_ok"
+          ],
+          "delta_e00": 40.08012845409163,
+          "critical": true
+        },
+        {
+          "pair": [
+            "log_warn",
+            "log_ok"
+          ],
+          "delta_e00": 21.694709934326404,
+          "critical": true
+        },
+        {
+          "pair": [
+            "nav_active",
+            "nav_item"
+          ],
+          "delta_e00": 15.097290211267557,
+          "critical": false
+        },
+        {
+          "pair": [
+            "banner",
+            "canvas"
+          ],
+          "delta_e00": 33.41478535377039,
+          "critical": false
+        },
+        {
+          "pair": [
+            "chart_surface",
+            "canvas"
+          ],
+          "delta_e00": 0.0,
+          "critical": false
+        }
+      ]
+    }
+  },
+  "heldout_darkly_ops/E_phase5a3_min_deviation": {
+    "legacy": {
+      "status": "evaluated",
+      "failed_wcag": [],
+      "critical_violations": [
+        [
+          "kpi_warning",
+          "kpi_danger"
+        ]
+      ],
+      "raw_worst": 4.214657508564391
+    },
+    "corrected": {
+      "failed": [],
+      "unsupported": [],
+      "passed": [
+        "nav-items",
+        "nav-icons",
+        "side-note",
+        "banner-text",
+        "kpi-success",
+        "kpi-warning",
+        "kpi-danger",
+        "kpi-info",
+        "chart-axis",
+        "chart-note",
+        "progress-labels",
+        "form-help",
+        "log-timestamps",
+        "log-badges"
+      ],
+      "contexts": [
+        {
+          "id": "nav-items",
+          "status": "passed",
+          "min_ratio": 6.442864501093526,
+          "required": 4.5,
+          "carriers": 8,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "nav-icons",
+          "status": "passed",
+          "min_ratio": 6.442864501093526,
+          "required": 3,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "side-note",
+          "status": "passed",
+          "min_ratio": 7.468744502714309,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "banner-text",
+          "status": "passed",
+          "min_ratio": 4.803001400264616,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "kpi-success",
+          "status": "passed",
+          "min_ratio": 10.034125120659644,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "kpi-warning",
+          "status": "passed",
+          "min_ratio": 5.590868311391763,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "kpi-danger",
+          "status": "passed",
+          "min_ratio": 5.36714185277232,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "kpi-info",
+          "status": "passed",
+          "min_ratio": 7.714771402081991,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "chart-axis",
+          "status": "passed",
+          "min_ratio": 4.579307787623609,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "chart-note",
+          "status": "passed",
+          "min_ratio": 6.442864501093526,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "progress-labels",
+          "status": "passed",
+          "min_ratio": 5.33688495448494,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "form-help",
+          "status": "passed",
+          "min_ratio": 7.468744502714309,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "log-timestamps",
+          "status": "passed",
+          "min_ratio": 7.468744502714309,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "log-badges",
+          "status": "passed",
+          "min_ratio": 4.803001400264616,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        }
+      ]
+    },
+    "corrected_edges": {
+      "status": "evaluated",
+      "raw_worst": 4.214679373976337,
+      "critical_violations": [
+        [
+          "kpi_warning",
+          "kpi_danger"
+        ]
+      ],
+      "edges": [
+        {
+          "pair": [
+            "kpi_success",
+            "kpi_warning"
+          ],
+          "delta_e00": 19.42609136022535,
+          "critical": true
+        },
+        {
+          "pair": [
+            "kpi_success",
+            "kpi_danger"
+          ],
+          "delta_e00": 14.617215939854246,
+          "critical": true
+        },
+        {
+          "pair": [
+            "kpi_warning",
+            "kpi_danger"
+          ],
+          "delta_e00": 4.214679373976337,
+          "critical": true
+        },
+        {
+          "pair": [
+            "kpi_info",
+            "kpi_danger"
+          ],
+          "delta_e00": 40.754667974320824,
+          "critical": true
+        },
+        {
+          "pair": [
+            "log_error",
+            "log_warn"
+          ],
+          "delta_e00": 18.493564734641488,
+          "critical": true
+        },
+        {
+          "pair": [
+            "log_error",
+            "log_ok"
+          ],
+          "delta_e00": 14.322094644105794,
+          "critical": true
+        },
+        {
+          "pair": [
+            "log_warn",
+            "log_ok"
+          ],
+          "delta_e00": 22.90240738437435,
+          "critical": true
+        },
+        {
+          "pair": [
+            "nav_active",
+            "nav_item"
+          ],
+          "delta_e00": 19.67977528729025,
+          "critical": false
+        },
+        {
+          "pair": [
+            "banner",
+            "canvas"
+          ],
+          "delta_e00": 27.743844487092776,
+          "critical": false
+        },
+        {
+          "pair": [
+            "chart_surface",
+            "canvas"
+          ],
+          "delta_e00": 4.432842137882082,
+          "critical": false
+        }
+      ]
+    }
+  },
+  "dashboard/original": {
+    "legacy": {
+      "status": "evaluated",
+      "failed_wcag": [
+        "page-subtitle",
+        "status-labels",
+        "chart-ticks",
+        "chart-bars"
+      ],
+      "critical_violations": [],
+      "raw_worst": 6.626767055208064
+    },
+    "corrected": {
+      "failed": [
+        "page-subtitle",
+        "status-labels",
+        "chart-ticks",
+        "chart-bars"
+      ],
+      "unsupported": [],
+      "passed": [
+        "page-heading",
+        "panel-headings",
+        "service-names",
+        "button-labels"
+      ],
+      "contexts": [
+        {
+          "id": "page-heading",
+          "status": "passed",
+          "min_ratio": 15.426285095510265,
+          "required": 3.0,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "page-subtitle",
+          "status": "failed",
+          "min_ratio": 2.5576692353696373,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 1,
+          "failing_paths": [
+            "body > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(2)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "panel-headings",
+          "status": "passed",
+          "min_ratio": 14.634395071362922,
+          "required": 3.0,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "service-names",
+          "status": "passed",
+          "min_ratio": 14.634395071362922,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "status-labels",
+          "status": "failed",
+          "min_ratio": 2.4263743228214922,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 4,
+          "failing_paths": [
+            "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(3)",
+            "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(3)",
+            "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(4) > :nth-child(3)",
+            "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(5) > :nth-child(3)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "chart-ticks",
+          "status": "failed",
+          "min_ratio": 2.4263743228214922,
+          "required": 4.5,
+          "carriers": 5,
+          "unsupported_carriers": 0,
+          "failing_carriers": 5,
+          "failing_paths": [
+            "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(3) > :nth-child(1)",
+            "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(3) > :nth-child(2)",
+            "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(3) > :nth-child(3)",
+            "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(3) > :nth-child(4)",
+            "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(3) > :nth-child(5)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "button-labels",
+          "status": "passed",
+          "min_ratio": 10.983368598577295,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "chart-bars",
+          "status": "failed",
+          "min_ratio": 2.991199038522391,
+          "required": 3.0,
+          "carriers": null,
+          "method": "background paint (Phase 5A measurement)"
+        }
+      ]
+    },
+    "corrected_edges": {
+      "status": "evaluated",
+      "raw_worst": 6.626793784328677,
+      "critical_violations": [],
+      "edges": [
+        {
+          "pair": [
+            "success",
+            "danger"
+          ],
+          "delta_e00": 22.79512913480015,
+          "critical": true
+        },
+        {
+          "pair": [
+            "success",
+            "warning"
+          ],
+          "delta_e00": 21.03096421002043,
+          "critical": true
+        },
+        {
+          "pair": [
+            "success",
+            "info"
+          ],
+          "delta_e00": 6.626793784328677,
+          "critical": true
+        },
+        {
+          "pair": [
+            "danger",
+            "warning"
+          ],
+          "delta_e00": 13.858608958538746,
+          "critical": true
+        },
+        {
+          "pair": [
+            "danger",
+            "info"
+          ],
+          "delta_e00": 45.98748008045735,
+          "critical": true
+        },
+        {
+          "pair": [
+            "warning",
+            "info"
+          ],
+          "delta_e00": 51.47309411368875,
+          "critical": true
+        },
+        {
+          "pair": [
+            "success",
+            "panel"
+          ],
+          "delta_e00": 19.997476618547868,
+          "critical": false
+        },
+        {
+          "pair": [
+            "danger",
+            "panel"
+          ],
+          "delta_e00": 36.18500425762485,
+          "critical": false
+        },
+        {
+          "pair": [
+            "warning",
+            "panel"
+          ],
+          "delta_e00": 28.863838768556842,
+          "critical": false
+        },
+        {
+          "pair": [
+            "info",
+            "panel"
+          ],
+          "delta_e00": 31.162121907803606,
+          "critical": false
+        },
+        {
+          "pair": [
+            "chart-series",
+            "panel"
+          ],
+          "delta_e00": 31.162121907803606,
+          "critical": false
+        }
+      ]
+    }
+  },
+  "dashboard/A_phase5a": {
+    "legacy": {
+      "status": "evaluated",
+      "failed_wcag": [
+        "chart-ticks"
+      ],
+      "critical_violations": [],
+      "raw_worst": 7.483613632857269
+    },
+    "corrected": {
+      "failed": [],
+      "unsupported": [],
+      "passed": [
+        "page-heading",
+        "page-subtitle",
+        "panel-headings",
+        "service-names",
+        "status-labels",
+        "chart-ticks",
+        "button-labels",
+        "chart-bars"
+      ],
+      "contexts": [
+        {
+          "id": "page-heading",
+          "status": "passed",
+          "min_ratio": 15.426285095510265,
+          "required": 3.0,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "page-subtitle",
+          "status": "passed",
+          "min_ratio": 8.101094812976717,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "panel-headings",
+          "status": "passed",
+          "min_ratio": 14.634395071362922,
+          "required": 3.0,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "service-names",
+          "status": "passed",
+          "min_ratio": 14.634395071362922,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "status-labels",
+          "status": "passed",
+          "min_ratio": 7.685234732124514,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "chart-ticks",
+          "status": "passed",
+          "min_ratio": 7.685234732124514,
+          "required": 4.5,
+          "carriers": 5,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "button-labels",
+          "status": "passed",
+          "min_ratio": 10.983368598577295,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "chart-bars",
+          "status": "passed",
+          "min_ratio": 3.901673964364178,
+          "required": 3.0,
+          "carriers": null,
+          "method": "background paint (Phase 5A measurement)"
+        }
+      ]
+    },
+    "corrected_edges": {
+      "status": "evaluated",
+      "raw_worst": 7.483606916799026,
+      "critical_violations": [],
+      "edges": [
+        {
+          "pair": [
+            "success",
+            "danger"
+          ],
+          "delta_e00": 75.3022328919096,
+          "critical": true
+        },
+        {
+          "pair": [
+            "success",
+            "warning"
+          ],
+          "delta_e00": 36.92586945766315,
+          "critical": true
+        },
+        {
+          "pair": [
+            "success",
+            "info"
+          ],
+          "delta_e00": 37.05395201735095,
+          "critical": true
+        },
+        {
+          "pair": [
+            "danger",
+            "warning"
+          ],
+          "delta_e00": 33.79912405615809,
+          "critical": true
+        },
+        {
+          "pair": [
+            "danger",
+            "info"
+          ],
+          "delta_e00": 38.63264228577376,
+          "critical": true
+        },
+        {
+          "pair": [
+            "warning",
+            "info"
+          ],
+          "delta_e00": 46.79218040711956,
+          "critical": true
+        },
+        {
+          "pair": [
+            "success",
+            "panel"
+          ],
+          "delta_e00": 7.483606916799026,
+          "critical": false
+        },
+        {
+          "pair": [
+            "danger",
+            "panel"
+          ],
+          "delta_e00": 83.79047545239955,
+          "critical": false
+        },
+        {
+          "pair": [
+            "warning",
+            "panel"
+          ],
+          "delta_e00": 39.68464149496454,
+          "critical": false
+        },
+        {
+          "pair": [
+            "info",
+            "panel"
+          ],
+          "delta_e00": 44.36586328187006,
+          "critical": false
+        },
+        {
+          "pair": [
+            "chart-series",
+            "panel"
+          ],
+          "delta_e00": 36.29558398117038,
+          "critical": false
+        }
+      ]
+    }
+  },
+  "dashboard/B_phase5a2_v13": {
+    "legacy": {
+      "status": "evaluated",
+      "failed_wcag": [
+        "chart-ticks"
+      ],
+      "critical_violations": [],
+      "raw_worst": 7.483613632857269
+    },
+    "corrected": {
+      "failed": [],
+      "unsupported": [],
+      "passed": [
+        "page-heading",
+        "page-subtitle",
+        "panel-headings",
+        "service-names",
+        "status-labels",
+        "chart-ticks",
+        "button-labels",
+        "chart-bars"
+      ],
+      "contexts": [
+        {
+          "id": "page-heading",
+          "status": "passed",
+          "min_ratio": 15.426285095510265,
+          "required": 3.0,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "page-subtitle",
+          "status": "passed",
+          "min_ratio": 8.101094812976717,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "panel-headings",
+          "status": "passed",
+          "min_ratio": 14.634395071362922,
+          "required": 3.0,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "service-names",
+          "status": "passed",
+          "min_ratio": 14.634395071362922,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "status-labels",
+          "status": "passed",
+          "min_ratio": 7.685234732124514,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "chart-ticks",
+          "status": "passed",
+          "min_ratio": 7.685234732124514,
+          "required": 4.5,
+          "carriers": 5,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "button-labels",
+          "status": "passed",
+          "min_ratio": 10.983368598577295,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "chart-bars",
+          "status": "passed",
+          "min_ratio": 3.901673964364178,
+          "required": 3.0,
+          "carriers": null,
+          "method": "background paint (Phase 5A measurement)"
+        }
+      ]
+    },
+    "corrected_edges": {
+      "status": "evaluated",
+      "raw_worst": 7.483606916799026,
+      "critical_violations": [],
+      "edges": [
+        {
+          "pair": [
+            "success",
+            "danger"
+          ],
+          "delta_e00": 75.3022328919096,
+          "critical": true
+        },
+        {
+          "pair": [
+            "success",
+            "warning"
+          ],
+          "delta_e00": 36.92586945766315,
+          "critical": true
+        },
+        {
+          "pair": [
+            "success",
+            "info"
+          ],
+          "delta_e00": 37.05395201735095,
+          "critical": true
+        },
+        {
+          "pair": [
+            "danger",
+            "warning"
+          ],
+          "delta_e00": 33.79912405615809,
+          "critical": true
+        },
+        {
+          "pair": [
+            "danger",
+            "info"
+          ],
+          "delta_e00": 38.63264228577376,
+          "critical": true
+        },
+        {
+          "pair": [
+            "warning",
+            "info"
+          ],
+          "delta_e00": 46.79218040711956,
+          "critical": true
+        },
+        {
+          "pair": [
+            "success",
+            "panel"
+          ],
+          "delta_e00": 7.483606916799026,
+          "critical": false
+        },
+        {
+          "pair": [
+            "danger",
+            "panel"
+          ],
+          "delta_e00": 83.79047545239955,
+          "critical": false
+        },
+        {
+          "pair": [
+            "warning",
+            "panel"
+          ],
+          "delta_e00": 39.68464149496454,
+          "critical": false
+        },
+        {
+          "pair": [
+            "info",
+            "panel"
+          ],
+          "delta_e00": 44.36586328187006,
+          "critical": false
+        },
+        {
+          "pair": [
+            "chart-series",
+            "panel"
+          ],
+          "delta_e00": 36.29558398117038,
+          "critical": false
+        }
+      ]
+    }
+  },
+  "dashboard/D_accepted_manual_graph": {
+    "legacy": {
+      "status": "evaluated",
+      "failed_wcag": [],
+      "critical_violations": [],
+      "raw_worst": 26.996528778535744
+    },
+    "corrected": {
+      "failed": [],
+      "unsupported": [],
+      "passed": [
+        "page-heading",
+        "page-subtitle",
+        "panel-headings",
+        "service-names",
+        "status-labels",
+        "chart-ticks",
+        "button-labels",
+        "chart-bars"
+      ],
+      "contexts": [
+        {
+          "id": "page-heading",
+          "status": "passed",
+          "min_ratio": 4.741667181590045,
+          "required": 3.0,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "page-subtitle",
+          "status": "passed",
+          "min_ratio": 4.741667181590045,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "panel-headings",
+          "status": "passed",
+          "min_ratio": 4.890660116384224,
+          "required": 3.0,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "service-names",
+          "status": "passed",
+          "min_ratio": 4.890660116384224,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "status-labels",
+          "status": "passed",
+          "min_ratio": 4.890660116384224,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "chart-ticks",
+          "status": "passed",
+          "min_ratio": 4.890660116384224,
+          "required": 4.5,
+          "carriers": 5,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "button-labels",
+          "status": "passed",
+          "min_ratio": 10.983368598577295,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "chart-bars",
+          "status": "passed",
+          "min_ratio": 3.4046711012502344,
+          "required": 3.0,
+          "carriers": null,
+          "method": "background paint (Phase 5A measurement)"
+        }
+      ]
+    },
+    "corrected_edges": {
+      "status": "evaluated",
+      "raw_worst": 26.996504431287512,
+      "critical_violations": [],
+      "edges": [
+        {
+          "pair": [
+            "success",
+            "danger"
+          ],
+          "delta_e00": 42.867715380439705,
+          "critical": true
+        },
+        {
+          "pair": [
+            "success",
+            "warning"
+          ],
+          "delta_e00": 27.130051291163596,
+          "critical": true
+        },
+        {
+          "pair": [
+            "success",
+            "info"
+          ],
+          "delta_e00": 68.14938022478653,
+          "critical": true
+        },
+        {
+          "pair": [
+            "danger",
+            "warning"
+          ],
+          "delta_e00": 29.968379676655207,
+          "critical": true
+        },
+        {
+          "pair": [
+            "danger",
+            "info"
+          ],
+          "delta_e00": 31.812215853719465,
+          "critical": true
+        },
+        {
+          "pair": [
+            "warning",
+            "info"
+          ],
+          "delta_e00": 58.19894676198407,
+          "critical": true
+        },
+        {
+          "pair": [
+            "success",
+            "panel"
+          ],
+          "delta_e00": 30.143138069242244,
+          "critical": false
+        },
+        {
+          "pair": [
+            "danger",
+            "panel"
+          ],
+          "delta_e00": 34.31026339564801,
+          "critical": false
+        },
+        {
+          "pair": [
+            "warning",
+            "panel"
+          ],
+          "delta_e00": 38.53361924671814,
+          "critical": false
+        },
+        {
+          "pair": [
+            "info",
+            "panel"
+          ],
+          "delta_e00": 26.996504431287512,
+          "critical": false
+        },
+        {
+          "pair": [
+            "chart-series",
+            "panel"
+          ],
+          "delta_e00": 30.84408597930145,
+          "critical": false
+        }
+      ]
+    }
+  },
+  "dashboard/E_phase5a3": {
+    "legacy": {
+      "status": "evaluated",
+      "failed_wcag": [
+        "chart-ticks"
+      ],
+      "critical_violations": [],
+      "raw_worst": 4.494149520747213
+    },
+    "corrected": {
+      "failed": [],
+      "unsupported": [],
+      "passed": [
+        "page-heading",
+        "page-subtitle",
+        "panel-headings",
+        "service-names",
+        "status-labels",
+        "chart-ticks",
+        "button-labels",
+        "chart-bars"
+      ],
+      "contexts": [
+        {
+          "id": "page-heading",
+          "status": "passed",
+          "min_ratio": 15.426285095510265,
+          "required": 3.0,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "page-subtitle",
+          "status": "passed",
+          "min_ratio": 8.101094812976717,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "panel-headings",
+          "status": "passed",
+          "min_ratio": 21.0,
+          "required": 3.0,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "service-names",
+          "status": "passed",
+          "min_ratio": 21.0,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "status-labels",
+          "status": "passed",
+          "min_ratio": 8.101094812976717,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "chart-ticks",
+          "status": "passed",
+          "min_ratio": 8.101094812976717,
+          "required": 4.5,
+          "carriers": 5,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "button-labels",
+          "status": "passed",
+          "min_ratio": 10.983368598577295,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "chart-bars",
+          "status": "passed",
+          "min_ratio": 3.153057500542468,
+          "required": 3.0,
+          "carriers": null,
+          "method": "background paint (Phase 5A measurement)"
+        }
+      ]
+    },
+    "corrected_edges": {
+      "status": "evaluated",
+      "raw_worst": 4.4941922495565745,
+      "critical_violations": [],
+      "edges": [
+        {
+          "pair": [
+            "success",
+            "danger"
+          ],
+          "delta_e00": 23.30296651562709,
+          "critical": true
+        },
+        {
+          "pair": [
+            "success",
+            "warning"
+          ],
+          "delta_e00": 51.34459560870892,
+          "critical": true
+        },
+        {
+          "pair": [
+            "success",
+            "info"
+          ],
+          "delta_e00": 24.32548194412156,
+          "critical": true
+        },
+        {
+          "pair": [
+            "danger",
+            "warning"
+          ],
+          "delta_e00": 32.35121842077196,
+          "critical": true
+        },
+        {
+          "pair": [
+            "danger",
+            "info"
+          ],
+          "delta_e00": 34.73522356468052,
+          "critical": true
+        },
+        {
+          "pair": [
+            "warning",
+            "info"
+          ],
+          "delta_e00": 50.930565724707854,
+          "critical": true
+        },
+        {
+          "pair": [
+            "success",
+            "panel"
+          ],
+          "delta_e00": 4.4941922495565745,
+          "critical": false
+        },
+        {
+          "pair": [
+            "danger",
+            "panel"
+          ],
+          "delta_e00": 25.214980275708854,
+          "critical": false
+        },
+        {
+          "pair": [
+            "warning",
+            "panel"
+          ],
+          "delta_e00": 54.187127744600645,
+          "critical": false
+        },
+        {
+          "pair": [
+            "info",
+            "panel"
+          ],
+          "delta_e00": 32.356836256208766,
+          "critical": false
+        },
+        {
+          "pair": [
+            "chart-series",
+            "panel"
+          ],
+          "delta_e00": 32.356836256208766,
+          "critical": false
+        }
+      ]
+    }
+  },
+  "dashboard/E_phase5a3_min_deviation": {
+    "legacy": {
+      "status": "evaluated",
+      "failed_wcag": [
+        "chart-ticks"
+      ],
+      "critical_violations": [],
+      "raw_worst": 6.626767055208064
+    },
+    "corrected": {
+      "failed": [],
+      "unsupported": [],
+      "passed": [
+        "page-heading",
+        "page-subtitle",
+        "panel-headings",
+        "service-names",
+        "status-labels",
+        "chart-ticks",
+        "button-labels",
+        "chart-bars"
+      ],
+      "contexts": [
+        {
+          "id": "page-heading",
+          "status": "passed",
+          "min_ratio": 15.426285095510265,
+          "required": 3.0,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "page-subtitle",
+          "status": "passed",
+          "min_ratio": 8.101094812976717,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "panel-headings",
+          "status": "passed",
+          "min_ratio": 15.426285095510265,
+          "required": 3.0,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "service-names",
+          "status": "passed",
+          "min_ratio": 15.426285095510265,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "status-labels",
+          "status": "passed",
+          "min_ratio": 8.101094812976717,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "chart-ticks",
+          "status": "passed",
+          "min_ratio": 8.101094812976717,
+          "required": 4.5,
+          "carriers": 5,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "button-labels",
+          "status": "passed",
+          "min_ratio": 10.983368598577295,
+          "required": 4.5,
+          "carriers": 2,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "chart-bars",
+          "status": "passed",
+          "min_ratio": 3.153057500542468,
+          "required": 3.0,
+          "carriers": null,
+          "method": "background paint (Phase 5A measurement)"
+        }
+      ]
+    },
+    "corrected_edges": {
+      "status": "evaluated",
+      "raw_worst": 6.626793784328677,
+      "critical_violations": [],
+      "edges": [
+        {
+          "pair": [
+            "success",
+            "danger"
+          ],
+          "delta_e00": 22.79512913480015,
+          "critical": true
+        },
+        {
+          "pair": [
+            "success",
+            "warning"
+          ],
+          "delta_e00": 21.03096421002043,
+          "critical": true
+        },
+        {
+          "pair": [
+            "success",
+            "info"
+          ],
+          "delta_e00": 6.626793784328677,
+          "critical": true
+        },
+        {
+          "pair": [
+            "danger",
+            "warning"
+          ],
+          "delta_e00": 13.858608958538746,
+          "critical": true
+        },
+        {
+          "pair": [
+            "danger",
+            "info"
+          ],
+          "delta_e00": 45.98748008045735,
+          "critical": true
+        },
+        {
+          "pair": [
+            "warning",
+            "info"
+          ],
+          "delta_e00": 51.47309411368875,
+          "critical": true
+        },
+        {
+          "pair": [
+            "success",
+            "panel"
+          ],
+          "delta_e00": 20.746450256552677,
+          "critical": false
+        },
+        {
+          "pair": [
+            "danger",
+            "panel"
+          ],
+          "delta_e00": 36.56140770327194,
+          "critical": false
+        },
+        {
+          "pair": [
+            "warning",
+            "panel"
+          ],
+          "delta_e00": 30.55809037367626,
+          "critical": false
+        },
+        {
+          "pair": [
+            "info",
+            "panel"
+          ],
+          "delta_e00": 32.356836256208766,
+          "critical": false
+        },
+        {
+          "pair": [
+            "chart-series",
+            "panel"
+          ],
+          "delta_e00": 32.356836256208766,
+          "critical": false
+        }
+      ]
+    }
+  },
+  "shop/original": {
+    "legacy": {
+      "status": "evaluated",
+      "failed_wcag": [
+        "rating-stars"
+      ],
+      "critical_violations": [],
+      "raw_worst": 24.769341278570174
+    },
+    "corrected": {
+      "failed": [
+        "product-title-price",
+        "rating-stars"
+      ],
+      "unsupported": [],
+      "passed": [
+        "hero-title",
+        "hero-subtitle",
+        "footer",
+        "struck-price",
+        "product-action",
+        "sale-label"
+      ],
+      "contexts": [
+        {
+          "id": "hero-title",
+          "status": "passed",
+          "min_ratio": 15.426285095510265,
+          "required": 3,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "hero-subtitle",
+          "status": "passed",
+          "min_ratio": 4.9401104641470726,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "footer",
+          "status": "passed",
+          "min_ratio": 15.426285095510265,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "product-title-price",
+          "status": "failed",
+          "min_ratio": 1.6300483126171652,
+          "required": 4.5,
+          "carriers": 48,
+          "unsupported_carriers": 0,
+          "failing_carriers": 20,
+          "failing_paths": [
+            "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+            "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+            "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(3)",
+            "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(4)",
+            "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(5)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "struck-price",
+          "status": "passed",
+          "min_ratio": 4.689301797380369,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "product-action",
+          "status": "passed",
+          "min_ratio": 15.426285095510265,
+          "required": 4.5,
+          "carriers": 8,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "rating-stars",
+          "status": "failed",
+          "min_ratio": 1.6300483126171652,
+          "required": 3,
+          "carriers": 20,
+          "unsupported_carriers": 0,
+          "failing_carriers": 20,
+          "failing_paths": [
+            "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+            "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+            "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(3)",
+            "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(4)",
+            "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(5)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "sale-label",
+          "status": "passed",
+          "min_ratio": 15.426285095510265,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        }
+      ]
+    },
+    "corrected_edges": {
+      "status": "evaluated",
+      "raw_worst": 24.769328763698187,
+      "critical_violations": [],
+      "edges": [
+        {
+          "pair": [
+            "sale_surface",
+            "product_surface"
+          ],
+          "delta_e00": 78.0378344730535,
+          "critical": false
+        },
+        {
+          "pair": [
+            "review_mark",
+            "product_surface"
+          ],
+          "delta_e00": 24.769328763698187,
+          "critical": false
+        },
+        {
+          "pair": [
+            "action_ink",
+            "product_surface"
+          ],
+          "delta_e00": 78.0378344730535,
+          "critical": false
+        },
+        {
+          "pair": [
+            "sale_surface",
+            "review_mark"
+          ],
+          "delta_e00": 68.50625583246695,
+          "critical": true
+        },
+        {
+          "pair": [
+            "action_ink",
+            "old_price"
+          ],
+          "delta_e00": 26.959427478575524,
+          "critical": true
+        }
+      ]
+    }
+  },
+  "shop/A_phase5a_manual_edge": {
+    "legacy": {
+      "status": "evaluated",
+      "failed_wcag": [
+        "rating-stars"
+      ],
+      "critical_violations": [],
+      "raw_worst": 24.769341278570174
+    },
+    "corrected": {
+      "failed": [
+        "product-title-price",
+        "rating-stars"
+      ],
+      "unsupported": [],
+      "passed": [
+        "hero-title",
+        "hero-subtitle",
+        "footer",
+        "struck-price",
+        "product-action",
+        "sale-label"
+      ],
+      "contexts": [
+        {
+          "id": "hero-title",
+          "status": "passed",
+          "min_ratio": 15.426285095510265,
+          "required": 3,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "hero-subtitle",
+          "status": "passed",
+          "min_ratio": 4.9401104641470726,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "footer",
+          "status": "passed",
+          "min_ratio": 15.426285095510265,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "product-title-price",
+          "status": "failed",
+          "min_ratio": 1.6300483126171652,
+          "required": 4.5,
+          "carriers": 48,
+          "unsupported_carriers": 0,
+          "failing_carriers": 20,
+          "failing_paths": [
+            "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+            "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+            "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(3)",
+            "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(4)",
+            "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(5)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "struck-price",
+          "status": "passed",
+          "min_ratio": 4.689301797380369,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "product-action",
+          "status": "passed",
+          "min_ratio": 15.426285095510265,
+          "required": 4.5,
+          "carriers": 8,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "rating-stars",
+          "status": "failed",
+          "min_ratio": 1.6300483126171652,
+          "required": 3,
+          "carriers": 20,
+          "unsupported_carriers": 0,
+          "failing_carriers": 20,
+          "failing_paths": [
+            "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+            "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+            "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(3)",
+            "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(4)",
+            "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(5)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "sale-label",
+          "status": "passed",
+          "min_ratio": 21.0,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        }
+      ]
+    },
+    "corrected_edges": {
+      "status": "evaluated",
+      "raw_worst": 24.769328763698187,
+      "critical_violations": [],
+      "edges": [
+        {
+          "pair": [
+            "sale_surface",
+            "product_surface"
+          ],
+          "delta_e00": 99.99997308797205,
+          "critical": false
+        },
+        {
+          "pair": [
+            "review_mark",
+            "product_surface"
+          ],
+          "delta_e00": 24.769328763698187,
+          "critical": false
+        },
+        {
+          "pair": [
+            "action_ink",
+            "product_surface"
+          ],
+          "delta_e00": 78.0378344730535,
+          "critical": false
+        },
+        {
+          "pair": [
+            "sale_surface",
+            "review_mark"
+          ],
+          "delta_e00": 73.52683603085377,
+          "critical": true
+        },
+        {
+          "pair": [
+            "action_ink",
+            "old_price"
+          ],
+          "delta_e00": 26.959427478575524,
+          "critical": true
+        }
+      ]
+    }
+  },
+  "shop/B_phase5a2_v13_human_edge": {
+    "legacy": {
+      "status": "evaluated",
+      "failed_wcag": [
+        "rating-stars"
+      ],
+      "critical_violations": [],
+      "raw_worst": 24.769341278570174
+    },
+    "corrected": {
+      "failed": [
+        "product-title-price",
+        "rating-stars"
+      ],
+      "unsupported": [],
+      "passed": [
+        "hero-title",
+        "hero-subtitle",
+        "footer",
+        "struck-price",
+        "product-action",
+        "sale-label"
+      ],
+      "contexts": [
+        {
+          "id": "hero-title",
+          "status": "passed",
+          "min_ratio": 15.426285095510265,
+          "required": 3,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "hero-subtitle",
+          "status": "passed",
+          "min_ratio": 4.9401104641470726,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "footer",
+          "status": "passed",
+          "min_ratio": 15.426285095510265,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "product-title-price",
+          "status": "failed",
+          "min_ratio": 1.6300483126171652,
+          "required": 4.5,
+          "carriers": 48,
+          "unsupported_carriers": 0,
+          "failing_carriers": 10,
+          "failing_paths": [
+            "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+            "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+            "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(3)",
+            "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(4)",
+            "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(5)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "struck-price",
+          "status": "passed",
+          "min_ratio": 4.689301797380369,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "product-action",
+          "status": "passed",
+          "min_ratio": 15.426285095510265,
+          "required": 4.5,
+          "carriers": 8,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "rating-stars",
+          "status": "failed",
+          "min_ratio": 1.6300483126171652,
+          "required": 3,
+          "carriers": 20,
+          "unsupported_carriers": 0,
+          "failing_carriers": 10,
+          "failing_paths": [
+            "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+            "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+            "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(3)",
+            "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(4)",
+            "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(5)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "sale-label",
+          "status": "passed",
+          "min_ratio": 21.0,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        }
+      ]
+    },
+    "corrected_edges": {
+      "status": "evaluated",
+      "raw_worst": 24.769328763698187,
+      "critical_violations": [],
+      "edges": [
+        {
+          "pair": [
+            "sale_surface",
+            "product_surface"
+          ],
+          "delta_e00": 99.99997308797205,
+          "critical": false
+        },
+        {
+          "pair": [
+            "review_mark",
+            "product_surface"
+          ],
+          "delta_e00": 24.769328763698187,
+          "critical": false
+        },
+        {
+          "pair": [
+            "action_ink",
+            "product_surface"
+          ],
+          "delta_e00": 78.0378344730535,
+          "critical": false
+        },
+        {
+          "pair": [
+            "sale_surface",
+            "review_mark"
+          ],
+          "delta_e00": 41.5300559806824,
+          "critical": true
+        },
+        {
+          "pair": [
+            "action_ink",
+            "old_price"
+          ],
+          "delta_e00": 26.959427478575524,
+          "critical": true
+        }
+      ]
+    }
+  },
+  "shop/D_accepted_manual_graph": {
+    "legacy": {
+      "status": "evaluated",
+      "failed_wcag": [],
+      "critical_violations": [],
+      "raw_worst": 34.297309744008075
+    },
+    "corrected": {
+      "failed": [],
+      "unsupported": [],
+      "passed": [
+        "hero-title",
+        "hero-subtitle",
+        "footer",
+        "product-title-price",
+        "struck-price",
+        "product-action",
+        "rating-stars",
+        "sale-label"
+      ],
+      "contexts": [
+        {
+          "id": "hero-title",
+          "status": "passed",
+          "min_ratio": 15.426285095510265,
+          "required": 3,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "hero-subtitle",
+          "status": "passed",
+          "min_ratio": 4.9401104641470726,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "footer",
+          "status": "passed",
+          "min_ratio": 15.426285095510265,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "product-title-price",
+          "status": "passed",
+          "min_ratio": 3.146792957355418,
+          "required": 4.5,
+          "carriers": 48,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "struck-price",
+          "status": "passed",
+          "min_ratio": 4.689301797380369,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "product-action",
+          "status": "passed",
+          "min_ratio": 21.0,
+          "required": 4.5,
+          "carriers": 8,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "rating-stars",
+          "status": "passed",
+          "min_ratio": 3.146792957355418,
+          "required": 3,
+          "carriers": 20,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "sale-label",
+          "status": "passed",
+          "min_ratio": 15.426285095510265,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        }
+      ]
+    },
+    "corrected_edges": {
+      "status": "evaluated",
+      "raw_worst": 34.29734280177588,
+      "critical_violations": [],
+      "edges": [
+        {
+          "pair": [
+            "sale_surface",
+            "product_surface"
+          ],
+          "delta_e00": 78.0378344730535,
+          "critical": false
+        },
+        {
+          "pair": [
+            "review_mark",
+            "product_surface"
+          ],
+          "delta_e00": 34.29734280177588,
+          "critical": false
+        },
+        {
+          "pair": [
+            "action_ink",
+            "product_surface"
+          ],
+          "delta_e00": 99.99997308797205,
+          "critical": false
+        },
+        {
+          "pair": [
+            "sale_surface",
+            "review_mark"
+          ],
+          "delta_e00": 44.80346097606899,
+          "critical": true
+        },
+        {
+          "pair": [
+            "action_ink",
+            "old_price"
+          ],
+          "delta_e00": 35.496330296933316,
+          "critical": true
+        }
+      ]
+    }
+  },
+  "shop/E_phase5a3": {
+    "legacy": {
+      "status": "evaluated",
+      "failed_wcag": [
+        "rating-stars"
+      ],
+      "critical_violations": [],
+      "raw_worst": 24.769341278570174
+    },
+    "corrected": {
+      "failed": [],
+      "unsupported": [],
+      "passed": [
+        "hero-title",
+        "hero-subtitle",
+        "footer",
+        "product-title-price",
+        "struck-price",
+        "product-action",
+        "rating-stars",
+        "sale-label"
+      ],
+      "contexts": [
+        {
+          "id": "hero-title",
+          "status": "passed",
+          "min_ratio": 15.426285095510265,
+          "required": 3,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "hero-subtitle",
+          "status": "passed",
+          "min_ratio": 4.9401104641470726,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "footer",
+          "status": "passed",
+          "min_ratio": 15.426285095510265,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "product-title-price",
+          "status": "passed",
+          "min_ratio": 4.368852291704684,
+          "required": 4.5,
+          "carriers": 48,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "struck-price",
+          "status": "passed",
+          "min_ratio": 21.0,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "product-action",
+          "status": "passed",
+          "min_ratio": 4.856939065847933,
+          "required": 4.5,
+          "carriers": 8,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "rating-stars",
+          "status": "passed",
+          "min_ratio": 4.368852291704684,
+          "required": 3,
+          "carriers": 20,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "sale-label",
+          "status": "passed",
+          "min_ratio": 4.856939065847933,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        }
+      ]
+    },
+    "corrected_edges": {
+      "status": "evaluated",
+      "raw_worst": 27.64861296443719,
+      "critical_violations": [],
+      "edges": [
+        {
+          "pair": [
+            "sale_surface",
+            "product_surface"
+          ],
+          "delta_e00": 38.57764408200124,
+          "critical": false
+        },
+        {
+          "pair": [
+            "review_mark",
+            "product_surface"
+          ],
+          "delta_e00": 40.60892768693272,
+          "critical": false
+        },
+        {
+          "pair": [
+            "action_ink",
+            "product_surface"
+          ],
+          "delta_e00": 38.57764408200124,
+          "critical": false
+        },
+        {
+          "pair": [
+            "sale_surface",
+            "review_mark"
+          ],
+          "delta_e00": 27.64861296443719,
+          "critical": true
+        },
+        {
+          "pair": [
+            "action_ink",
+            "old_price"
+          ],
+          "delta_e00": 34.895011544040855,
+          "critical": true
+        }
+      ]
+    }
+  },
+  "shop/E_phase5a3_min_deviation": {
+    "legacy": {
+      "status": "evaluated",
+      "failed_wcag": [
+        "rating-stars"
+      ],
+      "critical_violations": [],
+      "raw_worst": 24.769341278570174
+    },
+    "corrected": {
+      "failed": [],
+      "unsupported": [],
+      "passed": [
+        "hero-title",
+        "hero-subtitle",
+        "footer",
+        "product-title-price",
+        "struck-price",
+        "product-action",
+        "rating-stars",
+        "sale-label"
+      ],
+      "contexts": [
+        {
+          "id": "hero-title",
+          "status": "passed",
+          "min_ratio": 15.426285095510265,
+          "required": 3,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "hero-subtitle",
+          "status": "passed",
+          "min_ratio": 4.9401104641470726,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "footer",
+          "status": "passed",
+          "min_ratio": 15.426285095510265,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "product-title-price",
+          "status": "passed",
+          "min_ratio": 4.368852291704684,
+          "required": 4.5,
+          "carriers": 48,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "struck-price",
+          "status": "passed",
+          "min_ratio": 4.689301797380369,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "product-action",
+          "status": "passed",
+          "min_ratio": 15.426285095510265,
+          "required": 4.5,
+          "carriers": 8,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "rating-stars",
+          "status": "passed",
+          "min_ratio": 4.368852291704684,
+          "required": 3,
+          "carriers": 20,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "sale-label",
+          "status": "passed",
+          "min_ratio": 15.426285095510265,
+          "required": 4.5,
+          "carriers": 4,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        }
+      ]
+    },
+    "corrected_edges": {
+      "status": "evaluated",
+      "raw_worst": 26.959427478575524,
+      "critical_violations": [],
+      "edges": [
+        {
+          "pair": [
+            "sale_surface",
+            "product_surface"
+          ],
+          "delta_e00": 78.0378344730535,
+          "critical": false
+        },
+        {
+          "pair": [
+            "review_mark",
+            "product_surface"
+          ],
+          "delta_e00": 40.60892768693272,
+          "critical": false
+        },
+        {
+          "pair": [
+            "action_ink",
+            "product_surface"
+          ],
+          "delta_e00": 78.0378344730535,
+          "critical": false
+        },
+        {
+          "pair": [
+            "sale_surface",
+            "review_mark"
+          ],
+          "delta_e00": 36.21352481266578,
+          "critical": true
+        },
+        {
+          "pair": [
+            "action_ink",
+            "old_price"
+          ],
+          "delta_e00": 26.959427478575524,
+          "critical": true
+        }
+      ]
+    }
+  },
+  "admin/original": {
+    "legacy": {
+      "status": "evaluated",
+      "failed_wcag": [
+        "warning-label",
+        "warning-link"
+      ],
+      "critical_violations": [],
+      "raw_worst": 5.800637556246829
+    },
+    "corrected": {
+      "failed": [
+        "warning-label",
+        "warning-link"
+      ],
+      "unsupported": [],
+      "passed": [
+        "title",
+        "breadcrumb",
+        "search-icon",
+        "search-boundary-against-input",
+        "primary-label",
+        "primary-link",
+        "success-label",
+        "success-link",
+        "danger-label",
+        "danger-link"
+      ],
+      "contexts": [
+        {
+          "id": "title",
+          "status": "passed",
+          "min_ratio": 15.426285095510265,
+          "required": 3,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "breadcrumb",
+          "status": "passed",
+          "min_ratio": 4.689301797380369,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "search-icon",
+          "status": "passed",
+          "min_ratio": 4.500782787406787,
+          "required": 3,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "search-boundary-against-input",
+          "status": "passed",
+          "min_ratio": 4.500782787406787,
+          "required": 3,
+          "carriers": null,
+          "method": "background paint (Phase 5A measurement)"
+        },
+        {
+          "id": "primary-label",
+          "status": "passed",
+          "min_ratio": 4.500782787406787,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "primary-link",
+          "status": "passed",
+          "min_ratio": 4.739717992305132,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "warning-label",
+          "status": "failed",
+          "min_ratio": 1.6300483126171652,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 1,
+          "failing_paths": [
+            "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(1)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "warning-link",
+          "status": "failed",
+          "min_ratio": 1.7360379080827808,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 1,
+          "failing_paths": [
+            "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(1)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "success-label",
+          "status": "passed",
+          "min_ratio": 4.530800584587276,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "success-link",
+          "status": "passed",
+          "min_ratio": 4.7688800762742085,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "danger-label",
+          "status": "passed",
+          "min_ratio": 4.527516759217673,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "danger-link",
+          "status": "passed",
+          "min_ratio": 4.769675938282185,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        }
+      ]
+    },
+    "corrected_edges": {
+      "status": "evaluated",
+      "raw_worst": 5.800638905079318,
+      "critical_violations": [],
+      "edges": [
+        {
+          "pair": [
+            "primary",
+            "warning"
+          ],
+          "delta_e00": 52.38948586973262,
+          "critical": true
+        },
+        {
+          "pair": [
+            "primary",
+            "success"
+          ],
+          "delta_e00": 5.800638905079318,
+          "critical": true
+        },
+        {
+          "pair": [
+            "primary",
+            "danger"
+          ],
+          "delta_e00": 43.31763773341641,
+          "critical": true
+        },
+        {
+          "pair": [
+            "warning",
+            "success"
+          ],
+          "delta_e00": 27.0567839468702,
+          "critical": true
+        },
+        {
+          "pair": [
+            "warning",
+            "danger"
+          ],
+          "delta_e00": 25.467549144984403,
+          "critical": true
+        },
+        {
+          "pair": [
+            "success",
+            "danger"
+          ],
+          "delta_e00": 11.715810937014131,
+          "critical": true
+        },
+        {
+          "pair": [
+            "primary",
+            "canvas"
+          ],
+          "delta_e00": 39.64703552527983,
+          "critical": false
+        },
+        {
+          "pair": [
+            "warning",
+            "canvas"
+          ],
+          "delta_e00": 24.769328763698187,
+          "critical": false
+        },
+        {
+          "pair": [
+            "success",
+            "canvas"
+          ],
+          "delta_e00": 38.37624294998329,
+          "critical": false
+        },
+        {
+          "pair": [
+            "danger",
+            "canvas"
+          ],
+          "delta_e00": 38.28363564330456,
+          "critical": false
+        },
+        {
+          "pair": [
+            "search_button",
+            "canvas"
+          ],
+          "delta_e00": 39.64703552527983,
+          "critical": false
+        }
+      ]
+    }
+  },
+  "admin/A_phase5a": {
+    "legacy": {
+      "status": "evaluated",
+      "failed_wcag": [
+        "primary-label",
+        "warning-label",
+        "success-label",
+        "danger-label"
+      ],
+      "critical_violations": [],
+      "raw_worst": 7.400875156197043
+    },
+    "corrected": {
+      "failed": [
+        "primary-label",
+        "warning-label",
+        "success-label",
+        "danger-label"
+      ],
+      "unsupported": [],
+      "passed": [
+        "title",
+        "breadcrumb",
+        "search-icon",
+        "search-boundary-against-input",
+        "primary-link",
+        "warning-link",
+        "success-link",
+        "danger-link"
+      ],
+      "contexts": [
+        {
+          "id": "title",
+          "status": "passed",
+          "min_ratio": 15.426285095510265,
+          "required": 3,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "breadcrumb",
+          "status": "passed",
+          "min_ratio": 4.689301797380369,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "search-icon",
+          "status": "passed",
+          "min_ratio": 4.500782787406787,
+          "required": 3,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "search-boundary-against-input",
+          "status": "passed",
+          "min_ratio": 4.500782787406787,
+          "required": 3,
+          "carriers": null,
+          "method": "background paint (Phase 5A measurement)"
+        },
+        {
+          "id": "primary-label",
+          "status": "failed",
+          "min_ratio": 3.5118316644517793,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 1,
+          "failing_paths": [
+            "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "primary-link",
+          "status": "passed",
+          "min_ratio": 4.9639246803674535,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "warning-label",
+          "status": "failed",
+          "min_ratio": 1.5067859679673836,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 1,
+          "failing_paths": [
+            "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(1)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "warning-link",
+          "status": "passed",
+          "min_ratio": 11.47406782690907,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "success-label",
+          "status": "failed",
+          "min_ratio": 1.2514714829338036,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 1,
+          "failing_paths": [
+            "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(3) > :nth-child(1) > :nth-child(1)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "success-link",
+          "status": "passed",
+          "min_ratio": 13.799518643859535,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "danger-label",
+          "status": "failed",
+          "min_ratio": 3.7880654387065005,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 1,
+          "failing_paths": [
+            "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(4) > :nth-child(1) > :nth-child(1)"
+          ],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "danger-link",
+          "status": "passed",
+          "min_ratio": 4.605539563332374,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        }
+      ]
+    },
+    "corrected_edges": {
+      "status": "evaluated",
+      "raw_worst": 7.400870261273656,
+      "critical_violations": [],
+      "edges": [
+        {
+          "pair": [
+            "primary",
+            "warning"
+          ],
+          "delta_e00": 52.171264644905094,
+          "critical": true
+        },
+        {
+          "pair": [
+            "primary",
+            "success"
+          ],
+          "delta_e00": 25.581890148530082,
+          "critical": true
+        },
+        {
+          "pair": [
+            "primary",
+            "danger"
+          ],
+          "delta_e00": 39.172519325271814,
+          "critical": true
+        },
+        {
+          "pair": [
+            "warning",
+            "success"
+          ],
+          "delta_e00": 24.498626747013333,
+          "critical": true
+        },
+        {
+          "pair": [
+            "warning",
+            "danger"
+          ],
+          "delta_e00": 24.604481209099117,
+          "critical": true
+        },
+        {
+          "pair": [
+            "success",
+            "danger"
+          ],
+          "delta_e00": 26.62380773629184,
+          "critical": true
+        },
+        {
+          "pair": [
+            "primary",
+            "canvas"
+          ],
+          "delta_e00": 35.99542227232156,
+          "critical": false
+        },
+        {
+          "pair": [
+            "warning",
+            "canvas"
+          ],
+          "delta_e00": 22.4244754949083,
+          "critical": false
+        },
+        {
+          "pair": [
+            "success",
+            "canvas"
+          ],
+          "delta_e00": 7.400870261273656,
+          "critical": false
+        },
+        {
+          "pair": [
+            "danger",
+            "canvas"
+          ],
+          "delta_e00": 33.50486269744016,
+          "critical": false
+        },
+        {
+          "pair": [
+            "search_button",
+            "canvas"
+          ],
+          "delta_e00": 39.64703552527983,
+          "critical": false
+        }
+      ]
+    }
+  },
+  "admin/B_phase5a2_v13": {
+    "legacy": {
+      "status": "evaluated",
+      "failed_wcag": [],
+      "critical_violations": [],
+      "raw_worst": 7.400875156197043
+    },
+    "corrected": {
+      "failed": [],
+      "unsupported": [],
+      "passed": [
+        "title",
+        "breadcrumb",
+        "search-icon",
+        "search-boundary-against-input",
+        "primary-label",
+        "primary-link",
+        "warning-label",
+        "warning-link",
+        "success-label",
+        "success-link",
+        "danger-label",
+        "danger-link"
+      ],
+      "contexts": [
+        {
+          "id": "title",
+          "status": "passed",
+          "min_ratio": 15.426285095510265,
+          "required": 3,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "breadcrumb",
+          "status": "passed",
+          "min_ratio": 4.689301797380369,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "search-icon",
+          "status": "passed",
+          "min_ratio": 4.500782787406787,
+          "required": 3,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "search-boundary-against-input",
+          "status": "passed",
+          "min_ratio": 4.500782787406787,
+          "required": 3,
+          "carriers": null,
+          "method": "background paint (Phase 5A measurement)"
+        },
+        {
+          "id": "primary-label",
+          "status": "passed",
+          "min_ratio": 5.245848272424934,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "primary-link",
+          "status": "passed",
+          "min_ratio": 4.9639246803674535,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "warning-label",
+          "status": "passed",
+          "min_ratio": 5.699165204477691,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "warning-link",
+          "status": "passed",
+          "min_ratio": 11.47406782690907,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "success-label",
+          "status": "passed",
+          "min_ratio": 6.861860039434218,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "success-link",
+          "status": "passed",
+          "min_ratio": 13.799518643859535,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "danger-label",
+          "status": "passed",
+          "min_ratio": 4.863309878908067,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "danger-link",
+          "status": "passed",
+          "min_ratio": 4.605539563332374,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        }
+      ]
+    },
+    "corrected_edges": {
+      "status": "evaluated",
+      "raw_worst": 7.400870261273656,
+      "critical_violations": [],
+      "edges": [
+        {
+          "pair": [
+            "primary",
+            "warning"
+          ],
+          "delta_e00": 52.171264644905094,
+          "critical": true
+        },
+        {
+          "pair": [
+            "primary",
+            "success"
+          ],
+          "delta_e00": 25.581890148530082,
+          "critical": true
+        },
+        {
+          "pair": [
+            "primary",
+            "danger"
+          ],
+          "delta_e00": 39.172519325271814,
+          "critical": true
+        },
+        {
+          "pair": [
+            "warning",
+            "success"
+          ],
+          "delta_e00": 24.498626747013333,
+          "critical": true
+        },
+        {
+          "pair": [
+            "warning",
+            "danger"
+          ],
+          "delta_e00": 24.604481209099117,
+          "critical": true
+        },
+        {
+          "pair": [
+            "success",
+            "danger"
+          ],
+          "delta_e00": 26.62380773629184,
+          "critical": true
+        },
+        {
+          "pair": [
+            "primary",
+            "canvas"
+          ],
+          "delta_e00": 35.99542227232156,
+          "critical": false
+        },
+        {
+          "pair": [
+            "warning",
+            "canvas"
+          ],
+          "delta_e00": 22.4244754949083,
+          "critical": false
+        },
+        {
+          "pair": [
+            "success",
+            "canvas"
+          ],
+          "delta_e00": 7.400870261273656,
+          "critical": false
+        },
+        {
+          "pair": [
+            "danger",
+            "canvas"
+          ],
+          "delta_e00": 33.50486269744016,
+          "critical": false
+        },
+        {
+          "pair": [
+            "search_button",
+            "canvas"
+          ],
+          "delta_e00": 39.64703552527983,
+          "critical": false
+        }
+      ]
+    }
+  },
+  "admin/D_accepted_manual_graph": {
+    "legacy": {
+      "status": "evaluated",
+      "failed_wcag": [],
+      "critical_violations": [],
+      "raw_worst": 25.51325039435833
+    },
+    "corrected": {
+      "failed": [],
+      "unsupported": [],
+      "passed": [
+        "title",
+        "breadcrumb",
+        "search-icon",
+        "search-boundary-against-input",
+        "primary-label",
+        "primary-link",
+        "warning-label",
+        "warning-link",
+        "success-label",
+        "success-link",
+        "danger-label",
+        "danger-link"
+      ],
+      "contexts": [
+        {
+          "id": "title",
+          "status": "passed",
+          "min_ratio": 4.323710821835023,
+          "required": 3,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "breadcrumb",
+          "status": "passed",
+          "min_ratio": 7.286304629994801,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "search-icon",
+          "status": "passed",
+          "min_ratio": 4.500782787406787,
+          "required": 3,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "search-boundary-against-input",
+          "status": "passed",
+          "min_ratio": 4.500782787406787,
+          "required": 3,
+          "carriers": null,
+          "method": "background paint (Phase 5A measurement)"
+        },
+        {
+          "id": "primary-label",
+          "status": "passed",
+          "min_ratio": 4.500782787406787,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "primary-link",
+          "status": "passed",
+          "min_ratio": 4.739717992305132,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "warning-label",
+          "status": "passed",
+          "min_ratio": 4.800242779100036,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "warning-link",
+          "status": "passed",
+          "min_ratio": 4.5103399194990175,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "success-label",
+          "status": "passed",
+          "min_ratio": 6.861860039434218,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "success-link",
+          "status": "passed",
+          "min_ratio": 6.432463572806071,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "danger-label",
+          "status": "passed",
+          "min_ratio": 5.230619607736719,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "danger-link",
+          "status": "passed",
+          "min_ratio": 5.497772540208801,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        }
+      ]
+    },
+    "corrected_edges": {
+      "status": "evaluated",
+      "raw_worst": 25.513243288781176,
+      "critical_violations": [],
+      "edges": [
+        {
+          "pair": [
+            "primary",
+            "warning"
+          ],
+          "delta_e00": 52.79366071092237,
+          "critical": true
+        },
+        {
+          "pair": [
+            "primary",
+            "success"
+          ],
+          "delta_e00": 30.143702098312925,
+          "critical": true
+        },
+        {
+          "pair": [
+            "primary",
+            "danger"
+          ],
+          "delta_e00": 44.46173736814983,
+          "critical": true
+        },
+        {
+          "pair": [
+            "warning",
+            "success"
+          ],
+          "delta_e00": 25.513243288781176,
+          "critical": true
+        },
+        {
+          "pair": [
+            "warning",
+            "danger"
+          ],
+          "delta_e00": 26.10410943222389,
+          "critical": true
+        },
+        {
+          "pair": [
+            "success",
+            "danger"
+          ],
+          "delta_e00": 35.25843295021982,
+          "critical": true
+        },
+        {
+          "pair": [
+            "primary",
+            "canvas"
+          ],
+          "delta_e00": 44.00972871551944,
+          "critical": false
+        },
+        {
+          "pair": [
+            "warning",
+            "canvas"
+          ],
+          "delta_e00": 69.57121825298454,
+          "critical": false
+        },
+        {
+          "pair": [
+            "success",
+            "canvas"
+          ],
+          "delta_e00": 85.6181622591792,
+          "critical": false
+        },
+        {
+          "pair": [
+            "danger",
+            "canvas"
+          ],
+          "delta_e00": 28.190812258234327,
+          "critical": false
+        },
+        {
+          "pair": [
+            "search_button",
+            "canvas"
+          ],
+          "delta_e00": 44.00972871551944,
+          "critical": false
+        }
+      ]
+    }
+  },
+  "admin/E_phase5a3": {
+    "legacy": {
+      "status": "evaluated",
+      "failed_wcag": [],
+      "critical_violations": [],
+      "raw_worst": 17.33181500103511
+    },
+    "corrected": {
+      "failed": [],
+      "unsupported": [],
+      "passed": [
+        "title",
+        "breadcrumb",
+        "search-icon",
+        "search-boundary-against-input",
+        "primary-label",
+        "primary-link",
+        "warning-label",
+        "warning-link",
+        "success-label",
+        "success-link",
+        "danger-label",
+        "danger-link"
+      ],
+      "contexts": [
+        {
+          "id": "title",
+          "status": "passed",
+          "min_ratio": 5.4145787337042215,
+          "required": 3,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "breadcrumb",
+          "status": "passed",
+          "min_ratio": 5.338436242189868,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "search-icon",
+          "status": "passed",
+          "min_ratio": 4.500782787406787,
+          "required": 3,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "search-boundary-against-input",
+          "status": "passed",
+          "min_ratio": 4.500782787406787,
+          "required": 3,
+          "carriers": null,
+          "method": "background paint (Phase 5A measurement)"
+        },
+        {
+          "id": "primary-label",
+          "status": "passed",
+          "min_ratio": 5.245848272424934,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "primary-link",
+          "status": "passed",
+          "min_ratio": 4.9639246803674535,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "warning-label",
+          "status": "passed",
+          "min_ratio": 5.268201005310816,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "warning-link",
+          "status": "passed",
+          "min_ratio": 10.611828223472807,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "success-label",
+          "status": "passed",
+          "min_ratio": 5.88987402504962,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "success-link",
+          "status": "passed",
+          "min_ratio": 11.855636100519234,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "danger-label",
+          "status": "passed",
+          "min_ratio": 4.863309878908067,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "danger-link",
+          "status": "passed",
+          "min_ratio": 4.605539563332374,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        }
+      ]
+    },
+    "corrected_edges": {
+      "status": "evaluated",
+      "raw_worst": 17.331816694072785,
+      "critical_violations": [],
+      "edges": [
+        {
+          "pair": [
+            "primary",
+            "warning"
+          ],
+          "delta_e00": 53.369284944766356,
+          "critical": true
+        },
+        {
+          "pair": [
+            "primary",
+            "success"
+          ],
+          "delta_e00": 20.833871125780647,
+          "critical": true
+        },
+        {
+          "pair": [
+            "primary",
+            "danger"
+          ],
+          "delta_e00": 39.172519325271814,
+          "critical": true
+        },
+        {
+          "pair": [
+            "warning",
+            "success"
+          ],
+          "delta_e00": 19.991520919139155,
+          "critical": true
+        },
+        {
+          "pair": [
+            "warning",
+            "danger"
+          ],
+          "delta_e00": 22.897138897429066,
+          "critical": true
+        },
+        {
+          "pair": [
+            "success",
+            "danger"
+          ],
+          "delta_e00": 21.311771171164974,
+          "critical": true
+        },
+        {
+          "pair": [
+            "primary",
+            "canvas"
+          ],
+          "delta_e00": 21.587564953983623,
+          "critical": false
+        },
+        {
+          "pair": [
+            "warning",
+            "canvas"
+          ],
+          "delta_e00": 25.06045344407936,
+          "critical": false
+        },
+        {
+          "pair": [
+            "success",
+            "canvas"
+          ],
+          "delta_e00": 17.546443595559612,
+          "critical": false
+        },
+        {
+          "pair": [
+            "danger",
+            "canvas"
+          ],
+          "delta_e00": 17.331816694072785,
+          "critical": false
+        },
+        {
+          "pair": [
+            "search_button",
+            "canvas"
+          ],
+          "delta_e00": 22.43912167741307,
+          "critical": false
+        }
+      ]
+    }
+  },
+  "admin/E_phase5a3_min_deviation": {
+    "legacy": {
+      "status": "evaluated",
+      "failed_wcag": [],
+      "critical_violations": [],
+      "raw_worst": 5.800637556246829
+    },
+    "corrected": {
+      "failed": [],
+      "unsupported": [],
+      "passed": [
+        "title",
+        "breadcrumb",
+        "search-icon",
+        "search-boundary-against-input",
+        "primary-label",
+        "primary-link",
+        "warning-label",
+        "warning-link",
+        "success-label",
+        "success-link",
+        "danger-label",
+        "danger-link"
+      ],
+      "contexts": [
+        {
+          "id": "title",
+          "status": "passed",
+          "min_ratio": 15.426285095510265,
+          "required": 3,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "breadcrumb",
+          "status": "passed",
+          "min_ratio": 4.689301797380369,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "search-icon",
+          "status": "passed",
+          "min_ratio": 4.500782787406787,
+          "required": 3,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "search-boundary-against-input",
+          "status": "passed",
+          "min_ratio": 4.500782787406787,
+          "required": 3,
+          "carriers": null,
+          "method": "background paint (Phase 5A measurement)"
+        },
+        {
+          "id": "primary-label",
+          "status": "passed",
+          "min_ratio": 4.500782787406787,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "primary-link",
+          "status": "passed",
+          "min_ratio": 4.739717992305132,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "warning-label",
+          "status": "passed",
+          "min_ratio": 6.253026986074784,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "warning-link",
+          "status": "passed",
+          "min_ratio": 6.537914377971143,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "success-label",
+          "status": "passed",
+          "min_ratio": 4.530800584587276,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "success-link",
+          "status": "passed",
+          "min_ratio": 4.7688800762742085,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "danger-label",
+          "status": "passed",
+          "min_ratio": 4.527516759217673,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "danger-link",
+          "status": "passed",
+          "min_ratio": 4.769675938282185,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        }
+      ]
+    },
+    "corrected_edges": {
+      "status": "evaluated",
+      "raw_worst": 5.800638905079318,
+      "critical_violations": [],
+      "edges": [
+        {
+          "pair": [
+            "primary",
+            "warning"
+          ],
+          "delta_e00": 44.411142480843516,
+          "critical": true
+        },
+        {
+          "pair": [
+            "primary",
+            "success"
+          ],
+          "delta_e00": 5.800638905079318,
+          "critical": true
+        },
+        {
+          "pair": [
+            "primary",
+            "danger"
+          ],
+          "delta_e00": 43.31763773341641,
+          "critical": true
+        },
+        {
+          "pair": [
+            "warning",
+            "success"
+          ],
+          "delta_e00": 14.078239481816674,
+          "critical": true
+        },
+        {
+          "pair": [
+            "warning",
+            "danger"
+          ],
+          "delta_e00": 12.353179854597963,
+          "critical": true
+        },
+        {
+          "pair": [
+            "success",
+            "danger"
+          ],
+          "delta_e00": 11.715810937014131,
+          "critical": true
+        },
+        {
+          "pair": [
+            "primary",
+            "canvas"
+          ],
+          "delta_e00": 39.64703552527983,
+          "critical": false
+        },
+        {
+          "pair": [
+            "warning",
+            "canvas"
+          ],
+          "delta_e00": 48.67479707806752,
+          "critical": false
+        },
+        {
+          "pair": [
+            "success",
+            "canvas"
+          ],
+          "delta_e00": 38.37624294998329,
+          "critical": false
+        },
+        {
+          "pair": [
+            "danger",
+            "canvas"
+          ],
+          "delta_e00": 38.28363564330456,
+          "critical": false
+        },
+        {
+          "pair": [
+            "search_button",
+            "canvas"
+          ],
+          "delta_e00": 39.64703552527983,
+          "critical": false
+        }
+      ]
+    }
+  },
+  "admin/E_phase5a3_no_adaptive": {
+    "legacy": {
+      "status": "evaluated",
+      "failed_wcag": [],
+      "critical_violations": [],
+      "raw_worst": 17.33181500103511
+    },
+    "corrected": {
+      "failed": [],
+      "unsupported": [],
+      "passed": [
+        "title",
+        "breadcrumb",
+        "search-icon",
+        "search-boundary-against-input",
+        "primary-label",
+        "primary-link",
+        "warning-label",
+        "warning-link",
+        "success-label",
+        "success-link",
+        "danger-label",
+        "danger-link"
+      ],
+      "contexts": [
+        {
+          "id": "title",
+          "status": "passed",
+          "min_ratio": 5.4145787337042215,
+          "required": 3,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "breadcrumb",
+          "status": "passed",
+          "min_ratio": 5.338436242189868,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "search-icon",
+          "status": "passed",
+          "min_ratio": 4.500782787406787,
+          "required": 3,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "search-boundary-against-input",
+          "status": "passed",
+          "min_ratio": 4.500782787406787,
+          "required": 3,
+          "carriers": null,
+          "method": "background paint (Phase 5A measurement)"
+        },
+        {
+          "id": "primary-label",
+          "status": "passed",
+          "min_ratio": 5.245848272424934,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "primary-link",
+          "status": "passed",
+          "min_ratio": 4.9639246803674535,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "warning-label",
+          "status": "passed",
+          "min_ratio": 5.268201005310816,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "warning-link",
+          "status": "passed",
+          "min_ratio": 10.611828223472807,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "success-label",
+          "status": "passed",
+          "min_ratio": 5.88987402504962,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "success-link",
+          "status": "passed",
+          "min_ratio": 11.855636100519234,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "danger-label",
+          "status": "passed",
+          "min_ratio": 4.863309878908067,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        },
+        {
+          "id": "danger-link",
+          "status": "passed",
+          "min_ratio": 4.605539563332374,
+          "required": 4.5,
+          "carriers": 1,
+          "unsupported_carriers": 0,
+          "failing_carriers": 0,
+          "failing_paths": [],
+          "method": "rendered paint carriers, ancestor composite"
+        }
+      ]
+    },
+    "corrected_edges": {
+      "status": "evaluated",
+      "raw_worst": 17.331816694072785,
+      "critical_violations": [],
+      "edges": [
+        {
+          "pair": [
+            "primary",
+            "warning"
+          ],
+          "delta_e00": 53.369284944766356,
+          "critical": true
+        },
+        {
+          "pair": [
+            "primary",
+            "success"
+          ],
+          "delta_e00": 20.833871125780647,
+          "critical": true
+        },
+        {
+          "pair": [
+            "primary",
+            "danger"
+          ],
+          "delta_e00": 39.172519325271814,
+          "critical": true
+        },
+        {
+          "pair": [
+            "warning",
+            "success"
+          ],
+          "delta_e00": 19.991520919139155,
+          "critical": true
+        },
+        {
+          "pair": [
+            "warning",
+            "danger"
+          ],
+          "delta_e00": 22.897138897429066,
+          "critical": true
+        },
+        {
+          "pair": [
+            "success",
+            "danger"
+          ],
+          "delta_e00": 21.311771171164974,
+          "critical": true
+        },
+        {
+          "pair": [
+            "primary",
+            "canvas"
+          ],
+          "delta_e00": 21.587564953983623,
+          "critical": false
+        },
+        {
+          "pair": [
+            "warning",
+            "canvas"
+          ],
+          "delta_e00": 25.06045344407936,
+          "critical": false
+        },
+        {
+          "pair": [
+            "success",
+            "canvas"
+          ],
+          "delta_e00": 17.546443595559612,
+          "critical": false
+        },
+        {
+          "pair": [
+            "danger",
+            "canvas"
+          ],
+          "delta_e00": 17.331816694072785,
+          "critical": false
+        },
+        {
+          "pair": [
+            "search_button",
+            "canvas"
+          ],
+          "delta_e00": 22.43912167741307,
+          "critical": false
+        }
+      ]
+    }
+  }
+}

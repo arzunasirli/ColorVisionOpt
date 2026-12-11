@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>SVG paint controls</title>
+<style>body{margin:0;font:16px system-ui,sans-serif;background:#ffffff;color:#222}
+.bar{display:flex;gap:16px;align-items:center;padding:16px;background:#263238;color:#eceff1}
+.chip{padding:8px 12px;border-radius:6px}
+.status-success{background:#2e7d32}.status-danger{background:#c62828}
+.tall{height:1500px;padding:16px}.low{margin-top:1200px;color:#bdbdbd}</style></head>
+<body>
+<div class="bar"><span>Ops</span>
+<svg class="icon" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M0 0h20v20H0z" fill="#455a64"/></svg>
+<svg class="label" width="90" height="24"><text x="0" y="17" fill="#607d8b" font-size="14">SVG label</text></svg>
+<svg class="chart" width="60" height="24" role="img" aria-label="chart"><rect width="30" height="24" fill="#ff7043"/><rect x="30" width="30" height="24" fill="#42a5f5"/></svg>
+<span class="chip status-success">OK</span><span class="chip status-danger">Down</span></div>
+<div class="tall"><p>Top text</p><p class="low">Below the fold text</p></div>
+</body></html>

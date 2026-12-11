@@ -1,0 +1,5901 @@
+{
+  "rows": [
+    {
+      "path": "body",
+      "parent": "html",
+      "tag": "body",
+      "aria": "",
+      "label": "",
+      "classes": [],
+      "parent_classes": [],
+      "parent_tag": "html",
+      "graphic_context": false,
+      "direct": false,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        0,
+        0,
+        1280,
+        964.94
+      ],
+      "fg": "rgb(222, 226, 230)",
+      "bg": "rgb(34, 34, 34)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": [
+        [
+          "body",
+          "var(--bs-body-bg)"
+        ]
+      ]
+    },
+    {
+      "path": "body > :nth-child(1)",
+      "parent": "body",
+      "tag": "div",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "console"
+      ],
+      "parent_classes": [],
+      "parent_tag": "body",
+      "graphic_context": false,
+      "direct": false,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        0,
+        0,
+        1280,
+        964.94
+      ],
+      "fg": "rgb(222, 226, 230)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(1)",
+      "parent": "body > :nth-child(1)",
+      "tag": "aside",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "side",
+        "p-3"
+      ],
+      "parent_classes": [
+        "console"
+      ],
+      "parent_tag": "div",
+      "graphic_context": false,
+      "direct": false,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        0,
+        0,
+        220,
+        964.94
+      ],
+      "fg": "rgb(222, 226, 230)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+      "parent": "body > :nth-child(1) > :nth-child(1)",
+      "tag": "div",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "console-brand",
+        "h5",
+        "mb-3"
+      ],
+      "parent_classes": [
+        "side",
+        "p-3"
+      ],
+      "parent_tag": "aside",
+      "graphic_context": false,
+      "direct": true,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        16,
+        16,
+        188,
+        24
+      ],
+      "fg": "rgb(222, 226, 230)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 20,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [
+        [
+          ".h1, .h2, .h3, .h4, .h5, .h6, h1, h2, h3, h4, h5, h6",
+          "var(--bs-heading-color)"
+        ]
+      ],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(1) > :nth-child(2)",
+      "parent": "body > :nth-child(1) > :nth-child(1)",
+      "tag": "div",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "list-group",
+        "side-nav"
+      ],
+      "parent_classes": [
+        "side",
+        "p-3"
+      ],
+      "parent_tag": "aside",
+      "graphic_context": false,
+      "direct": false,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        16,
+        56,
+        188,
+        165
+      ],
+      "fg": "rgb(222, 226, 230)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+      "parent": "body > :nth-child(1) > :nth-child(1) > :nth-child(2)",
+      "tag": "a",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "list-group-item",
+        "list-group-item-action",
+        "active"
+      ],
+      "parent_classes": [
+        "list-group",
+        "side-nav"
+      ],
+      "parent_tag": "div",
+      "graphic_context": false,
+      "direct": true,
+      "control": true,
+      "image": false,
+      "svg": true,
+      "covered": false,
+      "box": [
+        16,
+        56,
+        188,
+        42
+      ],
+      "fg": "rgb(255, 255, 255)",
+      "bg": "rgb(55, 90, 127)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+          "color": "rgb(55, 90, 127)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [
+        [
+          ".list-group-item-action",
+          "var(--bs-list-group-action-color)"
+        ],
+        [
+          ".list-group-item.active",
+          "var(--bs-list-group-active-color)"
+        ],
+        [
+          ".list-group-item",
+          "var(--bs-list-group-color)"
+        ],
+        [
+          "a",
+          "rgba(var(--bs-link-color-rgb),var(--bs-link-opacity,1))"
+        ]
+      ],
+      "bg_rules": [
+        [
+          ".list-group-item.active",
+          "var(--bs-list-group-active-bg)"
+        ],
+        [
+          ".list-group-item",
+          "var(--bs-list-group-bg)"
+        ]
+      ]
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+      "parent": "body > :nth-child(1) > :nth-child(1) > :nth-child(2)",
+      "tag": "a",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "list-group-item",
+        "list-group-item-action"
+      ],
+      "parent_classes": [
+        "list-group",
+        "side-nav"
+      ],
+      "parent_tag": "div",
+      "graphic_context": false,
+      "direct": true,
+      "control": true,
+      "image": false,
+      "svg": true,
+      "covered": false,
+      "box": [
+        16,
+        98,
+        188,
+        41
+      ],
+      "fg": "rgba(222, 226, 230, 0.75)",
+      "bg": "rgb(48, 48, 48)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+          "color": "rgb(48, 48, 48)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [
+        [
+          ".list-group-item-action",
+          "var(--bs-list-group-action-color)"
+        ],
+        [
+          ".list-group-item",
+          "var(--bs-list-group-color)"
+        ],
+        [
+          "a",
+          "rgba(var(--bs-link-color-rgb),var(--bs-link-opacity,1))"
+        ]
+      ],
+      "bg_rules": [
+        [
+          ".list-group-item",
+          "var(--bs-list-group-bg)"
+        ]
+      ]
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(3)",
+      "parent": "body > :nth-child(1) > :nth-child(1) > :nth-child(2)",
+      "tag": "a",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "list-group-item",
+        "list-group-item-action"
+      ],
+      "parent_classes": [
+        "list-group",
+        "side-nav"
+      ],
+      "parent_tag": "div",
+      "graphic_context": false,
+      "direct": true,
+      "control": true,
+      "image": false,
+      "svg": true,
+      "covered": false,
+      "box": [
+        16,
+        139,
+        188,
+        41
+      ],
+      "fg": "rgba(222, 226, 230, 0.75)",
+      "bg": "rgb(48, 48, 48)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(3)",
+          "color": "rgb(48, 48, 48)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [
+        [
+          ".list-group-item-action",
+          "var(--bs-list-group-action-color)"
+        ],
+        [
+          ".list-group-item",
+          "var(--bs-list-group-color)"
+        ],
+        [
+          "a",
+          "rgba(var(--bs-link-color-rgb),var(--bs-link-opacity,1))"
+        ]
+      ],
+      "bg_rules": [
+        [
+          ".list-group-item",
+          "var(--bs-list-group-bg)"
+        ]
+      ]
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(4)",
+      "parent": "body > :nth-child(1) > :nth-child(1) > :nth-child(2)",
+      "tag": "a",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "list-group-item",
+        "list-group-item-action"
+      ],
+      "parent_classes": [
+        "list-group",
+        "side-nav"
+      ],
+      "parent_tag": "div",
+      "graphic_context": false,
+      "direct": true,
+      "control": true,
+      "image": false,
+      "svg": true,
+      "covered": false,
+      "box": [
+        16,
+        180,
+        188,
+        41
+      ],
+      "fg": "rgba(222, 226, 230, 0.75)",
+      "bg": "rgb(48, 48, 48)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(4)",
+          "color": "rgb(48, 48, 48)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [
+        [
+          ".list-group-item-action",
+          "var(--bs-list-group-action-color)"
+        ],
+        [
+          ".list-group-item",
+          "var(--bs-list-group-color)"
+        ],
+        [
+          "a",
+          "rgba(var(--bs-link-color-rgb),var(--bs-link-opacity,1))"
+        ]
+      ],
+      "bg_rules": [
+        [
+          ".list-group-item",
+          "var(--bs-list-group-bg)"
+        ]
+      ]
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(1) > :nth-child(3)",
+      "parent": "body > :nth-child(1) > :nth-child(1)",
+      "tag": "p",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "text-muted",
+        "small",
+        "mt-3",
+        "side-note"
+      ],
+      "parent_classes": [
+        "side",
+        "p-3"
+      ],
+      "parent_tag": "aside",
+      "graphic_context": false,
+      "direct": true,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        16,
+        237,
+        188,
+        21
+      ],
+      "fg": "rgba(222, 226, 230, 0.75)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 14,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(1) > :nth-child(3)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [
+        [
+          ".text-muted",
+          "var(--bs-secondary-color)"
+        ]
+      ],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2)",
+      "parent": "body > :nth-child(1)",
+      "tag": "main",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "content",
+        "p-4"
+      ],
+      "parent_classes": [
+        "console"
+      ],
+      "parent_tag": "div",
+      "graphic_context": false,
+      "direct": false,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        220,
+        0,
+        1060,
+        964.94
+      ],
+      "fg": "rgb(222, 226, 230)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+      "parent": "body > :nth-child(1) > :nth-child(2)",
+      "tag": "div",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "alert",
+        "alert-danger",
+        "incident-banner",
+        "d-flex",
+        "justify-content-between",
+        "align-items-center"
+      ],
+      "parent_classes": [
+        "content",
+        "p-4"
+      ],
+      "parent_tag": "main",
+      "graphic_context": false,
+      "direct": false,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        244,
+        24,
+        1012,
+        63
+      ],
+      "fg": "rgb(255, 255, 255)",
+      "bg": "rgb(231, 76, 60)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+          "color": "rgb(231, 76, 60)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": [
+        [
+          ".alert-danger",
+          "rgb(231, 76, 60)"
+        ],
+        [
+          ".alert",
+          "var(--bs-alert-bg)"
+        ]
+      ]
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+      "tag": "span",
+      "aria": "",
+      "label": "",
+      "classes": [],
+      "parent_classes": [
+        "alert",
+        "alert-danger",
+        "incident-banner",
+        "d-flex",
+        "justify-content-between",
+        "align-items-center"
+      ],
+      "parent_tag": "div",
+      "graphic_context": false,
+      "direct": true,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        260,
+        43.5,
+        297.63,
+        24
+      ],
+      "fg": "rgb(255, 255, 255)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+          "color": "rgb(231, 76, 60)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+      "tag": "strong",
+      "aria": "",
+      "label": "",
+      "classes": [],
+      "parent_classes": [],
+      "parent_tag": "span",
+      "graphic_context": false,
+      "direct": true,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        260,
+        46.5,
+        100.91,
+        18
+      ],
+      "fg": "rgb(255, 255, 255)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 16,
+      "bold": true,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+          "color": "rgb(231, 76, 60)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(2)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+      "tag": "button",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "btn",
+        "btn-sm",
+        "btn-light"
+      ],
+      "parent_classes": [
+        "alert",
+        "alert-danger",
+        "incident-banner",
+        "d-flex",
+        "justify-content-between",
+        "align-items-center"
+      ],
+      "parent_tag": "div",
+      "graphic_context": false,
+      "direct": true,
+      "control": true,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        1135.52,
+        40,
+        104.48,
+        31
+      ],
+      "fg": "rgb(255, 255, 255)",
+      "bg": "rgb(173, 181, 189)",
+      "font": 14,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(2)",
+          "color": "rgb(173, 181, 189)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+          "color": "rgb(231, 76, 60)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [
+        [
+          ".btn",
+          "var(--bs-btn-color)"
+        ]
+      ],
+      "bg_rules": [
+        [
+          ".btn",
+          "var(--bs-btn-bg)"
+        ]
+      ]
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+      "parent": "body > :nth-child(1) > :nth-child(2)",
+      "tag": "div",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "row",
+        "g-3",
+        "kpis"
+      ],
+      "parent_classes": [
+        "content",
+        "p-4"
+      ],
+      "parent_tag": "main",
+      "graphic_context": false,
+      "direct": false,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        236,
+        87,
+        1028,
+        120.39
+      ],
+      "fg": "rgb(222, 226, 230)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(1)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+      "tag": "div",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "col-3"
+      ],
+      "parent_classes": [
+        "row",
+        "g-3",
+        "kpis"
+      ],
+      "parent_tag": "div",
+      "graphic_context": false,
+      "direct": false,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        236,
+        103,
+        257,
+        104.39
+      ],
+      "fg": "rgb(222, 226, 230)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(1)",
+      "tag": "div",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "card",
+        "text-bg-success",
+        "kpi"
+      ],
+      "parent_classes": [
+        "col-3"
+      ],
+      "parent_tag": "div",
+      "graphic_context": false,
+      "direct": false,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        244,
+        103,
+        241,
+        104.39
+      ],
+      "fg": "rgb(255, 255, 255)",
+      "bg": "rgb(0, 188, 140)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+          "color": "rgb(0, 188, 140)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": [
+        [
+          ".text-bg-success",
+          "RGBA(var(--bs-success-rgb),var(--bs-bg-opacity,1))"
+        ],
+        [
+          ".card",
+          "var(--bs-card-bg)"
+        ]
+      ]
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+      "tag": "div",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "card-body"
+      ],
+      "parent_classes": [
+        "card",
+        "text-bg-success",
+        "kpi"
+      ],
+      "parent_tag": "div",
+      "graphic_context": false,
+      "direct": false,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        245,
+        104,
+        239,
+        102.39
+      ],
+      "fg": "rgb(255, 255, 255)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+          "color": "rgb(0, 188, 140)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+      "tag": "div",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "kpi-label"
+      ],
+      "parent_classes": [
+        "card-body"
+      ],
+      "parent_tag": "div",
+      "graphic_context": false,
+      "direct": true,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        261,
+        120,
+        207,
+        24
+      ],
+      "fg": "rgb(255, 255, 255)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+          "color": "rgb(0, 188, 140)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(2)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+      "tag": "div",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "kpi-value",
+        "h3"
+      ],
+      "parent_classes": [
+        "card-body"
+      ],
+      "parent_tag": "div",
+      "graphic_context": false,
+      "direct": true,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        261,
+        144,
+        207,
+        38.39
+      ],
+      "fg": "rgb(255, 255, 255)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 32,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+          "color": "rgb(0, 188, 140)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [
+        [
+          ".h1, .h2, .h3, .h4, .h5, .h6, h1, h2, h3, h4, h5, h6",
+          "var(--bs-heading-color)"
+        ]
+      ],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(2)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+      "tag": "div",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "col-3"
+      ],
+      "parent_classes": [
+        "row",
+        "g-3",
+        "kpis"
+      ],
+      "parent_tag": "div",
+      "graphic_context": false,
+      "direct": false,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        493,
+        103,
+        257,
+        104.39
+      ],
+      "fg": "rgb(222, 226, 230)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(1)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(2)",
+      "tag": "div",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "card",
+        "text-bg-warning",
+        "kpi"
+      ],
+      "parent_classes": [
+        "col-3"
+      ],
+      "parent_tag": "div",
+      "graphic_context": false,
+      "direct": false,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        501,
+        103,
+        241,
+        104.39
+      ],
+      "fg": "rgb(255, 255, 255)",
+      "bg": "rgb(243, 156, 18)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(1)",
+          "color": "rgb(243, 156, 18)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": [
+        [
+          ".text-bg-warning",
+          "RGBA(var(--bs-warning-rgb),var(--bs-bg-opacity,1))"
+        ],
+        [
+          ".card",
+          "var(--bs-card-bg)"
+        ]
+      ]
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(1)",
+      "tag": "div",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "card-body"
+      ],
+      "parent_classes": [
+        "card",
+        "text-bg-warning",
+        "kpi"
+      ],
+      "parent_tag": "div",
+      "graphic_context": false,
+      "direct": false,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        502,
+        104,
+        239,
+        102.39
+      ],
+      "fg": "rgb(255, 255, 255)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(1)",
+          "color": "rgb(243, 156, 18)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+      "tag": "div",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "kpi-label"
+      ],
+      "parent_classes": [
+        "card-body"
+      ],
+      "parent_tag": "div",
+      "graphic_context": false,
+      "direct": true,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        518,
+        120,
+        207,
+        24
+      ],
+      "fg": "rgb(255, 255, 255)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(1)",
+          "color": "rgb(243, 156, 18)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(2)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+      "tag": "div",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "kpi-value",
+        "h3"
+      ],
+      "parent_classes": [
+        "card-body"
+      ],
+      "parent_tag": "div",
+      "graphic_context": false,
+      "direct": true,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        518,
+        144,
+        207,
+        38.39
+      ],
+      "fg": "rgb(255, 255, 255)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 32,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(1)",
+          "color": "rgb(243, 156, 18)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [
+        [
+          ".h1, .h2, .h3, .h4, .h5, .h6, h1, h2, h3, h4, h5, h6",
+          "var(--bs-heading-color)"
+        ]
+      ],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(3)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+      "tag": "div",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "col-3"
+      ],
+      "parent_classes": [
+        "row",
+        "g-3",
+        "kpis"
+      ],
+      "parent_tag": "div",
+      "graphic_context": false,
+      "direct": false,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        750,
+        103,
+        257,
+        104.39
+      ],
+      "fg": "rgb(222, 226, 230)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(3)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(3) > :nth-child(1)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(3)",
+      "tag": "div",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "card",
+        "text-bg-danger",
+        "kpi"
+      ],
+      "parent_classes": [
+        "col-3"
+      ],
+      "parent_tag": "div",
+      "graphic_context": false,
+      "direct": false,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        758,
+        103,
+        241,
+        104.39
+      ],
+      "fg": "rgb(255, 255, 255)",
+      "bg": "rgb(231, 76, 60)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(3) > :nth-child(1)",
+          "color": "rgb(231, 76, 60)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(3)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": [
+        [
+          ".text-bg-danger",
+          "RGBA(var(--bs-danger-rgb),var(--bs-bg-opacity,1))"
+        ],
+        [
+          ".card",
+          "var(--bs-card-bg)"
+        ]
+      ]
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(3) > :nth-child(1)",
+      "tag": "div",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "card-body"
+      ],
+      "parent_classes": [
+        "card",
+        "text-bg-danger",
+        "kpi"
+      ],
+      "parent_tag": "div",
+      "graphic_context": false,
+      "direct": false,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        759,
+        104,
+        239,
+        102.39
+      ],
+      "fg": "rgb(255, 255, 255)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(3) > :nth-child(1)",
+          "color": "rgb(231, 76, 60)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(3)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+      "tag": "div",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "kpi-label"
+      ],
+      "parent_classes": [
+        "card-body"
+      ],
+      "parent_tag": "div",
+      "graphic_context": false,
+      "direct": true,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        775,
+        120,
+        207,
+        24
+      ],
+      "fg": "rgb(255, 255, 255)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(3) > :nth-child(1)",
+          "color": "rgb(231, 76, 60)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(3)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+      "tag": "div",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "kpi-value",
+        "h3"
+      ],
+      "parent_classes": [
+        "card-body"
+      ],
+      "parent_tag": "div",
+      "graphic_context": false,
+      "direct": true,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        775,
+        144,
+        207,
+        38.39
+      ],
+      "fg": "rgb(255, 255, 255)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 32,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(3) > :nth-child(1)",
+          "color": "rgb(231, 76, 60)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(3)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [
+        [
+          ".h1, .h2, .h3, .h4, .h5, .h6, h1, h2, h3, h4, h5, h6",
+          "var(--bs-heading-color)"
+        ]
+      ],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(4)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+      "tag": "div",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "col-3"
+      ],
+      "parent_classes": [
+        "row",
+        "g-3",
+        "kpis"
+      ],
+      "parent_tag": "div",
+      "graphic_context": false,
+      "direct": false,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        1007,
+        103,
+        257,
+        104.39
+      ],
+      "fg": "rgb(222, 226, 230)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(4)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(4) > :nth-child(1)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(4)",
+      "tag": "div",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "card",
+        "text-bg-info",
+        "kpi"
+      ],
+      "parent_classes": [
+        "col-3"
+      ],
+      "parent_tag": "div",
+      "graphic_context": false,
+      "direct": false,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        1015,
+        103,
+        241,
+        104.39
+      ],
+      "fg": "rgb(255, 255, 255)",
+      "bg": "rgb(52, 152, 219)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(4) > :nth-child(1)",
+          "color": "rgb(52, 152, 219)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(4)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": [
+        [
+          ".text-bg-info",
+          "RGBA(var(--bs-info-rgb),var(--bs-bg-opacity,1))"
+        ],
+        [
+          ".card",
+          "var(--bs-card-bg)"
+        ]
+      ]
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(4) > :nth-child(1) > :nth-child(1)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(4) > :nth-child(1)",
+      "tag": "div",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "card-body"
+      ],
+      "parent_classes": [
+        "card",
+        "text-bg-info",
+        "kpi"
+      ],
+      "parent_tag": "div",
+      "graphic_context": false,
+      "direct": false,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        1016,
+        104,
+        239,
+        102.39
+      ],
+      "fg": "rgb(255, 255, 255)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(4) > :nth-child(1) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(4) > :nth-child(1)",
+          "color": "rgb(52, 152, 219)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(4)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(4) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(4) > :nth-child(1) > :nth-child(1)",
+      "tag": "div",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "kpi-label"
+      ],
+      "parent_classes": [
+        "card-body"
+      ],
+      "parent_tag": "div",
+      "graphic_context": false,
+      "direct": true,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        1032,
+        120,
+        207,
+        24
+      ],
+      "fg": "rgb(255, 255, 255)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(4) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(4) > :nth-child(1) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(4) > :nth-child(1)",
+          "color": "rgb(52, 152, 219)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(4)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(4) > :nth-child(1) > :nth-child(1) > :nth-child(2)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(4) > :nth-child(1) > :nth-child(1)",
+      "tag": "div",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "kpi-value",
+        "h3"
+      ],
+      "parent_classes": [
+        "card-body"
+      ],
+      "parent_tag": "div",
+      "graphic_context": false,
+      "direct": true,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        1032,
+        144,
+        207,
+        38.39
+      ],
+      "fg": "rgb(255, 255, 255)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 32,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(4) > :nth-child(1) > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(4) > :nth-child(1) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(4) > :nth-child(1)",
+          "color": "rgb(52, 152, 219)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2) > :nth-child(4)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [
+        [
+          ".h1, .h2, .h3, .h4, .h5, .h6, h1, h2, h3, h4, h5, h6",
+          "var(--bs-heading-color)"
+        ]
+      ],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(3)",
+      "parent": "body > :nth-child(1) > :nth-child(2)",
+      "tag": "div",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "card",
+        "mt-4",
+        "chart-card"
+      ],
+      "parent_classes": [
+        "content",
+        "p-4"
+      ],
+      "parent_tag": "main",
+      "graphic_context": false,
+      "direct": false,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        244,
+        231.39,
+        1012,
+        236
+      ],
+      "fg": "rgb(222, 226, 230)",
+      "bg": "rgb(48, 48, 48)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(3)",
+          "color": "rgb(48, 48, 48)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": [
+        [
+          ".card",
+          "var(--bs-card-bg)"
+        ]
+      ]
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(3) > :nth-child(1)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(3)",
+      "tag": "div",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "card-header"
+      ],
+      "parent_classes": [
+        "card",
+        "mt-4",
+        "chart-card"
+      ],
+      "parent_tag": "div",
+      "graphic_context": false,
+      "direct": true,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        245,
+        232.39,
+        1010,
+        41
+      ],
+      "fg": "rgb(222, 226, 230)",
+      "bg": "rgb(68, 68, 68)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(3) > :nth-child(1)",
+          "color": "rgb(68, 68, 68)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(3)",
+          "color": "rgb(48, 48, 48)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [
+        [
+          ".card-header",
+          "var(--bs-card-cap-color)"
+        ]
+      ],
+      "bg_rules": [
+        [
+          ".card-header",
+          "var(--bs-card-cap-bg)"
+        ]
+      ]
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(3) > :nth-child(2)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(3)",
+      "tag": "div",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "card-body"
+      ],
+      "parent_classes": [
+        "card",
+        "mt-4",
+        "chart-card"
+      ],
+      "parent_tag": "div",
+      "graphic_context": false,
+      "direct": false,
+      "control": false,
+      "image": false,
+      "svg": true,
+      "covered": false,
+      "box": [
+        245,
+        273.39,
+        1010,
+        193
+      ],
+      "fg": "rgb(222, 226, 230)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(3) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(3)",
+          "color": "rgb(48, 48, 48)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(3) > :nth-child(2) > :nth-child(2)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(3) > :nth-child(2)",
+      "tag": "p",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "text-muted",
+        "small",
+        "chart-note",
+        "mb-0"
+      ],
+      "parent_classes": [
+        "card-body"
+      ],
+      "parent_tag": "div",
+      "graphic_context": false,
+      "direct": true,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        261,
+        429.39,
+        978,
+        21
+      ],
+      "fg": "rgba(222, 226, 230, 0.75)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 14,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(3) > :nth-child(2) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(3) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(3)",
+          "color": "rgb(48, 48, 48)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [
+        [
+          ".text-muted",
+          "var(--bs-secondary-color)"
+        ]
+      ],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(4)",
+      "parent": "body > :nth-child(1) > :nth-child(2)",
+      "tag": "div",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "mt-4",
+        "progress-block"
+      ],
+      "parent_classes": [
+        "content",
+        "p-4"
+      ],
+      "parent_tag": "main",
+      "graphic_context": false,
+      "direct": false,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        244,
+        491.39,
+        1012,
+        65
+      ],
+      "fg": "rgb(222, 226, 230)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(4)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(4) > :nth-child(1)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(4)",
+      "tag": "div",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "small",
+        "mb-1"
+      ],
+      "parent_classes": [
+        "mt-4",
+        "progress-block"
+      ],
+      "parent_tag": "div",
+      "graphic_context": false,
+      "direct": true,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        244,
+        491.39,
+        1012,
+        21
+      ],
+      "fg": "rgb(222, 226, 230)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 14,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(4) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(4)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(4) > :nth-child(2)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(4)",
+      "tag": "div",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "progress",
+        "mb-2"
+      ],
+      "parent_classes": [
+        "mt-4",
+        "progress-block"
+      ],
+      "parent_tag": "div",
+      "graphic_context": false,
+      "direct": false,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        244,
+        516.39,
+        1012,
+        16
+      ],
+      "fg": "rgb(222, 226, 230)",
+      "bg": "rgb(68, 68, 68)",
+      "font": 12,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(4) > :nth-child(2)",
+          "color": "rgb(68, 68, 68)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(4)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": [
+        [
+          ".progress, .progress-stacked",
+          "var(--bs-progress-bg)"
+        ]
+      ]
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(4) > :nth-child(2) > :nth-child(1)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(4) > :nth-child(2)",
+      "tag": "div",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "progress-bar",
+        "bg-success"
+      ],
+      "parent_classes": [
+        "progress",
+        "mb-2"
+      ],
+      "parent_tag": "div",
+      "graphic_context": false,
+      "direct": true,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        244,
+        516.39,
+        627.44,
+        16
+      ],
+      "fg": "rgb(255, 255, 255)",
+      "bg": "rgb(0, 188, 140)",
+      "font": 12,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(4) > :nth-child(2) > :nth-child(1)",
+          "color": "rgb(0, 188, 140)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(4) > :nth-child(2)",
+          "color": "rgb(68, 68, 68)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(4)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [
+        [
+          ".progress-bar",
+          "var(--bs-progress-bar-color)"
+        ]
+      ],
+      "bg_rules": [
+        [
+          ".bg-success",
+          "rgba(var(--bs-success-rgb),var(--bs-bg-opacity))"
+        ],
+        [
+          ".progress-bar",
+          "var(--bs-progress-bar-bg)"
+        ]
+      ]
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(4) > :nth-child(3)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(4)",
+      "tag": "div",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "progress"
+      ],
+      "parent_classes": [
+        "mt-4",
+        "progress-block"
+      ],
+      "parent_tag": "div",
+      "graphic_context": false,
+      "direct": false,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        244,
+        540.39,
+        1012,
+        16
+      ],
+      "fg": "rgb(222, 226, 230)",
+      "bg": "rgb(68, 68, 68)",
+      "font": 12,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(4) > :nth-child(3)",
+          "color": "rgb(68, 68, 68)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(4)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": [
+        [
+          ".progress, .progress-stacked",
+          "var(--bs-progress-bg)"
+        ]
+      ]
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(4) > :nth-child(3) > :nth-child(1)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(4) > :nth-child(3)",
+      "tag": "div",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "progress-bar",
+        "bg-warning"
+      ],
+      "parent_classes": [
+        "progress"
+      ],
+      "parent_tag": "div",
+      "graphic_context": false,
+      "direct": true,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        244,
+        540.39,
+        860.19,
+        16
+      ],
+      "fg": "rgb(255, 255, 255)",
+      "bg": "rgb(243, 156, 18)",
+      "font": 12,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(4) > :nth-child(3) > :nth-child(1)",
+          "color": "rgb(243, 156, 18)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(4) > :nth-child(3)",
+          "color": "rgb(68, 68, 68)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(4)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [
+        [
+          ".progress-bar",
+          "var(--bs-progress-bar-color)"
+        ]
+      ],
+      "bg_rules": [
+        [
+          ".bg-warning",
+          "rgba(var(--bs-warning-rgb),var(--bs-bg-opacity))"
+        ],
+        [
+          ".progress-bar",
+          "var(--bs-progress-bar-bg)"
+        ]
+      ]
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(5)",
+      "parent": "body > :nth-child(1) > :nth-child(2)",
+      "tag": "form",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "mt-4",
+        "search-form"
+      ],
+      "parent_classes": [
+        "content",
+        "p-4"
+      ],
+      "parent_tag": "main",
+      "graphic_context": false,
+      "direct": false,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        244,
+        580.39,
+        1012,
+        95
+      ],
+      "fg": "rgb(222, 226, 230)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(5)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(5) > :nth-child(1)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(5)",
+      "tag": "label",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "form-label"
+      ],
+      "parent_classes": [
+        "mt-4",
+        "search-form"
+      ],
+      "parent_tag": "form",
+      "graphic_context": false,
+      "direct": true,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        244,
+        580.39,
+        85.08,
+        24
+      ],
+      "fg": "rgb(222, 226, 230)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(5) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(5)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(5) > :nth-child(2)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(5)",
+      "tag": "input",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "form-control"
+      ],
+      "parent_classes": [
+        "mt-4",
+        "search-form"
+      ],
+      "parent_tag": "form",
+      "graphic_context": false,
+      "direct": false,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        244,
+        612.39,
+        1012,
+        38
+      ],
+      "fg": "rgb(48, 48, 48)",
+      "bg": "rgb(255, 255, 255)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(5) > :nth-child(2)",
+          "color": "rgb(255, 255, 255)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(5)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": [
+        [
+          ".form-control",
+          "rgb(255, 255, 255)"
+        ]
+      ]
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(5) > :nth-child(3)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(5)",
+      "tag": "div",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "form-text"
+      ],
+      "parent_classes": [
+        "mt-4",
+        "search-form"
+      ],
+      "parent_tag": "form",
+      "graphic_context": false,
+      "direct": true,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        244,
+        654.39,
+        1012,
+        21
+      ],
+      "fg": "rgba(222, 226, 230, 0.75)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 14,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(5) > :nth-child(3)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(5)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [
+        [
+          ".form-text",
+          "var(--bs-secondary-color)"
+        ]
+      ],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(6)",
+      "parent": "body > :nth-child(1) > :nth-child(2)",
+      "tag": "h4",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "mt-5",
+        "log-title"
+      ],
+      "parent_classes": [
+        "content",
+        "p-4"
+      ],
+      "parent_tag": "main",
+      "graphic_context": false,
+      "direct": true,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        244,
+        723.39,
+        1012,
+        28.8
+      ],
+      "fg": "rgb(222, 226, 230)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 24,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(6)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [
+        [
+          ".h1, .h2, .h3, .h4, .h5, .h6, h1, h2, h3, h4, h5, h6",
+          "var(--bs-heading-color)"
+        ]
+      ],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7)",
+      "parent": "body > :nth-child(1) > :nth-child(2)",
+      "tag": "table",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "table",
+        "log-table"
+      ],
+      "parent_classes": [
+        "content",
+        "p-4"
+      ],
+      "parent_tag": "main",
+      "graphic_context": false,
+      "direct": false,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        244,
+        760.19,
+        1012,
+        164.75
+      ],
+      "fg": "rgb(222, 226, 230)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(7)",
+      "tag": "tbody",
+      "aria": "",
+      "label": "",
+      "classes": [],
+      "parent_classes": [
+        "table",
+        "log-table"
+      ],
+      "parent_tag": "table",
+      "graphic_context": false,
+      "direct": false,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        244,
+        760.19,
+        1012,
+        164.25
+      ],
+      "fg": "rgb(222, 226, 230)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(1)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1)",
+      "tag": "tr",
+      "aria": "",
+      "label": "",
+      "classes": [],
+      "parent_classes": [],
+      "parent_tag": "tbody",
+      "graphic_context": false,
+      "direct": false,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        244,
+        760.19,
+        1012,
+        40.69
+      ],
+      "fg": "rgb(222, 226, 230)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(1)",
+      "tag": "td",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "text-muted",
+        "ts"
+      ],
+      "parent_classes": [],
+      "parent_tag": "tr",
+      "graphic_context": false,
+      "direct": true,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        244,
+        760.19,
+        259.8,
+        40.69
+      ],
+      "fg": "rgba(222, 226, 230, 0.75)",
+      "bg": "rgb(34, 34, 34)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [
+        [
+          ".text-muted",
+          "var(--bs-secondary-color)"
+        ],
+        [
+          ".table > :not(caption) > * > *",
+          "var(--bs-table-color-state,var(--bs-table-color-type,var(--bs-table-color)))"
+        ]
+      ],
+      "bg_rules": [
+        [
+          ".table > :not(caption) > * > *",
+          "var(--bs-table-bg)"
+        ]
+      ]
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(1) > :nth-child(2)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(1)",
+      "tag": "td",
+      "aria": "",
+      "label": "",
+      "classes": [],
+      "parent_classes": [],
+      "parent_tag": "tr",
+      "graphic_context": false,
+      "direct": true,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        503.8,
+        760.19,
+        483.7,
+        40.69
+      ],
+      "fg": "rgb(222, 226, 230)",
+      "bg": "rgb(34, 34, 34)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(1) > :nth-child(2)",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [
+        [
+          ".table > :not(caption) > * > *",
+          "var(--bs-table-color-state,var(--bs-table-color-type,var(--bs-table-color)))"
+        ]
+      ],
+      "bg_rules": [
+        [
+          ".table > :not(caption) > * > *",
+          "var(--bs-table-bg)"
+        ]
+      ]
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(1) > :nth-child(3)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(1)",
+      "tag": "td",
+      "aria": "",
+      "label": "",
+      "classes": [],
+      "parent_classes": [],
+      "parent_tag": "tr",
+      "graphic_context": false,
+      "direct": false,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        987.5,
+        760.19,
+        268.5,
+        40.69
+      ],
+      "fg": "rgb(222, 226, 230)",
+      "bg": "rgb(34, 34, 34)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(1) > :nth-child(3)",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": [
+        [
+          ".table > :not(caption) > * > *",
+          "var(--bs-table-bg)"
+        ]
+      ]
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(1) > :nth-child(3)",
+      "tag": "span",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "badge",
+        "rounded-pill",
+        "bg-danger"
+      ],
+      "parent_classes": [],
+      "parent_tag": "td",
+      "graphic_context": false,
+      "direct": true,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        995.5,
+        772,
+        45.83,
+        20.38
+      ],
+      "fg": "rgb(255, 255, 255)",
+      "bg": "rgb(231, 76, 60)",
+      "font": 12,
+      "bold": true,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1)",
+          "color": "rgb(231, 76, 60)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(1) > :nth-child(3)",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [
+        [
+          ".badge",
+          "var(--bs-badge-color)"
+        ]
+      ],
+      "bg_rules": [
+        [
+          ".bg-danger",
+          "rgba(var(--bs-danger-rgb),var(--bs-bg-opacity))"
+        ]
+      ]
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(2)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1)",
+      "tag": "tr",
+      "aria": "",
+      "label": "",
+      "classes": [],
+      "parent_classes": [],
+      "parent_tag": "tbody",
+      "graphic_context": false,
+      "direct": false,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        244,
+        800.88,
+        1012,
+        41.19
+      ],
+      "fg": "rgb(222, 226, 230)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(2)",
+      "tag": "td",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "text-muted",
+        "ts"
+      ],
+      "parent_classes": [],
+      "parent_tag": "tr",
+      "graphic_context": false,
+      "direct": true,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        244,
+        800.88,
+        259.8,
+        41.19
+      ],
+      "fg": "rgba(222, 226, 230, 0.75)",
+      "bg": "rgb(34, 34, 34)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [
+        [
+          ".text-muted",
+          "var(--bs-secondary-color)"
+        ],
+        [
+          ".table > :not(caption) > * > *",
+          "var(--bs-table-color-state,var(--bs-table-color-type,var(--bs-table-color)))"
+        ]
+      ],
+      "bg_rules": [
+        [
+          ".table > :not(caption) > * > *",
+          "var(--bs-table-bg)"
+        ]
+      ]
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(2)",
+      "tag": "td",
+      "aria": "",
+      "label": "",
+      "classes": [],
+      "parent_classes": [],
+      "parent_tag": "tr",
+      "graphic_context": false,
+      "direct": true,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        503.8,
+        800.88,
+        483.7,
+        41.19
+      ],
+      "fg": "rgb(222, 226, 230)",
+      "bg": "rgb(34, 34, 34)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [
+        [
+          ".table > :not(caption) > * > *",
+          "var(--bs-table-color-state,var(--bs-table-color-type,var(--bs-table-color)))"
+        ]
+      ],
+      "bg_rules": [
+        [
+          ".table > :not(caption) > * > *",
+          "var(--bs-table-bg)"
+        ]
+      ]
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(2) > :nth-child(3)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(2)",
+      "tag": "td",
+      "aria": "",
+      "label": "",
+      "classes": [],
+      "parent_classes": [],
+      "parent_tag": "tr",
+      "graphic_context": false,
+      "direct": false,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        987.5,
+        800.88,
+        268.5,
+        41.19
+      ],
+      "fg": "rgb(222, 226, 230)",
+      "bg": "rgb(34, 34, 34)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(2) > :nth-child(3)",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": [
+        [
+          ".table > :not(caption) > * > *",
+          "var(--bs-table-bg)"
+        ]
+      ]
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(2) > :nth-child(3) > :nth-child(1)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(2) > :nth-child(3)",
+      "tag": "span",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "badge",
+        "rounded-pill",
+        "bg-warning"
+      ],
+      "parent_classes": [],
+      "parent_tag": "td",
+      "graphic_context": false,
+      "direct": true,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        995.5,
+        813.19,
+        45.48,
+        20.38
+      ],
+      "fg": "rgb(255, 255, 255)",
+      "bg": "rgb(243, 156, 18)",
+      "font": 12,
+      "bold": true,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(2) > :nth-child(3) > :nth-child(1)",
+          "color": "rgb(243, 156, 18)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(2) > :nth-child(3)",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [
+        [
+          ".badge",
+          "var(--bs-badge-color)"
+        ]
+      ],
+      "bg_rules": [
+        [
+          ".bg-warning",
+          "rgba(var(--bs-warning-rgb),var(--bs-bg-opacity))"
+        ]
+      ]
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(3)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1)",
+      "tag": "tr",
+      "aria": "",
+      "label": "",
+      "classes": [],
+      "parent_classes": [],
+      "parent_tag": "tbody",
+      "graphic_context": false,
+      "direct": false,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        244,
+        842.06,
+        1012,
+        41.19
+      ],
+      "fg": "rgb(222, 226, 230)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(3)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(1)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(3)",
+      "tag": "td",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "text-muted",
+        "ts"
+      ],
+      "parent_classes": [],
+      "parent_tag": "tr",
+      "graphic_context": false,
+      "direct": true,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        244,
+        842.06,
+        259.8,
+        41.19
+      ],
+      "fg": "rgba(222, 226, 230, 0.75)",
+      "bg": "rgb(34, 34, 34)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(1)",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(3)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [
+        [
+          ".text-muted",
+          "var(--bs-secondary-color)"
+        ],
+        [
+          ".table > :not(caption) > * > *",
+          "var(--bs-table-color-state,var(--bs-table-color-type,var(--bs-table-color)))"
+        ]
+      ],
+      "bg_rules": [
+        [
+          ".table > :not(caption) > * > *",
+          "var(--bs-table-bg)"
+        ]
+      ]
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(2)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(3)",
+      "tag": "td",
+      "aria": "",
+      "label": "",
+      "classes": [],
+      "parent_classes": [],
+      "parent_tag": "tr",
+      "graphic_context": false,
+      "direct": true,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        503.8,
+        842.06,
+        483.7,
+        41.19
+      ],
+      "fg": "rgb(222, 226, 230)",
+      "bg": "rgb(34, 34, 34)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(2)",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(3)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [
+        [
+          ".table > :not(caption) > * > *",
+          "var(--bs-table-color-state,var(--bs-table-color-type,var(--bs-table-color)))"
+        ]
+      ],
+      "bg_rules": [
+        [
+          ".table > :not(caption) > * > *",
+          "var(--bs-table-bg)"
+        ]
+      ]
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(3)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(3)",
+      "tag": "td",
+      "aria": "",
+      "label": "",
+      "classes": [],
+      "parent_classes": [],
+      "parent_tag": "tr",
+      "graphic_context": false,
+      "direct": false,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        987.5,
+        842.06,
+        268.5,
+        41.19
+      ],
+      "fg": "rgb(222, 226, 230)",
+      "bg": "rgb(34, 34, 34)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(3)",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(3)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": [
+        [
+          ".table > :not(caption) > * > *",
+          "var(--bs-table-bg)"
+        ]
+      ]
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(3) > :nth-child(1)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(3)",
+      "tag": "span",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "badge",
+        "rounded-pill",
+        "bg-success"
+      ],
+      "parent_classes": [],
+      "parent_tag": "td",
+      "graphic_context": false,
+      "direct": true,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        995.5,
+        854.38,
+        30.25,
+        20.38
+      ],
+      "fg": "rgb(255, 255, 255)",
+      "bg": "rgb(0, 188, 140)",
+      "font": 12,
+      "bold": true,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(3) > :nth-child(1)",
+          "color": "rgb(0, 188, 140)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(3)",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(3)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [
+        [
+          ".badge",
+          "var(--bs-badge-color)"
+        ]
+      ],
+      "bg_rules": [
+        [
+          ".bg-success",
+          "rgba(var(--bs-success-rgb),var(--bs-bg-opacity))"
+        ]
+      ]
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(4)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1)",
+      "tag": "tr",
+      "aria": "",
+      "label": "",
+      "classes": [],
+      "parent_classes": [],
+      "parent_tag": "tbody",
+      "graphic_context": false,
+      "direct": false,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        244,
+        883.25,
+        1012,
+        41.19
+      ],
+      "fg": "rgb(222, 226, 230)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(4)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": []
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(4) > :nth-child(1)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(4)",
+      "tag": "td",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "text-muted",
+        "ts"
+      ],
+      "parent_classes": [],
+      "parent_tag": "tr",
+      "graphic_context": false,
+      "direct": true,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        244,
+        883.25,
+        259.8,
+        41.19
+      ],
+      "fg": "rgba(222, 226, 230, 0.75)",
+      "bg": "rgb(34, 34, 34)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(4) > :nth-child(1)",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(4)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [
+        [
+          ".text-muted",
+          "var(--bs-secondary-color)"
+        ],
+        [
+          ".table > :not(caption) > * > *",
+          "var(--bs-table-color-state,var(--bs-table-color-type,var(--bs-table-color)))"
+        ]
+      ],
+      "bg_rules": [
+        [
+          ".table > :not(caption) > * > *",
+          "var(--bs-table-bg)"
+        ]
+      ]
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(4) > :nth-child(2)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(4)",
+      "tag": "td",
+      "aria": "",
+      "label": "",
+      "classes": [],
+      "parent_classes": [],
+      "parent_tag": "tr",
+      "graphic_context": false,
+      "direct": true,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        503.8,
+        883.25,
+        483.7,
+        41.19
+      ],
+      "fg": "rgb(222, 226, 230)",
+      "bg": "rgb(34, 34, 34)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(4) > :nth-child(2)",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(4)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [
+        [
+          ".table > :not(caption) > * > *",
+          "var(--bs-table-color-state,var(--bs-table-color-type,var(--bs-table-color)))"
+        ]
+      ],
+      "bg_rules": [
+        [
+          ".table > :not(caption) > * > *",
+          "var(--bs-table-bg)"
+        ]
+      ]
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(4) > :nth-child(3)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(4)",
+      "tag": "td",
+      "aria": "",
+      "label": "",
+      "classes": [],
+      "parent_classes": [],
+      "parent_tag": "tr",
+      "graphic_context": false,
+      "direct": false,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        987.5,
+        883.25,
+        268.5,
+        41.19
+      ],
+      "fg": "rgb(222, 226, 230)",
+      "bg": "rgb(34, 34, 34)",
+      "font": 16,
+      "bold": false,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(4) > :nth-child(3)",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(4)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [],
+      "bg_rules": [
+        [
+          ".table > :not(caption) > * > *",
+          "var(--bs-table-bg)"
+        ]
+      ]
+    },
+    {
+      "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(4) > :nth-child(3) > :nth-child(1)",
+      "parent": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(4) > :nth-child(3)",
+      "tag": "span",
+      "aria": "",
+      "label": "",
+      "classes": [
+        "badge",
+        "rounded-pill",
+        "bg-info"
+      ],
+      "parent_classes": [],
+      "parent_tag": "td",
+      "graphic_context": false,
+      "direct": true,
+      "control": false,
+      "image": false,
+      "svg": false,
+      "covered": false,
+      "box": [
+        995.5,
+        895.56,
+        38.69,
+        20.38
+      ],
+      "fg": "rgb(255, 255, 255)",
+      "bg": "rgb(52, 152, 219)",
+      "font": 12,
+      "bold": true,
+      "chain": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(4) > :nth-child(3) > :nth-child(1)",
+          "color": "rgb(52, 152, 219)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(4) > :nth-child(3)",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1) > :nth-child(4)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7) > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2) > :nth-child(7)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1) > :nth-child(2)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body > :nth-child(1)",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "body",
+          "color": "rgb(34, 34, 34)",
+          "image": "none",
+          "effect": false
+        },
+        {
+          "path": "html",
+          "color": "rgba(0, 0, 0, 0)",
+          "image": "none",
+          "effect": false
+        }
+      ],
+      "fg_rules": [
+        [
+          ".badge",
+          "var(--bs-badge-color)"
+        ]
+      ],
+      "bg_rules": [
+        [
+          ".bg-info",
+          "rgba(var(--bs-info-rgb),var(--bs-bg-opacity))"
+        ]
+      ]
+    }
+  ],
+  "inaccessible_stylesheets": 0
+}

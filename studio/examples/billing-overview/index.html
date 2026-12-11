@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Billing</title><link rel="stylesheet" href="theme.css"><link rel="stylesheet" href="bootstrap-icons.css"></head>
+<body>
+<nav class="navbar navbar-expand navbar-dark bg-primary">
+  <div class="container"><a class="navbar-brand" href="#">Northwind</a>
+    <ul class="navbar-nav me-auto"><li class="nav-item"><a class="nav-link active" href="#">Billing</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Usage</a></li><li class="nav-item"><a class="nav-link" href="#">Team</a></li></ul>
+    <span class="navbar-text"><i class="bi bi-person-circle"></i> Dana</span></div>
+</nav>
+<main class="container py-4">
+  <h1 class="page-title">Plans and billing</h1>
+  <p class="lead text-muted">Choose a plan. You can change it at any time.</p>
+  <div class="alert alert-info" role="alert">Your trial ends in 5 days. <a href="#" class="alert-link">Add a payment method</a>.</div>
+  <div class="row g-4 plans">
+    <div class="col-4"><div class="card plan-card h-100">
+      <div class="card-header">Starter</div>
+      <div class="card-body"><h2 class="price">$9</h2><p class="text-muted small">per user per month</p>
+        <ul class="list-unstyled plan-features"><li><i class="bi bi-check-circle-fill text-success"></i> 3 projects</li>
+          <li><i class="bi bi-check-circle-fill text-success"></i> Email support</li></ul>
+        <a href="#" class="btn btn-outline-primary w-100">Choose Starter</a></div></div></div>
+    <div class="col-4"><div class="card plan-card h-100">
+      <div class="card-header">Team <span class="badge bg-warning badge-popular">Popular</span></div>
+      <div class="card-body"><h2 class="price">$29</h2><p class="text-muted small">per user per month</p>
+        <ul class="list-unstyled plan-features"><li><i class="bi bi-check-circle-fill text-success"></i> Unlimited projects</li>
+          <li><i class="bi bi-check-circle-fill text-success"></i> Priority support</li></ul>
+        <a href="#" class="btn btn-primary w-100">Choose Team</a></div></div></div>
+    <div class="col-4"><div class="card plan-card h-100">
+      <div class="card-header">Enterprise</div>
+      <div class="card-body"><h2 class="price">Custom</h2><p class="text-muted small">annual contract</p>
+        <ul class="list-unstyled plan-features"><li><i class="bi bi-check-circle-fill text-success"></i> SSO and audit logs</li>
+          <li><i class="bi bi-check-circle-fill text-success"></i> Dedicated manager</li></ul>
+        <a href="#" class="btn btn-outline-primary w-100">Contact sales</a></div></div></div>
+  </div>
+  <h3 class="mt-5 section-title">Invoices</h3>
+  <table class="table table-hover invoices">
+    <thead><tr><th>Invoice</th><th>Date</th><th>Amount</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td>INV-1042</td><td>Nov 1</td><td>$290.00</td><td><span class="badge bg-success">Paid</span></td></tr>
+      <tr><td>INV-1031</td><td>Oct 1</td><td>$290.00</td><td><span class="badge bg-danger">Failed</span></td></tr>
+      <tr><td>INV-1020</td><td>Sep 1</td><td>$261.00</td><td><span class="badge bg-secondary">Void</span></td></tr>
+      <tr><td>INV-1009</td><td>Aug 1</td><td>$261.00</td><td><span class="badge bg-success">Paid</span></td></tr>
+    </tbody></table>
+  <p class="text-muted small footer-note">Prices exclude tax. Questions? <a href="#">Contact billing</a>.</p>
+</main></body></html>

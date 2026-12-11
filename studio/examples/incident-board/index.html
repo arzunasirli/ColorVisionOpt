@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Incident board fixture</title>
+<style>
+body{margin:0;font:16px/1.4 system-ui,sans-serif;background:#eef1f4;color:#1b2733}
+.top{background:#1f2a37;color:#ffffff;padding:16px 24px}
+.top h1{margin:0;font-size:28px}
+.top .sub{color:#9aa7b4;margin:4px 0 0;font-size:14px}
+.board{display:flex;gap:16px;padding:24px}
+.tile{position:relative;width:250px;padding:16px;border-radius:6px}
+.tile .tile-title{margin:0 0 8px;font-size:20px}
+.tile .meta{margin:0 0 8px}
+.tile .tile-link{display:block;margin-bottom:8px;text-decoration:underline}
+.tile .act{border:0;border-radius:4px;padding:6px 12px;background:#ffffff;color:#7a869a;font:inherit}
+.tile .star{display:inline-block;color:#fdd835;margin-left:8px}
+.tile .star::before{content:"\2605"}
+.cover{position:absolute;inset:0;z-index:2;background:transparent}
+.notes{padding:0 24px 24px}
+.notes p{margin:0 0 8px;color:#5f6c7b}
+.chip{display:inline-block;padding:4px 10px;color:#ffffff;background:linear-gradient(90deg,#ff7043,#ffd54f);border-radius:12px}
+</style></head><body>
+<header class="top"><h1>Incident board</h1><p class="sub">Live service health</p></header>
+<section class="board">
+<article class="tile status-success" style="background:#2e7d32;color:#ffffff">
+<h3 class="tile-title"><span class="who">Payments API</span><span class="star"></span></h3>
+<p class="meta" style="color:#c8e6c9"><span>Latency <b>120 ms</b></span></p>
+<a class="tile-link" href="#" style="color:#bbdefb">View runbook</a>
+<button class="act" type="button">Acknowledge</button>
+<a class="cover" href="#" aria-label="Open Payments API"></a></article>
+<article class="tile status-warning" style="background:#ffb300;color:#3e2723">
+<h3 class="tile-title"><span class="who">Search index</span><span class="star"></span></h3>
+<p class="meta" style="color:#8d6e63"><span>Latency <b>120 ms</b></span></p>
+<a class="tile-link" href="#" style="color:#8d6e63">View runbook</a>
+<button class="act" type="button">Acknowledge</button>
+<a class="cover" href="#" aria-label="Open Search index"></a></article>
+<article class="tile status-danger" style="background:#c62828;color:#ffffff">
+<h3 class="tile-title"><span class="who">Checkout</span><span class="star"></span></h3>
+<p class="meta" style="color:#ef9a9a"><span>Latency <b>120 ms</b></span></p>
+<a class="tile-link" href="#" style="color:#ffcdd2">View runbook</a>
+<button class="act" type="button">Acknowledge</button>
+<a class="cover" href="#" aria-label="Open Checkout"></a></article>
+<article class="tile status-info" style="background:#0277bd;color:#ffffff">
+<h3 class="tile-title"><span class="who">Reporting</span><span class="star"></span></h3>
+<p class="meta" style="color:#b3e5fc"><span>Latency <b>120 ms</b></span></p>
+<a class="tile-link" href="#" style="color:#81d4fa">View runbook</a>
+<button class="act" type="button">Acknowledge</button>
+<a class="cover" href="#" aria-label="Open Reporting"></a></article>
+</section>
+<section class="notes"><p>Maintenance window: <span class="chip">Sunday 02:00</span></p>
+<p>Capacity trend <svg width="120" height="24" role="img" aria-label="trend"><text x="0" y="16" fill="#999999" font-size="12">CPU 62%</text></svg></p></section>
+</body></html>

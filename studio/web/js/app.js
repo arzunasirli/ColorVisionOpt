@@ -5,9 +5,11 @@ import compare from "./views/compare.js";
 import pareto from "./views/pareto.js";
 import results from "./views/results.js";
 import certificates from "./views/certificates.js";
+import analyze from "./views/analyze.js";
+import lab from "./views/lab.js";
 
-const ROUTES = { overview, compare, pareto, results, certificates };
-const TITLES = { overview: "Overview", compare: "Visual comparison", pareto: "Pareto explorer", results: "Research results", certificates: "Certificates" };
+const ROUTES = { overview, compare, pareto, results, certificates, analyze, lab };
+const TITLES = { overview: "Overview", compare: "Visual comparison", pareto: "Pareto explorer", results: "Research results", certificates: "Certificates", analyze: "Interface analyzer", lab: "Optimization lab" };
 const view = document.getElementById("view");
 
 function parse() {

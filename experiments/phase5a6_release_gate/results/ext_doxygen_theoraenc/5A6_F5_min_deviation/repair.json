@@ -1,0 +1,943 @@
+{
+  "schema_stage": "phase5a3",
+  "condition": "automatic",
+  "mode": "eager",
+  "generic_edges": true,
+  "adaptive_domains": true,
+  "objective_order": [
+    2,
+    1,
+    3
+  ],
+  "scope": {
+    "positions": [
+      0,
+      960,
+      1920
+    ],
+    "reliable": true,
+    "height": 6756,
+    "viewport_height": 960
+  },
+  "history": [
+    {
+      "iteration": 1,
+      "solver": "OPTIMAL",
+      "certified": true,
+      "solve_s": 0.03258749999804422,
+      "quarantined": 0,
+      "expanded_roles": [],
+      "rgba_roles": [],
+      "detected_violations": 0,
+      "supported": 226,
+      "unsupported": 6,
+      "added": 0
+    }
+  ],
+  "added_constraints": [
+    {
+      "constraint": "w0-000",
+      "iteration": 0,
+      "reason": "supported relationship missing from the compiled graph",
+      "resolves_ambiguous_context": "c12",
+      "dom_paths": [
+        "body > :nth-child(2) > :nth-child(1)"
+      ],
+      "kind": "text",
+      "required_ratio": 4.5,
+      "observed_ratio_at_detection": 21.0,
+      "foreground_evidence": {
+        "role": "r004",
+        "computed_color": "rgb(0, 0, 0)",
+        "property": "color",
+        "paint_targets": [
+          "body > :nth-child(2) > :nth-child(1)"
+        ]
+      },
+      "background_evidence": {
+        "role_or_hex": "r000",
+        "layers_bottom_to_top": [
+          "html",
+          "body",
+          "body > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(1)"
+        ],
+        "black_overlay_alpha": 0.0
+      },
+      "scroll_y": 0
+    }
+  ],
+  "status": "CONVERGED_NO_DETECTED_VIOLATIONS",
+  "palette": {
+    "r000": {
+      "hex": "#ffffff",
+      "alpha": 1.0
+    },
+    "r004": {
+      "hex": "#000000",
+      "alpha": 1.0
+    },
+    "r005": {
+      "hex": "#000000",
+      "alpha": 1.0
+    },
+    "r006": {
+      "hex": "#000000",
+      "alpha": 1.0
+    },
+    "r007": {
+      "hex": "#153788",
+      "alpha": 1.0
+    },
+    "r008": {
+      "hex": "#000000",
+      "alpha": 1.0
+    },
+    "r009": {
+      "hex": "#153788",
+      "alpha": 1.0
+    },
+    "r010": {
+      "hex": "#000000",
+      "alpha": 1.0
+    },
+    "r016": {
+      "hex": "#000000",
+      "alpha": 1.0
+    },
+    "r017": {
+      "hex": "#000000",
+      "alpha": 1.0
+    },
+    "r018": {
+      "hex": "#153788",
+      "alpha": 1.0
+    },
+    "r023": {
+      "hex": "#000000",
+      "alpha": 1.0
+    },
+    "r024": {
+      "hex": "#153788",
+      "alpha": 1.0
+    },
+    "r025": {
+      "hex": "#000000",
+      "alpha": 1.0
+    },
+    "r026": {
+      "hex": "#d5e1e8",
+      "alpha": 1.0
+    },
+    "r027": {
+      "hex": "#000000",
+      "alpha": 1.0
+    },
+    "r028": {
+      "hex": "#eef3f5",
+      "alpha": 1.0
+    },
+    "r029": {
+      "hex": "#000000",
+      "alpha": 1.0
+    }
+  },
+  "objectives": [
+    4,
+    0,
+    94430
+  ],
+  "quarantined_contexts": [],
+  "initial_detected_violations": [],
+  "generic_edges_added": [
+    {
+      "left": "r000",
+      "right": "r026",
+      "kind": "R4_component_surface",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(2) > :nth-child(18) > :nth-child(1)",
+        "opaque surface over opaque backing"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r018",
+      "right": "r029",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(2) > :nth-child(24) > :nth-child(2)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    }
+  ],
+  "generic_edges_skipped": [
+    {
+      "pair": [
+        "r000",
+        "r011"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r013"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r011"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r013"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r020"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r011"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r013"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r020"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r011"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r013"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r020"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r011"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r013"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r020"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r011"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r013"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r020"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r011"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r013"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r020"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r011"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r013"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r020"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r011"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r013"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r020"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r011"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r013"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r020"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r011"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r013"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r020"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r011"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r013"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r020"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r011"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r013"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r020"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r011"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r013"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r020"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r011"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r013"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r020"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r011"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r013"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r020"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r011"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r013"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r020"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r011"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r013"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r020"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r011"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r013"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r020"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r011"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r013"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r020"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r011"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r013"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r020"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r011"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r013"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r020"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r011"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r013"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r020"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r011"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r013"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r020"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r011"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r013"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r020"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r011"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r013"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r020"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r011"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r013"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r020"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r028"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r028"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r028"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r028"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    }
+  ],
+  "domain_log": [],
+  "preserved_constraints_still_present": true,
+  "unsupported_contexts": [
+    {
+      "reason": "background image at or above the backing paint",
+      "count": 6,
+      "example_paths": [
+        "body > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+        "body > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+        "body > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)"
+      ]
+    }
+  ],
+  "solver": {
+    "status": "OPTIMAL",
+    "certified": true,
+    "solve_s": 0.03258749999804422,
+    "editable_roles": 18,
+    "domain_sizes": {
+      "r000": 8,
+      "r004": 8,
+      "r005": 8,
+      "r006": 8,
+      "r007": 8,
+      "r008": 8,
+      "r009": 8,
+      "r010": 8,
+      "r016": 8,
+      "r017": 8,
+      "r018": 8,
+      "r023": 8,
+      "r024": 8,
+      "r025": 8,
+      "r026": 8,
+      "r027": 8,
+      "r028": 8,
+      "r029": 8
+    },
+    "rgba_roles": [],
+    "solver_attempts": [
+      {
+        "presolve": false,
+        "status": "OPTIMAL",
+        "certified": true
+      }
+    ]
+  },
+  "worst_case_cvd_delta_e00": 7.512989401932105,
+  "fidelity_delta_e00": 0.0,
+  "full_render_modeled_power": 0.0029355268009373338,
+  "optimized_pixel_coverage": 0.45923014322916667,
+  "design_property_changes": [],
+  "expanded_choices": {
+    "r000": false,
+    "r004": false,
+    "r005": false,
+    "r006": false,
+    "r007": false,
+    "r008": false,
+    "r009": false,
+    "r010": false,
+    "r016": false,
+    "r017": false,
+    "r018": false,
+    "r023": false,
+    "r024": false,
+    "r025": false,
+    "r026": false,
+    "r027": false,
+    "r028": false,
+    "r029": false
+  },
+  "final_detected_violations": [],
+  "render_verification": {
+    "supported_contexts": 226,
+    "compiled_contexts_satisfied": 226,
+    "structure_preserved": true,
+    "scroll_positions": [
+      0,
+      960,
+      1920
+    ]
+  },
+  "render_paths": {
+    "original": "experiments/phase5a6_release_gate/results/ext_doxygen_theoraenc/5A6_F5_min_deviation/before.png",
+    "optimized": "experiments/phase5a6_release_gate/results/ext_doxygen_theoraenc/5A6_F5_min_deviation/after.png"
+  },
+  "css_override_path": "experiments/phase5a6_release_gate/results/ext_doxygen_theoraenc/5A6_F5_min_deviation/override.css",
+  "iterations": 1,
+  "added_constraint_count": 1,
+  "wall_s": 4.977545166009804
+}

@@ -1,0 +1,20 @@
+{
+ "note": "Hand-authored after the Phase 5A6 freeze from a load-only view; never read by the algorithm. Page: Python 3.10 documentation (Sphinx), howto/pyporting.html. The current breadcrumb item is not colour-coded.",
+ "roles": {
+  "canvas": ["div.body", "background-color"],
+  "note_box": ["div.admonition.note", "background-color"],
+  "topic_box": ["div.topic", "background-color"],
+  "field_label": ["dt.field-odd", "background-color"],
+  "link_ink": ["a.reference.external", "color"]
+ },
+ "contexts": [
+  {"id": "body-text", "selector": "div.body section > p", "foreground": "#222222", "background": "canvas", "minimum_ratio": 4.5},
+  {"id": "title", "selector": "div.body h1", "foreground": "#1a1a1a", "background": "canvas", "minimum_ratio": 3},
+  {"id": "links", "selector": "div.body section > p a.reference.external", "foreground": "link_ink", "background": "canvas", "minimum_ratio": 4.5},
+  {"id": "note-text", "selector": "div.admonition.note", "foreground": "#222222", "background": "note_box", "minimum_ratio": 4.5},
+  {"id": "topic-text", "selector": "div.topic", "foreground": "#222222", "background": "topic_box", "minimum_ratio": 4.5},
+  {"id": "field-label", "selector": "dt.field-odd", "foreground": "#222222", "background": "field_label", "minimum_ratio": 4.5},
+  {"id": "related-nav", "selector": "div.related a", "foreground": "#444444", "background": "#ffffff", "minimum_ratio": 4.5}
+ ],
+ "edges": [["note_box", "canvas", false], ["topic_box", "canvas", false], ["field_label", "canvas", false]]
+}

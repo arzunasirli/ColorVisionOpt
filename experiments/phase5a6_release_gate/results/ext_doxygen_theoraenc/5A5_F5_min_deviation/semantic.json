@@ -1,0 +1,171 @@
+{
+  "policy": "F5",
+  "high_confidence": 0,
+  "uncertain": 0,
+  "compiled_critical": [],
+  "not_compiled_critical": [],
+  "suggestions_for_review": [],
+  "families": [
+    {
+      "key": "a|||li",
+      "members": 6,
+      "states": [
+        "default",
+        "selected"
+      ]
+    },
+    {
+      "key": "span|||a",
+      "members": 6,
+      "states": [
+        "default",
+        "selected"
+      ]
+    },
+    {
+      "key": "p|||div",
+      "members": 47,
+      "states": []
+    },
+    {
+      "key": "code|||p",
+      "members": 9,
+      "states": []
+    },
+    {
+      "key": "a|||p",
+      "members": 2,
+      "states": []
+    },
+    {
+      "key": "code|||div",
+      "members": 3,
+      "states": []
+    },
+    {
+      "key": "a|el||code",
+      "members": 11,
+      "states": [
+        "info"
+      ]
+    },
+    {
+      "key": "td|||tr",
+      "members": 161,
+      "states": [
+        "success"
+      ]
+    },
+    {
+      "key": "h2|||td",
+      "members": 4,
+      "states": []
+    },
+    {
+      "key": "td|memItemLeft||tr",
+      "members": 27,
+      "states": [
+        "void"
+      ]
+    },
+    {
+      "key": "td|memItemRight||tr",
+      "members": 27,
+      "states": [
+        "info"
+      ]
+    },
+    {
+      "key": "a|el||td",
+      "members": 49,
+      "states": [
+        "info",
+        "pass"
+      ]
+    },
+    {
+      "key": "div|groupHeader||td",
+      "members": 4,
+      "states": []
+    },
+    {
+      "key": "a|el||p",
+      "members": 15,
+      "states": [
+        "info",
+        "pass"
+      ]
+    },
+    {
+      "key": "td|mdescLeft||tr",
+      "members": 26,
+      "states": []
+    },
+    {
+      "key": "td|mdescRight||tr",
+      "members": 26,
+      "states": []
+    },
+    {
+      "key": "li|||ul",
+      "members": 11,
+      "states": []
+    },
+    {
+      "key": "a|el||li",
+      "members": 11,
+      "states": [
+        "info"
+      ]
+    },
+    {
+      "key": "h2|||div",
+      "members": 4,
+      "states": []
+    },
+    {
+      "key": "div|memproto||div",
+      "members": 21,
+      "states": []
+    },
+    {
+      "key": "td|memname||tr",
+      "members": 21,
+      "states": []
+    },
+    {
+      "key": "div|memdoc||div",
+      "members": 21,
+      "states": []
+    },
+    {
+      "key": "b|||dt",
+      "members": 28,
+      "states": []
+    },
+    {
+      "key": "tt|||td",
+      "members": 17,
+      "states": []
+    },
+    {
+      "key": "em|||td",
+      "members": 110,
+      "states": []
+    },
+    {
+      "key": "code|||td",
+      "members": 46,
+      "states": []
+    }
+  ],
+  "individually_infeasible_relations": [],
+  "audit_high": [],
+  "audit_uncertain": [],
+  "critical_regressions": 0,
+  "uncertain_regressions": 0,
+  "audit_unsupported": 0,
+  "review_queue": [],
+  "non_collapse_guard": null,
+  "role_budget": null
+}

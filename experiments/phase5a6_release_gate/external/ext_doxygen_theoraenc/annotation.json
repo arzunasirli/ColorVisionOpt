@@ -1,0 +1,21 @@
+{
+ "note": "Hand-authored after the Phase 5A6 freeze from a load-only view; never read by the algorithm. Page: libtheora 1.1.1 Doxygen documentation, theoraenc.h file reference. The current navigation tab is drawn with background images (unsupported by design).",
+ "roles": {
+  "canvas": ["body", "background-color"],
+  "member_row": ["td.memItemLeft", "background-color"],
+  "proto_box": ["div.memproto", "background-color"],
+  "doc_box": ["div.memdoc", "background-color"],
+  "link_ink": ["a.el", "color"]
+ },
+ "contexts": [
+  {"id": "body-text", "selector": "div.contents > p", "foreground": "#000000", "background": "canvas", "minimum_ratio": 4.5},
+  {"id": "title", "selector": "div.contents h1", "foreground": "#000000", "background": "canvas", "minimum_ratio": 3},
+  {"id": "member-links", "selector": "td.memItemRight a.el", "foreground": "link_ink", "background": "member_row", "minimum_ratio": 4.5},
+  {"id": "member-desc", "selector": "td.mdescRight", "foreground": "#555555", "background": "member_row", "minimum_ratio": 4.5},
+  {"id": "proto-text", "selector": "td.memname", "foreground": "#000000", "background": "proto_box", "minimum_ratio": 4.5},
+  {"id": "doc-text", "selector": "div.memdoc p", "foreground": "#000000", "background": "doc_box", "minimum_ratio": 4.5},
+  {"id": "tabs", "selector": "div.tabs a span", "foreground": "#1a419d", "background": "canvas", "minimum_ratio": 4.5},
+  {"id": "footer", "selector": "address small", "foreground": "#333333", "background": "canvas", "minimum_ratio": 4.5}
+ ],
+ "edges": [["proto_box", "doc_box", false], ["member_row", "canvas", false], ["proto_box", "canvas", false]]
+}

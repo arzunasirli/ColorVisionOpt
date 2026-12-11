@@ -1,0 +1,755 @@
+{
+  "policy": "P",
+  "high_confidence": 7,
+  "uncertain": 4,
+  "compiled_critical": [
+    {
+      "a": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "primary",
+        "warning"
+      ],
+      "evidence": [
+        [
+          "class:bg-primary"
+        ],
+        [
+          "class:bg-warning"
+        ]
+      ],
+      "original_robust_de00": 52.389493990063265,
+      "reason": "different structured states",
+      "family": "div|bg-*.card.mb-4.text-white||div",
+      "roles": [
+        "r017",
+        "r021"
+      ],
+      "floor": 52.389493990063265
+    },
+    {
+      "a": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(3) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "primary",
+        "success"
+      ],
+      "evidence": [
+        [
+          "class:bg-primary"
+        ],
+        [
+          "class:bg-success"
+        ]
+      ],
+      "original_robust_de00": 5.800637556246829,
+      "reason": "different structured states",
+      "family": "div|bg-*.card.mb-4.text-white||div",
+      "roles": [
+        "r017",
+        "r024"
+      ],
+      "floor": 5.800637556246829
+    },
+    {
+      "a": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(4) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "primary",
+        "danger"
+      ],
+      "evidence": [
+        [
+          "class:bg-primary"
+        ],
+        [
+          "class:bg-danger"
+        ]
+      ],
+      "original_robust_de00": 43.3176233114355,
+      "reason": "different structured states",
+      "family": "div|bg-*.card.mb-4.text-white||div",
+      "roles": [
+        "r017",
+        "r027"
+      ],
+      "floor": 43.3176233114355
+    },
+    {
+      "a": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(3) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "warning",
+        "success"
+      ],
+      "evidence": [
+        [
+          "class:bg-warning"
+        ],
+        [
+          "class:bg-success"
+        ]
+      ],
+      "original_robust_de00": 27.056787569168264,
+      "reason": "different structured states",
+      "family": "div|bg-*.card.mb-4.text-white||div",
+      "roles": [
+        "r021",
+        "r024"
+      ],
+      "floor": 27.056787569168264
+    },
+    {
+      "a": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(4) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "warning",
+        "danger"
+      ],
+      "evidence": [
+        [
+          "class:bg-warning"
+        ],
+        [
+          "class:bg-danger"
+        ]
+      ],
+      "original_robust_de00": 25.46753638363872,
+      "reason": "different structured states",
+      "family": "div|bg-*.card.mb-4.text-white||div",
+      "roles": [
+        "r021",
+        "r027"
+      ],
+      "floor": 25.46753638363872
+    },
+    {
+      "a": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(3) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(4) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "success",
+        "danger"
+      ],
+      "evidence": [
+        [
+          "class:bg-success"
+        ],
+        [
+          "class:bg-danger"
+        ]
+      ],
+      "original_robust_de00": 11.715786256707714,
+      "reason": "different structured states",
+      "family": "div|bg-*.card.mb-4.text-white||div",
+      "roles": [
+        "r024",
+        "r027"
+      ],
+      "floor": 11.715786256707714
+    },
+    {
+      "a": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(5) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(5) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "default",
+        "selected"
+      ],
+      "evidence": [
+        [
+          "sibling of a selected member without a selection marker"
+        ],
+        [
+          "class:datatable-active (ancestor+1)"
+        ]
+      ],
+      "original_robust_de00": 8.079133166571136,
+      "reason": "different structured states",
+      "family": "a|datatable-pagination-list-item-link|data-page|li",
+      "roles": [
+        "r040",
+        "r042"
+      ],
+      "floor": 8.079133166571136
+    }
+  ],
+  "not_compiled_critical": [],
+  "suggestions_for_review": [
+    {
+      "a": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "primary",
+        null
+      ],
+      "evidence": [
+        [
+          "class:bg-primary"
+        ],
+        []
+      ],
+      "original_robust_de00": 39.647053695062475,
+      "family": "div|card|div",
+      "reason": "variant within a base component; state word on one member only",
+      "roles": [
+        "r017",
+        "r030"
+      ],
+      "added_as_noncritical_edge": true,
+      "requires_human_review": true
+    },
+    {
+      "a": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "warning",
+        null
+      ],
+      "evidence": [
+        [
+          "class:bg-warning"
+        ],
+        []
+      ],
+      "original_robust_de00": 24.769341278570174,
+      "family": "div|card|div",
+      "reason": "variant within a base component; state word on one member only",
+      "roles": [
+        "r021",
+        "r030"
+      ],
+      "added_as_noncritical_edge": true,
+      "requires_human_review": true
+    },
+    {
+      "a": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(3) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "success",
+        null
+      ],
+      "evidence": [
+        [
+          "class:bg-success"
+        ],
+        []
+      ],
+      "original_robust_de00": 38.37626188832576,
+      "family": "div|card|div",
+      "reason": "variant within a base component; state word on one member only",
+      "roles": [
+        "r024",
+        "r030"
+      ],
+      "added_as_noncritical_edge": true,
+      "requires_human_review": true
+    },
+    {
+      "a": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(4) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "danger",
+        null
+      ],
+      "evidence": [
+        [
+          "class:bg-danger"
+        ],
+        []
+      ],
+      "original_robust_de00": 38.283625583738804,
+      "family": "div|card|div",
+      "reason": "variant within a base component; state word on one member only",
+      "roles": [
+        "r027",
+        "r030"
+      ],
+      "added_as_noncritical_edge": true,
+      "requires_human_review": true
+    }
+  ],
+  "families": [
+    {
+      "key": "div|||div",
+      "members": 3,
+      "states": []
+    },
+    {
+      "key": "div|sb-sidenav-menu-heading||div",
+      "members": 3,
+      "states": []
+    },
+    {
+      "key": "a|nav-link||div",
+      "members": 3,
+      "states": []
+    },
+    {
+      "key": "a|collapsed.nav-link|data-bs-target,data-bs-toggle|div",
+      "members": 2,
+      "states": []
+    },
+    {
+      "key": "div|bg-*.card.mb-4.text-white||div",
+      "members": 4,
+      "states": [
+        "danger",
+        "primary",
+        "success",
+        "warning"
+      ]
+    },
+    {
+      "key": "div|card-body||div",
+      "members": 7,
+      "states": [
+        "danger",
+        "primary",
+        "success",
+        "warning"
+      ]
+    },
+    {
+      "key": "a|small.stretched-link.text-white||div",
+      "members": 4,
+      "states": []
+    },
+    {
+      "key": "div|card.mb-4||div",
+      "members": 3,
+      "states": []
+    },
+    {
+      "key": "div|card-header||div",
+      "members": 3,
+      "states": []
+    },
+    {
+      "key": "a|datatable-sorter||th",
+      "members": 6,
+      "states": []
+    },
+    {
+      "key": "td|||tr",
+      "members": 60,
+      "states": [
+        "new"
+      ]
+    },
+    {
+      "key": "a|datatable-pagination-list-item-link|data-page|li",
+      "members": 8,
+      "states": [
+        "default",
+        "selected"
+      ]
+    },
+    {
+      "key": "li|datatable-pagination-list-item||ul",
+      "members": 7,
+      "states": [
+        "active",
+        "default"
+      ]
+    },
+    {
+      "key": "a|||div",
+      "members": 2,
+      "states": []
+    }
+  ],
+  "individually_infeasible_relations": [],
+  "audit_high": [
+    {
+      "a": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "primary",
+        "warning"
+      ],
+      "evidence": [
+        [
+          "class:bg-primary"
+        ],
+        [
+          "class:bg-warning"
+        ]
+      ],
+      "original_robust_de00": 52.389493990063265,
+      "reason": "different structured states",
+      "family": "div|bg-*.card.mb-4.text-white||div",
+      "rendered_robust_de00": 52.389493990063265,
+      "required": 52.389493990063265,
+      "status": "preserved"
+    },
+    {
+      "a": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(3) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "primary",
+        "success"
+      ],
+      "evidence": [
+        [
+          "class:bg-primary"
+        ],
+        [
+          "class:bg-success"
+        ]
+      ],
+      "original_robust_de00": 5.800637556246829,
+      "reason": "different structured states",
+      "family": "div|bg-*.card.mb-4.text-white||div",
+      "rendered_robust_de00": 5.800637556246829,
+      "required": 5.800637556246829,
+      "status": "preserved"
+    },
+    {
+      "a": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(4) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "primary",
+        "danger"
+      ],
+      "evidence": [
+        [
+          "class:bg-primary"
+        ],
+        [
+          "class:bg-danger"
+        ]
+      ],
+      "original_robust_de00": 43.3176233114355,
+      "reason": "different structured states",
+      "family": "div|bg-*.card.mb-4.text-white||div",
+      "rendered_robust_de00": 43.3176233114355,
+      "required": 43.3176233114355,
+      "status": "preserved"
+    },
+    {
+      "a": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(3) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "warning",
+        "success"
+      ],
+      "evidence": [
+        [
+          "class:bg-warning"
+        ],
+        [
+          "class:bg-success"
+        ]
+      ],
+      "original_robust_de00": 27.056787569168264,
+      "reason": "different structured states",
+      "family": "div|bg-*.card.mb-4.text-white||div",
+      "rendered_robust_de00": 27.056787569168264,
+      "required": 27.056787569168264,
+      "status": "preserved"
+    },
+    {
+      "a": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(4) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "warning",
+        "danger"
+      ],
+      "evidence": [
+        [
+          "class:bg-warning"
+        ],
+        [
+          "class:bg-danger"
+        ]
+      ],
+      "original_robust_de00": 25.46753638363872,
+      "reason": "different structured states",
+      "family": "div|bg-*.card.mb-4.text-white||div",
+      "rendered_robust_de00": 25.46753638363872,
+      "required": 25.46753638363872,
+      "status": "preserved"
+    },
+    {
+      "a": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(3) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(4) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "success",
+        "danger"
+      ],
+      "evidence": [
+        [
+          "class:bg-success"
+        ],
+        [
+          "class:bg-danger"
+        ]
+      ],
+      "original_robust_de00": 11.715786256707714,
+      "reason": "different structured states",
+      "family": "div|bg-*.card.mb-4.text-white||div",
+      "rendered_robust_de00": 11.715786256707714,
+      "required": 11.715786256707714,
+      "status": "preserved"
+    },
+    {
+      "a": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(5) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(5) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "default",
+        "selected"
+      ],
+      "evidence": [
+        [
+          "sibling of a selected member without a selection marker"
+        ],
+        [
+          "class:datatable-active (ancestor+1)"
+        ]
+      ],
+      "original_robust_de00": 8.079133166571136,
+      "reason": "different structured states",
+      "family": "a|datatable-pagination-list-item-link|data-page|li",
+      "rendered_robust_de00": 8.079133166571136,
+      "required": 8.079133166571136,
+      "status": "preserved"
+    }
+  ],
+  "audit_uncertain": [
+    {
+      "a": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "primary",
+        null
+      ],
+      "evidence": [
+        [
+          "class:bg-primary"
+        ],
+        []
+      ],
+      "original_robust_de00": 39.647053695062475,
+      "family": "div|card|div",
+      "reason": "variant within a base component; state word on one member only",
+      "rendered_robust_de00": 39.647053695062475,
+      "required": 5.0,
+      "status": "preserved"
+    },
+    {
+      "a": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "warning",
+        null
+      ],
+      "evidence": [
+        [
+          "class:bg-warning"
+        ],
+        []
+      ],
+      "original_robust_de00": 24.769341278570174,
+      "family": "div|card|div",
+      "reason": "variant within a base component; state word on one member only",
+      "rendered_robust_de00": 24.769341278570174,
+      "required": 5.0,
+      "status": "preserved"
+    },
+    {
+      "a": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(3) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "success",
+        null
+      ],
+      "evidence": [
+        [
+          "class:bg-success"
+        ],
+        []
+      ],
+      "original_robust_de00": 38.37626188832576,
+      "family": "div|card|div",
+      "reason": "variant within a base component; state word on one member only",
+      "rendered_robust_de00": 38.37626188832576,
+      "required": 5.0,
+      "status": "preserved"
+    },
+    {
+      "a": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(4) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "danger",
+        null
+      ],
+      "evidence": [
+        [
+          "class:bg-danger"
+        ],
+        []
+      ],
+      "original_robust_de00": 38.283625583738804,
+      "family": "div|card|div",
+      "reason": "variant within a base component; state word on one member only",
+      "rendered_robust_de00": 38.283625583738804,
+      "required": 5.0,
+      "status": "preserved"
+    }
+  ],
+  "critical_regressions": 0,
+  "uncertain_regressions": 0,
+  "audit_unsupported": 0,
+  "review_queue": [
+    {
+      "review_id": "06121cb45fa4",
+      "approval": "pending",
+      "members": [
+        "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+        "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1)"
+      ],
+      "property": "background-color",
+      "states": [
+        "primary",
+        null
+      ],
+      "evidence": [
+        [
+          "class:bg-primary"
+        ],
+        []
+      ],
+      "family": "div|card|div",
+      "reason": "variant within a base component; state word on one member only",
+      "original_robust_de00": 39.647053695062475,
+      "roles": [
+        "r017",
+        "r030"
+      ],
+      "added_as_noncritical_edge": true
+    },
+    {
+      "review_id": "c05c398c0741",
+      "approval": "pending",
+      "members": [
+        "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1)",
+        "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1)"
+      ],
+      "property": "background-color",
+      "states": [
+        "warning",
+        null
+      ],
+      "evidence": [
+        [
+          "class:bg-warning"
+        ],
+        []
+      ],
+      "family": "div|card|div",
+      "reason": "variant within a base component; state word on one member only",
+      "original_robust_de00": 24.769341278570174,
+      "roles": [
+        "r021",
+        "r030"
+      ],
+      "added_as_noncritical_edge": true
+    },
+    {
+      "review_id": "bfb566112400",
+      "approval": "pending",
+      "members": [
+        "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(3) > :nth-child(1)",
+        "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1)"
+      ],
+      "property": "background-color",
+      "states": [
+        "success",
+        null
+      ],
+      "evidence": [
+        [
+          "class:bg-success"
+        ],
+        []
+      ],
+      "family": "div|card|div",
+      "reason": "variant within a base component; state word on one member only",
+      "original_robust_de00": 38.37626188832576,
+      "roles": [
+        "r024",
+        "r030"
+      ],
+      "added_as_noncritical_edge": true
+    },
+    {
+      "review_id": "054b7daa3e5e",
+      "approval": "pending",
+      "members": [
+        "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(4) > :nth-child(1)",
+        "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1)"
+      ],
+      "property": "background-color",
+      "states": [
+        "danger",
+        null
+      ],
+      "evidence": [
+        [
+          "class:bg-danger"
+        ],
+        []
+      ],
+      "family": "div|card|div",
+      "reason": "variant within a base component; state word on one member only",
+      "original_robust_de00": 38.283625583738804,
+      "roles": [
+        "r027",
+        "r030"
+      ],
+      "added_as_noncritical_edge": true
+    }
+  ],
+  "review_decisions": {
+    "accepted": [],
+    "rejected": [],
+    "unknown_ids": []
+  },
+  "non_collapse_guard": {
+    "enabled": false,
+    "floor": 3.0,
+    "rules": [
+      "R3_graphic_boundary",
+      "R3_outline_control_boundary",
+      "R4_component_surface"
+    ],
+    "guards": 0,
+    "audit": []
+  },
+  "role_budget": {
+    "budget": 48,
+    "grouping": false,
+    "groups": []
+  }
+}

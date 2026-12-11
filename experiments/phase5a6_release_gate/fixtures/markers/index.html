@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Selection markers</title>
+<style>body{margin:0;font:16px system-ui,sans-serif;background:#fff;color:#222}
+.seg{display:flex;gap:6px;padding:14px}.opt{padding:6px 12px;background:#e0e0e0;color:#222;border:0}.opt.is-current{background:#1565c0;color:#fff}
+.crumbs{display:flex;gap:6px;list-style:none;padding:14px}.crumbs li a{display:block;padding:6px 10px;background:#eeeeee;color:#333}.crumbs li.active a{background:#6a1b9a;color:#fff}
+.steps{display:flex;gap:6px;padding:14px}.step{padding:6px 10px;background:#fafafa;color:#222}.step[aria-current="step"]{background:#ef6c00;color:#111}
+.faint{display:flex;gap:6px;padding:14px}.chip{padding:6px 10px;background:#f2f2f2;color:#222}.chip.selected{background:#f4f4f4}
+.box{padding:10px;margin:8px 14px;color:#222}.box.warning{background:#ffe4e4}.box.tip{background:#e4f4ff}</style></head><body>
+<div class="seg"><button class="opt is-current">Day</button><button class="opt">Week</button><button class="opt">Month</button></div>
+<ul class="crumbs"><li class="active"><a href="#">Home</a></li><li><a href="#">Docs</a></li><li><a href="#">API</a></li></ul>
+<div class="steps"><span class="step">Cart</span><span class="step" aria-current="step">Shipping</span><span class="step">Pay</span></div>
+<div class="faint"><span class="chip selected">A</span><span class="chip">B</span></div>
+<div class="box warning">Careful.</div><div class="box tip">Hint.</div>
+</body></html>

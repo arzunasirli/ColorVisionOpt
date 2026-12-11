@@ -1,0 +1,1200 @@
+{
+  "schema_stage": "phase5a3",
+  "condition": "automatic",
+  "mode": "eager",
+  "generic_edges": true,
+  "adaptive_domains": true,
+  "objective_order": [
+    2,
+    1,
+    3
+  ],
+  "scope": {
+    "positions": [
+      0,
+      960,
+      1293
+    ],
+    "reliable": true,
+    "height": 2253,
+    "viewport_height": 960
+  },
+  "history": [
+    {
+      "iteration": 1,
+      "solver": "OPTIMAL",
+      "certified": true,
+      "solve_s": 0.1443591249990277,
+      "quarantined": 0,
+      "expanded_roles": [],
+      "rgba_roles": [],
+      "detected_violations": 0,
+      "supported": 165,
+      "unsupported": 0,
+      "added": 0
+    }
+  ],
+  "added_constraints": [
+    {
+      "constraint": "w0-000",
+      "iteration": 0,
+      "reason": "supported relationship missing from the compiled graph",
+      "resolves_ambiguous_context": null,
+      "dom_paths": [
+        "body > :nth-child(2) > :nth-child(2) > :nth-child(13)",
+        "body > :nth-child(4) > :nth-child(2) > :nth-child(13)"
+      ],
+      "kind": "text",
+      "required_ratio": 4.5,
+      "observed_ratio_at_detection": 5.74183648145415,
+      "foreground_evidence": {
+        "role": "r003",
+        "computed_color": "rgb(102, 102, 102)",
+        "property": "color",
+        "paint_targets": [
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(13)"
+        ]
+      },
+      "background_evidence": {
+        "role_or_hex": "r000",
+        "layers_bottom_to_top": [
+          "html",
+          "body",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(13)"
+        ],
+        "black_overlay_alpha": 0.0
+      },
+      "scroll_y": 0
+    }
+  ],
+  "status": "CONVERGED_NO_DETECTED_VIOLATIONS",
+  "palette": {
+    "r001": {
+      "hex": "#ffffff",
+      "alpha": 1.0
+    },
+    "r005": {
+      "hex": "#444444",
+      "alpha": 1.0
+    },
+    "r011": {
+      "hex": "#444444",
+      "alpha": 1.0
+    },
+    "r015": {
+      "hex": "#ffffff",
+      "alpha": 1.0
+    },
+    "r016": {
+      "hex": "#ffffff",
+      "alpha": 1.0
+    },
+    "r019": {
+      "hex": "#0072aa",
+      "alpha": 1.0
+    },
+    "r021": {
+      "hex": "#222222",
+      "alpha": 1.0
+    },
+    "r022": {
+      "hex": "#0072aa",
+      "alpha": 1.0
+    },
+    "r023": {
+      "hex": "#006799",
+      "alpha": 1.0
+    },
+    "r024": {
+      "hex": "#ecf0f3",
+      "alpha": 1.0
+    },
+    "r025": {
+      "hex": "#222222",
+      "alpha": 1.0
+    },
+    "r026": {
+      "hex": "#ffe4e4",
+      "alpha": 1.0
+    },
+    "r027": {
+      "hex": "#222222",
+      "alpha": 1.0
+    },
+    "r028": {
+      "hex": "#222222",
+      "alpha": 1.0
+    },
+    "r029": {
+      "hex": "#ffffff",
+      "alpha": 1.0
+    },
+    "r030": {
+      "hex": "#0072aa",
+      "alpha": 1.0
+    },
+    "r031": {
+      "hex": "#0072aa",
+      "alpha": 1.0
+    },
+    "r032": {
+      "hex": "#222222",
+      "alpha": 1.0
+    },
+    "r033": {
+      "hex": "#222222",
+      "alpha": 1.0
+    },
+    "r034": {
+      "hex": "#222222",
+      "alpha": 1.0
+    },
+    "r035": {
+      "hex": "#222222",
+      "alpha": 1.0
+    },
+    "r036": {
+      "hex": "#222222",
+      "alpha": 1.0
+    },
+    "r037": {
+      "hex": "#222222",
+      "alpha": 1.0
+    },
+    "r038": {
+      "hex": "#222222",
+      "alpha": 1.0
+    },
+    "r039": {
+      "hex": "#222222",
+      "alpha": 1.0
+    },
+    "r040": {
+      "hex": "#0072aa",
+      "alpha": 1.0
+    },
+    "r041": {
+      "hex": "#0072aa",
+      "alpha": 1.0
+    },
+    "r042": {
+      "hex": "#eeeeee",
+      "alpha": 1.0
+    },
+    "r043": {
+      "hex": "#444444",
+      "alpha": 1.0
+    },
+    "r044": {
+      "hex": "#444444",
+      "alpha": 1.0
+    },
+    "r045": {
+      "hex": "#444444",
+      "alpha": 1.0
+    },
+    "r046": {
+      "hex": "#cccccc",
+      "alpha": 1.0
+    },
+    "r047": {
+      "hex": "#444444",
+      "alpha": 1.0
+    },
+    "r048": {
+      "hex": "#ecf0f3",
+      "alpha": 1.0
+    },
+    "r049": {
+      "hex": "#222222",
+      "alpha": 1.0
+    },
+    "r050": {
+      "hex": "#222222",
+      "alpha": 1.0
+    },
+    "r051": {
+      "hex": "#0072aa",
+      "alpha": 1.0
+    },
+    "r052": {
+      "hex": "#0072aa",
+      "alpha": 1.0
+    },
+    "r053": {
+      "hex": "#ecf0f3",
+      "alpha": 1.0
+    },
+    "r054": {
+      "hex": "#222222",
+      "alpha": 1.0
+    },
+    "r055": {
+      "hex": "#eeeeee",
+      "alpha": 1.0
+    },
+    "r056": {
+      "hex": "#222222",
+      "alpha": 1.0
+    },
+    "r057": {
+      "hex": "#222222",
+      "alpha": 1.0
+    },
+    "r058": {
+      "hex": "#ffffff",
+      "alpha": 1.0
+    },
+    "r059": {
+      "hex": "#d6d6d6",
+      "alpha": 1.0
+    },
+    "r060": {
+      "hex": "#222222",
+      "alpha": 1.0
+    },
+    "r061": {
+      "hex": "#222222",
+      "alpha": 1.0
+    },
+    "r062": {
+      "hex": "#222222",
+      "alpha": 1.0
+    },
+    "r063": {
+      "hex": "#0072aa",
+      "alpha": 1.0
+    }
+  },
+  "objectives": [
+    5,
+    656201,
+    90028
+  ],
+  "quarantined_contexts": [],
+  "initial_detected_violations": [
+    {
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(6) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+      "ratio": 3.3018831399103226,
+      "threshold": 4.5
+    },
+    {
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(11) > :nth-child(2) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+      "ratio": 3.6236471101073366,
+      "threshold": 4.5
+    },
+    {
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(11) > :nth-child(2) > :nth-child(3) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+      "ratio": 3.6236471101073366,
+      "threshold": 4.5
+    }
+  ],
+  "generic_edges_added": [
+    {
+      "left": "r015",
+      "right": "r026",
+      "kind": "R4_component_surface",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(6)",
+        "opaque surface over opaque backing"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r026",
+      "right": "r029",
+      "kind": "R4_component_surface",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(6) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+        "opaque surface over opaque backing"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r042",
+      "right": "r046",
+      "kind": "R4_component_surface",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(2) > :nth-child(2)",
+        "opaque surface over opaque backing"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r055",
+      "right": "r058",
+      "kind": "R4_component_surface",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(11) > :nth-child(2) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+        "opaque surface over opaque backing"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r055",
+      "right": "r059",
+      "kind": "R4_component_surface",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(11) > :nth-child(2) > :nth-child(3) > :nth-child(2) > :nth-child(3)",
+        "opaque surface over opaque backing"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r019",
+      "right": "r027",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(6)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r019",
+      "right": "r028",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(6)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r019",
+      "right": "r029",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(6)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r027",
+      "right": "r029",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(6)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r028",
+      "right": "r029",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(6)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r005",
+      "right": "r046",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(2)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r011",
+      "right": "r046",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(2)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r043",
+      "right": "r046",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(2)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r044",
+      "right": "r046",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(2)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r045",
+      "right": "r046",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(2)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r046",
+      "right": "r047",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(2)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r041",
+      "right": "r049",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(11) > :nth-child(2) > :nth-child(3)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r041",
+      "right": "r056",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(11) > :nth-child(2) > :nth-child(3)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r041",
+      "right": "r057",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(11) > :nth-child(2) > :nth-child(3)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r041",
+      "right": "r058",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(11) > :nth-child(2) > :nth-child(3)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r041",
+      "right": "r059",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(11) > :nth-child(2) > :nth-child(3)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r049",
+      "right": "r058",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(11) > :nth-child(2) > :nth-child(3)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r049",
+      "right": "r059",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(11) > :nth-child(2) > :nth-child(3)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r056",
+      "right": "r058",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(11) > :nth-child(2) > :nth-child(3)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r056",
+      "right": "r059",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(11) > :nth-child(2) > :nth-child(3)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r057",
+      "right": "r058",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(11) > :nth-child(2) > :nth-child(3)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r057",
+      "right": "r059",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(11) > :nth-child(2) > :nth-child(3)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r011",
+      "right": "r019",
+      "kind": "S3_S4_sibling_suggestion",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(2) > :nth-child(2) > :nth-child(12) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+        "repeated component with different paints, no state evidence"
+      ],
+      "origin": "phase5a4"
+    },
+    {
+      "left": "r011",
+      "right": "r025",
+      "kind": "S3_S4_sibling_suggestion",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(2) > :nth-child(2) > :nth-child(12) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(5) > :nth-child(4) > :nth-child(1)",
+        "repeated component with different paints, no state evidence"
+      ],
+      "origin": "phase5a4"
+    },
+    {
+      "left": "r019",
+      "right": "r025",
+      "kind": "S3_S4_sibling_suggestion",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(5) > :nth-child(4) > :nth-child(1)",
+        "repeated component with different paints, no state evidence"
+      ],
+      "origin": "phase5a4"
+    },
+    {
+      "left": "r048",
+      "right": "r059",
+      "kind": "S3_S4_sibling_suggestion",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(10) > :nth-child(2) > :nth-child(3) > :nth-child(2)",
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(11) > :nth-child(2) > :nth-child(3) > :nth-child(2) > :nth-child(3)",
+        "repeated component with different paints, no state evidence"
+      ],
+      "origin": "phase5a4"
+    }
+  ],
+  "generic_edges_skipped": [
+    {
+      "pair": [
+        "r000",
+        "r001"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r001",
+        "r013"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r014",
+        "r015"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r015",
+        "r016"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r015",
+        "r024"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r014",
+        "r042"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r015",
+        "r048"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r015",
+        "r053"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r015",
+        "r053"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r015",
+        "r053"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r015",
+        "r053"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r015",
+        "r055"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r015",
+        "r048"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r015",
+        "r048"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r015",
+        "r048"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r015",
+        "r048"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r015",
+        "r053"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r015",
+        "r053"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r015",
+        "r053"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r015",
+        "r053"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r015",
+        "r053"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r015",
+        "r048"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r015",
+        "r048"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r000",
+        "r001"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r001",
+        "r013"
+      ],
+      "rule": "R4_component_surface",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "component": "body > :nth-child(2)",
+      "rule": "R5_co_located_paints",
+      "reason": "12 paints exceed the cap"
+    },
+    {
+      "pair": [
+        "r027",
+        "r028"
+      ],
+      "rule": "R5_co_located_paints",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r005",
+        "r011"
+      ],
+      "rule": "R5_co_located_paints",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r005",
+        "r043"
+      ],
+      "rule": "R5_co_located_paints",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r005",
+        "r044"
+      ],
+      "rule": "R5_co_located_paints",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r005",
+        "r045"
+      ],
+      "rule": "R5_co_located_paints",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r005",
+        "r047"
+      ],
+      "rule": "R5_co_located_paints",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r011",
+        "r043"
+      ],
+      "rule": "R5_co_located_paints",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r011",
+        "r044"
+      ],
+      "rule": "R5_co_located_paints",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r011",
+        "r045"
+      ],
+      "rule": "R5_co_located_paints",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r011",
+        "r047"
+      ],
+      "rule": "R5_co_located_paints",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r043",
+        "r044"
+      ],
+      "rule": "R5_co_located_paints",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r043",
+        "r045"
+      ],
+      "rule": "R5_co_located_paints",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r043",
+        "r047"
+      ],
+      "rule": "R5_co_located_paints",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r044",
+        "r045"
+      ],
+      "rule": "R5_co_located_paints",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r044",
+        "r047"
+      ],
+      "rule": "R5_co_located_paints",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r045",
+        "r047"
+      ],
+      "rule": "R5_co_located_paints",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r049",
+        "r056"
+      ],
+      "rule": "R5_co_located_paints",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r049",
+        "r057"
+      ],
+      "rule": "R5_co_located_paints",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r056",
+        "r057"
+      ],
+      "rule": "R5_co_located_paints",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "pair": [
+        "r058",
+        "r059"
+      ],
+      "rule": "R5_co_located_paints",
+      "reason": "original paints not visibly distinct"
+    },
+    {
+      "component": "body > :nth-child(4)",
+      "rule": "R5_co_located_paints",
+      "reason": "12 paints exceed the cap"
+    }
+  ],
+  "domain_log": [],
+  "preserved_constraints_still_present": true,
+  "unsupported_contexts": [
+    {
+      "reason": "image, canvas, video or SVG interior is not inspected",
+      "count": 1,
+      "example_paths": [
+        "body > :nth-child(2) > :nth-child(2) > :nth-child(5) > :nth-child(1)"
+      ]
+    },
+    {
+      "reason": "image, canvas, video or SVG interior is not inspected",
+      "count": 1,
+      "example_paths": [
+        "body > :nth-child(4) > :nth-child(2) > :nth-child(5) > :nth-child(1)"
+      ]
+    }
+  ],
+  "solver": {
+    "status": "OPTIMAL",
+    "certified": true,
+    "solve_s": 0.1443591249990277,
+    "editable_roles": 49,
+    "domain_sizes": {
+      "r001": 8,
+      "r005": 8,
+      "r011": 8,
+      "r015": 8,
+      "r016": 8,
+      "r019": 8,
+      "r021": 8,
+      "r022": 8,
+      "r023": 8,
+      "r024": 8,
+      "r025": 8,
+      "r026": 8,
+      "r027": 8,
+      "r028": 8,
+      "r029": 8,
+      "r030": 8,
+      "r031": 8,
+      "r032": 8,
+      "r033": 8,
+      "r034": 8,
+      "r035": 8,
+      "r036": 8,
+      "r037": 8,
+      "r038": 8,
+      "r039": 8,
+      "r040": 8,
+      "r041": 8,
+      "r042": 8,
+      "r043": 8,
+      "r044": 8,
+      "r045": 8,
+      "r046": 8,
+      "r047": 8,
+      "r048": 8,
+      "r049": 8,
+      "r050": 8,
+      "r051": 8,
+      "r052": 8,
+      "r053": 8,
+      "r054": 8,
+      "r055": 8,
+      "r056": 8,
+      "r057": 8,
+      "r058": 8,
+      "r059": 8,
+      "r060": 8,
+      "r061": 8,
+      "r062": 8,
+      "r063": 8
+    },
+    "rgba_roles": [],
+    "solver_attempts": [
+      {
+        "presolve": false,
+        "status": "OPTIMAL",
+        "certified": true
+      }
+    ]
+  },
+  "worst_case_cvd_delta_e00": 3.466611087496486,
+  "fidelity_delta_e00": 0.6562012021956138,
+  "full_render_modeled_power": 0.002798889953199645,
+  "optimized_pixel_coverage": 0.7088346354166667,
+  "design_property_changes": [],
+  "expanded_choices": {
+    "r001": false,
+    "r005": false,
+    "r011": false,
+    "r015": false,
+    "r016": false,
+    "r019": false,
+    "r021": false,
+    "r022": false,
+    "r023": false,
+    "r024": false,
+    "r025": false,
+    "r026": false,
+    "r027": false,
+    "r028": false,
+    "r029": false,
+    "r030": false,
+    "r031": false,
+    "r032": false,
+    "r033": false,
+    "r034": false,
+    "r035": false,
+    "r036": false,
+    "r037": false,
+    "r038": false,
+    "r039": false,
+    "r040": false,
+    "r041": false,
+    "r042": false,
+    "r043": false,
+    "r044": false,
+    "r045": false,
+    "r046": false,
+    "r047": false,
+    "r048": false,
+    "r049": false,
+    "r050": false,
+    "r051": false,
+    "r052": false,
+    "r053": false,
+    "r054": false,
+    "r055": false,
+    "r056": false,
+    "r057": false,
+    "r058": false,
+    "r059": false,
+    "r060": false,
+    "r061": false,
+    "r062": false,
+    "r063": false
+  },
+  "final_detected_violations": [],
+  "render_verification": {
+    "supported_contexts": 165,
+    "compiled_contexts_satisfied": 163,
+    "structure_preserved": true,
+    "scroll_positions": [
+      0,
+      960,
+      1293
+    ]
+  },
+  "render_paths": {
+    "original": "experiments/phase5a6_release_gate/results/ext_python_docs_marshal/5A6_F5_budget64/before.png",
+    "optimized": "experiments/phase5a6_release_gate/results/ext_python_docs_marshal/5A6_F5_budget64/after.png"
+  },
+  "css_override_path": "experiments/phase5a6_release_gate/results/ext_python_docs_marshal/5A6_F5_budget64/override.css",
+  "iterations": 1,
+  "added_constraint_count": 1,
+  "wall_s": 6.7360785829951055
+}

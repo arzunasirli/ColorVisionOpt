@@ -1,0 +1,790 @@
+{
+  "row": {
+    "interface": "fixture",
+    "condition": "B_eager",
+    "status": "CONVERGED_NO_DETECTED_VIOLATIONS",
+    "mode": "eager",
+    "iterations": 1,
+    "added_constraints": 24,
+    "initial_detected_violations": 17,
+    "final_detected_violations": 0,
+    "unsupported_context_kinds": 3,
+    "unsupported_context_count": 3,
+    "review_items": 0,
+    "abstain_reason": null,
+    "worst_case_cvd_delta_e00": 22.753121124271832,
+    "fidelity_delta_e00": 22.386704599119447,
+    "full_render_modeled_power": 0.002307716743947525,
+    "optimized_pixel_coverage": 0.1424462890625,
+    "solver_s": 0.8305257920001168,
+    "constraints_preserved": true,
+    "original_modeled_power": 0.002260904751860762,
+    "heldout_failed_before": [
+      "meta-success",
+      "link-success",
+      "meta-warning",
+      "link-warning",
+      "star-warning",
+      "meta-danger",
+      "link-danger",
+      "meta-info",
+      "link-info"
+    ],
+    "heldout_failed_after": [],
+    "heldout_failed_after_ratios": {},
+    "wall_s": 4.283289166996838
+  },
+  "added": [
+    {
+      "constraint": "v0-000",
+      "iteration": 0,
+      "reason": "supported relationship missing from the compiled graph",
+      "resolves_ambiguous_context": "c2",
+      "dom_paths": [
+        "body > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1)"
+      ],
+      "required_ratio": 3.0,
+      "observed_ratio_at_detection": 5.127363028214465,
+      "foreground_evidence": {
+        "role": "r005",
+        "computed_color": "rgb(255, 255, 255)",
+        "kind": "text",
+        "declaration_hints": []
+      },
+      "background_evidence": {
+        "role_or_hex": "r004",
+        "layers_bottom_to_top": [
+          "html",
+          "body",
+          "body > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1)"
+        ],
+        "black_overlay_alpha": 0.0
+      },
+      "rule": "frozen verifier: topmost opaque painted layer in the hit stack"
+    },
+    {
+      "constraint": "v0-001",
+      "iteration": 0,
+      "reason": "supported relationship missing from the compiled graph",
+      "resolves_ambiguous_context": null,
+      "dom_paths": [
+        "body > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(2)"
+      ],
+      "required_ratio": 3.0,
+      "observed_ratio_at_detection": 3.674679596613056,
+      "foreground_evidence": {
+        "role": "g000",
+        "computed_color": "rgb(253, 216, 53)",
+        "kind": "glyph",
+        "declaration_hints": []
+      },
+      "background_evidence": {
+        "role_or_hex": "r004",
+        "layers_bottom_to_top": [
+          "html",
+          "body",
+          "body > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(2)"
+        ],
+        "black_overlay_alpha": 0.0
+      },
+      "rule": "frozen verifier: topmost opaque painted layer in the hit stack"
+    },
+    {
+      "constraint": "v0-002",
+      "iteration": 0,
+      "reason": "supported relationship missing from the compiled graph",
+      "resolves_ambiguous_context": "c3",
+      "dom_paths": [
+        "body > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(1)"
+      ],
+      "required_ratio": 4.5,
+      "observed_ratio_at_detection": 3.813294842873391,
+      "foreground_evidence": {
+        "role": "r006",
+        "computed_color": "rgb(200, 230, 201)",
+        "kind": "text",
+        "declaration_hints": []
+      },
+      "background_evidence": {
+        "role_or_hex": "r004",
+        "layers_bottom_to_top": [
+          "html",
+          "body",
+          "body > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(1) > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(1)"
+        ],
+        "black_overlay_alpha": 0.0
+      },
+      "rule": "frozen verifier: topmost opaque painted layer in the hit stack"
+    },
+    {
+      "constraint": "v0-003",
+      "iteration": 0,
+      "reason": "supported relationship missing from the compiled graph",
+      "resolves_ambiguous_context": "c4",
+      "dom_paths": [
+        "body > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1)"
+      ],
+      "required_ratio": 4.5,
+      "observed_ratio_at_detection": 3.813294842873391,
+      "foreground_evidence": {
+        "role": "r007",
+        "computed_color": "rgb(200, 230, 201)",
+        "kind": "text",
+        "declaration_hints": []
+      },
+      "background_evidence": {
+        "role_or_hex": "r004",
+        "layers_bottom_to_top": [
+          "html",
+          "body",
+          "body > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(1) > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1)"
+        ],
+        "black_overlay_alpha": 0.0
+      },
+      "rule": "frozen verifier: topmost opaque painted layer in the hit stack"
+    },
+    {
+      "constraint": "v0-004",
+      "iteration": 0,
+      "reason": "supported relationship missing from the compiled graph",
+      "resolves_ambiguous_context": "c5",
+      "dom_paths": [
+        "body > :nth-child(2) > :nth-child(1) > :nth-child(3)"
+      ],
+      "required_ratio": 4.5,
+      "observed_ratio_at_detection": 3.651287129703367,
+      "foreground_evidence": {
+        "role": "r008",
+        "computed_color": "rgb(187, 222, 251)",
+        "kind": "text",
+        "declaration_hints": []
+      },
+      "background_evidence": {
+        "role_or_hex": "r004",
+        "layers_bottom_to_top": [
+          "html",
+          "body",
+          "body > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(1) > :nth-child(3)"
+        ],
+        "black_overlay_alpha": 0.0
+      },
+      "rule": "frozen verifier: topmost opaque painted layer in the hit stack"
+    },
+    {
+      "constraint": "v0-005",
+      "iteration": 0,
+      "reason": "supported relationship missing from the compiled graph",
+      "resolves_ambiguous_context": "c6",
+      "dom_paths": [
+        "body > :nth-child(2) > :nth-child(1) > :nth-child(4)"
+      ],
+      "required_ratio": 4.5,
+      "observed_ratio_at_detection": 3.6815154601299964,
+      "foreground_evidence": {
+        "role": "r010",
+        "computed_color": "rgb(122, 134, 154)",
+        "kind": "text",
+        "declaration_hints": [
+          [
+            ".tile .act",
+            "rgb(122, 134, 154)"
+          ]
+        ]
+      },
+      "background_evidence": {
+        "role_or_hex": "r009",
+        "layers_bottom_to_top": [
+          "html",
+          "body",
+          "body > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(1) > :nth-child(4)"
+        ],
+        "black_overlay_alpha": 0.0
+      },
+      "rule": "frozen verifier: topmost opaque painted layer in the hit stack"
+    },
+    {
+      "constraint": "v0-006",
+      "iteration": 0,
+      "reason": "supported relationship missing from the compiled graph",
+      "resolves_ambiguous_context": "c8",
+      "dom_paths": [
+        "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1)"
+      ],
+      "required_ratio": 3.0,
+      "observed_ratio_at_detection": 7.700920571735225,
+      "foreground_evidence": {
+        "role": "r013",
+        "computed_color": "rgb(62, 39, 35)",
+        "kind": "text",
+        "declaration_hints": []
+      },
+      "background_evidence": {
+        "role_or_hex": "r012",
+        "layers_bottom_to_top": [
+          "html",
+          "body",
+          "body > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1)"
+        ],
+        "black_overlay_alpha": 0.0
+      },
+      "rule": "frozen verifier: topmost opaque painted layer in the hit stack"
+    },
+    {
+      "constraint": "v0-007",
+      "iteration": 0,
+      "reason": "supported relationship missing from the compiled graph",
+      "resolves_ambiguous_context": null,
+      "dom_paths": [
+        "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(2)"
+      ],
+      "required_ratio": 3.0,
+      "observed_ratio_at_detection": 1.286344709635294,
+      "foreground_evidence": {
+        "role": "g000",
+        "computed_color": "rgb(253, 216, 53)",
+        "kind": "glyph",
+        "declaration_hints": []
+      },
+      "background_evidence": {
+        "role_or_hex": "r012",
+        "layers_bottom_to_top": [
+          "html",
+          "body",
+          "body > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(2)"
+        ],
+        "black_overlay_alpha": 0.0
+      },
+      "rule": "frozen verifier: topmost opaque painted layer in the hit stack"
+    },
+    {
+      "constraint": "v0-008",
+      "iteration": 0,
+      "reason": "supported relationship missing from the compiled graph",
+      "resolves_ambiguous_context": "c9",
+      "dom_paths": [
+        "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(1)"
+      ],
+      "required_ratio": 4.5,
+      "observed_ratio_at_detection": 2.5753503465181025,
+      "foreground_evidence": {
+        "role": "r014",
+        "computed_color": "rgb(141, 110, 99)",
+        "kind": "text",
+        "declaration_hints": []
+      },
+      "background_evidence": {
+        "role_or_hex": "r012",
+        "layers_bottom_to_top": [
+          "html",
+          "body",
+          "body > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(1)"
+        ],
+        "black_overlay_alpha": 0.0
+      },
+      "rule": "frozen verifier: topmost opaque painted layer in the hit stack"
+    },
+    {
+      "constraint": "v0-009",
+      "iteration": 0,
+      "reason": "supported relationship missing from the compiled graph",
+      "resolves_ambiguous_context": "c10",
+      "dom_paths": [
+        "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1)"
+      ],
+      "required_ratio": 4.5,
+      "observed_ratio_at_detection": 2.5753503465181025,
+      "foreground_evidence": {
+        "role": "r015",
+        "computed_color": "rgb(141, 110, 99)",
+        "kind": "text",
+        "declaration_hints": []
+      },
+      "background_evidence": {
+        "role_or_hex": "r012",
+        "layers_bottom_to_top": [
+          "html",
+          "body",
+          "body > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1)"
+        ],
+        "black_overlay_alpha": 0.0
+      },
+      "rule": "frozen verifier: topmost opaque painted layer in the hit stack"
+    },
+    {
+      "constraint": "v0-010",
+      "iteration": 0,
+      "reason": "supported relationship missing from the compiled graph",
+      "resolves_ambiguous_context": "c11",
+      "dom_paths": [
+        "body > :nth-child(2) > :nth-child(2) > :nth-child(3)"
+      ],
+      "required_ratio": 4.5,
+      "observed_ratio_at_detection": 2.5753503465181025,
+      "foreground_evidence": {
+        "role": "r016",
+        "computed_color": "rgb(141, 110, 99)",
+        "kind": "text",
+        "declaration_hints": []
+      },
+      "background_evidence": {
+        "role_or_hex": "r012",
+        "layers_bottom_to_top": [
+          "html",
+          "body",
+          "body > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(3)"
+        ],
+        "black_overlay_alpha": 0.0
+      },
+      "rule": "frozen verifier: topmost opaque painted layer in the hit stack"
+    },
+    {
+      "constraint": "v0-011",
+      "iteration": 0,
+      "reason": "supported relationship missing from the compiled graph",
+      "resolves_ambiguous_context": "c12",
+      "dom_paths": [
+        "body > :nth-child(2) > :nth-child(2) > :nth-child(4)"
+      ],
+      "required_ratio": 4.5,
+      "observed_ratio_at_detection": 3.6815154601299964,
+      "foreground_evidence": {
+        "role": "r018",
+        "computed_color": "rgb(122, 134, 154)",
+        "kind": "text",
+        "declaration_hints": [
+          [
+            ".tile .act",
+            "rgb(122, 134, 154)"
+          ]
+        ]
+      },
+      "background_evidence": {
+        "role_or_hex": "r017",
+        "layers_bottom_to_top": [
+          "html",
+          "body",
+          "body > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(4)"
+        ],
+        "black_overlay_alpha": 0.0
+      },
+      "rule": "frozen verifier: topmost opaque painted layer in the hit stack"
+    },
+    {
+      "constraint": "v0-012",
+      "iteration": 0,
+      "reason": "supported relationship missing from the compiled graph",
+      "resolves_ambiguous_context": "c14",
+      "dom_paths": [
+        "body > :nth-child(2) > :nth-child(3) > :nth-child(1) > :nth-child(1)"
+      ],
+      "required_ratio": 3.0,
+      "observed_ratio_at_detection": 5.622022891421645,
+      "foreground_evidence": {
+        "role": "r005",
+        "computed_color": "rgb(255, 255, 255)",
+        "kind": "text",
+        "declaration_hints": []
+      },
+      "background_evidence": {
+        "role_or_hex": "r020",
+        "layers_bottom_to_top": [
+          "html",
+          "body",
+          "body > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(3)",
+          "body > :nth-child(2) > :nth-child(3) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(3) > :nth-child(1) > :nth-child(1)"
+        ],
+        "black_overlay_alpha": 0.0
+      },
+      "rule": "frozen verifier: topmost opaque painted layer in the hit stack"
+    },
+    {
+      "constraint": "v0-013",
+      "iteration": 0,
+      "reason": "supported relationship missing from the compiled graph",
+      "resolves_ambiguous_context": null,
+      "dom_paths": [
+        "body > :nth-child(2) > :nth-child(3) > :nth-child(1) > :nth-child(2)"
+      ],
+      "required_ratio": 3.0,
+      "observed_ratio_at_detection": 4.029192529789123,
+      "foreground_evidence": {
+        "role": "g000",
+        "computed_color": "rgb(253, 216, 53)",
+        "kind": "glyph",
+        "declaration_hints": []
+      },
+      "background_evidence": {
+        "role_or_hex": "r020",
+        "layers_bottom_to_top": [
+          "html",
+          "body",
+          "body > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(3)",
+          "body > :nth-child(2) > :nth-child(3) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(3) > :nth-child(1) > :nth-child(2)"
+        ],
+        "black_overlay_alpha": 0.0
+      },
+      "rule": "frozen verifier: topmost opaque painted layer in the hit stack"
+    },
+    {
+      "constraint": "v0-014",
+      "iteration": 0,
+      "reason": "supported relationship missing from the compiled graph",
+      "resolves_ambiguous_context": "c15",
+      "dom_paths": [
+        "body > :nth-child(2) > :nth-child(3) > :nth-child(2) > :nth-child(1)"
+      ],
+      "required_ratio": 4.5,
+      "observed_ratio_at_detection": 2.612635350491404,
+      "foreground_evidence": {
+        "role": "r021",
+        "computed_color": "rgb(239, 154, 154)",
+        "kind": "text",
+        "declaration_hints": []
+      },
+      "background_evidence": {
+        "role_or_hex": "r020",
+        "layers_bottom_to_top": [
+          "html",
+          "body",
+          "body > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(3)",
+          "body > :nth-child(2) > :nth-child(3) > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(3) > :nth-child(2) > :nth-child(1)"
+        ],
+        "black_overlay_alpha": 0.0
+      },
+      "rule": "frozen verifier: topmost opaque painted layer in the hit stack"
+    },
+    {
+      "constraint": "v0-015",
+      "iteration": 0,
+      "reason": "supported relationship missing from the compiled graph",
+      "resolves_ambiguous_context": "c16",
+      "dom_paths": [
+        "body > :nth-child(2) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(1)"
+      ],
+      "required_ratio": 4.5,
+      "observed_ratio_at_detection": 2.612635350491404,
+      "foreground_evidence": {
+        "role": "r022",
+        "computed_color": "rgb(239, 154, 154)",
+        "kind": "text",
+        "declaration_hints": []
+      },
+      "background_evidence": {
+        "role_or_hex": "r020",
+        "layers_bottom_to_top": [
+          "html",
+          "body",
+          "body > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(3)",
+          "body > :nth-child(2) > :nth-child(3) > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(3) > :nth-child(2) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(1)"
+        ],
+        "black_overlay_alpha": 0.0
+      },
+      "rule": "frozen verifier: topmost opaque painted layer in the hit stack"
+    },
+    {
+      "constraint": "v0-016",
+      "iteration": 0,
+      "reason": "supported relationship missing from the compiled graph",
+      "resolves_ambiguous_context": "c17",
+      "dom_paths": [
+        "body > :nth-child(2) > :nth-child(3) > :nth-child(3)"
+      ],
+      "required_ratio": 4.5,
+      "observed_ratio_at_detection": 3.993016942916421,
+      "foreground_evidence": {
+        "role": "r023",
+        "computed_color": "rgb(255, 205, 210)",
+        "kind": "text",
+        "declaration_hints": []
+      },
+      "background_evidence": {
+        "role_or_hex": "r020",
+        "layers_bottom_to_top": [
+          "html",
+          "body",
+          "body > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(3)",
+          "body > :nth-child(2) > :nth-child(3) > :nth-child(3)"
+        ],
+        "black_overlay_alpha": 0.0
+      },
+      "rule": "frozen verifier: topmost opaque painted layer in the hit stack"
+    },
+    {
+      "constraint": "v0-017",
+      "iteration": 0,
+      "reason": "supported relationship missing from the compiled graph",
+      "resolves_ambiguous_context": "c18",
+      "dom_paths": [
+        "body > :nth-child(2) > :nth-child(3) > :nth-child(4)"
+      ],
+      "required_ratio": 4.5,
+      "observed_ratio_at_detection": 3.6815154601299964,
+      "foreground_evidence": {
+        "role": "r025",
+        "computed_color": "rgb(122, 134, 154)",
+        "kind": "text",
+        "declaration_hints": [
+          [
+            ".tile .act",
+            "rgb(122, 134, 154)"
+          ]
+        ]
+      },
+      "background_evidence": {
+        "role_or_hex": "r024",
+        "layers_bottom_to_top": [
+          "html",
+          "body",
+          "body > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(3)",
+          "body > :nth-child(2) > :nth-child(3) > :nth-child(4)"
+        ],
+        "black_overlay_alpha": 0.0
+      },
+      "rule": "frozen verifier: topmost opaque painted layer in the hit stack"
+    },
+    {
+      "constraint": "v0-018",
+      "iteration": 0,
+      "reason": "supported relationship missing from the compiled graph",
+      "resolves_ambiguous_context": "c20",
+      "dom_paths": [
+        "body > :nth-child(2) > :nth-child(4) > :nth-child(1) > :nth-child(1)"
+      ],
+      "required_ratio": 3.0,
+      "observed_ratio_at_detection": 4.79875381341344,
+      "foreground_evidence": {
+        "role": "r005",
+        "computed_color": "rgb(255, 255, 255)",
+        "kind": "text",
+        "declaration_hints": []
+      },
+      "background_evidence": {
+        "role_or_hex": "r027",
+        "layers_bottom_to_top": [
+          "html",
+          "body",
+          "body > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(4)",
+          "body > :nth-child(2) > :nth-child(4) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(4) > :nth-child(1) > :nth-child(1)"
+        ],
+        "black_overlay_alpha": 0.0
+      },
+      "rule": "frozen verifier: topmost opaque painted layer in the hit stack"
+    },
+    {
+      "constraint": "v0-019",
+      "iteration": 0,
+      "reason": "supported relationship missing from the compiled graph",
+      "resolves_ambiguous_context": null,
+      "dom_paths": [
+        "body > :nth-child(2) > :nth-child(4) > :nth-child(1) > :nth-child(2)"
+      ],
+      "required_ratio": 3.0,
+      "observed_ratio_at_detection": 3.43917187651529,
+      "foreground_evidence": {
+        "role": "g000",
+        "computed_color": "rgb(253, 216, 53)",
+        "kind": "glyph",
+        "declaration_hints": []
+      },
+      "background_evidence": {
+        "role_or_hex": "r027",
+        "layers_bottom_to_top": [
+          "html",
+          "body",
+          "body > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(4)",
+          "body > :nth-child(2) > :nth-child(4) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(4) > :nth-child(1) > :nth-child(2)"
+        ],
+        "black_overlay_alpha": 0.0
+      },
+      "rule": "frozen verifier: topmost opaque painted layer in the hit stack"
+    },
+    {
+      "constraint": "v0-020",
+      "iteration": 0,
+      "reason": "supported relationship missing from the compiled graph",
+      "resolves_ambiguous_context": "c21",
+      "dom_paths": [
+        "body > :nth-child(2) > :nth-child(4) > :nth-child(2) > :nth-child(1)"
+      ],
+      "required_ratio": 4.5,
+      "observed_ratio_at_detection": 3.5488202865739686,
+      "foreground_evidence": {
+        "role": "r028",
+        "computed_color": "rgb(179, 229, 252)",
+        "kind": "text",
+        "declaration_hints": []
+      },
+      "background_evidence": {
+        "role_or_hex": "r027",
+        "layers_bottom_to_top": [
+          "html",
+          "body",
+          "body > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(4)",
+          "body > :nth-child(2) > :nth-child(4) > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(4) > :nth-child(2) > :nth-child(1)"
+        ],
+        "black_overlay_alpha": 0.0
+      },
+      "rule": "frozen verifier: topmost opaque painted layer in the hit stack"
+    },
+    {
+      "constraint": "v0-021",
+      "iteration": 0,
+      "reason": "supported relationship missing from the compiled graph",
+      "resolves_ambiguous_context": "c22",
+      "dom_paths": [
+        "body > :nth-child(2) > :nth-child(4) > :nth-child(2) > :nth-child(1) > :nth-child(1)"
+      ],
+      "required_ratio": 4.5,
+      "observed_ratio_at_detection": 3.5488202865739686,
+      "foreground_evidence": {
+        "role": "r029",
+        "computed_color": "rgb(179, 229, 252)",
+        "kind": "text",
+        "declaration_hints": []
+      },
+      "background_evidence": {
+        "role_or_hex": "r027",
+        "layers_bottom_to_top": [
+          "html",
+          "body",
+          "body > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(4)",
+          "body > :nth-child(2) > :nth-child(4) > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(4) > :nth-child(2) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(4) > :nth-child(2) > :nth-child(1) > :nth-child(1)"
+        ],
+        "black_overlay_alpha": 0.0
+      },
+      "rule": "frozen verifier: topmost opaque painted layer in the hit stack"
+    },
+    {
+      "constraint": "v0-022",
+      "iteration": 0,
+      "reason": "supported relationship missing from the compiled graph",
+      "resolves_ambiguous_context": "c23",
+      "dom_paths": [
+        "body > :nth-child(2) > :nth-child(4) > :nth-child(3)"
+      ],
+      "required_ratio": 4.5,
+      "observed_ratio_at_detection": 2.9092431990809557,
+      "foreground_evidence": {
+        "role": "r030",
+        "computed_color": "rgb(129, 212, 250)",
+        "kind": "text",
+        "declaration_hints": []
+      },
+      "background_evidence": {
+        "role_or_hex": "r027",
+        "layers_bottom_to_top": [
+          "html",
+          "body",
+          "body > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(4)",
+          "body > :nth-child(2) > :nth-child(4) > :nth-child(3)"
+        ],
+        "black_overlay_alpha": 0.0
+      },
+      "rule": "frozen verifier: topmost opaque painted layer in the hit stack"
+    },
+    {
+      "constraint": "v0-023",
+      "iteration": 0,
+      "reason": "supported relationship missing from the compiled graph",
+      "resolves_ambiguous_context": "c24",
+      "dom_paths": [
+        "body > :nth-child(2) > :nth-child(4) > :nth-child(4)"
+      ],
+      "required_ratio": 4.5,
+      "observed_ratio_at_detection": 3.6815154601299964,
+      "foreground_evidence": {
+        "role": "r032",
+        "computed_color": "rgb(122, 134, 154)",
+        "kind": "text",
+        "declaration_hints": [
+          [
+            ".tile .act",
+            "rgb(122, 134, 154)"
+          ]
+        ]
+      },
+      "background_evidence": {
+        "role_or_hex": "r031",
+        "layers_bottom_to_top": [
+          "html",
+          "body",
+          "body > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(4)",
+          "body > :nth-child(2) > :nth-child(4) > :nth-child(4)"
+        ],
+        "black_overlay_alpha": 0.0
+      },
+      "rule": "frozen verifier: topmost opaque painted layer in the hit stack"
+    }
+  ],
+  "review": null,
+  "history": [
+    {
+      "iteration": 1,
+      "constraints_before": 32,
+      "solver": "OPTIMAL",
+      "certified": true,
+      "solve_s": 0.8305257920001168,
+      "detected_violations": 0,
+      "supported_contexts": 28,
+      "unsupported_contexts": 1,
+      "wall_s": 3.9178824160044314,
+      "added": 0
+    }
+  ]
+}

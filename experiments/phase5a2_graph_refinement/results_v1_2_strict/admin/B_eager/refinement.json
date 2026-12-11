@@ -1,0 +1,362 @@
+{
+  "mode": "eager",
+  "condition": "automatic",
+  "history": [
+    {
+      "iteration": 1,
+      "constraints_before": 70,
+      "solver": "INFEASIBLE",
+      "certified": false,
+      "solve_s": 0.008650041010696441
+    }
+  ],
+  "added_constraints": [
+    {
+      "constraint": "v0-000",
+      "iteration": 0,
+      "reason": "supported relationship missing from the compiled graph",
+      "resolves_ambiguous_context": "c16",
+      "dom_paths": [
+        "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1)"
+      ],
+      "required_ratio": 4.5,
+      "observed_ratio_at_detection": 4.500782787406787,
+      "foreground_evidence": {
+        "role": "r018",
+        "computed_color": "rgb(255, 255, 255)",
+        "kind": "text",
+        "declaration_hints": [
+          [
+            ".card-body",
+            "var(--bs-card-color)"
+          ]
+        ]
+      },
+      "background_evidence": {
+        "role_or_hex": "r017",
+        "layers_bottom_to_top": [
+          "html",
+          "body",
+          "body > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1)"
+        ],
+        "black_overlay_alpha": 0.0
+      },
+      "rule": "frozen verifier: topmost opaque painted layer in the hit stack"
+    },
+    {
+      "constraint": "v0-001",
+      "iteration": 0,
+      "reason": "supported relationship missing from the compiled graph",
+      "resolves_ambiguous_context": "c18",
+      "dom_paths": [
+        "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(1)"
+      ],
+      "required_ratio": 4.5,
+      "observed_ratio_at_detection": 1.6300483126171652,
+      "foreground_evidence": {
+        "role": "r022",
+        "computed_color": "rgb(255, 255, 255)",
+        "kind": "text",
+        "declaration_hints": [
+          [
+            ".card-body",
+            "var(--bs-card-color)"
+          ]
+        ]
+      },
+      "background_evidence": {
+        "role_or_hex": "r021",
+        "layers_bottom_to_top": [
+          "html",
+          "body",
+          "body > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(1)"
+        ],
+        "black_overlay_alpha": 0.0
+      },
+      "rule": "frozen verifier: topmost opaque painted layer in the hit stack"
+    },
+    {
+      "constraint": "v0-002",
+      "iteration": 0,
+      "reason": "supported relationship missing from the compiled graph",
+      "resolves_ambiguous_context": "c20",
+      "dom_paths": [
+        "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(3) > :nth-child(1) > :nth-child(1)"
+      ],
+      "required_ratio": 4.5,
+      "observed_ratio_at_detection": 4.530800584587276,
+      "foreground_evidence": {
+        "role": "r025",
+        "computed_color": "rgb(255, 255, 255)",
+        "kind": "text",
+        "declaration_hints": [
+          [
+            ".card-body",
+            "var(--bs-card-color)"
+          ]
+        ]
+      },
+      "background_evidence": {
+        "role_or_hex": "r024",
+        "layers_bottom_to_top": [
+          "html",
+          "body",
+          "body > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(3)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(3) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(3) > :nth-child(1) > :nth-child(1)"
+        ],
+        "black_overlay_alpha": 0.0
+      },
+      "rule": "frozen verifier: topmost opaque painted layer in the hit stack"
+    },
+    {
+      "constraint": "v0-003",
+      "iteration": 0,
+      "reason": "supported relationship missing from the compiled graph",
+      "resolves_ambiguous_context": "c22",
+      "dom_paths": [
+        "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(4) > :nth-child(1) > :nth-child(1)"
+      ],
+      "required_ratio": 4.5,
+      "observed_ratio_at_detection": 4.527516759217673,
+      "foreground_evidence": {
+        "role": "r028",
+        "computed_color": "rgb(255, 255, 255)",
+        "kind": "text",
+        "declaration_hints": [
+          [
+            ".card-body",
+            "var(--bs-card-color)"
+          ]
+        ]
+      },
+      "background_evidence": {
+        "role_or_hex": "r027",
+        "layers_bottom_to_top": [
+          "html",
+          "body",
+          "body > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(4)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(4) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(4) > :nth-child(1) > :nth-child(1)"
+        ],
+        "black_overlay_alpha": 0.0
+      },
+      "rule": "frozen verifier: topmost opaque painted layer in the hit stack"
+    }
+  ],
+  "initial_graph_contexts_supported": 66,
+  "status": "INFEASIBLE",
+  "palette": null,
+  "objectives": null,
+  "initial_detected_violations": [
+    {
+      "path": "body > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+      "ratio": 2.2749066117029697,
+      "threshold": 4.5
+    },
+    {
+      "path": "body > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(3)",
+      "ratio": 2.2749066117029697,
+      "threshold": 4.5
+    },
+    {
+      "path": "body > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(8)",
+      "ratio": 2.2749066117029697,
+      "threshold": 4.5
+    },
+    {
+      "path": "body > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(2)",
+      "ratio": 4.195191694750434,
+      "threshold": 4.5
+    },
+    {
+      "path": "body > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+      "ratio": 4.195191694750434,
+      "threshold": 4.5
+    },
+    {
+      "path": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+      "ratio": 1.6300483126171652,
+      "threshold": 4.5
+    },
+    {
+      "path": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+      "ratio": 1.7360379080827808,
+      "threshold": 4.5
+    }
+  ],
+  "initial_observations": {
+    "supported": 67,
+    "unsupported": 1
+  },
+  "preserved_constraints_still_present": true,
+  "unsupported_contexts": [
+    {
+      "reason": "background image at or above the backing paint",
+      "count": 1,
+      "example_paths": [
+        "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(5) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1)"
+      ]
+    },
+    {
+      "reason": "image, canvas, video or SVG interior is not inspected",
+      "count": 1,
+      "example_paths": [
+        "body > :nth-child(1) > :nth-child(2)"
+      ]
+    },
+    {
+      "reason": "image, canvas, video or SVG interior is not inspected",
+      "count": 1,
+      "example_paths": [
+        "body > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2)"
+      ]
+    },
+    {
+      "reason": "image, canvas, video or SVG interior is not inspected",
+      "count": 1,
+      "example_paths": [
+        "body > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1)"
+      ]
+    },
+    {
+      "reason": "image, canvas, video or SVG interior is not inspected",
+      "count": 1,
+      "example_paths": [
+        "body > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)"
+      ]
+    },
+    {
+      "reason": "image, canvas, video or SVG interior is not inspected",
+      "count": 1,
+      "example_paths": [
+        "body > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1)"
+      ]
+    },
+    {
+      "reason": "image, canvas, video or SVG interior is not inspected",
+      "count": 1,
+      "example_paths": [
+        "body > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(2)"
+      ]
+    },
+    {
+      "reason": "image, canvas, video or SVG interior is not inspected",
+      "count": 1,
+      "example_paths": [
+        "body > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(6) > :nth-child(1)"
+      ]
+    },
+    {
+      "reason": "image, canvas, video or SVG interior is not inspected",
+      "count": 1,
+      "example_paths": [
+        "body > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(6) > :nth-child(2)"
+      ]
+    },
+    {
+      "reason": "image, canvas, video or SVG interior is not inspected",
+      "count": 1,
+      "example_paths": [
+        "body > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(9) > :nth-child(1)"
+      ]
+    },
+    {
+      "reason": "image, canvas, video or SVG interior is not inspected",
+      "count": 1,
+      "example_paths": [
+        "body > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(10) > :nth-child(1)"
+      ]
+    },
+    {
+      "reason": "image, canvas, video or SVG interior is not inspected",
+      "count": 1,
+      "example_paths": [
+        "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(2)"
+      ]
+    },
+    {
+      "reason": "image, canvas, video or SVG interior is not inspected",
+      "count": 1,
+      "example_paths": [
+        "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(2)"
+      ]
+    },
+    {
+      "reason": "image, canvas, video or SVG interior is not inspected",
+      "count": 1,
+      "example_paths": [
+        "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(2)"
+      ]
+    },
+    {
+      "reason": "image, canvas, video or SVG interior is not inspected",
+      "count": 1,
+      "example_paths": [
+        "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(4) > :nth-child(1) > :nth-child(2) > :nth-child(2)"
+      ]
+    },
+    {
+      "reason": "image, canvas, video or SVG interior is not inspected",
+      "count": 1,
+      "example_paths": [
+        "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1) > :nth-child(1)"
+      ]
+    },
+    {
+      "reason": "image, canvas, video or SVG interior is not inspected",
+      "count": 1,
+      "example_paths": [
+        "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(2)"
+      ]
+    },
+    {
+      "reason": "image, canvas, video or SVG interior is not inspected",
+      "count": 1,
+      "example_paths": [
+        "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(2) > :nth-child(1) > :nth-child(1)"
+      ]
+    },
+    {
+      "reason": "image, canvas, video or SVG interior is not inspected",
+      "count": 1,
+      "example_paths": [
+        "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(2)"
+      ]
+    },
+    {
+      "reason": "image, canvas, video or SVG interior is not inspected",
+      "count": 1,
+      "example_paths": [
+        "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(5) > :nth-child(1)"
+      ]
+    }
+  ],
+  "iterations": 1,
+  "added_constraint_count": 4,
+  "wall_s": 2.254837457992835
+}

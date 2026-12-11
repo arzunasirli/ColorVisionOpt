@@ -1,0 +1,117 @@
+{
+ "contexts": [
+  {
+   "id": "title-success",
+   "selector": ".tile.status-success .who",
+   "background": ".tile.status-success",
+   "threshold": 3.0,
+   "pseudo": null
+  },
+  {
+   "id": "meta-success",
+   "selector": ".tile.status-success .meta span",
+   "background": ".tile.status-success",
+   "threshold": 4.5,
+   "pseudo": null
+  },
+  {
+   "id": "link-success",
+   "selector": ".tile.status-success .tile-link",
+   "background": ".tile.status-success",
+   "threshold": 4.5,
+   "pseudo": null
+  },
+  {
+   "id": "star-success",
+   "selector": ".tile.status-success .star",
+   "background": ".tile.status-success",
+   "threshold": 3.0,
+   "pseudo": "::before"
+  },
+  {
+   "id": "title-warning",
+   "selector": ".tile.status-warning .who",
+   "background": ".tile.status-warning",
+   "threshold": 3.0,
+   "pseudo": null
+  },
+  {
+   "id": "meta-warning",
+   "selector": ".tile.status-warning .meta span",
+   "background": ".tile.status-warning",
+   "threshold": 4.5,
+   "pseudo": null
+  },
+  {
+   "id": "link-warning",
+   "selector": ".tile.status-warning .tile-link",
+   "background": ".tile.status-warning",
+   "threshold": 4.5,
+   "pseudo": null
+  },
+  {
+   "id": "star-warning",
+   "selector": ".tile.status-warning .star",
+   "background": ".tile.status-warning",
+   "threshold": 3.0,
+   "pseudo": "::before"
+  },
+  {
+   "id": "title-danger",
+   "selector": ".tile.status-danger .who",
+   "background": ".tile.status-danger",
+   "threshold": 3.0,
+   "pseudo": null
+  },
+  {
+   "id": "meta-danger",
+   "selector": ".tile.status-danger .meta span",
+   "background": ".tile.status-danger",
+   "threshold": 4.5,
+   "pseudo": null
+  },
+  {
+   "id": "link-danger",
+   "selector": ".tile.status-danger .tile-link",
+   "background": ".tile.status-danger",
+   "threshold": 4.5,
+   "pseudo": null
+  },
+  {
+   "id": "star-danger",
+   "selector": ".tile.status-danger .star",
+   "background": ".tile.status-danger",
+   "threshold": 3.0,
+   "pseudo": "::before"
+  },
+  {
+   "id": "title-info",
+   "selector": ".tile.status-info .who",
+   "background": ".tile.status-info",
+   "threshold": 3.0,
+   "pseudo": null
+  },
+  {
+   "id": "meta-info",
+   "selector": ".tile.status-info .meta span",
+   "background": ".tile.status-info",
+   "threshold": 4.5,
+   "pseudo": null
+  },
+  {
+   "id": "link-info",
+   "selector": ".tile.status-info .tile-link",
+   "background": ".tile.status-info",
+   "threshold": 4.5,
+   "pseudo": null
+  },
+  {
+   "id": "star-info",
+   "selector": ".tile.status-info .star",
+   "background": ".tile.status-info",
+   "threshold": 3.0,
+   "pseudo": "::before"
+  }
+ ],
+ "note": "hand-authored held-out expectations for the unseen fixture; never read by the refinement loop Revision: title thresholds corrected from 4.5 to 3.0 (20 px bold is WCAG large text) after the v1.0 run exposed the authoring error."
+}

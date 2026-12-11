@@ -1,0 +1,2684 @@
+{
+  "config": {
+    "roles": {
+      "r012": {
+        "selector": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(5) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(6) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(8) > :nth-child(1)",
+        "property": "background-color",
+        "policy_proxy": "background",
+        "extra_properties": []
+      },
+      "r013": {
+        "selector": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(3) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+        "property": "color",
+        "policy_proxy": "background",
+        "extra_properties": []
+      },
+      "r014": {
+        "selector": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+        "property": "color",
+        "policy_proxy": "background",
+        "extra_properties": []
+      },
+      "r015": {
+        "selector": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+        "property": "color",
+        "policy_proxy": "background",
+        "extra_properties": []
+      },
+      "r016": {
+        "selector": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(5) > :nth-child(1) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(1)",
+        "property": "background-color",
+        "policy_proxy": "background",
+        "extra_properties": []
+      },
+      "r017": {
+        "selector": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(5) > :nth-child(1) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(1)",
+        "property": "color",
+        "policy_proxy": "background",
+        "extra_properties": []
+      },
+      "r018": {
+        "selector": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(3), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2)",
+        "property": "color",
+        "policy_proxy": "background",
+        "extra_properties": []
+      }
+    },
+    "contexts": [
+      {
+        "id": "c8",
+        "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+        "foreground": "r013",
+        "background": "r012",
+        "minimum_ratio": 4.5,
+        "foreground_alpha": 1.0,
+        "black_overlay_alpha": 0.0,
+        "confidence": "supported",
+        "flags": []
+      },
+      {
+        "id": "c9",
+        "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+        "foreground": "r014",
+        "background": "r012",
+        "minimum_ratio": 3.0,
+        "foreground_alpha": 1.0,
+        "black_overlay_alpha": 0.0,
+        "confidence": "supported",
+        "flags": []
+      },
+      {
+        "id": "c10",
+        "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+        "foreground": "r015",
+        "background": "r012",
+        "minimum_ratio": 4.5,
+        "foreground_alpha": 1.0,
+        "black_overlay_alpha": 0.0,
+        "confidence": "supported",
+        "flags": []
+      },
+      {
+        "id": "c11",
+        "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+        "foreground": "r017",
+        "background": "r016",
+        "minimum_ratio": 4.5,
+        "foreground_alpha": 1.0,
+        "black_overlay_alpha": 0.0,
+        "confidence": "supported",
+        "flags": []
+      },
+      {
+        "id": "c12",
+        "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1)",
+        "foreground": "r013",
+        "background": "r012",
+        "minimum_ratio": 4.5,
+        "foreground_alpha": 1.0,
+        "black_overlay_alpha": 0.0,
+        "confidence": "supported",
+        "flags": []
+      },
+      {
+        "id": "c13",
+        "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+        "foreground": "r014",
+        "background": "r012",
+        "minimum_ratio": 3.0,
+        "foreground_alpha": 1.0,
+        "black_overlay_alpha": 0.0,
+        "confidence": "supported",
+        "flags": []
+      },
+      {
+        "id": "c14",
+        "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(3)",
+        "foreground": "r018",
+        "background": "r012",
+        "minimum_ratio": 4.5,
+        "foreground_alpha": 1.0,
+        "black_overlay_alpha": 0.0,
+        "confidence": "supported",
+        "flags": []
+      },
+      {
+        "id": "c15",
+        "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1)",
+        "foreground": "r015",
+        "background": "r012",
+        "minimum_ratio": 4.5,
+        "foreground_alpha": 1.0,
+        "black_overlay_alpha": 0.0,
+        "confidence": "supported",
+        "flags": []
+      },
+      {
+        "id": "c16",
+        "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+        "foreground": "r017",
+        "background": "r016",
+        "minimum_ratio": 4.5,
+        "foreground_alpha": 1.0,
+        "black_overlay_alpha": 0.0,
+        "confidence": "supported",
+        "flags": []
+      },
+      {
+        "id": "c17",
+        "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(3) > :nth-child(1)",
+        "foreground": "r013",
+        "background": "r012",
+        "minimum_ratio": 4.5,
+        "foreground_alpha": 1.0,
+        "black_overlay_alpha": 0.0,
+        "confidence": "supported",
+        "flags": []
+      },
+      {
+        "id": "c18",
+        "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+        "foreground": "r014",
+        "background": "r012",
+        "minimum_ratio": 3.0,
+        "foreground_alpha": 1.0,
+        "black_overlay_alpha": 0.0,
+        "confidence": "supported",
+        "flags": []
+      },
+      {
+        "id": "c19",
+        "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2)",
+        "foreground": "r018",
+        "background": "r012",
+        "minimum_ratio": 4.5,
+        "foreground_alpha": 1.0,
+        "black_overlay_alpha": 0.0,
+        "confidence": "supported",
+        "flags": []
+      },
+      {
+        "id": "c20",
+        "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1)",
+        "foreground": "r015",
+        "background": "r012",
+        "minimum_ratio": 4.5,
+        "foreground_alpha": 1.0,
+        "black_overlay_alpha": 0.0,
+        "confidence": "supported",
+        "flags": []
+      },
+      {
+        "id": "c21",
+        "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+        "foreground": "r013",
+        "background": "r012",
+        "minimum_ratio": 4.5,
+        "foreground_alpha": 1.0,
+        "black_overlay_alpha": 0.0,
+        "confidence": "supported",
+        "flags": []
+      },
+      {
+        "id": "c22",
+        "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+        "foreground": "r014",
+        "background": "r012",
+        "minimum_ratio": 3.0,
+        "foreground_alpha": 1.0,
+        "black_overlay_alpha": 0.0,
+        "confidence": "supported",
+        "flags": []
+      },
+      {
+        "id": "c23",
+        "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+        "foreground": "r015",
+        "background": "r012",
+        "minimum_ratio": 4.5,
+        "foreground_alpha": 1.0,
+        "black_overlay_alpha": 0.0,
+        "confidence": "supported",
+        "flags": []
+      },
+      {
+        "id": "c24",
+        "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(5) > :nth-child(1) > :nth-child(1)",
+        "foreground": "r017",
+        "background": "r016",
+        "minimum_ratio": 4.5,
+        "foreground_alpha": 1.0,
+        "black_overlay_alpha": 0.0,
+        "confidence": "supported",
+        "flags": []
+      },
+      {
+        "id": "c25",
+        "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(1)",
+        "foreground": "r017",
+        "background": "r016",
+        "minimum_ratio": 4.5,
+        "foreground_alpha": 1.0,
+        "black_overlay_alpha": 0.0,
+        "confidence": "supported",
+        "flags": []
+      }
+    ],
+    "edges": [
+      [
+        "r012",
+        "r016",
+        false
+      ]
+    ],
+    "quarantined": []
+  },
+  "solver": {
+    "description": "Phase 4D: ordinal separation, weighted delta E00 and historical Nexus One power",
+    "roles": {
+      "r012": [
+        "c00",
+        "c01",
+        "c02",
+        "c03",
+        "c04",
+        "c05",
+        "c06",
+        "c07"
+      ],
+      "r013": [
+        "c00",
+        "c01",
+        "c02",
+        "c03",
+        "c04",
+        "c05",
+        "c06",
+        "c07"
+      ],
+      "r014": [
+        "c00",
+        "c01",
+        "c02",
+        "c03",
+        "c04",
+        "c05",
+        "c06",
+        "c07"
+      ],
+      "r015": [
+        "c00",
+        "c01",
+        "c02",
+        "c03",
+        "c04",
+        "c05",
+        "c06",
+        "c07"
+      ],
+      "r016": [
+        "c00",
+        "c01",
+        "c02",
+        "c03",
+        "c04",
+        "c05",
+        "c06",
+        "c07"
+      ],
+      "r017": [
+        "c00",
+        "c01",
+        "c02",
+        "c03",
+        "c04",
+        "c05",
+        "c06",
+        "c07"
+      ],
+      "r018": [
+        "c00",
+        "c01",
+        "c02",
+        "c03",
+        "c04",
+        "c05",
+        "c06",
+        "c07"
+      ]
+    },
+    "edges": [
+      {
+        "roles": [
+          "r012",
+          "r016"
+        ],
+        "separation": {
+          "c00": {
+            "c00": 59,
+            "c01": 61,
+            "c02": 58,
+            "c03": 50,
+            "c04": 40,
+            "c05": 30,
+            "c06": 20,
+            "c07": 0
+          },
+          "c01": {
+            "c00": 10,
+            "c01": 0,
+            "c02": 12,
+            "c03": 26,
+            "c04": 37,
+            "c05": 47,
+            "c06": 55,
+            "c07": 61
+          },
+          "c02": {
+            "c00": 2,
+            "c01": 11,
+            "c02": 1,
+            "c03": 17,
+            "c04": 31,
+            "c05": 41,
+            "c06": 51,
+            "c07": 57
+          },
+          "c03": {
+            "c00": 16,
+            "c01": 25,
+            "c02": 15,
+            "c03": 5,
+            "c04": 21,
+            "c05": 34,
+            "c06": 44,
+            "c07": 49
+          },
+          "c04": {
+            "c00": 33,
+            "c01": 38,
+            "c02": 32,
+            "c03": 22,
+            "c04": 9,
+            "c05": 19,
+            "c06": 27,
+            "c07": 39
+          },
+          "c05": {
+            "c00": 43,
+            "c01": 48,
+            "c02": 42,
+            "c03": 35,
+            "c04": 23,
+            "c05": 6,
+            "c06": 13,
+            "c07": 28
+          },
+          "c06": {
+            "c00": 53,
+            "c01": 56,
+            "c02": 52,
+            "c03": 45,
+            "c04": 29,
+            "c05": 14,
+            "c06": 4,
+            "c07": 18
+          },
+          "c07": {
+            "c00": 7,
+            "c01": 3,
+            "c02": 8,
+            "c03": 24,
+            "c04": 36,
+            "c05": 46,
+            "c06": 54,
+            "c07": 60
+          }
+        }
+      }
+    ],
+    "conflicts": [
+      [
+        [
+          "r012",
+          "c00"
+        ],
+        [
+          "r013",
+          "c05"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c00"
+        ],
+        [
+          "r013",
+          "c06"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c00"
+        ],
+        [
+          "r013",
+          "c07"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c00"
+        ],
+        [
+          "r014",
+          "c05"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c00"
+        ],
+        [
+          "r014",
+          "c06"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c00"
+        ],
+        [
+          "r014",
+          "c07"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c00"
+        ],
+        [
+          "r015",
+          "c05"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c00"
+        ],
+        [
+          "r015",
+          "c06"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c00"
+        ],
+        [
+          "r015",
+          "c07"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c00"
+        ],
+        [
+          "r018",
+          "c05"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c00"
+        ],
+        [
+          "r018",
+          "c06"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c00"
+        ],
+        [
+          "r018",
+          "c07"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c01"
+        ],
+        [
+          "r013",
+          "c00"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c01"
+        ],
+        [
+          "r013",
+          "c01"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c01"
+        ],
+        [
+          "r013",
+          "c02"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c01"
+        ],
+        [
+          "r013",
+          "c03"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c01"
+        ],
+        [
+          "r013",
+          "c04"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c01"
+        ],
+        [
+          "r014",
+          "c00"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c01"
+        ],
+        [
+          "r014",
+          "c01"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c01"
+        ],
+        [
+          "r014",
+          "c02"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c01"
+        ],
+        [
+          "r014",
+          "c03"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c01"
+        ],
+        [
+          "r015",
+          "c00"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c01"
+        ],
+        [
+          "r015",
+          "c01"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c01"
+        ],
+        [
+          "r015",
+          "c02"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c01"
+        ],
+        [
+          "r015",
+          "c03"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c01"
+        ],
+        [
+          "r015",
+          "c04"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c01"
+        ],
+        [
+          "r018",
+          "c00"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c01"
+        ],
+        [
+          "r018",
+          "c01"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c01"
+        ],
+        [
+          "r018",
+          "c02"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c01"
+        ],
+        [
+          "r018",
+          "c03"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c01"
+        ],
+        [
+          "r018",
+          "c04"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c02"
+        ],
+        [
+          "r013",
+          "c00"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c02"
+        ],
+        [
+          "r013",
+          "c01"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c02"
+        ],
+        [
+          "r013",
+          "c02"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c02"
+        ],
+        [
+          "r013",
+          "c03"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c02"
+        ],
+        [
+          "r013",
+          "c04"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c02"
+        ],
+        [
+          "r014",
+          "c00"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c02"
+        ],
+        [
+          "r014",
+          "c01"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c02"
+        ],
+        [
+          "r014",
+          "c02"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c02"
+        ],
+        [
+          "r014",
+          "c03"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c02"
+        ],
+        [
+          "r015",
+          "c00"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c02"
+        ],
+        [
+          "r015",
+          "c01"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c02"
+        ],
+        [
+          "r015",
+          "c02"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c02"
+        ],
+        [
+          "r015",
+          "c03"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c02"
+        ],
+        [
+          "r015",
+          "c04"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c02"
+        ],
+        [
+          "r018",
+          "c00"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c02"
+        ],
+        [
+          "r018",
+          "c01"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c02"
+        ],
+        [
+          "r018",
+          "c02"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c02"
+        ],
+        [
+          "r018",
+          "c03"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c02"
+        ],
+        [
+          "r018",
+          "c04"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c03"
+        ],
+        [
+          "r013",
+          "c00"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c03"
+        ],
+        [
+          "r013",
+          "c01"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c03"
+        ],
+        [
+          "r013",
+          "c02"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c03"
+        ],
+        [
+          "r013",
+          "c03"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c03"
+        ],
+        [
+          "r013",
+          "c04"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c03"
+        ],
+        [
+          "r013",
+          "c05"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c03"
+        ],
+        [
+          "r014",
+          "c00"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c03"
+        ],
+        [
+          "r014",
+          "c01"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c03"
+        ],
+        [
+          "r014",
+          "c02"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c03"
+        ],
+        [
+          "r014",
+          "c03"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c03"
+        ],
+        [
+          "r014",
+          "c04"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c03"
+        ],
+        [
+          "r014",
+          "c05"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c03"
+        ],
+        [
+          "r015",
+          "c00"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c03"
+        ],
+        [
+          "r015",
+          "c01"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c03"
+        ],
+        [
+          "r015",
+          "c02"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c03"
+        ],
+        [
+          "r015",
+          "c03"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c03"
+        ],
+        [
+          "r015",
+          "c04"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c03"
+        ],
+        [
+          "r015",
+          "c05"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c03"
+        ],
+        [
+          "r018",
+          "c00"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c03"
+        ],
+        [
+          "r018",
+          "c01"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c03"
+        ],
+        [
+          "r018",
+          "c02"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c03"
+        ],
+        [
+          "r018",
+          "c03"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c03"
+        ],
+        [
+          "r018",
+          "c04"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c03"
+        ],
+        [
+          "r018",
+          "c05"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c04"
+        ],
+        [
+          "r013",
+          "c00"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c04"
+        ],
+        [
+          "r013",
+          "c01"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c04"
+        ],
+        [
+          "r013",
+          "c02"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c04"
+        ],
+        [
+          "r013",
+          "c03"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c04"
+        ],
+        [
+          "r013",
+          "c04"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c04"
+        ],
+        [
+          "r013",
+          "c05"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c04"
+        ],
+        [
+          "r013",
+          "c06"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c04"
+        ],
+        [
+          "r014",
+          "c03"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c04"
+        ],
+        [
+          "r014",
+          "c04"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c04"
+        ],
+        [
+          "r014",
+          "c05"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c04"
+        ],
+        [
+          "r014",
+          "c06"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c04"
+        ],
+        [
+          "r015",
+          "c00"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c04"
+        ],
+        [
+          "r015",
+          "c01"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c04"
+        ],
+        [
+          "r015",
+          "c02"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c04"
+        ],
+        [
+          "r015",
+          "c03"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c04"
+        ],
+        [
+          "r015",
+          "c04"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c04"
+        ],
+        [
+          "r015",
+          "c05"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c04"
+        ],
+        [
+          "r015",
+          "c06"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c04"
+        ],
+        [
+          "r018",
+          "c00"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c04"
+        ],
+        [
+          "r018",
+          "c01"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c04"
+        ],
+        [
+          "r018",
+          "c02"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c04"
+        ],
+        [
+          "r018",
+          "c03"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c04"
+        ],
+        [
+          "r018",
+          "c04"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c04"
+        ],
+        [
+          "r018",
+          "c05"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c04"
+        ],
+        [
+          "r018",
+          "c06"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c05"
+        ],
+        [
+          "r013",
+          "c03"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c05"
+        ],
+        [
+          "r013",
+          "c04"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c05"
+        ],
+        [
+          "r013",
+          "c05"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c05"
+        ],
+        [
+          "r013",
+          "c06"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c05"
+        ],
+        [
+          "r013",
+          "c07"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c05"
+        ],
+        [
+          "r014",
+          "c04"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c05"
+        ],
+        [
+          "r014",
+          "c05"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c05"
+        ],
+        [
+          "r014",
+          "c06"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c05"
+        ],
+        [
+          "r014",
+          "c07"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c05"
+        ],
+        [
+          "r015",
+          "c03"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c05"
+        ],
+        [
+          "r015",
+          "c04"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c05"
+        ],
+        [
+          "r015",
+          "c05"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c05"
+        ],
+        [
+          "r015",
+          "c06"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c05"
+        ],
+        [
+          "r015",
+          "c07"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c05"
+        ],
+        [
+          "r018",
+          "c00"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c05"
+        ],
+        [
+          "r018",
+          "c03"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c05"
+        ],
+        [
+          "r018",
+          "c04"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c05"
+        ],
+        [
+          "r018",
+          "c05"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c05"
+        ],
+        [
+          "r018",
+          "c06"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c05"
+        ],
+        [
+          "r018",
+          "c07"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c06"
+        ],
+        [
+          "r013",
+          "c04"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c06"
+        ],
+        [
+          "r013",
+          "c05"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c06"
+        ],
+        [
+          "r013",
+          "c06"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c06"
+        ],
+        [
+          "r013",
+          "c07"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c06"
+        ],
+        [
+          "r014",
+          "c04"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c06"
+        ],
+        [
+          "r014",
+          "c05"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c06"
+        ],
+        [
+          "r014",
+          "c06"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c06"
+        ],
+        [
+          "r014",
+          "c07"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c06"
+        ],
+        [
+          "r015",
+          "c04"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c06"
+        ],
+        [
+          "r015",
+          "c05"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c06"
+        ],
+        [
+          "r015",
+          "c06"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c06"
+        ],
+        [
+          "r015",
+          "c07"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c06"
+        ],
+        [
+          "r018",
+          "c00"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c06"
+        ],
+        [
+          "r018",
+          "c04"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c06"
+        ],
+        [
+          "r018",
+          "c05"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c06"
+        ],
+        [
+          "r018",
+          "c06"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c06"
+        ],
+        [
+          "r018",
+          "c07"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c07"
+        ],
+        [
+          "r013",
+          "c00"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c07"
+        ],
+        [
+          "r013",
+          "c01"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c07"
+        ],
+        [
+          "r013",
+          "c02"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c07"
+        ],
+        [
+          "r013",
+          "c03"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c07"
+        ],
+        [
+          "r013",
+          "c04"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c07"
+        ],
+        [
+          "r014",
+          "c00"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c07"
+        ],
+        [
+          "r014",
+          "c01"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c07"
+        ],
+        [
+          "r014",
+          "c02"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c07"
+        ],
+        [
+          "r014",
+          "c03"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c07"
+        ],
+        [
+          "r015",
+          "c00"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c07"
+        ],
+        [
+          "r015",
+          "c01"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c07"
+        ],
+        [
+          "r015",
+          "c02"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c07"
+        ],
+        [
+          "r015",
+          "c03"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c07"
+        ],
+        [
+          "r015",
+          "c04"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c07"
+        ],
+        [
+          "r018",
+          "c00"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c07"
+        ],
+        [
+          "r018",
+          "c01"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c07"
+        ],
+        [
+          "r018",
+          "c02"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c07"
+        ],
+        [
+          "r018",
+          "c03"
+        ]
+      ],
+      [
+        [
+          "r012",
+          "c07"
+        ],
+        [
+          "r018",
+          "c04"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c00"
+        ],
+        [
+          "r017",
+          "c01"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c00"
+        ],
+        [
+          "r017",
+          "c02"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c00"
+        ],
+        [
+          "r017",
+          "c03"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c00"
+        ],
+        [
+          "r017",
+          "c04"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c00"
+        ],
+        [
+          "r017",
+          "c07"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c01"
+        ],
+        [
+          "r017",
+          "c01"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c01"
+        ],
+        [
+          "r017",
+          "c02"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c01"
+        ],
+        [
+          "r017",
+          "c03"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c01"
+        ],
+        [
+          "r017",
+          "c04"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c01"
+        ],
+        [
+          "r017",
+          "c07"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c02"
+        ],
+        [
+          "r017",
+          "c01"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c02"
+        ],
+        [
+          "r017",
+          "c02"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c02"
+        ],
+        [
+          "r017",
+          "c03"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c02"
+        ],
+        [
+          "r017",
+          "c04"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c02"
+        ],
+        [
+          "r017",
+          "c07"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c03"
+        ],
+        [
+          "r017",
+          "c01"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c03"
+        ],
+        [
+          "r017",
+          "c02"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c03"
+        ],
+        [
+          "r017",
+          "c03"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c03"
+        ],
+        [
+          "r017",
+          "c04"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c03"
+        ],
+        [
+          "r017",
+          "c05"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c03"
+        ],
+        [
+          "r017",
+          "c07"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c04"
+        ],
+        [
+          "r017",
+          "c01"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c04"
+        ],
+        [
+          "r017",
+          "c02"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c04"
+        ],
+        [
+          "r017",
+          "c03"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c04"
+        ],
+        [
+          "r017",
+          "c04"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c04"
+        ],
+        [
+          "r017",
+          "c05"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c04"
+        ],
+        [
+          "r017",
+          "c06"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c04"
+        ],
+        [
+          "r017",
+          "c07"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c05"
+        ],
+        [
+          "r017",
+          "c00"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c05"
+        ],
+        [
+          "r017",
+          "c03"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c05"
+        ],
+        [
+          "r017",
+          "c04"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c05"
+        ],
+        [
+          "r017",
+          "c05"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c05"
+        ],
+        [
+          "r017",
+          "c06"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c06"
+        ],
+        [
+          "r017",
+          "c00"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c06"
+        ],
+        [
+          "r017",
+          "c04"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c06"
+        ],
+        [
+          "r017",
+          "c05"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c06"
+        ],
+        [
+          "r017",
+          "c06"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c07"
+        ],
+        [
+          "r017",
+          "c00"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c07"
+        ],
+        [
+          "r017",
+          "c05"
+        ]
+      ],
+      [
+        [
+          "r016",
+          "c07"
+        ],
+        [
+          "r017",
+          "c06"
+        ]
+      ]
+    ],
+    "fidelity": {
+      "r012": {
+        "c00": 0,
+        "c01": 14285714,
+        "c02": 11039048,
+        "c03": 7837797,
+        "c04": 5426747,
+        "c05": 3575322,
+        "c06": 2053718,
+        "c07": 13026786
+      },
+      "r013": {
+        "c00": 0,
+        "c01": 1338825,
+        "c02": 45015,
+        "c03": 1826732,
+        "c04": 3781173,
+        "c05": 5961380,
+        "c06": 8558392,
+        "c07": 11202228
+      },
+      "r014": {
+        "c00": 0,
+        "c01": 1338825,
+        "c02": 45015,
+        "c03": 1826732,
+        "c04": 3781173,
+        "c05": 5961380,
+        "c06": 8558392,
+        "c07": 11202228
+      },
+      "r015": {
+        "c00": 0,
+        "c01": 1338825,
+        "c02": 45015,
+        "c03": 1826732,
+        "c04": 3781173,
+        "c05": 5961380,
+        "c06": 8558392,
+        "c07": 11202228
+      },
+      "r016": {
+        "c00": 0,
+        "c01": 1338825,
+        "c02": 45015,
+        "c03": 1826732,
+        "c04": 3781173,
+        "c05": 5961380,
+        "c06": 8558392,
+        "c07": 11202228
+      },
+      "r017": {
+        "c00": 0,
+        "c01": 14285714,
+        "c02": 11039048,
+        "c03": 7837797,
+        "c04": 5426747,
+        "c05": 3575322,
+        "c06": 2053718,
+        "c07": 13026786
+      },
+      "r018": {
+        "c00": 0,
+        "c01": 5108198,
+        "c02": 3839329,
+        "c03": 2083966,
+        "c04": 113149,
+        "c05": 1892744,
+        "c06": 3474666,
+        "c07": 5438430
+      }
+    },
+    "power": {
+      "r012": {
+        "c00": 13204,
+        "c01": 0,
+        "c02": 293,
+        "c03": 1173,
+        "c04": 2685,
+        "c05": 4753,
+        "c06": 7408,
+        "c07": 81
+      },
+      "r013": {
+        "c00": 1,
+        "c01": 0,
+        "c02": 1,
+        "c03": 4,
+        "c04": 9,
+        "c05": 15,
+        "c06": 23,
+        "c07": 40
+      },
+      "r014": {
+        "c00": 4,
+        "c01": 0,
+        "c02": 4,
+        "c03": 16,
+        "c04": 36,
+        "c05": 62,
+        "c06": 95,
+        "c07": 165
+      },
+      "r015": {
+        "c00": 1,
+        "c01": 0,
+        "c02": 1,
+        "c03": 4,
+        "c04": 9,
+        "c05": 15,
+        "c06": 23,
+        "c07": 41
+      },
+      "r016": {
+        "c00": 4,
+        "c01": 0,
+        "c02": 5,
+        "c03": 19,
+        "c04": 42,
+        "c05": 72,
+        "c06": 110,
+        "c07": 193
+      },
+      "r017": {
+        "c00": 17,
+        "c01": 0,
+        "c02": 0,
+        "c03": 2,
+        "c04": 4,
+        "c05": 6,
+        "c06": 10,
+        "c07": 0
+      },
+      "r018": {
+        "c00": 5,
+        "c01": 0,
+        "c02": 0,
+        "c03": 2,
+        "c04": 4,
+        "c05": 8,
+        "c06": 12,
+        "c07": 21
+      }
+    },
+    "power_constant": 51478
+  },
+  "tables": {
+    "domains": {
+      "r012": [
+        "#ffffff",
+        "#000000",
+        "#262626",
+        "#4c4c4c",
+        "#737373",
+        "#999999",
+        "#bfbfbf",
+        "#141414"
+      ],
+      "r013": [
+        "#212529",
+        "#000000",
+        "#22262a",
+        "#444c55",
+        "#66737f",
+        "#8e99a4",
+        "#b8bfc6",
+        "#ffffff"
+      ],
+      "r014": [
+        "#212529",
+        "#000000",
+        "#22262a",
+        "#444c55",
+        "#66737f",
+        "#8e99a4",
+        "#b8bfc6",
+        "#ffffff"
+      ],
+      "r015": [
+        "#212529",
+        "#000000",
+        "#22262a",
+        "#444c55",
+        "#66737f",
+        "#8e99a4",
+        "#b8bfc6",
+        "#ffffff"
+      ],
+      "r016": [
+        "#212529",
+        "#000000",
+        "#22262a",
+        "#444c55",
+        "#66737f",
+        "#8e99a4",
+        "#b8bfc6",
+        "#ffffff"
+      ],
+      "r017": [
+        "#ffffff",
+        "#000000",
+        "#262626",
+        "#4c4c4c",
+        "#737373",
+        "#999999",
+        "#bfbfbf",
+        "#141414"
+      ],
+      "r018": [
+        "#6c757d",
+        "#000000",
+        "#232629",
+        "#474d52",
+        "#6a737b",
+        "#9299a0",
+        "#bbc0c4",
+        "#ffffff"
+      ]
+    },
+    "levels": [
+      0.0,
+      0.28809605468415245,
+      0.290777460309056,
+      0.3718261349526219,
+      0.3775234110227993,
+      0.5034312245101563,
+      0.5838239878543295,
+      0.5869464892009355,
+      0.614085628853745,
+      0.6599797224016566,
+      0.9278500603296509,
+      0.9284516196808802,
+      0.9574167464318768,
+      1.130820965410637,
+      1.235312303338263,
+      1.2689522815453427,
+      1.2995951990919636,
+      1.3070962116015779,
+      1.4376024685926363,
+      1.4612053465563213,
+      1.4872953858520794,
+      1.5150405192343777,
+      1.5193997441974365,
+      1.5338191225795508,
+      1.8278159665852975,
+      2.1499342701727246,
+      2.1798203284975948,
+      2.442867658958532,
+      2.5027247236007746,
+      2.5333118029712964,
+      2.5701315261789675,
+      2.6359047377824814,
+      2.6463210020264403,
+      2.676399220835441,
+      3.0142154911795735,
+      3.0873553241420475,
+      3.1495178322485637,
+      3.4895035693340946,
+      3.5076758937509025,
+      3.7987225817030676,
+      3.857760985455843,
+      4.131329479000125,
+      4.18985275076421,
+      4.217637754040966,
+      4.2616086364243575,
+      4.301051143294151,
+      4.61662181581992,
+      4.934449173403133,
+      4.985931202768582,
+      5.486457272516574,
+      5.505860033822534,
+      5.939012479526129,
+      6.00797664647167,
+      6.032773112332125,
+      6.351842495506082,
+      6.6196650281556915,
+      6.6783242704583285,
+      7.727332280855078,
+      7.732403851608498,
+      7.803782836122612,
+      9.118749976112436,
+      9.999997308797205
+    ],
+    "area_weights": {
+      "r012": 0.13203776041666668,
+      "r013": 0.000400390625,
+      "r014": 0.0016544596354166666,
+      "r015": 0.00040852864583333333,
+      "r016": 0.0019287109375,
+      "r017": 0.00017252604166666667,
+      "r018": 0.00020751953125
+    },
+    "held_mW_per_pixel": 0.0016002792341239245,
+    "fidelity_weight": 0.14285714285714285,
+    "conflict_families": {
+      "wcag": 195,
+      "critical": 0
+    },
+    "critical_floor_delta_e00": 5.0,
+    "separation_scale": 10.0
+  },
+  "pixel_counts": {
+    "r012": 162248,
+    "r013": 492,
+    "r014": 2033,
+    "r015": 502,
+    "r016": 2370,
+    "r017": 212,
+    "r018": 255,
+    "blended": 13922,
+    "unmapped": 1046766
+  }
+}

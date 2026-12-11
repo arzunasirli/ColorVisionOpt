@@ -1,0 +1,136 @@
+{
+  "mode": "lazy",
+  "condition": "automatic",
+  "history": [
+    {
+      "iteration": 1,
+      "constraints_before": 26,
+      "solver": "ABSTAINED",
+      "reason": "No supported separation edge. Confirm an edge or provide a correction."
+    }
+  ],
+  "added_constraints": [],
+  "initial_graph_contexts_supported": 26,
+  "status": "ABSTAINED",
+  "palette": null,
+  "objectives": null,
+  "initial_detected_violations": [
+    {
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+      "ratio": 1.6300483126171652,
+      "threshold": 3.0
+    },
+    {
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+      "ratio": 1.6300483126171652,
+      "threshold": 3.0
+    },
+    {
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(3)",
+      "ratio": 1.6300483126171652,
+      "threshold": 3.0
+    },
+    {
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(4)",
+      "ratio": 1.6300483126171652,
+      "threshold": 3.0
+    },
+    {
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(5)",
+      "ratio": 1.6300483126171652,
+      "threshold": 3.0
+    },
+    {
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+      "ratio": 1.6300483126171652,
+      "threshold": 3.0
+    },
+    {
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+      "ratio": 1.6300483126171652,
+      "threshold": 3.0
+    },
+    {
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(3)",
+      "ratio": 1.6300483126171652,
+      "threshold": 3.0
+    },
+    {
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(4)",
+      "ratio": 1.6300483126171652,
+      "threshold": 3.0
+    },
+    {
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(5)",
+      "ratio": 1.6300483126171652,
+      "threshold": 3.0
+    }
+  ],
+  "initial_observations": {
+    "supported": 37,
+    "unsupported": 0
+  },
+  "abstain_reason": "No supported separation edge. Confirm an edge or provide a correction.",
+  "preserved_constraints_still_present": true,
+  "unsupported_contexts": [
+    {
+      "reason": "image, canvas, video or SVG interior is not inspected",
+      "count": 1,
+      "example_paths": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1)"
+      ]
+    },
+    {
+      "reason": "image, canvas, video or SVG interior is not inspected",
+      "count": 1,
+      "example_paths": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(2)"
+      ]
+    },
+    {
+      "reason": "image, canvas, video or SVG interior is not inspected",
+      "count": 1,
+      "example_paths": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2)"
+      ]
+    },
+    {
+      "reason": "image, canvas, video or SVG interior is not inspected",
+      "count": 1,
+      "example_paths": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1)"
+      ]
+    },
+    {
+      "reason": "image, canvas, video or SVG interior is not inspected",
+      "count": 1,
+      "example_paths": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(5) > :nth-child(1) > :nth-child(2)"
+      ]
+    },
+    {
+      "reason": "image, canvas, video or SVG interior is not inspected",
+      "count": 1,
+      "example_paths": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(6) > :nth-child(1) > :nth-child(1)"
+      ]
+    },
+    {
+      "reason": "image, canvas, video or SVG interior is not inspected",
+      "count": 1,
+      "example_paths": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(2)"
+      ]
+    },
+    {
+      "reason": "image, canvas, video or SVG interior is not inspected",
+      "count": 1,
+      "example_paths": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(8) > :nth-child(1) > :nth-child(1)"
+      ]
+    }
+  ],
+  "iterations": 1,
+  "added_constraint_count": 0,
+  "wall_s": 0.37173441699997056
+}

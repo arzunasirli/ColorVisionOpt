@@ -1,0 +1,186 @@
+{
+  "row": {
+    "interface": "shop",
+    "condition": "C_eager",
+    "status": "CONVERGED_NO_DETECTED_VIOLATIONS",
+    "mode": "eager",
+    "iterations": 1,
+    "added_constraints": 2,
+    "initial_detected_violations": 10,
+    "final_detected_violations": 0,
+    "unsupported_context_kinds": 8,
+    "unsupported_context_count": 8,
+    "review_items": 0,
+    "quarantined_contexts": 0,
+    "abstain_reason": null,
+    "worst_case_cvd_delta_e00": 99.99997308797205,
+    "fidelity_delta_e00": 4.388531217236453,
+    "full_render_modeled_power": 0.0020108875664536863,
+    "optimized_pixel_coverage": 0.13733072916666667,
+    "solver_s": 0.02167975000338629,
+    "constraints_preserved": true,
+    "original_modeled_power": 0.002011726693013053,
+    "heldout_failed_before": [
+      "rating-stars"
+    ],
+    "heldout_failed_after": [
+      "rating-stars"
+    ],
+    "heldout_failed_after_ratios": {
+      "rating-stars": 1.63
+    },
+    "critical_failures_after": [],
+    "reference_raw_worst_after": 24.769341278570174,
+    "role_matching_precision": 0.47619047619047616,
+    "role_matching_recall": 1.0,
+    "role_matching_f1": 0.6451612903225806,
+    "separation_precision": 1.0,
+    "separation_recall": 0.2,
+    "separation_f1": 0.3333333333333333,
+    "contrast_precision": 0.4,
+    "contrast_recall": 0.75,
+    "contrast_f1": 0.5217391304347826,
+    "wall_s": 2.8959547090053093
+  },
+  "quarantined": [],
+  "added": [
+    {
+      "constraint": "v0-000",
+      "iteration": 0,
+      "reason": "supported relationship missing from the compiled graph",
+      "resolves_ambiguous_context": null,
+      "dom_paths": [
+        "body > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(1)"
+      ],
+      "required_ratio": 3.0,
+      "observed_ratio_at_detection": 14.634395071362922,
+      "foreground_evidence": {
+        "role": "g000",
+        "computed_color": "rgb(33, 37, 41)",
+        "kind": "glyph",
+        "declaration_hints": []
+      },
+      "background_evidence": {
+        "role_or_hex": "r001",
+        "layers_bottom_to_top": [
+          "html",
+          "body",
+          "body > :nth-child(1)",
+          "body > :nth-child(1) > :nth-child(1)",
+          "body > :nth-child(1) > :nth-child(1) > :nth-child(3)",
+          "body > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2)",
+          "body > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1)",
+          "body > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(1)"
+        ],
+        "black_overlay_alpha": 0.0
+      },
+      "rule": "frozen verifier: topmost opaque painted layer in the hit stack"
+    },
+    {
+      "constraint": "v0-001",
+      "iteration": 0,
+      "reason": "supported relationship missing from the compiled graph",
+      "resolves_ambiguous_context": null,
+      "dom_paths": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(3)",
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(4)",
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(5)",
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(3)",
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(4)",
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(5)"
+      ],
+      "required_ratio": 3.0,
+      "observed_ratio_at_detection": 1.6300483126171652,
+      "foreground_evidence": {
+        "role": "g001",
+        "computed_color": "rgb(255, 193, 7)",
+        "kind": "glyph",
+        "declaration_hints": []
+      },
+      "background_evidence": {
+        "role_or_hex": "r012",
+        "layers_bottom_to_top": [
+          "html",
+          "body",
+          "body > :nth-child(3)",
+          "body > :nth-child(3) > :nth-child(1)",
+          "body > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+          "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2)",
+          "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+          "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3)",
+          "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1)",
+          "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2)",
+          "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(1)"
+        ],
+        "black_overlay_alpha": 0.0
+      },
+      "rule": "frozen verifier: topmost opaque painted layer in the hit stack"
+    }
+  ],
+  "review": null,
+  "history": [
+    {
+      "iteration": 1,
+      "constraints_before": 28,
+      "solver": "OPTIMAL",
+      "certified": true,
+      "solve_s": 0.02167975000338629,
+      "quarantined": 0,
+      "detected_violations": 0,
+      "supported_contexts": 37,
+      "unsupported_contexts": 0,
+      "wall_s": 1.7488992080034222,
+      "added": 0
+    }
+  ],
+  "match": {
+    "role_matching": {
+      "tp": 10,
+      "fp": 11,
+      "fn": 0,
+      "precision": 0.47619047619047616,
+      "recall": 1.0,
+      "f1": 0.6451612903225806
+    },
+    "mapping": {
+      "r000": "canvas",
+      "r009": "hero_surface",
+      "r010": "hero_ink",
+      "r012": "product_surface",
+      "r013": "product_ink",
+      "r015": "action_ink",
+      "r016": "sale_surface",
+      "r017": "sale_ink",
+      "r018": "old_price",
+      "g001": "review_mark"
+    },
+    "splits": {
+      "product_ink": [
+        "r013",
+        "r014"
+      ]
+    },
+    "merges": {},
+    "reference_roles_without_visible_atoms": [],
+    "separation": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 4,
+      "precision": 1.0,
+      "recall": 0.2,
+      "f1": 0.3333333333333333
+    },
+    "contrast": {
+      "tp": 6,
+      "fp": 9,
+      "fn": 2,
+      "precision": 0.4,
+      "recall": 0.75,
+      "f1": 0.5217391304347826
+    }
+  }
+}

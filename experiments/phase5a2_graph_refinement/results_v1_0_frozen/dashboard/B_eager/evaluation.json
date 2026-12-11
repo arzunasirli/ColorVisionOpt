@@ -1,0 +1,113 @@
+{
+  "row": {
+    "interface": "dashboard",
+    "condition": "B_eager",
+    "status": "CONVERGED_NO_DETECTED_VIOLATIONS",
+    "mode": "eager",
+    "iterations": 1,
+    "added_constraints": 0,
+    "initial_detected_violations": 10,
+    "final_detected_violations": 0,
+    "unsupported_context_kinds": 0,
+    "unsupported_context_count": 0,
+    "review_items": 0,
+    "abstain_reason": null,
+    "worst_case_cvd_delta_e00": 33.7991187186547,
+    "fidelity_delta_e00": 12.9195330173187,
+    "full_render_modeled_power": 0.0028542410187106797,
+    "optimized_pixel_coverage": 0.9820505401234568,
+    "solver_s": 0.16270375000021886,
+    "constraints_preserved": true,
+    "original_modeled_power": 0.0028776293533290575,
+    "heldout_failed_before": [
+      "page-subtitle",
+      "status-labels",
+      "chart-ticks",
+      "chart-bars"
+    ],
+    "heldout_failed_after": [
+      "chart-ticks"
+    ],
+    "critical_failures_after": [],
+    "reference_raw_worst_after": 7.483613632857269,
+    "role_matching_precision": 0.7333333333333333,
+    "role_matching_recall": 1.0,
+    "role_matching_f1": 0.8461538461538461,
+    "separation_precision": 0.875,
+    "separation_recall": 0.6363636363636364,
+    "separation_f1": 0.7368421052631579,
+    "contrast_precision": 0.5,
+    "contrast_recall": 0.5714285714285714,
+    "contrast_f1": 0.5333333333333333,
+    "wall_s": 4.028110041996115
+  },
+  "added": [],
+  "review": null,
+  "history": [
+    {
+      "iteration": 1,
+      "constraints_before": 24,
+      "solver": "OPTIMAL",
+      "certified": true,
+      "solve_s": 0.16270375000021886,
+      "detected_violations": 0,
+      "supported_contexts": 19,
+      "unsupported_contexts": 0,
+      "wall_s": 1.8557603340013884,
+      "added": 0
+    }
+  ],
+  "match": {
+    "role_matching": {
+      "tp": 11,
+      "fp": 4,
+      "fn": 0,
+      "precision": 0.7333333333333333,
+      "recall": 1.0,
+      "f1": 0.8461538461538461
+    },
+    "mapping": {
+      "r000": "background",
+      "r003": "button-background",
+      "r004": "button-text",
+      "r005": "panel",
+      "r007": "success",
+      "r008": "text-primary",
+      "r010": "danger",
+      "r011": "warning",
+      "r012": "info",
+      "r013": "chart-series",
+      "r014": "text-secondary"
+    },
+    "splits": {
+      "text-primary": [
+        "r001",
+        "r006",
+        "r008"
+      ],
+      "text-secondary": [
+        "r002",
+        "r009",
+        "r014"
+      ]
+    },
+    "merges": {},
+    "reference_roles_without_visible_atoms": [],
+    "separation": {
+      "tp": 7,
+      "fp": 1,
+      "fn": 4,
+      "precision": 0.875,
+      "recall": 0.6363636363636364,
+      "f1": 0.7368421052631579
+    },
+    "contrast": {
+      "tp": 4,
+      "fp": 4,
+      "fn": 3,
+      "precision": 0.5,
+      "recall": 0.5714285714285714,
+      "f1": 0.5333333333333333
+    }
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "status": "OPTIMAL",
+  "certified": true,
+  "solve_s": 0.014852042004349642,
+  "solver_stages": [
+    {
+      "status": "OPTIMAL",
+      "incumbent": 61,
+      "bound": 61,
+      "gap_abs": 0,
+      "gap_rel": 0.0,
+      "calls": 2,
+      "raw_statuses": [
+        0,
+        0
+      ],
+      "runtime_s": 0.009907083993311971,
+      "notes": []
+    },
+    {
+      "status": "OPTIMAL",
+      "incumbent": 1338825,
+      "bound": 1338825,
+      "gap_abs": 0,
+      "gap_rel": 0.0,
+      "calls": 1,
+      "raw_statuses": [
+        0
+      ],
+      "runtime_s": 0.00254829200275708,
+      "notes": []
+    },
+    {
+      "status": "OPTIMAL",
+      "incumbent": 64710,
+      "bound": 64710,
+      "gap_abs": 0,
+      "gap_rel": 0.0,
+      "calls": 1,
+      "raw_statuses": [
+        0
+      ],
+      "runtime_s": 0.002299917003256269,
+      "notes": []
+    }
+  ],
+  "editable_roles": 7,
+  "coverage": 0.13680989583333333,
+  "point": {
+    "assignment": {
+      "r012": "c00",
+      "r013": "c00",
+      "r014": "c00",
+      "r015": "c00",
+      "r016": "c01",
+      "r017": "c00",
+      "r018": "c00"
+    },
+    "hex": {
+      "r012": "#ffffff",
+      "r013": "#212529",
+      "r014": "#212529",
+      "r015": "#212529",
+      "r016": "#000000",
+      "r017": "#ffffff",
+      "r018": "#6c757d"
+    },
+    "objectives": [
+      61,
+      1338825,
+      64710
+    ],
+    "feasible": true,
+    "raw_worst_delta_e00": 99.99997308797205,
+    "scenario_worst_delta_e00": {
+      "normal": 100.00000073400935,
+      "protan_M100": 100.00000073400935,
+      "deutan_M100": 99.99997308797205,
+      "tritan_BRETTEL": 100.00000073400935,
+      "protan_M80": 99.99999250661925,
+      "deutan_M80": 99.99999250661925,
+      "protan_M50": 100.00000073400935,
+      "deutan_M50": 100.00000073400935,
+      "protan_BRETTEL": 100.00000024361813,
+      "deutan_BRETTEL": 100.00000073400935
+    },
+    "extended_worst_delta_e00": 99.99997308797205,
+    "scenario_floor_violations": {
+      "normal": [],
+      "protan_M100": [],
+      "deutan_M100": [],
+      "tritan_BRETTEL": [],
+      "protan_M80": [],
+      "deutan_M80": [],
+      "protan_M50": [],
+      "deutan_M50": [],
+      "protan_BRETTEL": [],
+      "deutan_BRETTEL": []
+    },
+    "contrast_ratios": {
+      "c8": 15.426285095510265,
+      "c9": 15.426285095510265,
+      "c10": 15.426285095510265,
+      "c11": 21.0,
+      "c12": 15.426285095510265,
+      "c13": 15.426285095510265,
+      "c14": 4.689301797380369,
+      "c15": 15.426285095510265,
+      "c16": 21.0,
+      "c17": 15.426285095510265,
+      "c18": 15.426285095510265,
+      "c19": 4.689301797380369,
+      "c20": 15.426285095510265,
+      "c21": 15.426285095510265,
+      "c22": 15.426285095510265,
+      "c23": 15.426285095510265,
+      "c24": 21.0,
+      "c25": 21.0
+    },
+    "failed_wcag_contexts": [],
+    "fidelity_delta_e00": 1.3388252288099667,
+    "approximated_power_mW_per_pixel": 0.0020115918388293537
+  },
+  "observed_compiled_contexts": [
+    {
+      "id": "c8",
+      "observed_ratio": 15.426285095510265,
+      "threshold": 4.5,
+      "passes": true
+    },
+    {
+      "id": "c9",
+      "observed_ratio": 15.426285095510265,
+      "threshold": 3.0,
+      "passes": true
+    },
+    {
+      "id": "c10",
+      "observed_ratio": 15.426285095510265,
+      "threshold": 4.5,
+      "passes": true
+    },
+    {
+      "id": "c11",
+      "observed_ratio": 21.0,
+      "threshold": 4.5,
+      "passes": true
+    },
+    {
+      "id": "c12",
+      "observed_ratio": 15.426285095510265,
+      "threshold": 4.5,
+      "passes": true
+    },
+    {
+      "id": "c13",
+      "observed_ratio": 15.426285095510265,
+      "threshold": 3.0,
+      "passes": true
+    },
+    {
+      "id": "c14",
+      "observed_ratio": 4.689301797380369,
+      "threshold": 4.5,
+      "passes": true
+    },
+    {
+      "id": "c15",
+      "observed_ratio": 15.426285095510265,
+      "threshold": 4.5,
+      "passes": true
+    },
+    {
+      "id": "c16",
+      "observed_ratio": 21.0,
+      "threshold": 4.5,
+      "passes": true
+    },
+    {
+      "id": "c17",
+      "observed_ratio": 15.426285095510265,
+      "threshold": 4.5,
+      "passes": true
+    },
+    {
+      "id": "c18",
+      "observed_ratio": 15.426285095510265,
+      "threshold": 3.0,
+      "passes": true
+    },
+    {
+      "id": "c19",
+      "observed_ratio": 4.689301797380369,
+      "threshold": 4.5,
+      "passes": true
+    },
+    {
+      "id": "c20",
+      "observed_ratio": 15.426285095510265,
+      "threshold": 4.5,
+      "passes": true
+    },
+    {
+      "id": "c21",
+      "observed_ratio": 15.426285095510265,
+      "threshold": 4.5,
+      "passes": true
+    },
+    {
+      "id": "c22",
+      "observed_ratio": 15.426285095510265,
+      "threshold": 3.0,
+      "passes": true
+    },
+    {
+      "id": "c23",
+      "observed_ratio": 15.426285095510265,
+      "threshold": 4.5,
+      "passes": true
+    },
+    {
+      "id": "c24",
+      "observed_ratio": 21.0,
+      "threshold": 4.5,
+      "passes": true
+    },
+    {
+      "id": "c25",
+      "observed_ratio": 21.0,
+      "threshold": 4.5,
+      "passes": true
+    }
+  ],
+  "full_render_modeled_power": 0.002011510105384292,
+  "structure_preserved": true,
+  "reference_after": null
+}

@@ -1,0 +1,150 @@
+{
+  "row": {
+    "interface": "admin",
+    "condition": "B_lazy",
+    "status": "REVIEW_REQUIRED",
+    "mode": "lazy",
+    "iterations": 1,
+    "added_constraints": 0,
+    "initial_detected_violations": 6,
+    "final_detected_violations": 5,
+    "unsupported_context_kinds": 24,
+    "unsupported_context_count": 24,
+    "review_items": 5,
+    "abstain_reason": null,
+    "worst_case_cvd_delta_e00": 24.49863284692155,
+    "fidelity_delta_e00": 15.792068037124409,
+    "full_render_modeled_power": 0.002215612775220965,
+    "optimized_pixel_coverage": 0.09178792317708333,
+    "solver_s": 0.0899080410017632,
+    "constraints_preserved": true,
+    "original_modeled_power": 0.002182239831543792,
+    "heldout_failed_before": [
+      "warning-label",
+      "warning-link"
+    ],
+    "heldout_failed_after": [
+      "primary-label",
+      "warning-label",
+      "success-label",
+      "danger-label"
+    ],
+    "critical_failures_after": [],
+    "reference_raw_worst_after": 7.400875156197043,
+    "role_matching_precision": 0.3333333333333333,
+    "role_matching_recall": 1.0,
+    "role_matching_f1": 0.5,
+    "separation_precision": 0.8571428571428571,
+    "separation_recall": 0.5454545454545454,
+    "separation_f1": 0.6666666666666666,
+    "contrast_precision": 0.15,
+    "contrast_recall": 0.375,
+    "contrast_f1": 0.21428571428571427,
+    "wall_s": 3.5027675419987645
+  },
+  "added": [],
+  "review": [
+    {
+      "path": "body > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+      "reason": "compiled constraint violated in render"
+    },
+    {
+      "path": "body > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(3)",
+      "reason": "compiled constraint violated in render"
+    },
+    {
+      "path": "body > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(8)",
+      "reason": "compiled constraint violated in render"
+    },
+    {
+      "path": "body > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(2)",
+      "reason": "compiled constraint violated in render"
+    },
+    {
+      "path": "body > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+      "reason": "compiled constraint violated in render"
+    }
+  ],
+  "history": [
+    {
+      "iteration": 1,
+      "constraints_before": 66,
+      "solver": "OPTIMAL",
+      "certified": true,
+      "solve_s": 0.0899080410017632,
+      "detected_violations": 5,
+      "supported_contexts": 63,
+      "unsupported_contexts": 5,
+      "wall_s": 2.1705349999974715,
+      "added": 0
+    }
+  ],
+  "match": {
+    "role_matching": {
+      "tp": 13,
+      "fp": 26,
+      "fn": 0,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    "mapping": {
+      "r000": "canvas",
+      "r005": "search_button",
+      "r006": "search_ink",
+      "r015": "title",
+      "r016": "breadcrumb",
+      "r017": "primary",
+      "r018": "primary_ink",
+      "r021": "warning",
+      "r022": "warning_ink",
+      "r024": "success",
+      "r025": "success_ink",
+      "r027": "danger",
+      "r028": "danger_ink"
+    },
+    "splits": {
+      "primary_ink": [
+        "r018",
+        "r020"
+      ],
+      "warning_ink": [
+        "r020",
+        "r022"
+      ],
+      "success_ink": [
+        "r020",
+        "r025"
+      ],
+      "danger_ink": [
+        "r020",
+        "r028"
+      ]
+    },
+    "merges": {
+      "r020": [
+        "primary_ink",
+        "warning_ink",
+        "success_ink",
+        "danger_ink"
+      ]
+    },
+    "reference_roles_without_visible_atoms": [],
+    "separation": {
+      "tp": 6,
+      "fp": 1,
+      "fn": 5,
+      "precision": 0.8571428571428571,
+      "recall": 0.5454545454545454,
+      "f1": 0.6666666666666666
+    },
+    "contrast": {
+      "tp": 3,
+      "fp": 17,
+      "fn": 5,
+      "precision": 0.15,
+      "recall": 0.375,
+      "f1": 0.21428571428571427
+    }
+  }
+}

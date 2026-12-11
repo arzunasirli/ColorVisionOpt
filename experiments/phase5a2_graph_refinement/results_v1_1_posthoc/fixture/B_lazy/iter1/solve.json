@@ -1,0 +1,147 @@
+{
+  "status": "OPTIMAL",
+  "certified": true,
+  "solve_s": 0.10249987500719726,
+  "solver_stages": [
+    {
+      "status": "OPTIMAL",
+      "incumbent": 180,
+      "bound": 180,
+      "gap_abs": 0,
+      "gap_rel": 0.0,
+      "calls": 8,
+      "raw_statuses": [
+        0,
+        2,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      "runtime_s": 0.07935691700549796,
+      "notes": []
+    },
+    {
+      "status": "OPTIMAL",
+      "incumbent": 19071042,
+      "bound": 19071042,
+      "gap_abs": 0,
+      "gap_rel": 0.0,
+      "calls": 1,
+      "raw_statuses": [
+        0
+      ],
+      "runtime_s": 0.013361457997234538,
+      "notes": []
+    },
+    {
+      "status": "OPTIMAL",
+      "incumbent": 74780,
+      "bound": 74780,
+      "gap_abs": 0,
+      "gap_rel": 0.0,
+      "calls": 1,
+      "raw_statuses": [
+        0
+      ],
+      "runtime_s": 0.009710208003525622,
+      "notes": []
+    }
+  ],
+  "editable_roles": 8,
+  "coverage": 0.1272314453125,
+  "point": {
+    "assignment": {
+      "r004": "c03",
+      "r011": "c01",
+      "r012": "c07",
+      "r019": "c00",
+      "r020": "c01",
+      "r026": "c06",
+      "r027": "c07",
+      "r033": "c00"
+    },
+    "hex": {
+      "r004": "#318636",
+      "r011": "#000000",
+      "r012": "#ffe7ad",
+      "r019": "#0000ee",
+      "r020": "#330a0a",
+      "r026": "#8080ff",
+      "r027": "#aee0fe",
+      "r033": "#0000ee"
+    },
+    "objectives": [
+      180,
+      19071042,
+      74780
+    ],
+    "feasible": true,
+    "raw_worst_delta_e00": 29.77865454527316,
+    "scenario_worst_delta_e00": {
+      "normal": 35.32475251773637,
+      "protan_M100": 30.678653472023516,
+      "deutan_M100": 30.932656670162118,
+      "tritan_BRETTEL": 29.77865454527316,
+      "protan_M80": 31.172572561847126,
+      "deutan_M80": 32.116786207862866,
+      "protan_M50": 32.74119628425585,
+      "deutan_M50": 34.67587339706852,
+      "protan_BRETTEL": 29.69960368466369,
+      "deutan_BRETTEL": 30.67556298185138
+    },
+    "extended_worst_delta_e00": 29.69960368466369,
+    "scenario_floor_violations": {
+      "normal": [],
+      "protan_M100": [],
+      "deutan_M100": [],
+      "tritan_BRETTEL": [],
+      "protan_M80": [],
+      "deutan_M80": [],
+      "protan_M50": [],
+      "deutan_M50": [],
+      "protan_BRETTEL": [],
+      "deutan_BRETTEL": []
+    },
+    "contrast_ratios": {
+      "c7": 4.593900824942601,
+      "c13": 7.735487095987544,
+      "c19": 5.4263163606695555,
+      "c25": 6.664765603597567
+    },
+    "failed_wcag_contexts": [],
+    "fidelity_delta_e00": 19.07104141425187,
+    "approximated_power_mW_per_pixel": 0.0023246765792667534
+  },
+  "observed_compiled_contexts": [
+    {
+      "id": "c7",
+      "observed_ratio": 4.593900824942601,
+      "threshold": 4.5,
+      "passes": true
+    },
+    {
+      "id": "c13",
+      "observed_ratio": 7.735487095987544,
+      "threshold": 4.5,
+      "passes": true
+    },
+    {
+      "id": "c19",
+      "observed_ratio": 5.4263163606695555,
+      "threshold": 4.5,
+      "passes": true
+    },
+    {
+      "id": "c25",
+      "observed_ratio": 6.664765603597567,
+      "threshold": 4.5,
+      "passes": true
+    }
+  ],
+  "full_render_modeled_power": 0.00232586291118742,
+  "structure_preserved": true,
+  "reference_after": null
+}

@@ -1,0 +1,345 @@
+{
+  "row": {
+    "interface": "admin",
+    "condition": "B_lazy",
+    "status": "REVIEW_REQUIRED",
+    "mode": "lazy",
+    "iterations": 2,
+    "added_constraints": 4,
+    "initial_detected_violations": 7,
+    "final_detected_violations": 3,
+    "unsupported_context_kinds": 20,
+    "unsupported_context_count": 20,
+    "review_items": 3,
+    "quarantined_contexts": 3,
+    "abstain_reason": null,
+    "worst_case_cvd_delta_e00": 24.49863284692155,
+    "fidelity_delta_e00": 29.376612763109975,
+    "full_render_modeled_power": 0.0022102558431350548,
+    "optimized_pixel_coverage": 0.25360107421875,
+    "solver_s": 0.27174037499935366,
+    "constraints_preserved": true,
+    "original_modeled_power": 0.002182239831543792,
+    "heldout_failed_before": [
+      "warning-label",
+      "warning-link"
+    ],
+    "heldout_failed_after": [],
+    "heldout_failed_after_ratios": {},
+    "critical_failures_after": [],
+    "reference_raw_worst_after": 7.400875156197043,
+    "role_matching_precision": 0.3333333333333333,
+    "role_matching_recall": 1.0,
+    "role_matching_f1": 0.5,
+    "separation_precision": 0.8571428571428571,
+    "separation_recall": 0.5454545454545454,
+    "separation_f1": 0.6666666666666666,
+    "contrast_precision": 0.2916666666666667,
+    "contrast_recall": 0.875,
+    "contrast_f1": 0.4375,
+    "wall_s": 6.2887797500006855
+  },
+  "quarantined": [
+    {
+      "id": "c4",
+      "path": "body > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+      "foreground": "#ffffff",
+      "background": "r008",
+      "required_ratio": 4.5,
+      "max_achievable_ratio_in_domain": 2.2749066117029697,
+      "reason": "no candidate pair satisfies this context (individually unsatisfiable)"
+    },
+    {
+      "id": "c6",
+      "path": "body > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(3)",
+      "foreground": "#ffffff",
+      "background": "r008",
+      "required_ratio": 4.5,
+      "max_achievable_ratio_in_domain": 2.2749066117029697,
+      "reason": "no candidate pair satisfies this context (individually unsatisfiable)"
+    },
+    {
+      "id": "c9",
+      "path": "body > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(8)",
+      "foreground": "#ffffff",
+      "background": "r008",
+      "required_ratio": 4.5,
+      "max_achievable_ratio_in_domain": 2.2749066117029697,
+      "reason": "no candidate pair satisfies this context (individually unsatisfiable)"
+    }
+  ],
+  "added": [
+    {
+      "constraint": "v1-000",
+      "iteration": 1,
+      "reason": "violated by the rendered optimized palette",
+      "resolves_ambiguous_context": "c16",
+      "dom_paths": [
+        "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1)"
+      ],
+      "required_ratio": 4.5,
+      "observed_ratio_at_detection": 3.5118316644517793,
+      "foreground_evidence": {
+        "role": "r018",
+        "computed_color": "rgb(255, 255, 255)",
+        "kind": "text",
+        "declaration_hints": [
+          [
+            ".card-body",
+            "var(--bs-card-color)"
+          ]
+        ]
+      },
+      "background_evidence": {
+        "role_or_hex": "r017",
+        "layers_bottom_to_top": [
+          "html",
+          "body",
+          "body > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1)"
+        ],
+        "black_overlay_alpha": 0.0
+      },
+      "rule": "frozen verifier: topmost opaque painted layer in the hit stack"
+    },
+    {
+      "constraint": "v1-001",
+      "iteration": 1,
+      "reason": "violated by the rendered optimized palette",
+      "resolves_ambiguous_context": "c18",
+      "dom_paths": [
+        "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(1)"
+      ],
+      "required_ratio": 4.5,
+      "observed_ratio_at_detection": 1.5067859679673836,
+      "foreground_evidence": {
+        "role": "r022",
+        "computed_color": "rgb(255, 255, 255)",
+        "kind": "text",
+        "declaration_hints": [
+          [
+            ".card-body",
+            "var(--bs-card-color)"
+          ]
+        ]
+      },
+      "background_evidence": {
+        "role_or_hex": "r021",
+        "layers_bottom_to_top": [
+          "html",
+          "body",
+          "body > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(1)"
+        ],
+        "black_overlay_alpha": 0.0
+      },
+      "rule": "frozen verifier: topmost opaque painted layer in the hit stack"
+    },
+    {
+      "constraint": "v1-002",
+      "iteration": 1,
+      "reason": "violated by the rendered optimized palette",
+      "resolves_ambiguous_context": "c20",
+      "dom_paths": [
+        "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(3) > :nth-child(1) > :nth-child(1)"
+      ],
+      "required_ratio": 4.5,
+      "observed_ratio_at_detection": 1.2514714829338036,
+      "foreground_evidence": {
+        "role": "r025",
+        "computed_color": "rgb(255, 255, 255)",
+        "kind": "text",
+        "declaration_hints": [
+          [
+            ".card-body",
+            "var(--bs-card-color)"
+          ]
+        ]
+      },
+      "background_evidence": {
+        "role_or_hex": "r024",
+        "layers_bottom_to_top": [
+          "html",
+          "body",
+          "body > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(3)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(3) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(3) > :nth-child(1) > :nth-child(1)"
+        ],
+        "black_overlay_alpha": 0.0
+      },
+      "rule": "frozen verifier: topmost opaque painted layer in the hit stack"
+    },
+    {
+      "constraint": "v1-003",
+      "iteration": 1,
+      "reason": "violated by the rendered optimized palette",
+      "resolves_ambiguous_context": "c22",
+      "dom_paths": [
+        "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(4) > :nth-child(1) > :nth-child(1)"
+      ],
+      "required_ratio": 4.5,
+      "observed_ratio_at_detection": 3.7880654387065005,
+      "foreground_evidence": {
+        "role": "r028",
+        "computed_color": "rgb(255, 255, 255)",
+        "kind": "text",
+        "declaration_hints": [
+          [
+            ".card-body",
+            "var(--bs-card-color)"
+          ]
+        ]
+      },
+      "background_evidence": {
+        "role_or_hex": "r027",
+        "layers_bottom_to_top": [
+          "html",
+          "body",
+          "body > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(2)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(4)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(4) > :nth-child(1)",
+          "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(4) > :nth-child(1) > :nth-child(1)"
+        ],
+        "black_overlay_alpha": 0.0
+      },
+      "rule": "frozen verifier: topmost opaque painted layer in the hit stack"
+    }
+  ],
+  "review": [
+    {
+      "path": "body > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+      "ratio": 2.2749066117029697,
+      "threshold": 4.5,
+      "reason": "quarantined: individually unsatisfiable in the candidate domain"
+    },
+    {
+      "path": "body > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(3)",
+      "ratio": 2.2749066117029697,
+      "threshold": 4.5,
+      "reason": "quarantined: individually unsatisfiable in the candidate domain"
+    },
+    {
+      "path": "body > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(8)",
+      "ratio": 2.2749066117029697,
+      "threshold": 4.5,
+      "reason": "quarantined: individually unsatisfiable in the candidate domain"
+    }
+  ],
+  "history": [
+    {
+      "iteration": 1,
+      "constraints_before": 66,
+      "solver": "OPTIMAL",
+      "certified": true,
+      "solve_s": 0.1081122079922352,
+      "quarantined": 3,
+      "detected_violations": 7,
+      "supported_contexts": 67,
+      "unsupported_contexts": 1,
+      "wall_s": 2.2238695419946453,
+      "added": 4
+    },
+    {
+      "iteration": 2,
+      "constraints_before": 70,
+      "solver": "OPTIMAL",
+      "certified": true,
+      "solve_s": 0.16362816700711846,
+      "quarantined": 3,
+      "detected_violations": 3,
+      "supported_contexts": 67,
+      "unsupported_contexts": 1,
+      "wall_s": 2.525589166994905,
+      "added": 0
+    }
+  ],
+  "match": {
+    "role_matching": {
+      "tp": 13,
+      "fp": 26,
+      "fn": 0,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    "mapping": {
+      "r000": "canvas",
+      "r005": "search_button",
+      "r006": "search_ink",
+      "r015": "title",
+      "r016": "breadcrumb",
+      "r017": "primary",
+      "r018": "primary_ink",
+      "r021": "warning",
+      "r022": "warning_ink",
+      "r024": "success",
+      "r025": "success_ink",
+      "r027": "danger",
+      "r028": "danger_ink"
+    },
+    "splits": {
+      "primary_ink": [
+        "r018",
+        "r020"
+      ],
+      "warning_ink": [
+        "r020",
+        "r022"
+      ],
+      "success_ink": [
+        "r020",
+        "r025"
+      ],
+      "danger_ink": [
+        "r020",
+        "r028"
+      ]
+    },
+    "merges": {
+      "r020": [
+        "primary_ink",
+        "warning_ink",
+        "success_ink",
+        "danger_ink"
+      ]
+    },
+    "reference_roles_without_visible_atoms": [],
+    "separation": {
+      "tp": 6,
+      "fp": 1,
+      "fn": 5,
+      "precision": 0.8571428571428571,
+      "recall": 0.5454545454545454,
+      "f1": 0.6666666666666666
+    },
+    "contrast": {
+      "tp": 7,
+      "fp": 17,
+      "fn": 1,
+      "precision": 0.2916666666666667,
+      "recall": 0.875,
+      "f1": 0.4375
+    }
+  }
+}

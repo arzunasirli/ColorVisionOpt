@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Stretched-link and occlusion controls</title>
+<style>
+body{margin:0;font:16px/1.4 system-ui,sans-serif;background:#f3f4f6;color:#111}
+.row{display:flex;gap:16px;padding:24px}
+.card{position:relative;width:250px;padding:16px;border-radius:6px;min-height:110px}
+.card h4{margin:0 0 8px;font-size:16px}
+.card p{margin:0 0 24px}
+.card .more{position:absolute;left:16px;bottom:12px;font-size:14px}
+.card .more::after{content:"";position:absolute;inset:-100px -16px -12px -16px;z-index:1}  /* stretched link overlay, text is elsewhere */
+.scrim{position:absolute;left:0;top:0;width:100%;height:60px;background:#222222;z-index:2}   /* negative control: opaque cover */
+.shade{position:absolute;inset:0;background:rgba(255,255,255,.5);pointer-events:none;z-index:2} /* negative control: unhittable paint */
+</style></head><body><section class="row">
+<article class="card status-success" style="background:#2e7d32;color:#c8e6c9"><h4>Positive stretched link</h4><p>Body text</p><a class="more" href="#" style="color:#a5d6a7">View details</a></article>
+<article class="card status-danger" style="background:#c62828;color:#ffcdd2"><h4>Opaque scrim over title</h4><p>Body text</p><a class="more" href="#" style="color:#ef9a9a">View details</a><div class="scrim"></div></article>
+<article class="card status-warning" style="background:#ffb300;color:#6d4c41"><h4>Unhittable shade</h4><p>Body text</p><a class="more" href="#" style="color:#8d6e63">View details</a><div class="shade"></div></article>
+<article class="card status-info" style="background:#0277bd;color:#b3e5fc"><h4>Positive nested</h4><p><span>Nested <b>text</b></span></p><a class="more" href="#" style="color:#81d4fa">View details</a></article>
+</section></body></html>

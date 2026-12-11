@@ -1,0 +1,120 @@
+{
+  "row": {
+    "interface": "admin",
+    "condition": "B_lazy",
+    "status": "INFEASIBLE",
+    "mode": "lazy",
+    "iterations": 1,
+    "added_constraints": 0,
+    "initial_detected_violations": 7,
+    "final_detected_violations": null,
+    "unsupported_context_kinds": 20,
+    "unsupported_context_count": 20,
+    "review_items": 0,
+    "abstain_reason": null,
+    "worst_case_cvd_delta_e00": null,
+    "fidelity_delta_e00": null,
+    "full_render_modeled_power": null,
+    "optimized_pixel_coverage": null,
+    "solver_s": 0.006598334002774209,
+    "constraints_preserved": true,
+    "original_modeled_power": 0.002182239831543792,
+    "heldout_failed_before": [
+      "warning-label",
+      "warning-link"
+    ],
+    "heldout_failed_after": null,
+    "heldout_failed_after_ratios": null,
+    "critical_failures_after": null,
+    "reference_raw_worst_after": null,
+    "role_matching_precision": 0.3333333333333333,
+    "role_matching_recall": 1.0,
+    "role_matching_f1": 0.5,
+    "separation_precision": 0.8571428571428571,
+    "separation_recall": 0.5454545454545454,
+    "separation_f1": 0.6666666666666666,
+    "contrast_precision": 0.15,
+    "contrast_recall": 0.375,
+    "contrast_f1": 0.21428571428571427,
+    "wall_s": 2.7556449999974575
+  },
+  "added": [],
+  "review": null,
+  "history": [
+    {
+      "iteration": 1,
+      "constraints_before": 66,
+      "solver": "INFEASIBLE",
+      "certified": false,
+      "solve_s": 0.006598334002774209
+    }
+  ],
+  "match": {
+    "role_matching": {
+      "tp": 13,
+      "fp": 26,
+      "fn": 0,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    "mapping": {
+      "r000": "canvas",
+      "r005": "search_button",
+      "r006": "search_ink",
+      "r015": "title",
+      "r016": "breadcrumb",
+      "r017": "primary",
+      "r018": "primary_ink",
+      "r021": "warning",
+      "r022": "warning_ink",
+      "r024": "success",
+      "r025": "success_ink",
+      "r027": "danger",
+      "r028": "danger_ink"
+    },
+    "splits": {
+      "primary_ink": [
+        "r018",
+        "r020"
+      ],
+      "warning_ink": [
+        "r020",
+        "r022"
+      ],
+      "success_ink": [
+        "r020",
+        "r025"
+      ],
+      "danger_ink": [
+        "r020",
+        "r028"
+      ]
+    },
+    "merges": {
+      "r020": [
+        "primary_ink",
+        "warning_ink",
+        "success_ink",
+        "danger_ink"
+      ]
+    },
+    "reference_roles_without_visible_atoms": [],
+    "separation": {
+      "tp": 6,
+      "fp": 1,
+      "fn": 5,
+      "precision": 0.8571428571428571,
+      "recall": 0.5454545454545454,
+      "f1": 0.6666666666666666
+    },
+    "contrast": {
+      "tp": 3,
+      "fp": 17,
+      "fn": 5,
+      "precision": 0.15,
+      "recall": 0.375,
+      "f1": 0.21428571428571427
+    }
+  }
+}

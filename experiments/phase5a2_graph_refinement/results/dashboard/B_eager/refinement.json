@@ -1,0 +1,129 @@
+{
+  "mode": "eager",
+  "quarantine_unsatisfiable": true,
+  "quarantined_contexts": [],
+  "condition": "automatic",
+  "history": [
+    {
+      "iteration": 1,
+      "constraints_before": 24,
+      "solver": "OPTIMAL",
+      "certified": true,
+      "solve_s": 0.22072516698972322,
+      "quarantined": 0,
+      "detected_violations": 0,
+      "supported_contexts": 19,
+      "unsupported_contexts": 0,
+      "wall_s": 1.8466653750074329,
+      "added": 0
+    }
+  ],
+  "added_constraints": [],
+  "initial_graph_contexts_supported": 24,
+  "status": "CONVERGED_NO_DETECTED_VIOLATIONS",
+  "palette": {
+    "r000": "#ffffff",
+    "r001": "#212529",
+    "r002": "#465253",
+    "r003": "#2c3e50",
+    "r004": "#ffffff",
+    "r005": "#f8f9fa",
+    "r006": "#212529",
+    "r007": "#80efd9",
+    "r008": "#212529",
+    "r009": "#465253",
+    "r010": "#360b07",
+    "r011": "#af6f09",
+    "r012": "#1c689c",
+    "r013": "#2383c3",
+    "r014": "#465253"
+  },
+  "objectives": [
+    266,
+    12919534,
+    91948
+  ],
+  "initial_detected_violations": [
+    {
+      "path": "body > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(2)",
+      "ratio": 2.5576692353696373,
+      "threshold": 4.5
+    },
+    {
+      "path": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(3)",
+      "ratio": 2.4263743228214922,
+      "threshold": 4.5
+    },
+    {
+      "path": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(3)",
+      "ratio": 2.4263743228214922,
+      "threshold": 4.5
+    },
+    {
+      "path": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(4) > :nth-child(3)",
+      "ratio": 2.4263743228214922,
+      "threshold": 4.5
+    },
+    {
+      "path": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(5) > :nth-child(3)",
+      "ratio": 2.4263743228214922,
+      "threshold": 4.5
+    },
+    {
+      "path": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(3) > :nth-child(1)",
+      "ratio": 2.4263743228214922,
+      "threshold": 4.5
+    },
+    {
+      "path": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(3) > :nth-child(2)",
+      "ratio": 2.4263743228214922,
+      "threshold": 4.5
+    },
+    {
+      "path": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(3) > :nth-child(3)",
+      "ratio": 2.4263743228214922,
+      "threshold": 4.5
+    },
+    {
+      "path": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(3) > :nth-child(4)",
+      "ratio": 2.4263743228214922,
+      "threshold": 4.5
+    },
+    {
+      "path": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(3) > :nth-child(5)",
+      "ratio": 2.4263743228214922,
+      "threshold": 4.5
+    }
+  ],
+  "initial_observations": {
+    "supported": 19,
+    "unsupported": 0
+  },
+  "preserved_constraints_still_present": true,
+  "solver": {
+    "status": "OPTIMAL",
+    "certified": true,
+    "solve_s": 0.22072516698972322,
+    "editable_roles": 15
+  },
+  "worst_case_cvd_delta_e00": 33.7991187186547,
+  "fidelity_delta_e00": 12.9195330173187,
+  "full_render_modeled_power": 0.0028542410187106797,
+  "optimized_pixel_coverage": 0.9820505401234568,
+  "final_detected_violations": [],
+  "render_verification": {
+    "supported_contexts": 19,
+    "compiled_contexts_satisfied": 19,
+    "structure_preserved": true
+  },
+  "unsupported_contexts": [],
+  "unrepresentable_supported_contexts": [],
+  "render_paths": {
+    "original": "experiments/phase5a2_graph_refinement/results/dashboard/B_eager/before.png",
+    "optimized": "experiments/phase5a2_graph_refinement/results/dashboard/B_eager/after.png"
+  },
+  "css_override_path": "experiments/phase5a2_graph_refinement/results/dashboard/B_eager/override.css",
+  "iterations": 1,
+  "added_constraint_count": 0,
+  "wall_s": 2.128591166998376
+}

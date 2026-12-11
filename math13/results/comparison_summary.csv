@@ -1,0 +1,73 @@
+group,instance,items,agree,mismatches,uncertified,note,wall_s
+small_vs_oracle,tie_fixture,24,24,0,0,assignments=4 front=3 feasible=True,0.131
+small_vs_oracle,synthetic-0,17,17,0,0,assignments=72 front=2 feasible=True,0.139
+small_vs_oracle,synthetic-1,24,24,0,0,assignments=24 front=5 feasible=True,0.229
+small_vs_oracle,synthetic-2,24,24,0,0,assignments=12 front=4 feasible=True,0.166
+small_vs_oracle,synthetic-3,24,24,0,0,assignments=32 front=3 feasible=True,0.202
+small_vs_oracle,synthetic-4,24,24,0,0,assignments=24 front=6 feasible=True,0.204
+small_vs_oracle,synthetic-5,9,9,0,0,assignments=576 front=0 feasible=False,0.036
+small_vs_oracle,synthetic-6,21,21,0,0,assignments=72 front=2 feasible=True,0.162
+small_vs_oracle,synthetic-7,24,24,0,0,assignments=48 front=5 feasible=True,0.22
+small_vs_oracle,synthetic-8,24,24,0,0,assignments=18 front=3 feasible=True,0.174
+small_vs_oracle,synthetic-9,24,24,0,0,assignments=72 front=4 feasible=True,0.219
+small_vs_oracle,synthetic-10,15,15,0,0,assignments=144 front=1 feasible=True,0.12
+small_vs_oracle,synthetic-11,24,24,0,0,assignments=144 front=3 feasible=True,0.251
+small_vs_oracle,synthetic-12,24,24,0,0,assignments=192 front=3 feasible=True,0.232
+small_vs_oracle,synthetic-13,9,9,0,0,assignments=96 front=0 feasible=False,0.014
+small_vs_oracle,synthetic-14,24,24,0,0,assignments=64 front=6 feasible=True,0.262
+small_vs_oracle,synthetic-15,24,24,0,0,assignments=32 front=3 feasible=True,0.166
+small_vs_oracle,synthetic-16,24,24,0,0,assignments=81 front=8 feasible=True,0.279
+small_vs_oracle,synthetic-17,24,24,0,0,assignments=162 front=6 feasible=True,0.293
+small_vs_oracle,synthetic-18,21,21,0,0,assignments=24 front=2 feasible=True,0.136
+small_vs_oracle,synthetic-19,24,24,0,0,assignments=128 front=4 feasible=True,0.233
+small_vs_oracle,synthetic-20,24,24,0,0,assignments=384 front=5 feasible=True,0.437
+small_vs_oracle,synthetic-21,9,9,0,0,assignments=36 front=0 feasible=False,0.008
+small_vs_oracle,synthetic-22,24,24,0,0,assignments=16 front=3 feasible=True,0.151
+small_vs_oracle,synthetic-23,21,21,0,0,assignments=48 front=2 feasible=True,0.153
+small_vs_oracle,darkly-8-reduced-k2,24,24,0,0,assignments=2048 front=14 feasible=True,0.669
+small_vs_oracle,flatly-8-reduced-k2,24,24,0,0,assignments=2048 front=18 feasible=True,0.739
+small_vs_oracle,lux-8-reduced-k2,24,24,0,0,assignments=2048 front=16 feasible=True,0.691
+small_vs_oracle,darkly-8-reduced-k3,24,24,0,0,assignments=177147 front=36 feasible=True,62.275
+math5_payoff,flatly-8,3,3,0,0,,
+math5_cells_certified_optimum,flatly-8,17,17,0,0,,
+math5_cells_infeasible,flatly-8,8,8,0,0,,
+math5_front_nondominance,flatly-8,7,7,0,0,,1.32
+math5_payoff,flatly-16,3,3,0,0,,
+math5_cells_certified_optimum,flatly-16,17,17,0,0,,
+math5_cells_infeasible,flatly-16,8,8,0,0,,
+math5_front_nondominance,flatly-16,9,9,0,0,,7.37
+math5_payoff,darkly-8,3,3,0,0,,
+math5_cells_certified_optimum,darkly-8,20,20,0,0,,
+math5_cells_infeasible,darkly-8,5,5,0,0,,
+math5_front_nondominance,darkly-8,5,5,0,0,,1.16
+math5_payoff,darkly-16,3,3,0,0,,
+math5_cells_certified_optimum,darkly-16,20,20,0,0,,
+math5_cells_infeasible,darkly-16,4,4,0,0,,
+math5_cells_math5_uncertified,darkly-16,1,,0,0,"cpsat certified 1, same vector as math5 incumbent 1",
+math5_front_nondominance,darkly-16,4,4,0,0,,5.54
+math5_payoff,lux-8,3,3,0,0,,
+math5_cells_certified_optimum,lux-8,16,16,0,0,,
+math5_cells_infeasible,lux-8,9,9,0,0,,
+math5_front_nondominance,lux-8,7,7,0,0,,1.22
+math5_payoff,lux-16,3,3,0,0,,
+math5_cells_certified_optimum,lux-16,15,15,0,0,,
+math5_cells_infeasible,lux-16,8,8,0,0,,
+math5_cells_math5_uncertified,lux-16,2,,0,0,"cpsat certified 2, same vector as math5 incumbent 2",
+math5_front_nondominance,lux-16,8,8,0,0,,7.24
+stored_set_nondominance,flatly-8,1175,1175,0,0,math7 partial certified set,16.47
+stored_set_nondominance,lux-8,714,714,0,0,math7 partial certified set,15.6
+stored_set_nondominance,darkly-16,5,5,0,0,math10 darkly-16-coarse complete=True,0.17
+stored_set_nondominance,darkly-16,7,7,0,0,math10 darkly-16-medium complete=True,0.24
+stored_set_nondominance,darkly-8,5,5,0,0,math10 darkly-8-coarse complete=True,0.04
+stored_set_nondominance,darkly-8,25,25,0,0,math10 darkly-8-fine complete=True,0.2
+stored_set_nondominance,darkly-8,7,7,0,0,math10 darkly-8-medium complete=True,0.05
+stored_set_nondominance,flatly-16,64,64,0,0,math10 flatly-16-coarse complete=False,8.57
+stored_set_nondominance,flatly-16,66,66,0,0,math10 flatly-16-medium complete=False,7.77
+stored_set_nondominance,flatly-8,42,42,0,0,math10 flatly-8-coarse complete=True,0.55
+stored_set_nondominance,flatly-8,137,137,0,0,math10 flatly-8-fine complete=True,1.88
+stored_set_nondominance,flatly-8,72,72,0,0,math10 flatly-8-medium complete=True,1.05
+stored_set_nondominance,lux-16,41,41,0,0,math10 lux-16-coarse complete=False,7.29
+stored_set_nondominance,lux-16,45,45,0,0,math10 lux-16-medium complete=False,5.4
+stored_set_nondominance,lux-8,33,33,0,0,math10 lux-8-coarse complete=True,0.68
+stored_set_nondominance,lux-8,124,124,0,0,math10 lux-8-fine complete=True,2.13
+stored_set_nondominance,lux-8,61,61,0,0,math10 lux-8-medium complete=True,1.05

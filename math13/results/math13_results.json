@@ -1,0 +1,5707 @@
+{
+ "meta": {
+  "solver": "OR-Tools CP-SAT 9.15.6755",
+  "python": "3.13.11",
+  "machine": "arm64",
+  "budget_s": 300.0,
+  "per_call_s": 10.0,
+  "workers": 8,
+  "certification_rule": "only CP-SAT OPTIMAL / INFEASIBLE count; FEASIBLE or UNKNOWN are UNCERTIFIED and never counted as agreement",
+  "inputs_sha256": {
+   "verification/enumeration_oracle.py": "4ee85e63c9532ff3da4a826c4888d793333fe25eaa9d040a815d8f7881360959",
+   "verification/fixtures/tie_instance.json": "ceed4cdbd723c3ab1e121b07bacbfd65d6096fe38d4966f6cfc58d2e950e40bd",
+   "triobjective/results/math5_results.json": "abd7be26503a9a6d121fb5a14a3b411aaaa37e0f1292a426eda5f6ac7dc59946",
+   "math7/state/darkly-8.followup.json": "3af671c1ee270260bc6a290042b45163b048fdfdb87f50db75450a8940e18214",
+   "math7/state/flatly-8.json": "10e134c8114b1d5580cdce33a957d4487bb9afd9bcce184e575f76250b142481",
+   "math7/state/lux-8.json": "5ea708b4228fb841cd22acf8fd1a64cb9a2f3603a4ca36d2131f9028f39a5347",
+   "triobjective/instances/flatly-8.json": "0c67b0cfb9c80fe95c68661027552e689b0b4b9aa05d29aea6196ecde001d4df",
+   "triobjective/instances/flatly-16.json": "f81d45ed614e450f712c5aa5c66a3c9095b230a3b970c5b585130dfbf21ce23f",
+   "triobjective/instances/darkly-8.json": "5d9252cfcbb1afc033e714a5c3e764f8d3517050eeca419bf57f1a21f6c838ca",
+   "triobjective/instances/darkly-16.json": "de0ea93887f2867ac283432edf74a05d7e77c67e3cd42c1403fa6879597bb3ce",
+   "triobjective/instances/lux-8.json": "19879747c3017a707535717eefa522cae8e163cffe702cf8cde1184104df7d16",
+   "triobjective/instances/lux-16.json": "3395d0cfd71cec93afc40bf2a02b062489d21394831f002be6b512e5a74cc829"
+  },
+  "total_wall_s": 239.53628616698552,
+  "within_budget": true,
+  "peak_rss_mb": 197.421875
+ },
+ "small": [
+  {
+   "instance": "tie_fixture",
+   "assignments": 4,
+   "checks": 24,
+   "mismatches": [],
+   "uncertified": 0,
+   "lex_ties": 0,
+   "eps_vector_ties": 4,
+   "hard_feasible": 4,
+   "feasible": true,
+   "front_size": 3,
+   "front_solves": 4,
+   "wall_s": 0.13111545800347812
+  },
+  {
+   "instance": "synthetic-0",
+   "assignments": 72,
+   "checks": 17,
+   "mismatches": [],
+   "uncertified": 0,
+   "lex_ties": 0,
+   "eps_vector_ties": 0,
+   "hard_feasible": 3,
+   "feasible": true,
+   "front_size": 2,
+   "front_solves": 3,
+   "wall_s": 0.1391392090008594
+  },
+  {
+   "instance": "synthetic-1",
+   "assignments": 24,
+   "checks": 24,
+   "mismatches": [],
+   "uncertified": 0,
+   "lex_ties": 0,
+   "eps_vector_ties": 0,
+   "hard_feasible": 15,
+   "feasible": true,
+   "front_size": 5,
+   "front_solves": 6,
+   "wall_s": 0.22886366699822247
+  },
+  {
+   "instance": "synthetic-2",
+   "assignments": 12,
+   "checks": 24,
+   "mismatches": [],
+   "uncertified": 0,
+   "lex_ties": 0,
+   "eps_vector_ties": 0,
+   "hard_feasible": 5,
+   "feasible": true,
+   "front_size": 4,
+   "front_solves": 5,
+   "wall_s": 0.16555683402111754
+  },
+  {
+   "instance": "synthetic-3",
+   "assignments": 32,
+   "checks": 24,
+   "mismatches": [],
+   "uncertified": 0,
+   "lex_ties": 0,
+   "eps_vector_ties": 0,
+   "hard_feasible": 17,
+   "feasible": true,
+   "front_size": 3,
+   "front_solves": 4,
+   "wall_s": 0.20169041698682122
+  },
+  {
+   "instance": "synthetic-4",
+   "assignments": 24,
+   "checks": 24,
+   "mismatches": [],
+   "uncertified": 0,
+   "lex_ties": 0,
+   "eps_vector_ties": 0,
+   "hard_feasible": 12,
+   "feasible": true,
+   "front_size": 6,
+   "front_solves": 7,
+   "wall_s": 0.20408616698114201
+  },
+  {
+   "instance": "synthetic-5",
+   "assignments": 576,
+   "checks": 9,
+   "mismatches": [],
+   "uncertified": 0,
+   "lex_ties": 0,
+   "eps_vector_ties": 0,
+   "hard_feasible": 0,
+   "feasible": false,
+   "front_size": 0,
+   "front_solves": 1,
+   "wall_s": 0.03602641599718481
+  },
+  {
+   "instance": "synthetic-6",
+   "assignments": 72,
+   "checks": 21,
+   "mismatches": [],
+   "uncertified": 0,
+   "lex_ties": 0,
+   "eps_vector_ties": 4,
+   "hard_feasible": 6,
+   "feasible": true,
+   "front_size": 2,
+   "front_solves": 3,
+   "wall_s": 0.1617944159952458
+  },
+  {
+   "instance": "synthetic-7",
+   "assignments": 48,
+   "checks": 24,
+   "mismatches": [],
+   "uncertified": 0,
+   "lex_ties": 0,
+   "eps_vector_ties": 0,
+   "hard_feasible": 8,
+   "feasible": true,
+   "front_size": 5,
+   "front_solves": 6,
+   "wall_s": 0.22024404199328274
+  },
+  {
+   "instance": "synthetic-8",
+   "assignments": 18,
+   "checks": 24,
+   "mismatches": [],
+   "uncertified": 0,
+   "lex_ties": 0,
+   "eps_vector_ties": 0,
+   "hard_feasible": 8,
+   "feasible": true,
+   "front_size": 3,
+   "front_solves": 4,
+   "wall_s": 0.17441649999818765
+  },
+  {
+   "instance": "synthetic-9",
+   "assignments": 72,
+   "checks": 24,
+   "mismatches": [],
+   "uncertified": 0,
+   "lex_ties": 0,
+   "eps_vector_ties": 3,
+   "hard_feasible": 9,
+   "feasible": true,
+   "front_size": 4,
+   "front_solves": 5,
+   "wall_s": 0.21918391602230258
+  },
+  {
+   "instance": "synthetic-10",
+   "assignments": 144,
+   "checks": 15,
+   "mismatches": [],
+   "uncertified": 0,
+   "lex_ties": 0,
+   "eps_vector_ties": 0,
+   "hard_feasible": 2,
+   "feasible": true,
+   "front_size": 1,
+   "front_solves": 2,
+   "wall_s": 0.11988333301269449
+  },
+  {
+   "instance": "synthetic-11",
+   "assignments": 144,
+   "checks": 24,
+   "mismatches": [],
+   "uncertified": 0,
+   "lex_ties": 0,
+   "eps_vector_ties": 0,
+   "hard_feasible": 9,
+   "feasible": true,
+   "front_size": 3,
+   "front_solves": 4,
+   "wall_s": 0.2509164579969365
+  },
+  {
+   "instance": "synthetic-12",
+   "assignments": 192,
+   "checks": 24,
+   "mismatches": [],
+   "uncertified": 0,
+   "lex_ties": 0,
+   "eps_vector_ties": 0,
+   "hard_feasible": 54,
+   "feasible": true,
+   "front_size": 3,
+   "front_solves": 4,
+   "wall_s": 0.23151395900640637
+  },
+  {
+   "instance": "synthetic-13",
+   "assignments": 96,
+   "checks": 9,
+   "mismatches": [],
+   "uncertified": 0,
+   "lex_ties": 0,
+   "eps_vector_ties": 0,
+   "hard_feasible": 0,
+   "feasible": false,
+   "front_size": 0,
+   "front_solves": 1,
+   "wall_s": 0.013663499994436279
+  },
+  {
+   "instance": "synthetic-14",
+   "assignments": 64,
+   "checks": 24,
+   "mismatches": [],
+   "uncertified": 0,
+   "lex_ties": 0,
+   "eps_vector_ties": 0,
+   "hard_feasible": 21,
+   "feasible": true,
+   "front_size": 6,
+   "front_solves": 7,
+   "wall_s": 0.2622870420163963
+  },
+  {
+   "instance": "synthetic-15",
+   "assignments": 32,
+   "checks": 24,
+   "mismatches": [],
+   "uncertified": 0,
+   "lex_ties": 2,
+   "eps_vector_ties": 0,
+   "hard_feasible": 12,
+   "feasible": true,
+   "front_size": 3,
+   "front_solves": 4,
+   "wall_s": 0.1661850419768598
+  },
+  {
+   "instance": "synthetic-16",
+   "assignments": 81,
+   "checks": 24,
+   "mismatches": [],
+   "uncertified": 0,
+   "lex_ties": 0,
+   "eps_vector_ties": 0,
+   "hard_feasible": 14,
+   "feasible": true,
+   "front_size": 8,
+   "front_solves": 9,
+   "wall_s": 0.27915866702096537
+  },
+  {
+   "instance": "synthetic-17",
+   "assignments": 162,
+   "checks": 24,
+   "mismatches": [],
+   "uncertified": 0,
+   "lex_ties": 0,
+   "eps_vector_ties": 0,
+   "hard_feasible": 14,
+   "feasible": true,
+   "front_size": 6,
+   "front_solves": 7,
+   "wall_s": 0.2928984999889508
+  },
+  {
+   "instance": "synthetic-18",
+   "assignments": 24,
+   "checks": 21,
+   "mismatches": [],
+   "uncertified": 0,
+   "lex_ties": 0,
+   "eps_vector_ties": 0,
+   "hard_feasible": 8,
+   "feasible": true,
+   "front_size": 2,
+   "front_solves": 3,
+   "wall_s": 0.136337125004502
+  },
+  {
+   "instance": "synthetic-19",
+   "assignments": 128,
+   "checks": 24,
+   "mismatches": [],
+   "uncertified": 0,
+   "lex_ties": 0,
+   "eps_vector_ties": 0,
+   "hard_feasible": 8,
+   "feasible": true,
+   "front_size": 4,
+   "front_solves": 5,
+   "wall_s": 0.23290050000650808
+  },
+  {
+   "instance": "synthetic-20",
+   "assignments": 384,
+   "checks": 24,
+   "mismatches": [],
+   "uncertified": 0,
+   "lex_ties": 0,
+   "eps_vector_ties": 0,
+   "hard_feasible": 11,
+   "feasible": true,
+   "front_size": 5,
+   "front_solves": 6,
+   "wall_s": 0.43667079097940587
+  },
+  {
+   "instance": "synthetic-21",
+   "assignments": 36,
+   "checks": 9,
+   "mismatches": [],
+   "uncertified": 0,
+   "lex_ties": 0,
+   "eps_vector_ties": 0,
+   "hard_feasible": 0,
+   "feasible": false,
+   "front_size": 0,
+   "front_solves": 1,
+   "wall_s": 0.008492333989124745
+  },
+  {
+   "instance": "synthetic-22",
+   "assignments": 16,
+   "checks": 24,
+   "mismatches": [],
+   "uncertified": 0,
+   "lex_ties": 0,
+   "eps_vector_ties": 0,
+   "hard_feasible": 9,
+   "feasible": true,
+   "front_size": 3,
+   "front_solves": 4,
+   "wall_s": 0.15131487499456853
+  },
+  {
+   "instance": "synthetic-23",
+   "assignments": 48,
+   "checks": 21,
+   "mismatches": [],
+   "uncertified": 0,
+   "lex_ties": 0,
+   "eps_vector_ties": 0,
+   "hard_feasible": 3,
+   "feasible": true,
+   "front_size": 2,
+   "front_solves": 3,
+   "wall_s": 0.1530093330075033
+  },
+  {
+   "instance": "darkly-8-reduced-k2",
+   "assignments": 2048,
+   "checks": 24,
+   "mismatches": [],
+   "uncertified": 0,
+   "lex_ties": 0,
+   "eps_vector_ties": 0,
+   "hard_feasible": 32,
+   "feasible": true,
+   "front_size": 14,
+   "front_solves": 15,
+   "wall_s": 0.6691565419896506
+  },
+  {
+   "instance": "flatly-8-reduced-k2",
+   "assignments": 2048,
+   "checks": 24,
+   "mismatches": [],
+   "uncertified": 0,
+   "lex_ties": 0,
+   "eps_vector_ties": 0,
+   "hard_feasible": 48,
+   "feasible": true,
+   "front_size": 18,
+   "front_solves": 19,
+   "wall_s": 0.7392606250068638
+  },
+  {
+   "instance": "lux-8-reduced-k2",
+   "assignments": 2048,
+   "checks": 24,
+   "mismatches": [],
+   "uncertified": 0,
+   "lex_ties": 0,
+   "eps_vector_ties": 0,
+   "hard_feasible": 40,
+   "feasible": true,
+   "front_size": 16,
+   "front_solves": 17,
+   "wall_s": 0.6914385829877574
+  },
+  {
+   "instance": "darkly-8-reduced-k3",
+   "assignments": 177147,
+   "checks": 24,
+   "mismatches": [],
+   "uncertified": 0,
+   "lex_ties": 0,
+   "eps_vector_ties": 0,
+   "hard_feasible": 216,
+   "feasible": true,
+   "front_size": 36,
+   "front_solves": 37,
+   "wall_s": 62.27537270801258
+  }
+ ],
+ "main": [
+  {
+   "instance": "flatly-8",
+   "payoff": [
+    {
+     "order": [
+      1,
+      2,
+      3
+     ],
+     "math5_status": "OPTIMAL",
+     "math5_certified": true,
+     "math5_vector": [
+      243,
+      24886284,
+      25500
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_vector": [
+      243,
+      24886284,
+      25500
+     ],
+     "agree": true,
+     "same_assignment": true,
+     "runtime_s": 0.06982979198801331
+    },
+    {
+     "order": [
+      2,
+      1,
+      3
+     ],
+     "math5_status": "OPTIMAL",
+     "math5_certified": true,
+     "math5_vector": [
+      27,
+      3095214,
+      94280
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_vector": [
+      27,
+      3095214,
+      94280
+     ],
+     "agree": true,
+     "same_assignment": true,
+     "runtime_s": 0.07411287500872277
+    },
+    {
+     "order": [
+      3,
+      1,
+      2
+     ],
+     "math5_status": "OPTIMAL",
+     "math5_certified": true,
+     "math5_vector": [
+      28,
+      43421838,
+      2576
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_vector": [
+      28,
+      43421838,
+      2576
+     ],
+     "agree": true,
+     "same_assignment": true,
+     "runtime_s": 0.053298291022656485
+    }
+   ],
+   "cells": [
+    {
+     "eps2": 3095214,
+     "eps3": 2576,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.005886792001547292
+    },
+    {
+     "eps2": 3095214,
+     "eps3": 25502,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.005150874989340082
+    },
+    {
+     "eps2": 3095214,
+     "eps3": 48428,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.005113541992614046
+    },
+    {
+     "eps2": 3095214,
+     "eps3": 71354,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.007256040989886969
+    },
+    {
+     "eps2": 3095214,
+     "eps3": 94280,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 27,
+     "math5_g": 4085837615376,
+     "math5_vector": [
+      27,
+      3095214,
+      94280
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      27,
+      4085837615376
+     ],
+     "cpsat_vector": [
+      27,
+      3095214,
+      94280
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.017389167012879625
+    },
+    {
+     "eps2": 13176870,
+     "eps3": 2576,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.005949000013060868
+    },
+    {
+     "eps2": 13176870,
+     "eps3": 25502,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.00823066700831987
+    },
+    {
+     "eps2": 13176870,
+     "eps3": 48428,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 127,
+     "math5_g": 2907139485864,
+     "math5_vector": [
+      127,
+      12372667,
+      43954
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      127,
+      2907139485864
+     ],
+     "cpsat_vector": [
+      127,
+      12372667,
+      43954
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.05395133400452323
+    },
+    {
+     "eps2": 13176870,
+     "eps3": 71354,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 201,
+     "math5_g": 3692957939760,
+     "math5_vector": [
+      201,
+      12972634,
+      62076
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      201,
+      3692957939760
+     ],
+     "cpsat_vector": [
+      201,
+      12972634,
+      62076
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.058455291989957914
+    },
+    {
+     "eps2": 13176870,
+     "eps3": 94280,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 201,
+     "math5_g": 3692957939760,
+     "math5_vector": [
+      201,
+      12972634,
+      62076
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      201,
+      3692957939760
+     ],
+     "cpsat_vector": [
+      201,
+      12972634,
+      62076
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.058149792021140456
+    },
+    {
+     "eps2": 23258526,
+     "eps3": 2576,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.007580999983474612
+    },
+    {
+     "eps2": 23258526,
+     "eps3": 25502,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 227,
+     "math5_g": 2229139863984,
+     "math5_vector": [
+      227,
+      21608818,
+      6138
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      227,
+      2229139863984
+     ],
+     "cpsat_vector": [
+      227,
+      21608818,
+      6138
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.0645977079984732
+    },
+    {
+     "eps2": 23258526,
+     "eps3": 48428,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 227,
+     "math5_g": 2229139863984,
+     "math5_vector": [
+      227,
+      21608818,
+      6138
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      227,
+      2229139863984
+     ],
+     "cpsat_vector": [
+      227,
+      21608818,
+      6138
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.07359845898463391
+    },
+    {
+     "eps2": 23258526,
+     "eps3": 71354,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 227,
+     "math5_g": 2229139863984,
+     "math5_vector": [
+      227,
+      21608818,
+      6138
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      227,
+      2229139863984
+     ],
+     "cpsat_vector": [
+      227,
+      21608818,
+      6138
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.07098420898546465
+    },
+    {
+     "eps2": 23258526,
+     "eps3": 94280,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 227,
+     "math5_g": 2229139863984,
+     "math5_vector": [
+      227,
+      21608818,
+      6138
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      227,
+      2229139863984
+     ],
+     "cpsat_vector": [
+      227,
+      21608818,
+      6138
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.063647500006482
+    },
+    {
+     "eps2": 33340182,
+     "eps3": 2576,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.007474417012417689
+    },
+    {
+     "eps2": 33340182,
+     "eps3": 25502,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 243,
+     "math5_g": 3218921159712,
+     "math5_vector": [
+      243,
+      26420588,
+      19740
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      243,
+      3218921159712
+     ],
+     "cpsat_vector": [
+      243,
+      26420588,
+      19740
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.05713945798925124
+    },
+    {
+     "eps2": 33340182,
+     "eps3": 48428,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 243,
+     "math5_g": 3218921159712,
+     "math5_vector": [
+      243,
+      26420588,
+      19740
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      243,
+      3218921159712
+     ],
+     "cpsat_vector": [
+      243,
+      26420588,
+      19740
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.06903570797294378
+    },
+    {
+     "eps2": 33340182,
+     "eps3": 71354,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 243,
+     "math5_g": 3218921159712,
+     "math5_vector": [
+      243,
+      26420588,
+      19740
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      243,
+      3218921159712
+     ],
+     "cpsat_vector": [
+      243,
+      26420588,
+      19740
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.06446575000882149
+    },
+    {
+     "eps2": 33340182,
+     "eps3": 94280,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 243,
+     "math5_g": 3218921159712,
+     "math5_vector": [
+      243,
+      26420588,
+      19740
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      243,
+      3218921159712
+     ],
+     "cpsat_vector": [
+      243,
+      26420588,
+      19740
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.06557449998217635
+    },
+    {
+     "eps2": 43421838,
+     "eps3": 2576,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 28,
+     "math5_g": 4085837615376,
+     "math5_vector": [
+      28,
+      43421838,
+      2576
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      28,
+      4085837615376
+     ],
+     "cpsat_vector": [
+      28,
+      43421838,
+      2576
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.01754337499733083
+    },
+    {
+     "eps2": 43421838,
+     "eps3": 25502,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 243,
+     "math5_g": 3218921159712,
+     "math5_vector": [
+      243,
+      26420588,
+      19740
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      243,
+      3218921159712
+     ],
+     "cpsat_vector": [
+      243,
+      26420588,
+      19740
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.05700574998627417
+    },
+    {
+     "eps2": 43421838,
+     "eps3": 48428,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 243,
+     "math5_g": 3218921159712,
+     "math5_vector": [
+      243,
+      26420588,
+      19740
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      243,
+      3218921159712
+     ],
+     "cpsat_vector": [
+      243,
+      26420588,
+      19740
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.06868879200192168
+    },
+    {
+     "eps2": 43421838,
+     "eps3": 71354,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 243,
+     "math5_g": 3218921159712,
+     "math5_vector": [
+      243,
+      26420588,
+      19740
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      243,
+      3218921159712
+     ],
+     "cpsat_vector": [
+      243,
+      26420588,
+      19740
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.07132166699739173
+    },
+    {
+     "eps2": 43421838,
+     "eps3": 94280,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 243,
+     "math5_g": 3218921159712,
+     "math5_vector": [
+      243,
+      26420588,
+      19740
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      243,
+      3218921159712
+     ],
+     "cpsat_vector": [
+      243,
+      26420588,
+      19740
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.06732029200065881
+    }
+   ],
+   "front": [
+    {
+     "vector": [
+      243,
+      24886284,
+      25500
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.007427165983244777
+    },
+    {
+     "vector": [
+      243,
+      26420588,
+      19740
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.007631458982359618
+    },
+    {
+     "vector": [
+      227,
+      21608818,
+      6138
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.009143208008026704
+    },
+    {
+     "vector": [
+      201,
+      12972634,
+      62076
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.013165000011213124
+    },
+    {
+     "vector": [
+      127,
+      12372667,
+      43954
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.012990666000405326
+    },
+    {
+     "vector": [
+      28,
+      43421838,
+      2576
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.007279833982465789
+    },
+    {
+     "vector": [
+      27,
+      3095214,
+      94280
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.007020125020062551
+    }
+   ],
+   "wall_s": 1.3175249169871677
+  },
+  {
+   "instance": "flatly-16",
+   "payoff": [
+    {
+     "order": [
+      1,
+      2,
+      3
+     ],
+     "math5_status": "OPTIMAL",
+     "math5_certified": true,
+     "math5_vector": [
+      1090,
+      25648997,
+      25504
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_vector": [
+      1090,
+      25648997,
+      25504
+     ],
+     "agree": true,
+     "same_assignment": true,
+     "runtime_s": 0.29900820800685324
+    },
+    {
+     "order": [
+      2,
+      1,
+      3
+     ],
+     "math5_status": "OPTIMAL",
+     "math5_certified": true,
+     "math5_vector": [
+      130,
+      2185849,
+      94296
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_vector": [
+      130,
+      2185849,
+      94296
+     ],
+     "agree": true,
+     "same_assignment": true,
+     "runtime_s": 0.30906429199967533
+    },
+    {
+     "order": [
+      3,
+      1,
+      2
+     ],
+     "math5_status": "OPTIMAL",
+     "math5_certified": true,
+     "math5_vector": [
+      136,
+      44372764,
+      2503
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_vector": [
+      136,
+      44372764,
+      2503
+     ],
+     "agree": true,
+     "same_assignment": true,
+     "runtime_s": 0.2561379999970086
+    }
+   ],
+   "cells": [
+    {
+     "eps2": 2185849,
+     "eps3": 2503,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.01906799999414943
+    },
+    {
+     "eps2": 2185849,
+     "eps3": 25451,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.019213583989767358
+    },
+    {
+     "eps2": 2185849,
+     "eps3": 48399,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.02618087499286048
+    },
+    {
+     "eps2": 2185849,
+     "eps3": 71348,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.028173583006719127
+    },
+    {
+     "eps2": 2185849,
+     "eps3": 94296,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 130,
+     "math5_g": 4178702974097,
+     "math5_vector": [
+      130,
+      2185849,
+      94296
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      130,
+      4178702974097
+     ],
+     "cpsat_vector": [
+      130,
+      2185849,
+      94296
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.04723729100078344
+    },
+    {
+     "eps2": 12732578,
+     "eps3": 2503,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.02827587502542883
+    },
+    {
+     "eps2": 12732578,
+     "eps3": 25451,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.09618637498351745
+    },
+    {
+     "eps2": 12732578,
+     "eps3": 48399,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 549,
+     "math5_g": 3038299572714,
+     "math5_vector": [
+      549,
+      12544878,
+      44724
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      549,
+      3038299572714
+     ],
+     "cpsat_vector": [
+      549,
+      12544878,
+      44724
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.38652683299733326
+    },
+    {
+     "eps2": 12732578,
+     "eps3": 71348,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 890,
+     "math5_g": 4114554958855,
+     "math5_vector": [
+      890,
+      12601220,
+      70113
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      890,
+      4114554958855
+     ],
+     "cpsat_vector": [
+      890,
+      12601220,
+      70113
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.3497234170208685
+    },
+    {
+     "eps2": 12732578,
+     "eps3": 94296,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 931,
+     "math5_g": 4276937798751,
+     "math5_vector": [
+      931,
+      12302547,
+      74612
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      931,
+      4276937798751
+     ],
+     "cpsat_vector": [
+      931,
+      12302547,
+      74612
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.3487007910152897
+    },
+    {
+     "eps2": 23279307,
+     "eps3": 2503,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.03139266598736867
+    },
+    {
+     "eps2": 23279307,
+     "eps3": 25451,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 988,
+     "math5_g": 2295586815795,
+     "math5_vector": [
+      988,
+      21453390,
+      7735
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      988,
+      2295586815795
+     ],
+     "cpsat_vector": [
+      988,
+      21453390,
+      7735
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.3555767909856513
+    },
+    {
+     "eps2": 23279307,
+     "eps3": 48399,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 1055,
+     "math5_g": 3119034180105,
+     "math5_vector": [
+      1055,
+      21114225,
+      27992
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1055,
+      3119034180105
+     ],
+     "cpsat_vector": [
+      1055,
+      21114225,
+      27992
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.30105462498613633
+    },
+    {
+     "eps2": 23279307,
+     "eps3": 71348,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 1055,
+     "math5_g": 3119034180105,
+     "math5_vector": [
+      1055,
+      21114225,
+      27992
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1055,
+      3119034180105
+     ],
+     "cpsat_vector": [
+      1055,
+      21114225,
+      27992
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.3761597920092754
+    },
+    {
+     "eps2": 23279307,
+     "eps3": 94296,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 1055,
+     "math5_g": 3119034180105,
+     "math5_vector": [
+      1055,
+      21114225,
+      27992
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1055,
+      3119034180105
+     ],
+     "cpsat_vector": [
+      1055,
+      21114225,
+      27992
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.37836241599870846
+    },
+    {
+     "eps2": 33826035,
+     "eps3": 2503,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.028590959002031013
+    },
+    {
+     "eps2": 33826035,
+     "eps3": 25451,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 1090,
+     "math5_g": 3328175198453,
+     "math5_vector": [
+      1090,
+      27183301,
+      19744
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1090,
+      3328175198453
+     ],
+     "cpsat_vector": [
+      1090,
+      27183301,
+      19744
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.3014406670117751
+    },
+    {
+     "eps2": 33826035,
+     "eps3": 48399,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 1090,
+     "math5_g": 3328175198453,
+     "math5_vector": [
+      1090,
+      27183301,
+      19744
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1090,
+      3328175198453
+     ],
+     "cpsat_vector": [
+      1090,
+      27183301,
+      19744
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.31905470800120384
+    },
+    {
+     "eps2": 33826035,
+     "eps3": 71348,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 1090,
+     "math5_g": 3328175198453,
+     "math5_vector": [
+      1090,
+      27183301,
+      19744
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1090,
+      3328175198453
+     ],
+     "cpsat_vector": [
+      1090,
+      27183301,
+      19744
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.30839787499280646
+    },
+    {
+     "eps2": 33826035,
+     "eps3": 94296,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 1090,
+     "math5_g": 3328175198453,
+     "math5_vector": [
+      1090,
+      27183301,
+      19744
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1090,
+      3328175198453
+     ],
+     "cpsat_vector": [
+      1090,
+      27183301,
+      19744
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.4184193750261329
+    },
+    {
+     "eps2": 44372764,
+     "eps3": 2503,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 136,
+     "math5_g": 4178702974097,
+     "math5_vector": [
+      136,
+      44372764,
+      2503
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      136,
+      4178702974097
+     ],
+     "cpsat_vector": [
+      136,
+      44372764,
+      2503
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.0632468750118278
+    },
+    {
+     "eps2": 44372764,
+     "eps3": 25451,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 1090,
+     "math5_g": 3328175198453,
+     "math5_vector": [
+      1090,
+      27183301,
+      19744
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1090,
+      3328175198453
+     ],
+     "cpsat_vector": [
+      1090,
+      27183301,
+      19744
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.2761283750005532
+    },
+    {
+     "eps2": 44372764,
+     "eps3": 48399,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 1090,
+     "math5_g": 3328175198453,
+     "math5_vector": [
+      1090,
+      27183301,
+      19744
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1090,
+      3328175198453
+     ],
+     "cpsat_vector": [
+      1090,
+      27183301,
+      19744
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.32924583298154175
+    },
+    {
+     "eps2": 44372764,
+     "eps3": 71348,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 1090,
+     "math5_g": 3328175198453,
+     "math5_vector": [
+      1090,
+      27183301,
+      19744
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1090,
+      3328175198453
+     ],
+     "cpsat_vector": [
+      1090,
+      27183301,
+      19744
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.33298137498786673
+    },
+    {
+     "eps2": 44372764,
+     "eps3": 94296,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 1090,
+     "math5_g": 3328175198453,
+     "math5_vector": [
+      1090,
+      27183301,
+      19744
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1090,
+      3328175198453
+     ],
+     "cpsat_vector": [
+      1090,
+      27183301,
+      19744
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.325072833977174
+    }
+   ],
+   "front": [
+    {
+     "vector": [
+      1090,
+      25648997,
+      25504
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.13182124999002554
+    },
+    {
+     "vector": [
+      1090,
+      27183301,
+      19744
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.11637075000908226
+    },
+    {
+     "vector": [
+      1055,
+      21114225,
+      27992
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.1310208340000827
+    },
+    {
+     "vector": [
+      988,
+      21453390,
+      7735
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.0346967079967726
+    },
+    {
+     "vector": [
+      931,
+      12302547,
+      74612
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.15620104200206697
+    },
+    {
+     "vector": [
+      890,
+      12601220,
+      70113
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.19837275001918897
+    },
+    {
+     "vector": [
+      549,
+      12544878,
+      44724
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.16817175000323914
+    },
+    {
+     "vector": [
+      136,
+      44372764,
+      2503
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.035930832993471995
+    },
+    {
+     "vector": [
+      130,
+      2185849,
+      94296
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.02516783299506642
+    }
+   ],
+   "wall_s": 7.368399665981997
+  },
+  {
+   "instance": "darkly-8",
+   "payoff": [
+    {
+     "order": [
+      1,
+      2,
+      3
+     ],
+     "math5_status": "OPTIMAL",
+     "math5_certified": true,
+     "math5_vector": [
+      257,
+      15541022,
+      14937
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_vector": [
+      257,
+      15541022,
+      14937
+     ],
+     "agree": true,
+     "same_assignment": true,
+     "runtime_s": 0.06290545800584368
+    },
+    {
+     "order": [
+      2,
+      1,
+      3
+     ],
+     "math5_status": "OPTIMAL",
+     "math5_certified": true,
+     "math5_vector": [
+      21,
+      521546,
+      5959
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_vector": [
+      21,
+      521546,
+      5959
+     ],
+     "agree": true,
+     "same_assignment": true,
+     "runtime_s": 0.04153258298174478
+    },
+    {
+     "order": [
+      3,
+      1,
+      2
+     ],
+     "math5_status": "OPTIMAL",
+     "math5_certified": true,
+     "math5_vector": [
+      24,
+      26463157,
+      2148
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_vector": [
+      24,
+      26463157,
+      2148
+     ],
+     "agree": true,
+     "same_assignment": true,
+     "runtime_s": 0.0540127910207957
+    }
+   ],
+   "cells": [
+    {
+     "eps2": 521546,
+     "eps3": 2148,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.005145041010109708
+    },
+    {
+     "eps2": 521546,
+     "eps3": 5345,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.00622312500490807
+    },
+    {
+     "eps2": 521546,
+     "eps3": 8542,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 21,
+     "math5_g": 161256111743,
+     "math5_vector": [
+      21,
+      521546,
+      5959
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      21,
+      161256111743
+     ],
+     "cpsat_vector": [
+      21,
+      521546,
+      5959
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.013690167019376531
+    },
+    {
+     "eps2": 521546,
+     "eps3": 11740,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 21,
+     "math5_g": 161256111743,
+     "math5_vector": [
+      21,
+      521546,
+      5959
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      21,
+      161256111743
+     ],
+     "cpsat_vector": [
+      21,
+      521546,
+      5959
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.013596208998933434
+    },
+    {
+     "eps2": 521546,
+     "eps3": 14937,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 21,
+     "math5_g": 161256111743,
+     "math5_vector": [
+      21,
+      521546,
+      5959
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      21,
+      161256111743
+     ],
+     "cpsat_vector": [
+      21,
+      521546,
+      5959
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.0136484999966342
+    },
+    {
+     "eps2": 7006949,
+     "eps3": 2148,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.0076800000097136945
+    },
+    {
+     "eps2": 7006949,
+     "eps3": 5345,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 255,
+     "math5_g": 160569841336,
+     "math5_vector": [
+      255,
+      6898013,
+      2789
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      255,
+      160569841336
+     ],
+     "cpsat_vector": [
+      255,
+      6898013,
+      2789
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.049809499992989004
+    },
+    {
+     "eps2": 7006949,
+     "eps3": 8542,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 255,
+     "math5_g": 160569841336,
+     "math5_vector": [
+      255,
+      6898013,
+      2789
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      255,
+      160569841336
+     ],
+     "cpsat_vector": [
+      255,
+      6898013,
+      2789
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.05327366600977257
+    },
+    {
+     "eps2": 7006949,
+     "eps3": 11740,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 255,
+     "math5_g": 160569841336,
+     "math5_vector": [
+      255,
+      6898013,
+      2789
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      255,
+      160569841336
+     ],
+     "cpsat_vector": [
+      255,
+      6898013,
+      2789
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.052844917023321614
+    },
+    {
+     "eps2": 7006949,
+     "eps3": 14937,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 255,
+     "math5_g": 160569841336,
+     "math5_vector": [
+      255,
+      6898013,
+      2789
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      255,
+      160569841336
+     ],
+     "cpsat_vector": [
+      255,
+      6898013,
+      2789
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.04829524998785928
+    },
+    {
+     "eps2": 13492352,
+     "eps3": 2148,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.007449875003658235
+    },
+    {
+     "eps2": 13492352,
+     "eps3": 5345,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 255,
+     "math5_g": 160569841336,
+     "math5_vector": [
+      255,
+      6898013,
+      2789
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      255,
+      160569841336
+     ],
+     "cpsat_vector": [
+      255,
+      6898013,
+      2789
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.048218582989647985
+    },
+    {
+     "eps2": 13492352,
+     "eps3": 8542,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 255,
+     "math5_g": 160569841336,
+     "math5_vector": [
+      255,
+      6898013,
+      2789
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      255,
+      160569841336
+     ],
+     "cpsat_vector": [
+      255,
+      6898013,
+      2789
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.0537880840129219
+    },
+    {
+     "eps2": 13492352,
+     "eps3": 11740,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 255,
+     "math5_g": 160569841336,
+     "math5_vector": [
+      255,
+      6898013,
+      2789
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      255,
+      160569841336
+     ],
+     "cpsat_vector": [
+      255,
+      6898013,
+      2789
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.055973082984564826
+    },
+    {
+     "eps2": 13492352,
+     "eps3": 14937,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 255,
+     "math5_g": 160569841336,
+     "math5_vector": [
+      255,
+      6898013,
+      2789
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      255,
+      160569841336
+     ],
+     "cpsat_vector": [
+      255,
+      6898013,
+      2789
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.06163275000290014
+    },
+    {
+     "eps2": 19977754,
+     "eps3": 2148,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.007471249991795048
+    },
+    {
+     "eps2": 19977754,
+     "eps3": 5345,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 255,
+     "math5_g": 160569841336,
+     "math5_vector": [
+      255,
+      6898013,
+      2789
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      255,
+      160569841336
+     ],
+     "cpsat_vector": [
+      255,
+      6898013,
+      2789
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.051344458013772964
+    },
+    {
+     "eps2": 19977754,
+     "eps3": 8542,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 255,
+     "math5_g": 160569841336,
+     "math5_vector": [
+      255,
+      6898013,
+      2789
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      255,
+      160569841336
+     ],
+     "cpsat_vector": [
+      255,
+      6898013,
+      2789
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.055810707999626175
+    },
+    {
+     "eps2": 19977754,
+     "eps3": 11740,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 257,
+     "math5_g": 497776889034,
+     "math5_vector": [
+      257,
+      18055793,
+      10287
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      257,
+      497776889034
+     ],
+     "cpsat_vector": [
+      257,
+      18055793,
+      10287
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.06146437500137836
+    },
+    {
+     "eps2": 19977754,
+     "eps3": 14937,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 257,
+     "math5_g": 497776889034,
+     "math5_vector": [
+      257,
+      18055793,
+      10287
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      257,
+      497776889034
+     ],
+     "cpsat_vector": [
+      257,
+      18055793,
+      10287
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.054226042004302144
+    },
+    {
+     "eps2": 26463157,
+     "eps3": 2148,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 24,
+     "math5_g": 394159895301,
+     "math5_vector": [
+      24,
+      26463157,
+      2148
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      24,
+      394159895301
+     ],
+     "cpsat_vector": [
+      24,
+      26463157,
+      2148
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.017597708996618167
+    },
+    {
+     "eps2": 26463157,
+     "eps3": 5345,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 255,
+     "math5_g": 160569841336,
+     "math5_vector": [
+      255,
+      6898013,
+      2789
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      255,
+      160569841336
+     ],
+     "cpsat_vector": [
+      255,
+      6898013,
+      2789
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.051264582987641916
+    },
+    {
+     "eps2": 26463157,
+     "eps3": 8542,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 255,
+     "math5_g": 160569841336,
+     "math5_vector": [
+      255,
+      6898013,
+      2789
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      255,
+      160569841336
+     ],
+     "cpsat_vector": [
+      255,
+      6898013,
+      2789
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.05501804198138416
+    },
+    {
+     "eps2": 26463157,
+     "eps3": 11740,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 257,
+     "math5_g": 497776889034,
+     "math5_vector": [
+      257,
+      18055793,
+      10287
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      257,
+      497776889034
+     ],
+     "cpsat_vector": [
+      257,
+      18055793,
+      10287
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.056689250021008775
+    },
+    {
+     "eps2": 26463157,
+     "eps3": 14937,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 257,
+     "math5_g": 497776889034,
+     "math5_vector": [
+      257,
+      18055793,
+      10287
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      257,
+      497776889034
+     ],
+     "cpsat_vector": [
+      257,
+      18055793,
+      10287
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.05965395801467821
+    }
+   ],
+   "front": [
+    {
+     "vector": [
+      257,
+      15541022,
+      14937
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.010432415991090238
+    },
+    {
+     "vector": [
+      257,
+      18055793,
+      10287
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.0074585000111255795
+    },
+    {
+     "vector": [
+      255,
+      6898013,
+      2789
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.007165124989114702
+    },
+    {
+     "vector": [
+      24,
+      26463157,
+      2148
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.007511458010412753
+    },
+    {
+     "vector": [
+      21,
+      521546,
+      5959
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.005467542010592297
+    }
+   ],
+   "wall_s": 1.1620379999803845
+  },
+  {
+   "instance": "darkly-16",
+   "payoff": [
+    {
+     "order": [
+      1,
+      2,
+      3
+     ],
+     "math5_status": "OPTIMAL",
+     "math5_certified": true,
+     "math5_vector": [
+      1105,
+      28145790,
+      26565
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_vector": [
+      1105,
+      28145790,
+      26565
+     ],
+     "agree": true,
+     "same_assignment": true,
+     "runtime_s": 0.30124320898903534
+    },
+    {
+     "order": [
+      2,
+      1,
+      3
+     ],
+     "math5_status": "OPTIMAL",
+     "math5_certified": true,
+     "math5_vector": [
+      121,
+      521546,
+      5959
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_vector": [
+      121,
+      521546,
+      5959
+     ],
+     "agree": true,
+     "same_assignment": true,
+     "runtime_s": 0.24610433299676515
+    },
+    {
+     "order": [
+      3,
+      1,
+      2
+     ],
+     "math5_status": "OPTIMAL",
+     "math5_certified": true,
+     "math5_vector": [
+      140,
+      26638802,
+      2077
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_vector": [
+      140,
+      26638802,
+      2077
+     ],
+     "agree": true,
+     "same_assignment": true,
+     "runtime_s": 0.2801114580070134
+    }
+   ],
+   "cells": [
+    {
+     "eps2": 521546,
+     "eps3": 2077,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.019926292006857693
+    },
+    {
+     "eps2": 521546,
+     "eps3": 8199,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 121,
+     "math5_g": 177384488444,
+     "math5_vector": [
+      121,
+      521546,
+      5959
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      121,
+      177384488444
+     ],
+     "cpsat_vector": [
+      121,
+      521546,
+      5959
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.0379394160117954
+    },
+    {
+     "eps2": 521546,
+     "eps3": 14321,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 121,
+     "math5_g": 177384488444,
+     "math5_vector": [
+      121,
+      521546,
+      5959
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      121,
+      177384488444
+     ],
+     "cpsat_vector": [
+      121,
+      521546,
+      5959
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.037966332980431616
+    },
+    {
+     "eps2": 521546,
+     "eps3": 20443,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 121,
+     "math5_g": 177384488444,
+     "math5_vector": [
+      121,
+      521546,
+      5959
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      121,
+      177384488444
+     ],
+     "cpsat_vector": [
+      121,
+      521546,
+      5959
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.03982454098877497
+    },
+    {
+     "eps2": 521546,
+     "eps3": 26565,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 121,
+     "math5_g": 177384488444,
+     "math5_vector": [
+      121,
+      521546,
+      5959
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      121,
+      177384488444
+     ],
+     "cpsat_vector": [
+      121,
+      521546,
+      5959
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.038129417021991685
+    },
+    {
+     "eps2": 7427607,
+     "eps3": 2077,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.02916608299710788
+    },
+    {
+     "eps2": 7427607,
+     "eps3": 8199,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 1073,
+     "math5_g": 243374928556,
+     "math5_vector": [
+      1073,
+      5416095,
+      4009
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1073,
+      243374928556
+     ],
+     "cpsat_vector": [
+      1073,
+      5416095,
+      4009
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.2207449169945903
+    },
+    {
+     "eps2": 7427607,
+     "eps3": 14321,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 1073,
+     "math5_g": 243374928556,
+     "math5_vector": [
+      1073,
+      5416095,
+      4009
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1073,
+      243374928556
+     ],
+     "cpsat_vector": [
+      1073,
+      5416095,
+      4009
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.21516370901372284
+    },
+    {
+     "eps2": 7427607,
+     "eps3": 20443,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 1073,
+     "math5_g": 243374928556,
+     "math5_vector": [
+      1073,
+      5416095,
+      4009
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1073,
+      243374928556
+     ],
+     "cpsat_vector": [
+      1073,
+      5416095,
+      4009
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.27584158300305717
+    },
+    {
+     "eps2": 7427607,
+     "eps3": 26565,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 1073,
+     "math5_g": 243374928556,
+     "math5_vector": [
+      1073,
+      5416095,
+      4009
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1073,
+      243374928556
+     ],
+     "cpsat_vector": [
+      1073,
+      5416095,
+      4009
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.2331548749934882
+    },
+    {
+     "eps2": 14333668,
+     "eps3": 2077,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.03254995899624191
+    },
+    {
+     "eps2": 14333668,
+     "eps3": 8199,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 1073,
+     "math5_g": 243374928556,
+     "math5_vector": [
+      1073,
+      5416095,
+      4009
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1073,
+      243374928556
+     ],
+     "cpsat_vector": [
+      1073,
+      5416095,
+      4009
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.21059866700670682
+    },
+    {
+     "eps2": 14333668,
+     "eps3": 14321,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 1073,
+     "math5_g": 243374928556,
+     "math5_vector": [
+      1073,
+      5416095,
+      4009
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1073,
+      243374928556
+     ],
+     "cpsat_vector": [
+      1073,
+      5416095,
+      4009
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.313186792016495
+    },
+    {
+     "eps2": 14333668,
+     "eps3": 20443,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 1073,
+     "math5_g": 243374928556,
+     "math5_vector": [
+      1073,
+      5416095,
+      4009
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1073,
+      243374928556
+     ],
+     "cpsat_vector": [
+      1073,
+      5416095,
+      4009
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.24955875001614913
+    },
+    {
+     "eps2": 14333668,
+     "eps3": 26565,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 1073,
+     "math5_g": 243374928556,
+     "math5_vector": [
+      1073,
+      5416095,
+      4009
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1073,
+      243374928556
+     ],
+     "cpsat_vector": [
+      1073,
+      5416095,
+      4009
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.3543617079849355
+    },
+    {
+     "eps2": 21239729,
+     "eps3": 2077,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.0301640419929754
+    },
+    {
+     "eps2": 21239729,
+     "eps3": 8199,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 1073,
+     "math5_g": 243374928556,
+     "math5_vector": [
+      1073,
+      5416095,
+      4009
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1073,
+      243374928556
+     ],
+     "cpsat_vector": [
+      1073,
+      5416095,
+      4009
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.21091075000003912
+    },
+    {
+     "eps2": 21239729,
+     "eps3": 14321,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 1073,
+     "math5_g": 243374928556,
+     "math5_vector": [
+      1073,
+      5416095,
+      4009
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1073,
+      243374928556
+     ],
+     "cpsat_vector": [
+      1073,
+      5416095,
+      4009
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.22499083299771883
+    },
+    {
+     "eps2": 21239729,
+     "eps3": 20443,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 1073,
+     "math5_g": 243374928556,
+     "math5_vector": [
+      1073,
+      5416095,
+      4009
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1073,
+      243374928556
+     ],
+     "cpsat_vector": [
+      1073,
+      5416095,
+      4009
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.2538662090082653
+    },
+    {
+     "eps2": 21239729,
+     "eps3": 26565,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 1073,
+     "math5_g": 243374928556,
+     "math5_vector": [
+      1073,
+      5416095,
+      4009
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1073,
+      243374928556
+     ],
+     "cpsat_vector": [
+      1073,
+      5416095,
+      4009
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.3588372079830151
+    },
+    {
+     "eps2": 28145790,
+     "eps3": 2077,
+     "kind": "math5_uncertified",
+     "math5_status": "FEASIBLE",
+     "math5_z": 131,
+     "math5_g": 709706538164,
+     "math5_vector": [
+      140,
+      26638802,
+      2077
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      140,
+      709706538164
+     ],
+     "cpsat_vector": [
+      140,
+      26638802,
+      2077
+     ],
+     "same_vector": true,
+     "agree": null,
+     "runtime_s": 0.07230333299958147
+    },
+    {
+     "eps2": 28145790,
+     "eps3": 8199,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 1073,
+     "math5_g": 243374928556,
+     "math5_vector": [
+      1073,
+      5416095,
+      4009
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1073,
+      243374928556
+     ],
+     "cpsat_vector": [
+      1073,
+      5416095,
+      4009
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.21375629102112725
+    },
+    {
+     "eps2": 28145790,
+     "eps3": 14321,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 1073,
+     "math5_g": 243374928556,
+     "math5_vector": [
+      1073,
+      5416095,
+      4009
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1073,
+      243374928556
+     ],
+     "cpsat_vector": [
+      1073,
+      5416095,
+      4009
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.22825045898207463
+    },
+    {
+     "eps2": 28145790,
+     "eps3": 20443,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 1073,
+     "math5_g": 243374928556,
+     "math5_vector": [
+      1073,
+      5416095,
+      4009
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1073,
+      243374928556
+     ],
+     "cpsat_vector": [
+      1073,
+      5416095,
+      4009
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.2990422089933418
+    },
+    {
+     "eps2": 28145790,
+     "eps3": 26565,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 1105,
+     "math5_g": 1423072147380,
+     "math5_vector": [
+      1105,
+      28145790,
+      26565
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1105,
+      1423072147380
+     ],
+     "cpsat_vector": [
+      1105,
+      28145790,
+      26565
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.2998959999822546
+    }
+   ],
+   "front": [
+    {
+     "vector": [
+      1105,
+      28145790,
+      26565
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.12581525000859983
+    },
+    {
+     "vector": [
+      1073,
+      5416095,
+      4009
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.029527292004786432
+    },
+    {
+     "vector": [
+      140,
+      26638802,
+      2077
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.028532541007734835
+    },
+    {
+     "vector": [
+      121,
+      521546,
+      5959
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.02189729199744761
+    }
+   ],
+   "wall_s": 5.542507375008427
+  },
+  {
+   "instance": "lux-8",
+   "payoff": [
+    {
+     "order": [
+      1,
+      2,
+      3
+     ],
+     "math5_status": "OPTIMAL",
+     "math5_certified": true,
+     "math5_vector": [
+      249,
+      23799705,
+      25525
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_vector": [
+      249,
+      23799705,
+      25525
+     ],
+     "agree": true,
+     "same_assignment": true,
+     "runtime_s": 0.06122558400966227
+    },
+    {
+     "order": [
+      2,
+      1,
+      3
+     ],
+     "math5_status": "OPTIMAL",
+     "math5_certified": true,
+     "math5_vector": [
+      41,
+      1390185,
+      94149
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_vector": [
+      41,
+      1390185,
+      94149
+     ],
+     "agree": true,
+     "same_assignment": true,
+     "runtime_s": 0.059974916017381474
+    },
+    {
+     "order": [
+      3,
+      1,
+      2
+     ],
+     "math5_status": "OPTIMAL",
+     "math5_certified": true,
+     "math5_vector": [
+      31,
+      39956130,
+      2762
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_vector": [
+      31,
+      39956130,
+      2762
+     ],
+     "agree": true,
+     "same_assignment": true,
+     "runtime_s": 0.05135175000759773
+    }
+   ],
+   "cells": [
+    {
+     "eps2": 1390185,
+     "eps3": 2762,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.005169250012841076
+    },
+    {
+     "eps2": 1390185,
+     "eps3": 25609,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.007897834002505988
+    },
+    {
+     "eps2": 1390185,
+     "eps3": 48456,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.004960041987942532
+    },
+    {
+     "eps2": 1390185,
+     "eps3": 71302,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.00629041698994115
+    },
+    {
+     "eps2": 1390185,
+     "eps3": 94149,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 41,
+     "math5_g": 3757989992400,
+     "math5_vector": [
+      41,
+      1390185,
+      94149
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      41,
+      3757989992400
+     ],
+     "cpsat_vector": [
+      41,
+      1390185,
+      94149
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.015115957998204976
+    },
+    {
+     "eps2": 11031671,
+     "eps3": 2762,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.005864000006113201
+    },
+    {
+     "eps2": 11031671,
+     "eps3": 25609,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.007806292007444426
+    },
+    {
+     "eps2": 11031671,
+     "eps3": 48456,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.018490584014216438
+    },
+    {
+     "eps2": 11031671,
+     "eps3": 71302,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 201,
+     "math5_g": 3631086057353,
+     "math5_vector": [
+      201,
+      10464359,
+      69356
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      201,
+      3631086057353
+     ],
+     "cpsat_vector": [
+      201,
+      10464359,
+      69356
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.05643645901000127
+    },
+    {
+     "eps2": 11031671,
+     "eps3": 94149,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 207,
+     "math5_g": 3712949575334,
+     "math5_vector": [
+      207,
+      10227482,
+      72040
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      207,
+      3712949575334
+     ],
+     "cpsat_vector": [
+      207,
+      10227482,
+      72040
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.06938570801867172
+    },
+    {
+     "eps2": 20673157,
+     "eps3": 2762,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.007298541982891038
+    },
+    {
+     "eps2": 20673157,
+     "eps3": 25609,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 227,
+     "math5_g": 2277378145403,
+     "math5_vector": [
+      227,
+      19398194,
+      13085
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      227,
+      2277378145403
+     ],
+     "cpsat_vector": [
+      227,
+      19398194,
+      13085
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.055522791983094066
+    },
+    {
+     "eps2": 20673157,
+     "eps3": 48456,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 227,
+     "math5_g": 2277378145403,
+     "math5_vector": [
+      227,
+      19398194,
+      13085
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      227,
+      2277378145403
+     ],
+     "cpsat_vector": [
+      227,
+      19398194,
+      13085
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.07072208300814964
+    },
+    {
+     "eps2": 20673157,
+     "eps3": 71302,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 227,
+     "math5_g": 2277378145403,
+     "math5_vector": [
+      227,
+      19398194,
+      13085
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      227,
+      2277378145403
+     ],
+     "cpsat_vector": [
+      227,
+      19398194,
+      13085
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.06832070901873522
+    },
+    {
+     "eps2": 20673157,
+     "eps3": 94149,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 227,
+     "math5_g": 2277378145403,
+     "math5_vector": [
+      227,
+      19398194,
+      13085
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      227,
+      2277378145403
+     ],
+     "cpsat_vector": [
+      227,
+      19398194,
+      13085
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.06164266701671295
+    },
+    {
+     "eps2": 30314644,
+     "eps3": 2762,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.007484042027499527
+    },
+    {
+     "eps2": 30314644,
+     "eps3": 25609,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 249,
+     "math5_g": 3073960305753,
+     "math5_vector": [
+      249,
+      26910789,
+      15938
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      249,
+      3073960305753
+     ],
+     "cpsat_vector": [
+      249,
+      26910789,
+      15938
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.050496333016781136
+    },
+    {
+     "eps2": 30314644,
+     "eps3": 48456,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 249,
+     "math5_g": 3073960305753,
+     "math5_vector": [
+      249,
+      26910789,
+      15938
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      249,
+      3073960305753
+     ],
+     "cpsat_vector": [
+      249,
+      26910789,
+      15938
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.06320250002318062
+    },
+    {
+     "eps2": 30314644,
+     "eps3": 71302,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 249,
+     "math5_g": 3073960305753,
+     "math5_vector": [
+      249,
+      26910789,
+      15938
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      249,
+      3073960305753
+     ],
+     "cpsat_vector": [
+      249,
+      26910789,
+      15938
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.06277158300508745
+    },
+    {
+     "eps2": 30314644,
+     "eps3": 94149,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 249,
+     "math5_g": 3073960305753,
+     "math5_vector": [
+      249,
+      26910789,
+      15938
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      249,
+      3073960305753
+     ],
+     "cpsat_vector": [
+      249,
+      26910789,
+      15938
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.06580983300227672
+    },
+    {
+     "eps2": 39956130,
+     "eps3": 2762,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 31,
+     "math5_g": 3757989992400,
+     "math5_vector": [
+      31,
+      39956130,
+      2762
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      31,
+      3757989992400
+     ],
+     "cpsat_vector": [
+      31,
+      39956130,
+      2762
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.017484917014371604
+    },
+    {
+     "eps2": 39956130,
+     "eps3": 25609,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 249,
+     "math5_g": 3073960305753,
+     "math5_vector": [
+      249,
+      26910789,
+      15938
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      249,
+      3073960305753
+     ],
+     "cpsat_vector": [
+      249,
+      26910789,
+      15938
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.0471283330116421
+    },
+    {
+     "eps2": 39956130,
+     "eps3": 48456,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 249,
+     "math5_g": 3073960305753,
+     "math5_vector": [
+      249,
+      26910789,
+      15938
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      249,
+      3073960305753
+     ],
+     "cpsat_vector": [
+      249,
+      26910789,
+      15938
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.06574920800630935
+    },
+    {
+     "eps2": 39956130,
+     "eps3": 71302,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 249,
+     "math5_g": 3073960305753,
+     "math5_vector": [
+      249,
+      26910789,
+      15938
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      249,
+      3073960305753
+     ],
+     "cpsat_vector": [
+      249,
+      26910789,
+      15938
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.06262229202548042
+    },
+    {
+     "eps2": 39956130,
+     "eps3": 94149,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 249,
+     "math5_g": 3073960305753,
+     "math5_vector": [
+      249,
+      26910789,
+      15938
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      249,
+      3073960305753
+     ],
+     "cpsat_vector": [
+      249,
+      26910789,
+      15938
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.0613561249920167
+    }
+   ],
+   "front": [
+    {
+     "vector": [
+      249,
+      23799705,
+      25525
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.013175665982998908
+    },
+    {
+     "vector": [
+      249,
+      26910789,
+      15938
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.007263417006470263
+    },
+    {
+     "vector": [
+      227,
+      19398194,
+      13085
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.008900290995370597
+    },
+    {
+     "vector": [
+      207,
+      10227482,
+      72040
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.014475250005489215
+    },
+    {
+     "vector": [
+      201,
+      10464359,
+      69356
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.017114374990342185
+    },
+    {
+     "vector": [
+      41,
+      1390185,
+      94149
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.006156624993309379
+    },
+    {
+     "vector": [
+      31,
+      39956130,
+      2762
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.007129707984859124
+    }
+   ],
+   "wall_s": 1.2156479579862207
+  },
+  {
+   "instance": "lux-16",
+   "payoff": [
+    {
+     "order": [
+      1,
+      2,
+      3
+     ],
+     "math5_status": "OPTIMAL",
+     "math5_certified": true,
+     "math5_vector": [
+      1112,
+      19279581,
+      64149
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_vector": [
+      1112,
+      19279581,
+      64149
+     ],
+     "agree": true,
+     "same_assignment": true,
+     "runtime_s": 0.27361950001795776
+    },
+    {
+     "order": [
+      2,
+      1,
+      3
+     ],
+     "math5_status": "OPTIMAL",
+     "math5_certified": true,
+     "math5_vector": [
+      160,
+      1390185,
+      94149
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_vector": [
+      160,
+      1390185,
+      94149
+     ],
+     "agree": true,
+     "same_assignment": true,
+     "runtime_s": 0.2689803329994902
+    },
+    {
+     "order": [
+      3,
+      1,
+      2
+     ],
+     "math5_status": "OPTIMAL",
+     "math5_certified": true,
+     "math5_vector": [
+      15,
+      43555907,
+      2257
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_vector": [
+      15,
+      43555907,
+      2257
+     ],
+     "agree": true,
+     "same_assignment": true,
+     "runtime_s": 0.2614700419944711
+    }
+   ],
+   "cells": [
+    {
+     "eps2": 1390185,
+     "eps3": 2257,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.01947670802474022
+    },
+    {
+     "eps2": 1390185,
+     "eps3": 25230,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.019399166980292648
+    },
+    {
+     "eps2": 1390185,
+     "eps3": 48203,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.023855957988416776
+    },
+    {
+     "eps2": 1390185,
+     "eps3": 71176,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.023697249998804182
+    },
+    {
+     "eps2": 1390185,
+     "eps3": 94149,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 160,
+     "math5_g": 4097607440598,
+     "math5_vector": [
+      160,
+      1390185,
+      94149
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      160,
+      4097607440598
+     ],
+     "cpsat_vector": [
+      160,
+      1390185,
+      94149
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.04499899997608736
+    },
+    {
+     "eps2": 11931615,
+     "eps3": 2257,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.0282079589960631
+    },
+    {
+     "eps2": 11931615,
+     "eps3": 25230,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.15344774999539368
+    },
+    {
+     "eps2": 11931615,
+     "eps3": 48203,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 533,
+     "math5_g": 2969170869888,
+     "math5_vector": [
+      533,
+      11681104,
+      44960
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      533,
+      2969170869888
+     ],
+     "cpsat_vector": [
+      533,
+      11681104,
+      44960
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.45320695798727684
+    },
+    {
+     "eps2": 11931615,
+     "eps3": 71176,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 994,
+     "math5_g": 3992044141404,
+     "math5_vector": [
+      994,
+      11405974,
+      69818
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      994,
+      3992044141404
+     ],
+     "cpsat_vector": [
+      994,
+      11405974,
+      69818
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.4360773749940563
+    },
+    {
+     "eps2": 11931615,
+     "eps3": 94149,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 994,
+     "math5_g": 3992044141404,
+     "math5_vector": [
+      994,
+      11405974,
+      69818
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      994,
+      3992044141404
+     ],
+     "cpsat_vector": [
+      994,
+      11405974,
+      69818
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.2579552500101272
+    },
+    {
+     "eps2": 22473046,
+     "eps3": 2257,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.0290099160047248
+    },
+    {
+     "eps2": 22473046,
+     "eps3": 25230,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 1053,
+     "math5_g": 2174817833688,
+     "math5_vector": [
+      1053,
+      21468242,
+      4792
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1053,
+      2174817833688
+     ],
+     "cpsat_vector": [
+      1053,
+      21468242,
+      4792
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.3793205829861108
+    },
+    {
+     "eps2": 22473046,
+     "eps3": 48203,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 1112,
+     "math5_g": 3208233255306,
+     "math5_vector": [
+      1112,
+      22081935,
+      27963
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1112,
+      3208233255306
+     ],
+     "cpsat_vector": [
+      1112,
+      22081935,
+      27963
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.3729198329965584
+    },
+    {
+     "eps2": 22473046,
+     "eps3": 71176,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 1112,
+     "math5_g": 3208233255306,
+     "math5_vector": [
+      1112,
+      22081935,
+      27963
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1112,
+      3208233255306
+     ],
+     "cpsat_vector": [
+      1112,
+      22081935,
+      27963
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.3518487500259653
+    },
+    {
+     "eps2": 22473046,
+     "eps3": 94149,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 1112,
+     "math5_g": 3208233255306,
+     "math5_vector": [
+      1112,
+      22081935,
+      27963
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1112,
+      3208233255306
+     ],
+     "cpsat_vector": [
+      1112,
+      22081935,
+      27963
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.3497635420062579
+    },
+    {
+     "eps2": 33014477,
+     "eps3": 2257,
+     "kind": "infeasible",
+     "math5_status": "INFEASIBLE",
+     "math5_z": null,
+     "math5_g": null,
+     "math5_vector": null,
+     "cpsat_status": "INFEASIBLE",
+     "cpsat_raw": [
+      "INFEASIBLE"
+     ],
+     "cpsat_z_g": null,
+     "cpsat_vector": null,
+     "same_vector": false,
+     "agree": true,
+     "runtime_s": 0.0292131669993978
+    },
+    {
+     "eps2": 33014477,
+     "eps3": 25230,
+     "kind": "math5_uncertified",
+     "math5_status": "FEASIBLE",
+     "math5_z": 1112,
+     "math5_g": 3133109856526,
+     "math5_vector": [
+      1112,
+      25175754,
+      19439
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1112,
+      3133109856526
+     ],
+     "cpsat_vector": [
+      1112,
+      25175754,
+      19439
+     ],
+     "same_vector": true,
+     "agree": null,
+     "runtime_s": 0.3252571250195615
+    },
+    {
+     "eps2": 33014477,
+     "eps3": 48203,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 1112,
+     "math5_g": 3133109856526,
+     "math5_vector": [
+      1112,
+      25175754,
+      19439
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1112,
+      3133109856526
+     ],
+     "cpsat_vector": [
+      1112,
+      25175754,
+      19439
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.36649095799657516
+    },
+    {
+     "eps2": 33014477,
+     "eps3": 71176,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 1112,
+     "math5_g": 3133109856526,
+     "math5_vector": [
+      1112,
+      25175754,
+      19439
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1112,
+      3133109856526
+     ],
+     "cpsat_vector": [
+      1112,
+      25175754,
+      19439
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.28202487499220297
+    },
+    {
+     "eps2": 33014477,
+     "eps3": 94149,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 1112,
+     "math5_g": 3133109856526,
+     "math5_vector": [
+      1112,
+      25175754,
+      19439
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1112,
+      3133109856526
+     ],
+     "cpsat_vector": [
+      1112,
+      25175754,
+      19439
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.344191290991148
+    },
+    {
+     "eps2": 43555907,
+     "eps3": 2257,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 15,
+     "math5_g": 4097607440598,
+     "math5_vector": [
+      15,
+      43555907,
+      2257
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      15,
+      4097607440598
+     ],
+     "cpsat_vector": [
+      15,
+      43555907,
+      2257
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.05415095898206346
+    },
+    {
+     "eps2": 43555907,
+     "eps3": 25230,
+     "kind": "math5_uncertified",
+     "math5_status": "FEASIBLE",
+     "math5_z": 1112,
+     "math5_g": 3133109856526,
+     "math5_vector": [
+      1112,
+      25175754,
+      19439
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1112,
+      3133109856526
+     ],
+     "cpsat_vector": [
+      1112,
+      25175754,
+      19439
+     ],
+     "same_vector": true,
+     "agree": null,
+     "runtime_s": 0.2533835419744719
+    },
+    {
+     "eps2": 43555907,
+     "eps3": 48203,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 1112,
+     "math5_g": 3133109856526,
+     "math5_vector": [
+      1112,
+      25175754,
+      19439
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1112,
+      3133109856526
+     ],
+     "cpsat_vector": [
+      1112,
+      25175754,
+      19439
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.2850073750014417
+    },
+    {
+     "eps2": 43555907,
+     "eps3": 71176,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 1112,
+     "math5_g": 3133109856526,
+     "math5_vector": [
+      1112,
+      25175754,
+      19439
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1112,
+      3133109856526
+     ],
+     "cpsat_vector": [
+      1112,
+      25175754,
+      19439
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.3844733749865554
+    },
+    {
+     "eps2": 43555907,
+     "eps3": 94149,
+     "kind": "certified_optimum",
+     "math5_status": "OPTIMAL",
+     "math5_z": 1112,
+     "math5_g": 3133109856526,
+     "math5_vector": [
+      1112,
+      25175754,
+      19439
+     ],
+     "cpsat_status": "CERTIFIED",
+     "cpsat_raw": [
+      "OPTIMAL",
+      "OPTIMAL"
+     ],
+     "cpsat_z_g": [
+      1112,
+      3133109856526
+     ],
+     "cpsat_vector": [
+      1112,
+      25175754,
+      19439
+     ],
+     "same_vector": true,
+     "agree": true,
+     "runtime_s": 0.34149062499636784
+    }
+   ],
+   "front": [
+    {
+     "vector": [
+      1112,
+      19279581,
+      64149
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.14128195800003596
+    },
+    {
+     "vector": [
+      1112,
+      22081935,
+      27963
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.12532554200151935
+    },
+    {
+     "vector": [
+      1112,
+      25175754,
+      19439
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.1109357500099577
+    },
+    {
+     "vector": [
+      1053,
+      21468242,
+      4792
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.03804362498340197
+    },
+    {
+     "vector": [
+      994,
+      11405974,
+      69818
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.15058083398616873
+    },
+    {
+     "vector": [
+      533,
+      11681104,
+      44960
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.20128454201039858
+    },
+    {
+     "vector": [
+      160,
+      1390185,
+      94149
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.023524582997197285
+    },
+    {
+     "vector": [
+      15,
+      43555907,
+      2257
+     ],
+     "math5_certified": true,
+     "dominator_search": "INFEASIBLE",
+     "nondominated_proven": true,
+     "runtime_s": 0.02847633298370056
+    }
+   ],
+   "wall_s": 7.244526791997487
+  }
+ ],
+ "darkly8": {
+  "math7_points": 666,
+  "distinct": 666,
+  "math7_pending": 0,
+  "attained": 666,
+  "attain_s": 9.206946958001936,
+  "soundness": {
+   "instance": "darkly-8",
+   "source": "math7 darkly-8 complete front",
+   "points": 666,
+   "witness_verified": 666,
+   "proven_nondominated": 666,
+   "dominated": [],
+   "uncertified": 0,
+   "mutually_nondominated": true,
+   "wall_s": 6.2902319580025505
+  },
+  "completeness_check": {
+   "status": "INFEASIBLE",
+   "raw": [
+    "INFEASIBLE"
+   ],
+   "runtime_s": 1.1229477080050856,
+   "interpretation": "INFEASIBLE proves every feasible vector is weakly dominated by one of the 666 vectors"
+  },
+  "negative_control_drop_first": {
+   "status": "CERTIFIED",
+   "found": [
+    257,
+    15541022,
+    14937
+   ],
+   "dropped": [
+    257,
+    15541022,
+    14937
+   ]
+  },
+  "complete_certified": true,
+  "certificate_s": 1.8866914579994045,
+  "self_enumeration": {
+   "status": "UNCERTIFIED",
+   "found": 229,
+   "solves": 230,
+   "all_in_math7_front": true,
+   "equals_math7_front": false,
+   "wall_s": 60.005938916991,
+   "cap_s": 60.0
+  }
+ },
+ "stored_sets": [
+  {
+   "instance": "flatly-8",
+   "source": "math7 partial certified set",
+   "points": 1175,
+   "witness_verified": 1175,
+   "proven_nondominated": 1175,
+   "dominated": [],
+   "uncertified": 0,
+   "mutually_nondominated": true,
+   "wall_s": 16.469252415990923
+  },
+  {
+   "instance": "lux-8",
+   "source": "math7 partial certified set",
+   "points": 714,
+   "witness_verified": 714,
+   "proven_nondominated": 714,
+   "dominated": [],
+   "uncertified": 0,
+   "mutually_nondominated": true,
+   "wall_s": 15.599705500004347
+  },
+  {
+   "instance": "darkly-16",
+   "source": "math10 darkly-16-coarse",
+   "points": 5,
+   "witness_verified": 5,
+   "proven_nondominated": 5,
+   "dominated": [],
+   "uncertified": 0,
+   "mutually_nondominated": true,
+   "wall_s": 0.1676789170014672,
+   "math10_run": "darkly-16-coarse",
+   "math10_complete": true
+  },
+  {
+   "instance": "darkly-16",
+   "source": "math10 darkly-16-medium",
+   "points": 7,
+   "witness_verified": 7,
+   "proven_nondominated": 7,
+   "dominated": [],
+   "uncertified": 0,
+   "mutually_nondominated": true,
+   "wall_s": 0.23822758300229907,
+   "math10_run": "darkly-16-medium",
+   "math10_complete": true
+  },
+  {
+   "instance": "darkly-8",
+   "source": "math10 darkly-8-coarse",
+   "points": 5,
+   "witness_verified": 5,
+   "proven_nondominated": 5,
+   "dominated": [],
+   "uncertified": 0,
+   "mutually_nondominated": true,
+   "wall_s": 0.03904299999703653,
+   "math10_run": "darkly-8-coarse",
+   "math10_complete": true
+  },
+  {
+   "instance": "darkly-8",
+   "source": "math10 darkly-8-fine",
+   "points": 25,
+   "witness_verified": 25,
+   "proven_nondominated": 25,
+   "dominated": [],
+   "uncertified": 0,
+   "mutually_nondominated": true,
+   "wall_s": 0.19930970799759962,
+   "math10_run": "darkly-8-fine",
+   "math10_complete": true
+  },
+  {
+   "instance": "darkly-8",
+   "source": "math10 darkly-8-medium",
+   "points": 7,
+   "witness_verified": 7,
+   "proven_nondominated": 7,
+   "dominated": [],
+   "uncertified": 0,
+   "mutually_nondominated": true,
+   "wall_s": 0.04937391701969318,
+   "math10_run": "darkly-8-medium",
+   "math10_complete": true
+  },
+  {
+   "instance": "flatly-16",
+   "source": "math10 flatly-16-coarse",
+   "points": 64,
+   "witness_verified": 64,
+   "proven_nondominated": 64,
+   "dominated": [],
+   "uncertified": 0,
+   "mutually_nondominated": true,
+   "wall_s": 8.573011833010241,
+   "math10_run": "flatly-16-coarse",
+   "math10_complete": false
+  },
+  {
+   "instance": "flatly-16",
+   "source": "math10 flatly-16-medium",
+   "points": 66,
+   "witness_verified": 66,
+   "proven_nondominated": 66,
+   "dominated": [],
+   "uncertified": 0,
+   "mutually_nondominated": true,
+   "wall_s": 7.774709416000405,
+   "math10_run": "flatly-16-medium",
+   "math10_complete": false
+  },
+  {
+   "instance": "flatly-8",
+   "source": "math10 flatly-8-coarse",
+   "points": 42,
+   "witness_verified": 42,
+   "proven_nondominated": 42,
+   "dominated": [],
+   "uncertified": 0,
+   "mutually_nondominated": true,
+   "wall_s": 0.5512638750078622,
+   "math10_run": "flatly-8-coarse",
+   "math10_complete": true
+  },
+  {
+   "instance": "flatly-8",
+   "source": "math10 flatly-8-fine",
+   "points": 137,
+   "witness_verified": 137,
+   "proven_nondominated": 137,
+   "dominated": [],
+   "uncertified": 0,
+   "mutually_nondominated": true,
+   "wall_s": 1.8783650420082267,
+   "math10_run": "flatly-8-fine",
+   "math10_complete": true
+  },
+  {
+   "instance": "flatly-8",
+   "source": "math10 flatly-8-medium",
+   "points": 72,
+   "witness_verified": 72,
+   "proven_nondominated": 72,
+   "dominated": [],
+   "uncertified": 0,
+   "mutually_nondominated": true,
+   "wall_s": 1.047835125005804,
+   "math10_run": "flatly-8-medium",
+   "math10_complete": true
+  },
+  {
+   "instance": "lux-16",
+   "source": "math10 lux-16-coarse",
+   "points": 41,
+   "witness_verified": 41,
+   "proven_nondominated": 41,
+   "dominated": [],
+   "uncertified": 0,
+   "mutually_nondominated": true,
+   "wall_s": 7.2932045420166105,
+   "math10_run": "lux-16-coarse",
+   "math10_complete": false
+  },
+  {
+   "instance": "lux-16",
+   "source": "math10 lux-16-medium",
+   "points": 45,
+   "witness_verified": 45,
+   "proven_nondominated": 45,
+   "dominated": [],
+   "uncertified": 0,
+   "mutually_nondominated": true,
+   "wall_s": 5.401390541985165,
+   "math10_run": "lux-16-medium",
+   "math10_complete": false
+  },
+  {
+   "instance": "lux-8",
+   "source": "math10 lux-8-coarse",
+   "points": 33,
+   "witness_verified": 33,
+   "proven_nondominated": 33,
+   "dominated": [],
+   "uncertified": 0,
+   "mutually_nondominated": true,
+   "wall_s": 0.6832354590005707,
+   "math10_run": "lux-8-coarse",
+   "math10_complete": true
+  },
+  {
+   "instance": "lux-8",
+   "source": "math10 lux-8-fine",
+   "points": 124,
+   "witness_verified": 124,
+   "proven_nondominated": 124,
+   "dominated": [],
+   "uncertified": 0,
+   "mutually_nondominated": true,
+   "wall_s": 2.126984583999729,
+   "math10_run": "lux-8-fine",
+   "math10_complete": true
+  },
+  {
+   "instance": "lux-8",
+   "source": "math10 lux-8-medium",
+   "points": 61,
+   "witness_verified": 61,
+   "proven_nondominated": 61,
+   "dominated": [],
+   "uncertified": 0,
+   "mutually_nondominated": true,
+   "wall_s": 1.0493768329906743,
+   "math10_run": "lux-8-medium",
+   "math10_complete": true
+  }
+ ]
+}

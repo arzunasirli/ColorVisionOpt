@@ -1,0 +1,112 @@
+{
+ "claims": [
+  {
+   "academic_claim": "Balanced representative palettes raise worst-case simulated separation about fourfold over the originals, satisfy all annotated contrast contexts, and lower modeled full-render power; maximum-separation palettes can raise it.",
+   "certification_status": "Endpoints: HiGHS-certified lexicographic optima, CP-SAT payoff rows equal; balanced: certified sampled point, CP-SAT proven nondominated; render-audited",
+   "claim_id": "T03",
+   "exact_numerical_result": "Balanced: separation 23.24-27.28 (originals 6.21-6.67); fidelity deviation 5.42-21.61; full-render power change -33.43% to -95.58%; 0 WCAG and 0 critical failures. Maximum separation: +160.03% (darkly-8), +343.25% (darkly-16)",
+   "scientific_limitation": "Balanced is a rule-based choice on the sampled set; power is modeled, not measured; percentages relative to small Darkly denominators.",
+   "source_artifact_and_field": "paper/evidence/tables/representative_palettes.csv (built from experiments/phase3a/results.csv and triobjective/results/math5_results.json instances[].representatives)",
+   "unit": "raw ΔE00; weighted ΔE00; % of µW/pixel (modeled, full render)"
+  },
+  {
+   "academic_claim": "The complete encoded Pareto set of darkly-8 contains exactly 666 vectors, certified by two independent arguments: box enumeration with HiGHS and a global covering-infeasibility proof with CP-SAT.",
+   "certification_status": "Complete Pareto set; HiGHS-certified and independently CP-SAT-certified",
+   "claim_id": "C03",
+   "exact_numerical_result": "666 vectors; 666/666 attained; 666/666 proven nondominated; completeness query INFEASIBLE (1.1 s); negative control detected",
+   "scientific_limitation": "Only instance with a complete exact Pareto set; encoded objectives; CP-SAT's own enumeration found 229/666 in 60 s (uncertified).",
+   "source_artifact_and_field": "math7/state/darkly-8.followup.json; math13/results/math13_results.json darkly8.complete_certified, darkly8.soundness.proven_nondominated, darkly8.completeness_check, darkly8.negative_control_drop_first",
+   "unit": "count; s"
+  },
+  {
+   "academic_claim": "Every completed additive ε-cover is independently certified by CP-SAT to ε-cover the whole feasible set, both in encoded objectives and in unrounded area-approximation objectives at the exact stated tolerances.",
+   "certification_status": "Independently certified ε-coverage (CP-SAT); not a nondominance certificate",
+   "claim_id": "E02",
+   "exact_numerical_result": "13/13 encoded; 13/13 raw exact-ε (darkly-8 x3, flatly-8 x3, lux-8 x3, darkly-16 x2, flatly-16 coarse, lux-16 coarse); all 1,094 representative witnesses re-evaluated",
+   "scientific_limitation": "Coverage certification shows that every feasible vector is ε-covered; it does not prove the representatives nondominated. For the recovered flatly-16 and lux-16 coarse covers, 38 and 37 members rest on HiGHS certification, the proved soundness theorem and independent re-evaluation, without CP-SAT nondominance checks. Excludes the full-render held-pixel power term.",
+   "source_artifact_and_field": "math13b/results/coverage_results.json covers[].encoded.verdict, covers[].raw_exact_eps.verdict, covers[].witnesses_verified",
+   "unit": "count"
+  },
+  {
+   "academic_claim": "Additive ε-Pareto enumeration is proved sound and covering, and represents the exact darkly-8 front with far fewer vectors and MILP calls.",
+   "certification_status": "Proved; HiGHS-certified; coverage independently CP-SAT-certified (E02)",
+   "claim_id": "E01",
+   "exact_numerical_result": "fine/medium/coarse: 25/7/5 representatives (26.6x/95x/133x fewer than 666); 560/145/103 MILP calls vs 11,239 (20x-109x fewer); 0 of 666 exact vectors uncovered",
+   "scientific_limitation": "Adaptation of additive ε-dominance; tolerances are computational, not perceptual thresholds.",
+   "source_artifact_and_field": "math10/results/runs.csv fields representatives, milp_calls, certified_complete_coverage; math7/results/part_a_fronts_summary.csv solver_calls + math7/results/followup_darkly8.json new_box_records[].calls",
+   "unit": "count; ratio"
+  },
+  {
+   "academic_claim": "Ignoring CVD in the objective substantially reduces attainable worst-case simulated separation at matched budgets.",
+   "certification_status": "HiGHS-certified (90 solves, 288 cross-optimality checks)",
+   "claim_id": "R01",
+   "exact_numerical_result": "Normal-vision-only optimum vs CVD-aware optimum, scored under the CVD-aware objective: balanced budgets median loss 13.72 (range 7.06-19.59; median 54.6% of attainable); maximum-separation budgets 14.00 (12.18-17.32; 51.1%); minimum-deviation budgets 0",
+   "scientific_limitation": "Simulated CVD; not human outcomes.",
+   "source_artifact_and_field": "math9b/results/a_price_of_ignoring_cvd.csv: per (instance, budget_from), score_C3_accepted of config C3_accepted minus that of config C1_normal (stored as raw/10; x10 for raw ΔE00). Mapping verified by recomputation from the CSV",
+   "unit": "raw ΔE00; %"
+  },
+  {
+   "academic_claim": "Threshold MILP formulations scale to K=64 (about 10^19.8 assignments); conflict aggregation tightens the LP bound but does not reduce runtime.",
+   "certification_status": "HiGHS-certified, every incumbent re-verified",
+   "claim_id": "S01",
+   "exact_numerical_result": "K=64 median MILP time: pairwise 0.188 s (9/9 certified), aggregated 0.387 s (9/9), marginal 10.15 s (3/9; 5 timeouts); median LP gap aggregated 0.042-0.231 vs pairwise 0.693-0.881",
+   "scientific_limitation": "Single-objective ε subproblems (minimum fidelity subject to separation and power), not full front enumeration.",
+   "source_artifact_and_field": "math8/results/benchmark_runs.csv; math8/MATH8_REPORT.md medians table",
+   "unit": "s; ratio"
+  },
+  {
+   "academic_claim": "On identical certified ε-subproblems, the exact MILP certifies every optimum; heuristics often approach it but cannot certify it.",
+   "certification_status": "Exact: certified; baselines: empirical (seeded)",
+   "claim_id": "B01",
+   "exact_numerical_result": "Exact 108/108 optimal (mean 0.201 s); local search optimal in 509/1,080 runs (47.1%) and in 86/108 subproblems with the best of 10 seeds (79.6%); random 0%; greedy 0% (74.1% feasible)",
+   "scientific_limitation": "Two different rates (per run vs best of 10); report both with their denominators.",
+   "source_artifact_and_field": "benchmarks/results/baseline_runs.csv field optimal; benchmarks/results/summary_best_of_seeds.csv field cells_with_optimal_best",
+   "unit": "count; %; s"
+  },
+  {
+   "academic_claim": "Against three practical recoloring baselines on five rendered layouts, the certified balanced K=8 palettes have the highest worst-case separation; the simple baselines win on fidelity or modeled power.",
+   "certification_status": "Render-audited; optimizer palettes reused from certified solves",
+   "claim_id": "B04",
+   "exact_numerical_result": "Balanced K=8 worst separation 23.24-34.30 vs <=26.96 for every feasible practical palette; greedy repair lower deviation on 5/5 layouts; RGB dark conversion lower modeled power on 4/5",
+   "scientific_limitation": "Baseline recipes are project rules; five layouts; power is modeled full-render.",
+   "source_artifact_and_field": "experiments/phase5c_practical_baselines/results/baseline_results.csv fields primary_worst_delta_e00, fidelity_delta_e00, full_modeled_mW_per_pixel (x1000 for µW)",
+   "unit": "raw ΔE00; count; µW/pixel (modeled, full render)"
+  },
+  {
+   "academic_claim": "Every member of the examined stored checkpoints is proven nondominated by CP-SAT.",
+   "certification_status": "Independently certified nondominance (soundness only) for the listed checkpoints",
+   "claim_id": "C04",
+   "exact_numerical_result": "3,289/3,289 proven nondominated, 0 dominated, 0 uncertified: 1,175 + 714 (partial exact-enumeration checkpoints flatly-8, lux-8) + 666 (complete darkly-8 checkpoint) + 734 (the 15 original ε-enumeration checkpoints, including the pre-recovery partial flatly-16/lux-16 sets of 64, 66, 41, 45 members); plus 40 sampled front vectors",
+   "scientific_limitation": "Not completeness: flatly-8 and lux-8 exact sets stay partial. The 38 + 37 members added by the flatly-16/lux-16 coarse recoveries and 117 + 104 added by the medium recoveries have no CP-SAT nondominance check.",
+   "source_artifact_and_field": "math13/results/math13_results.json stored_sets[].source, stored_sets[].proven_nondominated, darkly8.soundness; meta.inputs_sha256",
+   "unit": "count"
+  },
+  {
+   "academic_claim": "Rank agreement between CIEDE2000 on nominal sRGB and human dissimilarity ratings; Machado red-green simulation increases agreement in a screened color-atypical cohort and Brettel tritan decreases it.",
+   "certification_status": "External empirical (descriptive)",
+   "claim_id": "V01",
+   "exact_numerical_result": "Typical (n=426): median Spearman ρ, normal vision, 0.641 [0.627, 0.651]; atypical (n=256): median Δρ protan +0.055 [+0.025, +0.079], deutan +0.037 [+0.019, +0.057], Brettel tritan -0.125 [-0.137, -0.109]",
+   "scientific_limitation": "Third-party task on unknown displays; no subtype labels; does not evaluate the optimized palettes or usability.",
+   "source_artifact_and_field": "external_validation/phase4a/human_summary.csv fields median_rho, median_paired_delta, delta_ci_low, delta_ci_high",
+   "unit": "Spearman ρ (95% bootstrap CI)"
+  },
+  {
+   "academic_claim": "Within brightness levels, the fixed PowerTutor RGB content term ranks measured Pixel 8 display-rail power; pooled across levels, content alone ranks worse than brightness alone.",
+   "certification_status": "External measured data (ranking agreement only)",
+   "claim_id": "V02",
+   "exact_numerical_result": "Within-level mean ρ 0.945 [0.905, 0.948] (96 levels, 977 scenarios); pooled brightness x content ρ 0.995 [0.994, 0.995]; content alone 0.629 vs brightness alone 0.727",
+   "scientific_limitation": "Ranking agreement on one modern device using mean screenshot RGB; no absolute power, per-pixel or energy-saving validation; nothing measured on our palettes.",
+   "source_artifact_and_field": "external_validation/phase4a/empirical_results.json oled.primary_1_to_100; external_validation/phase4a/oled_pooled_summary.csv field rho",
+   "unit": "Spearman ρ"
+  },
+  {
+   "academic_claim": "A result-bound approval gate kept unreviewed or stale palettes from being marked ready; readiness was reached only through scripted decisions.",
+   "certification_status": "Scripted demonstration (not human evaluation)",
+   "claim_id": "I04",
+   "exact_numerical_result": "ready_to_apply=true on 2/2 pages only after run 3 (bound approvals); 2/2 stale-approval checks rejected; 17/17 tests",
+   "scientific_limitation": "No human reviewer; regression pages, not held out.",
+   "source_artifact_and_field": "experiments/phase5a7_release_patch/results/results.json",
+   "unit": "count"
+  }
+ ]
+}

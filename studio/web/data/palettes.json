@@ -1,0 +1,3719 @@
+{
+ "instances": {
+  "darkly-16": {
+   "k": 16,
+   "roles": [
+    "background",
+    "panel",
+    "text-primary",
+    "text-secondary",
+    "button-background",
+    "button-text",
+    "success",
+    "danger",
+    "warning",
+    "info",
+    "chart-series"
+   ],
+   "selections": {
+    "balanced": {
+     "assignment": [
+      "#000000",
+      "#000000",
+      "#dee2e6",
+      "#888888",
+      "#375a7f",
+      "#ffffff",
+      "#ccfff2",
+      "#bf2717",
+      "#f5ae3d",
+      "#3498db",
+      "#3498db"
+     ],
+     "basis": "selection rule on certified sampled set",
+     "candidate_ids": [
+      "c01",
+      "c01",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c15",
+      "c11",
+      "c05",
+      "c00",
+      "c00"
+     ],
+     "certification": "certified sampled point (HiGHS); CP-SAT proven nondominated",
+     "contrast": [
+      {
+       "context": "page-heading",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 16.127
+      },
+      {
+       "context": "page-subtitle",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.924
+      },
+      {
+       "context": "panel-headings",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 16.127
+      },
+      {
+       "context": "service-names",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 16.127
+      },
+      {
+       "context": "status-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.924
+      },
+      {
+       "context": "chart-ticks",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.924
+      },
+      {
+       "context": "button-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 7.164
+      },
+      {
+       "context": "chart-bars",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 6.66
+      }
+     ],
+     "critical_failures": 0,
+     "encoded": [
+      1073,
+      5416095,
+      4009
+     ],
+     "fidelity_dE00": 5.4161,
+     "power_area_uW": 0.12466,
+     "power_change_pct": -33.43,
+     "power_encoded_uW": 0.12463,
+     "power_full_uW": 0.12291,
+     "scenario_minima_dE00": {
+      "deuteranopia": 27.0931,
+      "normal": 35.8365,
+      "protanopia": 29.5131,
+      "tritanopia": 27.5406
+     },
+     "separation_dE00": 27.0931,
+     "source_render": "experiments/phase3a/renders/darkly-16-balanced.png",
+     "views": {
+      "deuteranopia": {
+       "path": "renders/darkly-16-balanced-deuteranopia.png",
+       "sha256": "ed44d94b267ff0491c3566e5de23b1adc4b560701fe895cd096fee95be1a6144"
+      },
+      "normal": {
+       "path": "renders/darkly-16-balanced.png",
+       "sha256": "dd68c4fa320fa7ff8209b3eb4b68e2120809bbe21a48d01cbdb488f258d619ec"
+      },
+      "protanopia": {
+       "path": "renders/darkly-16-balanced-protanopia.png",
+       "sha256": "568ea2c23ee71579c56dc7b3f6f72be96cecf38ee1a90d981d5209e6638d4c01"
+      },
+      "tritanopia": {
+       "path": "renders/darkly-16-balanced-tritanopia.png",
+       "sha256": "72ff7452dc7660c11853a748d921c534f7f8fe39c6315dc338ce4c1a27cc76f0"
+      }
+     },
+     "wcag_failures": 0,
+     "worst_edge": "status-danger-warning",
+     "worst_scenario": "deuteranopia"
+    },
+    "maximum_separation": {
+     "assignment": [
+      "#878787",
+      "#878787",
+      "#121417",
+      "#141414",
+      "#375a7f",
+      "#ffffff",
+      "#ccfff2",
+      "#881c11",
+      "#f5ae3d",
+      "#124668",
+      "#0e344e"
+     ],
+     "basis": "lexicographic endpoint (separation, fidelity, power)",
+     "candidate_ids": [
+      "c11",
+      "c11",
+      "c08",
+      "c08",
+      "c00",
+      "c00",
+      "c15",
+      "c10",
+      "c05",
+      "c02",
+      "c09"
+     ],
+     "certification": "certified lexicographic optimum (HiGHS); CP-SAT payoff row equal",
+     "contrast": [
+      {
+       "context": "page-heading",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 5.136
+      },
+      {
+       "context": "page-subtitle",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.128
+      },
+      {
+       "context": "panel-headings",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 5.136
+      },
+      {
+       "context": "service-names",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.136
+      },
+      {
+       "context": "status-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.128
+      },
+      {
+       "context": "chart-ticks",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.128
+      },
+      {
+       "context": "button-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 7.164
+      },
+      {
+       "context": "chart-bars",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 3.609
+      }
+     ],
+     "critical_failures": 0,
+     "encoded": [
+      1105,
+      28145790,
+      26565
+     ],
+     "fidelity_dE00": 28.1458,
+     "power_area_uW": 0.8258,
+     "power_change_pct": 343.25,
+     "power_encoded_uW": 0.82582,
+     "power_full_uW": 0.81841,
+     "scenario_minima_dE00": {
+      "deuteranopia": 28.2434,
+      "normal": 30.2245,
+      "protanopia": 28.4976,
+      "tritanopia": 27.9216
+     },
+     "separation_dE00": 27.9216,
+     "source_render": "experiments/phase3a/renders/darkly-16-maximum_separation.png",
+     "views": {
+      "deuteranopia": {
+       "path": "renders/darkly-16-maximum_separation-deuteranopia.png",
+       "sha256": "3546275c485bc7a4bbd397d7cb62409c0ea7f5f9b6c73f7339b955409d4bdae7"
+      },
+      "normal": {
+       "path": "renders/darkly-16-maximum_separation.png",
+       "sha256": "8c64b95380f2fe5ff49152b165315202c8e5d28ee3b501cb11d3470d970bf9db"
+      },
+      "protanopia": {
+       "path": "renders/darkly-16-maximum_separation-protanopia.png",
+       "sha256": "bc2b83ecb3038fdae7e35cd611a8948e1951e76e90ba63d5fcee2fda782f0bb9"
+      },
+      "tritanopia": {
+       "path": "renders/darkly-16-maximum_separation-tritanopia.png",
+       "sha256": "d682b9eba13af47afcd4895e6e5ad5fe05123b0d1bb396518e5486de519345dc"
+      }
+     },
+     "wcag_failures": 0,
+     "worst_edge": "warning-on-panel",
+     "worst_scenario": "tritanopia"
+    },
+    "minimum_deviation": {
+     "assignment": [
+      "#222222",
+      "#292929",
+      "#dee2e6",
+      "#999999",
+      "#375a7f",
+      "#ffffff",
+      "#00bc8c",
+      "#e74c3c",
+      "#f39c12",
+      "#3498db",
+      "#3498db"
+     ],
+     "basis": "lexicographic endpoint (fidelity, separation, power)",
+     "candidate_ids": [
+      "c00",
+      "c00",
+      "c00",
+      "c05",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00"
+     ],
+     "certification": "certified lexicographic optimum (HiGHS); CP-SAT payoff row equal",
+     "contrast": [
+      {
+       "context": "page-heading",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 12.218
+      },
+      {
+       "context": "page-subtitle",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.584
+      },
+      {
+       "context": "panel-headings",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 11.172
+      },
+      {
+       "context": "service-names",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 11.172
+      },
+      {
+       "context": "status-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.106
+      },
+      {
+       "context": "chart-ticks",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.106
+      },
+      {
+       "context": "button-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 7.164
+      },
+      {
+       "context": "chart-bars",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 4.614
+      }
+     ],
+     "critical_failures": 0,
+     "encoded": [
+      121,
+      521546,
+      5959
+     ],
+     "fidelity_dE00": 0.5215,
+     "power_area_uW": 0.18524,
+     "power_change_pct": 0.76,
+     "power_encoded_uW": 0.18525,
+     "power_full_uW": 0.18603,
+     "scenario_minima_dE00": {
+      "deuteranopia": 13.8586,
+      "normal": 30.7023,
+      "protanopia": 16.8568,
+      "tritanopia": 6.2146
+     },
+     "separation_dE00": 6.2146,
+     "source_render": "experiments/phase3a/renders/darkly-16-minimum_deviation.png",
+     "views": {
+      "deuteranopia": {
+       "path": "renders/darkly-16-minimum_deviation-deuteranopia.png",
+       "sha256": "843d033fa165abfb1871f0303d1859d25924a3a0d43569556bfd76dc11423909"
+      },
+      "normal": {
+       "path": "renders/darkly-16-minimum_deviation.png",
+       "sha256": "624cd28ec46b11f99f17a9856c3797562d91389e72522b299119acdbc732a1fb"
+      },
+      "protanopia": {
+       "path": "renders/darkly-16-minimum_deviation-protanopia.png",
+       "sha256": "3bbbf16f06beac648a35be3669e04458476983d75316dc110fa01b9436d3e924"
+      },
+      "tritanopia": {
+       "path": "renders/darkly-16-minimum_deviation-tritanopia.png",
+       "sha256": "7af82174e782a5a8ba47f0df0b71d801ca148cf109193c5b31013995148b1cef"
+      }
+     },
+     "wcag_failures": 0,
+     "worst_edge": "status-success-info",
+     "worst_scenario": "tritanopia"
+    },
+    "minimum_power": {
+     "assignment": [
+      "#000000",
+      "#000000",
+      "#778798",
+      "#878787",
+      "#000000",
+      "#878787",
+      "#005c44",
+      "#360b07",
+      "#3a2503",
+      "#092334",
+      "#1c689c"
+     ],
+     "basis": "lexicographic endpoint (power, separation, fidelity)",
+     "candidate_ids": [
+      "c01",
+      "c01",
+      "c11",
+      "c11",
+      "c01",
+      "c10",
+      "c09",
+      "c01",
+      "c01",
+      "c01",
+      "c03"
+     ],
+     "certification": "certified lexicographic optimum (HiGHS); CP-SAT payoff row equal",
+     "contrast": [
+      {
+       "context": "page-heading",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 5.703
+      },
+      {
+       "context": "page-subtitle",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.846
+      },
+      {
+       "context": "panel-headings",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 5.703
+      },
+      {
+       "context": "service-names",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.703
+      },
+      {
+       "context": "status-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.846
+      },
+      {
+       "context": "chart-ticks",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.846
+      },
+      {
+       "context": "button-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.846
+      },
+      {
+       "context": "chart-bars",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 3.51
+      }
+     ],
+     "critical_failures": 0,
+     "encoded": [
+      140,
+      26638802,
+      2077
+     ],
+     "fidelity_dE00": 26.6388,
+     "power_area_uW": 0.06461,
+     "power_change_pct": -70.53,
+     "power_encoded_uW": 0.06457,
+     "power_full_uW": 0.05442,
+     "scenario_minima_dE00": {
+      "deuteranopia": 6.7633,
+      "normal": 13.4274,
+      "protanopia": 7.1404,
+      "tritanopia": 7.9412
+     },
+     "separation_dE00": 6.7633,
+     "source_render": "experiments/phase3a/renders/darkly-16-minimum_power.png",
+     "views": {
+      "deuteranopia": {
+       "path": "renders/darkly-16-minimum_power-deuteranopia.png",
+       "sha256": "f0c3dc68fb14cefc5edec97160a6aa49e0998af601af91815f0ca68e26a6c526"
+      },
+      "normal": {
+       "path": "renders/darkly-16-minimum_power.png",
+       "sha256": "4ef06f30937ad958add901ff43d4b21e71eb09f5ded07084a3b8d9698b8ddc57"
+      },
+      "protanopia": {
+       "path": "renders/darkly-16-minimum_power-protanopia.png",
+       "sha256": "95781ad3e7c7a212f72fdfbbf3485851822ef1f8a9060106fe24ef61591fa3ec"
+      },
+      "tritanopia": {
+       "path": "renders/darkly-16-minimum_power-tritanopia.png",
+       "sha256": "375b90f567dc4454ae713245634c929ed16437e913796deae9718e8a18573d5e"
+      }
+     },
+     "wcag_failures": 0,
+     "worst_edge": "status-danger-warning",
+     "worst_scenario": "deuteranopia"
+    },
+    "original": {
+     "assignment": [
+      "#222222",
+      "#292929",
+      "#dee2e6",
+      "#888888",
+      "#375a7f",
+      "#ffffff",
+      "#00bc8c",
+      "#e74c3c",
+      "#f39c12",
+      "#3498db",
+      "#3498db"
+     ],
+     "basis": "input palette",
+     "candidate_ids": [
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00"
+     ],
+     "certification": "not optimized; infeasible (fails annotated WCAG contexts)",
+     "contrast": [
+      {
+       "context": "page-heading",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 12.218
+      },
+      {
+       "context": "page-subtitle",
+       "minimum": 4.5,
+       "passes": false,
+       "ratio": 4.488
+      },
+      {
+       "context": "panel-headings",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 11.172
+      },
+      {
+       "context": "service-names",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 11.172
+      },
+      {
+       "context": "status-labels",
+       "minimum": 4.5,
+       "passes": false,
+       "ratio": 4.104
+      },
+      {
+       "context": "chart-ticks",
+       "minimum": 4.5,
+       "passes": false,
+       "ratio": 4.104
+      },
+      {
+       "context": "button-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 7.164
+      },
+      {
+       "context": "chart-bars",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 4.614
+      }
+     ],
+     "critical_failures": 0,
+     "encoded": [
+      121,
+      0,
+      5940
+     ],
+     "fidelity_dE00": 0.0,
+     "power_area_uW": 0.18464,
+     "power_change_pct": 0.0,
+     "power_encoded_uW": 0.18466,
+     "power_full_uW": 0.18464,
+     "scenario_minima_dE00": {
+      "deuteranopia": 13.8586,
+      "normal": 30.7023,
+      "protanopia": 16.8568,
+      "tritanopia": 6.2146
+     },
+     "separation_dE00": 6.2146,
+     "source_render": "experiments/phase3a/renders/darkly-original.png",
+     "views": {
+      "deuteranopia": {
+       "path": "renders/darkly-original-deuteranopia.png",
+       "sha256": "71a60f59252274c171d359e2360cfc75ddc569c4fdfbfdf2c1cd4ce40c7e2a2e"
+      },
+      "normal": {
+       "path": "renders/darkly-original.png",
+       "sha256": "6bd14e09fb0a183372ae76f6b0b835235b2730df279d05a0b800a7389ac5e22b"
+      },
+      "protanopia": {
+       "path": "renders/darkly-original-protanopia.png",
+       "sha256": "0e287b0d67c45f09a8d5067d4fc30b7cabfc31cbef81b6ef16c3976307758b3b"
+      },
+      "tritanopia": {
+       "path": "renders/darkly-original-tritanopia.png",
+       "sha256": "7ab1e6a492a553ee519e201274c1f152d086cc05b07fd30c911253e7e6dea829"
+      }
+     },
+     "wcag_failures": 3,
+     "worst_edge": "status-success-info",
+     "worst_scenario": "tritanopia"
+    }
+   },
+   "theme": "darkly"
+  },
+  "darkly-8": {
+   "k": 8,
+   "roles": [
+    "background",
+    "panel",
+    "text-primary",
+    "text-secondary",
+    "button-background",
+    "button-text",
+    "success",
+    "danger",
+    "warning",
+    "info",
+    "chart-series"
+   ],
+   "selections": {
+    "balanced": {
+     "assignment": [
+      "#000000",
+      "#000000",
+      "#dee2e6",
+      "#888888",
+      "#375a7f",
+      "#ffffff",
+      "#70ffdb",
+      "#a32214",
+      "#f39c12",
+      "#258bd0",
+      "#1c689c"
+     ],
+     "basis": "selection rule on certified sampled set",
+     "candidate_ids": [
+      "c01",
+      "c01",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c06",
+      "c03",
+      "c00",
+      "c04",
+      "c03"
+     ],
+     "certification": "certified sampled point (HiGHS); CP-SAT proven nondominated",
+     "contrast": [
+      {
+       "context": "page-heading",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 16.127
+      },
+      {
+       "context": "page-subtitle",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.924
+      },
+      {
+       "context": "panel-headings",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 16.127
+      },
+      {
+       "context": "service-names",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 16.127
+      },
+      {
+       "context": "status-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.924
+      },
+      {
+       "context": "chart-ticks",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.924
+      },
+      {
+       "context": "button-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 7.164
+      },
+      {
+       "context": "chart-bars",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 3.51
+      }
+     ],
+     "critical_failures": 0,
+     "encoded": [
+      255,
+      6898013,
+      2789
+     ],
+     "fidelity_dE00": 6.898,
+     "power_area_uW": 0.08668,
+     "power_change_pct": -54.02,
+     "power_encoded_uW": 0.0867,
+     "power_full_uW": 0.0849,
+     "scenario_minima_dE00": {
+      "deuteranopia": 28.5326,
+      "normal": 35.3369,
+      "protanopia": 25.8015,
+      "tritanopia": 26.9801
+     },
+     "separation_dE00": 25.8015,
+     "source_render": "experiments/phase3a/renders/darkly-8-balanced.png",
+     "views": {
+      "deuteranopia": {
+       "path": "renders/darkly-8-balanced-deuteranopia.png",
+       "sha256": "a0eb7d08d4f880c88e3bd6e44519bb08553ec27517b23de28ce69597c06827dd"
+      },
+      "normal": {
+       "path": "renders/darkly-8-balanced.png",
+       "sha256": "327bba66ad0478ff6c311adf08c98f54ccae979b329b375bc1352a7dda887c91"
+      },
+      "protanopia": {
+       "path": "renders/darkly-8-balanced-protanopia.png",
+       "sha256": "222e7db639583b9e93e1c0ec0e23184f8ddc217c470f6513ac2f2337ace62a0a"
+      },
+      "tritanopia": {
+       "path": "renders/darkly-8-balanced-tritanopia.png",
+       "sha256": "f3ec5beb53c5637ce3bf10aa4f94ecdf3dee06ac4d25f03d5caa7350c3ab517b"
+      }
+     },
+     "wcag_failures": 0,
+     "worst_edge": "danger-on-panel",
+     "worst_scenario": "protanopia"
+    },
+    "maximum_separation": {
+     "assignment": [
+      "#222222",
+      "#737373",
+      "#ffffff",
+      "#ffffff",
+      "#375a7f",
+      "#ffffff",
+      "#70ffdb",
+      "#6d160d",
+      "#f39c12",
+      "#092334",
+      "#badcf3"
+     ],
+     "basis": "lexicographic endpoint (separation, fidelity, power)",
+     "candidate_ids": [
+      "c00",
+      "c04",
+      "c07",
+      "c07",
+      "c00",
+      "c00",
+      "c06",
+      "c02",
+      "c00",
+      "c01",
+      "c07"
+     ],
+     "certification": "certified lexicographic optimum (HiGHS); CP-SAT payoff row equal",
+     "contrast": [
+      {
+       "context": "page-heading",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 15.91
+      },
+      {
+       "context": "page-subtitle",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 15.91
+      },
+      {
+       "context": "panel-headings",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 4.742
+      },
+      {
+       "context": "service-names",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 4.742
+      },
+      {
+       "context": "status-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 4.742
+      },
+      {
+       "context": "chart-ticks",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 4.742
+      },
+      {
+       "context": "button-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 7.164
+      },
+      {
+       "context": "chart-bars",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 3.301
+      }
+     ],
+     "critical_failures": 0,
+     "encoded": [
+      257,
+      15541022,
+      14937
+     ],
+     "fidelity_dE00": 15.541,
+     "power_area_uW": 0.46434,
+     "power_change_pct": 160.03,
+     "power_encoded_uW": 0.46434,
+     "power_full_uW": 0.48011,
+     "scenario_minima_dE00": {
+      "deuteranopia": 26.5373,
+      "normal": 29.9646,
+      "protanopia": 26.0805,
+      "tritanopia": 29.9825
+     },
+     "separation_dE00": 26.0805,
+     "source_render": "experiments/phase3a/renders/darkly-8-maximum_separation.png",
+     "views": {
+      "deuteranopia": {
+       "path": "renders/darkly-8-maximum_separation-deuteranopia.png",
+       "sha256": "a209d4815abc5a288c0ba3eaade9886a695d22a68ec7e7c4c8d991f74e562476"
+      },
+      "normal": {
+       "path": "renders/darkly-8-maximum_separation.png",
+       "sha256": "8502ed2fa79ccfcea2ac2862a79a2d64ff96ec8e98bb8482204fa4f4e4530b1d"
+      },
+      "protanopia": {
+       "path": "renders/darkly-8-maximum_separation-protanopia.png",
+       "sha256": "eb0916a4acc909d1b76f519a2ad84bb6e7fea17e180e10f043204a5706b651dd"
+      },
+      "tritanopia": {
+       "path": "renders/darkly-8-maximum_separation-tritanopia.png",
+       "sha256": "edae28414f6aa3e1607231e52d4174dcc31b3baa84abd40a7646496236d60ca0"
+      }
+     },
+     "wcag_failures": 0,
+     "worst_edge": "status-danger-info",
+     "worst_scenario": "protanopia"
+    },
+    "minimum_deviation": {
+     "assignment": [
+      "#222222",
+      "#292929",
+      "#dee2e6",
+      "#999999",
+      "#375a7f",
+      "#ffffff",
+      "#00bc8c",
+      "#e74c3c",
+      "#f39c12",
+      "#3498db",
+      "#3498db"
+     ],
+     "basis": "lexicographic endpoint (fidelity, separation, power)",
+     "candidate_ids": [
+      "c00",
+      "c00",
+      "c00",
+      "c05",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00"
+     ],
+     "certification": "certified lexicographic optimum (HiGHS); CP-SAT payoff row equal",
+     "contrast": [
+      {
+       "context": "page-heading",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 12.218
+      },
+      {
+       "context": "page-subtitle",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.584
+      },
+      {
+       "context": "panel-headings",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 11.172
+      },
+      {
+       "context": "service-names",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 11.172
+      },
+      {
+       "context": "status-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.106
+      },
+      {
+       "context": "chart-ticks",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.106
+      },
+      {
+       "context": "button-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 7.164
+      },
+      {
+       "context": "chart-bars",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 4.614
+      }
+     ],
+     "critical_failures": 0,
+     "encoded": [
+      21,
+      521546,
+      5959
+     ],
+     "fidelity_dE00": 0.5215,
+     "power_area_uW": 0.18524,
+     "power_change_pct": 0.76,
+     "power_encoded_uW": 0.18525,
+     "power_full_uW": 0.18603,
+     "scenario_minima_dE00": {
+      "deuteranopia": 13.8586,
+      "normal": 30.7023,
+      "protanopia": 16.8568,
+      "tritanopia": 6.2146
+     },
+     "separation_dE00": 6.2146,
+     "source_render": "experiments/phase3a/renders/darkly-8-minimum_deviation.png",
+     "views": {
+      "deuteranopia": {
+       "path": "renders/darkly-8-minimum_deviation-deuteranopia.png",
+       "sha256": "843d033fa165abfb1871f0303d1859d25924a3a0d43569556bfd76dc11423909"
+      },
+      "normal": {
+       "path": "renders/darkly-8-minimum_deviation.png",
+       "sha256": "624cd28ec46b11f99f17a9856c3797562d91389e72522b299119acdbc732a1fb"
+      },
+      "protanopia": {
+       "path": "renders/darkly-8-minimum_deviation-protanopia.png",
+       "sha256": "3bbbf16f06beac648a35be3669e04458476983d75316dc110fa01b9436d3e924"
+      },
+      "tritanopia": {
+       "path": "renders/darkly-8-minimum_deviation-tritanopia.png",
+       "sha256": "7af82174e782a5a8ba47f0df0b71d801ca148cf109193c5b31013995148b1cef"
+      }
+     },
+     "wcag_failures": 0,
+     "worst_edge": "status-success-info",
+     "worst_scenario": "tritanopia"
+    },
+    "minimum_power": {
+     "assignment": [
+      "#000000",
+      "#000000",
+      "#8b99a7",
+      "#888888",
+      "#000000",
+      "#999999",
+      "#003d2e",
+      "#360b07",
+      "#3a2503",
+      "#092334",
+      "#1c689c"
+     ],
+     "basis": "lexicographic endpoint (power, separation, fidelity)",
+     "candidate_ids": [
+      "c01",
+      "c01",
+      "c05",
+      "c00",
+      "c01",
+      "c05",
+      "c01",
+      "c01",
+      "c01",
+      "c01",
+      "c03"
+     ],
+     "certification": "certified lexicographic optimum (HiGHS); CP-SAT payoff row equal",
+     "contrast": [
+      {
+       "context": "page-heading",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 7.212
+      },
+      {
+       "context": "page-subtitle",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.924
+      },
+      {
+       "context": "panel-headings",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 7.212
+      },
+      {
+       "context": "service-names",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 7.212
+      },
+      {
+       "context": "status-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.924
+      },
+      {
+       "context": "chart-ticks",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.924
+      },
+      {
+       "context": "button-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 7.371
+      },
+      {
+       "context": "chart-bars",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 3.51
+      }
+     ],
+     "critical_failures": 0,
+     "encoded": [
+      24,
+      26463157,
+      2148
+     ],
+     "fidelity_dE00": 26.4632,
+     "power_area_uW": 0.06678,
+     "power_change_pct": -68.82,
+     "power_encoded_uW": 0.06677,
+     "power_full_uW": 0.05757,
+     "scenario_minima_dE00": {
+      "deuteranopia": 6.7633,
+      "normal": 13.4274,
+      "protanopia": 7.1404,
+      "tritanopia": 6.5363
+     },
+     "separation_dE00": 6.5363,
+     "source_render": "experiments/phase3a/renders/darkly-8-minimum_power.png",
+     "views": {
+      "deuteranopia": {
+       "path": "renders/darkly-8-minimum_power-deuteranopia.png",
+       "sha256": "f904d7439ab3b79aa484ac8ba9a26dcb6075b5d21af703c7f28957b8d9807cdd"
+      },
+      "normal": {
+       "path": "renders/darkly-8-minimum_power.png",
+       "sha256": "285700d3bf0b004e34c0f6b38d4579be95b71121f34b31e5653161ba78418876"
+      },
+      "protanopia": {
+       "path": "renders/darkly-8-minimum_power-protanopia.png",
+       "sha256": "64c9a6bc08a0550484ce132111f22330de6c61b9c850da3a1baf18a702753458"
+      },
+      "tritanopia": {
+       "path": "renders/darkly-8-minimum_power-tritanopia.png",
+       "sha256": "99b4f8605774f811b58ccae5d841cbd381fb88d07bc4a263815f551825c8a88c"
+      }
+     },
+     "wcag_failures": 0,
+     "worst_edge": "status-success-info",
+     "worst_scenario": "tritanopia"
+    },
+    "original": {
+     "assignment": [
+      "#222222",
+      "#292929",
+      "#dee2e6",
+      "#888888",
+      "#375a7f",
+      "#ffffff",
+      "#00bc8c",
+      "#e74c3c",
+      "#f39c12",
+      "#3498db",
+      "#3498db"
+     ],
+     "basis": "input palette",
+     "candidate_ids": [
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00"
+     ],
+     "certification": "not optimized; infeasible (fails annotated WCAG contexts)",
+     "contrast": [
+      {
+       "context": "page-heading",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 12.218
+      },
+      {
+       "context": "page-subtitle",
+       "minimum": 4.5,
+       "passes": false,
+       "ratio": 4.488
+      },
+      {
+       "context": "panel-headings",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 11.172
+      },
+      {
+       "context": "service-names",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 11.172
+      },
+      {
+       "context": "status-labels",
+       "minimum": 4.5,
+       "passes": false,
+       "ratio": 4.104
+      },
+      {
+       "context": "chart-ticks",
+       "minimum": 4.5,
+       "passes": false,
+       "ratio": 4.104
+      },
+      {
+       "context": "button-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 7.164
+      },
+      {
+       "context": "chart-bars",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 4.614
+      }
+     ],
+     "critical_failures": 0,
+     "encoded": [
+      21,
+      0,
+      5940
+     ],
+     "fidelity_dE00": 0.0,
+     "power_area_uW": 0.18464,
+     "power_change_pct": 0.0,
+     "power_encoded_uW": 0.18466,
+     "power_full_uW": 0.18464,
+     "scenario_minima_dE00": {
+      "deuteranopia": 13.8586,
+      "normal": 30.7023,
+      "protanopia": 16.8568,
+      "tritanopia": 6.2146
+     },
+     "separation_dE00": 6.2146,
+     "source_render": "experiments/phase3a/renders/darkly-original.png",
+     "views": {
+      "deuteranopia": {
+       "path": "renders/darkly-original-deuteranopia.png",
+       "sha256": "71a60f59252274c171d359e2360cfc75ddc569c4fdfbfdf2c1cd4ce40c7e2a2e"
+      },
+      "normal": {
+       "path": "renders/darkly-original.png",
+       "sha256": "6bd14e09fb0a183372ae76f6b0b835235b2730df279d05a0b800a7389ac5e22b"
+      },
+      "protanopia": {
+       "path": "renders/darkly-original-protanopia.png",
+       "sha256": "0e287b0d67c45f09a8d5067d4fc30b7cabfc31cbef81b6ef16c3976307758b3b"
+      },
+      "tritanopia": {
+       "path": "renders/darkly-original-tritanopia.png",
+       "sha256": "7ab1e6a492a553ee519e201274c1f152d086cc05b07fd30c911253e7e6dea829"
+      }
+     },
+     "wcag_failures": 3,
+     "worst_edge": "status-success-info",
+     "worst_scenario": "tritanopia"
+    }
+   },
+   "theme": "darkly"
+  },
+  "flatly-16": {
+   "k": 16,
+   "roles": [
+    "background",
+    "panel",
+    "text-primary",
+    "text-secondary",
+    "button-background",
+    "button-text",
+    "success",
+    "danger",
+    "warning",
+    "info",
+    "chart-series"
+   ],
+   "selections": {
+    "balanced": {
+     "assignment": [
+      "#3b3b3b",
+      "#20262d",
+      "#8e99a4",
+      "#a6b4b5",
+      "#2c3e50",
+      "#ffffff",
+      "#d2f9f2",
+      "#bf2717",
+      "#f7ba5a",
+      "#258bd0",
+      "#3498db"
+     ],
+     "basis": "selection rule on certified sampled set",
+     "candidate_ids": [
+      "c08",
+      "c02",
+      "c05",
+      "c12",
+      "c00",
+      "c00",
+      "c15",
+      "c11",
+      "c13",
+      "c04",
+      "c00"
+     ],
+     "certification": "certified sampled point (HiGHS); CP-SAT proven nondominated",
+     "contrast": [
+      {
+       "context": "page-heading",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 3.863
+      },
+      {
+       "context": "page-subtitle",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.237
+      },
+      {
+       "context": "panel-headings",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 5.261
+      },
+      {
+       "context": "service-names",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.261
+      },
+      {
+       "context": "status-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 7.132
+      },
+      {
+       "context": "chart-ticks",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 7.132
+      },
+      {
+       "context": "button-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 10.983
+      },
+      {
+       "context": "chart-bars",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 4.838
+      }
+     ],
+     "critical_failures": 0,
+     "encoded": [
+      988,
+      21453390,
+      7735
+     ],
+     "fidelity_dE00": 21.4534,
+     "power_area_uW": 0.24052,
+     "power_change_pct": -92.24,
+     "power_encoded_uW": 0.24046,
+     "power_full_uW": 0.22316,
+     "scenario_minima_dE00": {
+      "deuteranopia": 28.7889,
+      "normal": 33.2542,
+      "protanopia": 27.2786,
+      "tritanopia": 30.4327
+     },
+     "separation_dE00": 27.2786,
+     "source_render": "experiments/phase3a/renders/flatly-16-balanced.png",
+     "views": {
+      "deuteranopia": {
+       "path": "renders/flatly-16-balanced-deuteranopia.png",
+       "sha256": "590e346dbeca160531d1dd977895781e8923b4fefa24431a433acba202963b24"
+      },
+      "normal": {
+       "path": "renders/flatly-16-balanced.png",
+       "sha256": "2e81925e66ddd3ad3e7b9653a5bbcf42c3ba0a72fdc823b48a2d1b716fbf62e5"
+      },
+      "protanopia": {
+       "path": "renders/flatly-16-balanced-protanopia.png",
+       "sha256": "713643601d4d8d65d2980c588ac502b649ab80babfba214ec99b6c5b8569ec64"
+      },
+      "tritanopia": {
+       "path": "renders/flatly-16-balanced-tritanopia.png",
+       "sha256": "b0ff59652d43a4d902e856634117c86cb649a0a1cf48c2d215f3e1117f59b1e8"
+      }
+     },
+     "wcag_failures": 0,
+     "worst_edge": "status-success-warning",
+     "worst_scenario": "protanopia"
+    },
+    "maximum_separation": {
+     "assignment": [
+      "#737373",
+      "#607386",
+      "#ffffff",
+      "#ffffff",
+      "#2c3e50",
+      "#ffffff",
+      "#9cf2e1",
+      "#a32214",
+      "#f39c12",
+      "#05111a",
+      "#badcf3"
+     ],
+     "basis": "lexicographic endpoint (separation, fidelity, power)",
+     "candidate_ids": [
+      "c04",
+      "c04",
+      "c07",
+      "c07",
+      "c00",
+      "c00",
+      "c14",
+      "c03",
+      "c00",
+      "c08",
+      "c07"
+     ],
+     "certification": "certified lexicographic optimum (HiGHS); CP-SAT payoff row equal",
+     "contrast": [
+      {
+       "context": "page-heading",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 4.742
+      },
+      {
+       "context": "page-subtitle",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 4.742
+      },
+      {
+       "context": "panel-headings",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 4.891
+      },
+      {
+       "context": "service-names",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 4.891
+      },
+      {
+       "context": "status-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 4.891
+      },
+      {
+       "context": "chart-ticks",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 4.891
+      },
+      {
+       "context": "button-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 10.983
+      },
+      {
+       "context": "chart-bars",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 3.405
+      }
+     ],
+     "critical_failures": 0,
+     "encoded": [
+      1090,
+      25648997,
+      25504
+     ],
+     "fidelity_dE00": 25.649,
+     "power_area_uW": 0.79284,
+     "power_change_pct": -72.3,
+     "power_encoded_uW": 0.79284,
+     "power_full_uW": 0.79715,
+     "scenario_minima_dE00": {
+      "deuteranopia": 31.0307,
+      "normal": 31.205,
+      "protanopia": 29.5918,
+      "tritanopia": 31.081
+     },
+     "separation_dE00": 29.5918,
+     "source_render": "experiments/phase3a/renders/flatly-16-maximum_separation.png",
+     "views": {
+      "deuteranopia": {
+       "path": "renders/flatly-16-maximum_separation-deuteranopia.png",
+       "sha256": "3c7ea9012de2e48525d1314cae68722f4b150ea45f05a487f2d1ebb94be2e78a"
+      },
+      "normal": {
+       "path": "renders/flatly-16-maximum_separation.png",
+       "sha256": "332a78927326eadc22f7e6fffcfa643ba18b4122d92ec196c633f214bda11d51"
+      },
+      "protanopia": {
+       "path": "renders/flatly-16-maximum_separation-protanopia.png",
+       "sha256": "f5012ce9d9213a8df217b0e69575bb1428168e840fc9ff551f548b8580ffbda4"
+      },
+      "tritanopia": {
+       "path": "renders/flatly-16-maximum_separation-tritanopia.png",
+       "sha256": "87af798137f7b0834a04d58c8ec3130943e73c9d0da5890c0719b842e10cf687"
+      }
+     },
+     "wcag_failures": 0,
+     "worst_edge": "status-danger-info",
+     "worst_scenario": "protanopia"
+    },
+    "minimum_deviation": {
+     "assignment": [
+      "#ffffff",
+      "#ffffff",
+      "#212529",
+      "#586869",
+      "#2c3e50",
+      "#ffffff",
+      "#18bc9c",
+      "#e74c3c",
+      "#f39c12",
+      "#3498db",
+      "#3498db"
+     ],
+     "basis": "lexicographic endpoint (fidelity, separation, power)",
+     "candidate_ids": [
+      "c00",
+      "c07",
+      "c00",
+      "c10",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00"
+     ],
+     "certification": "certified lexicographic optimum (HiGHS); CP-SAT payoff row equal",
+     "contrast": [
+      {
+       "context": "page-heading",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 15.426
+      },
+      {
+       "context": "page-subtitle",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.835
+      },
+      {
+       "context": "panel-headings",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 15.426
+      },
+      {
+       "context": "service-names",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 15.426
+      },
+      {
+       "context": "status-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.835
+      },
+      {
+       "context": "chart-ticks",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.835
+      },
+      {
+       "context": "button-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 10.983
+      },
+      {
+       "context": "chart-bars",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 3.153
+      }
+     ],
+     "critical_failures": 0,
+     "encoded": [
+      130,
+      2185849,
+      94296
+     ],
+     "fidelity_dE00": 2.1858,
+     "power_area_uW": 2.93139,
+     "power_change_pct": 1.79,
+     "power_encoded_uW": 2.93136,
+     "power_full_uW": 2.9291,
+     "scenario_minima_dE00": {
+      "deuteranopia": 13.8586,
+      "normal": 30.7023,
+      "protanopia": 20.7465,
+      "tritanopia": 6.6268
+     },
+     "separation_dE00": 6.6268,
+     "source_render": "experiments/phase3a/renders/flatly-16-minimum_deviation.png",
+     "views": {
+      "deuteranopia": {
+       "path": "renders/flatly-16-minimum_deviation-deuteranopia.png",
+       "sha256": "be1a6043e5ff0d178f7334600443ad564d296b0733338da77302ba9d146e5133"
+      },
+      "normal": {
+       "path": "renders/flatly-16-minimum_deviation.png",
+       "sha256": "457abea1577692adcc237ba7556c7135f2b545b6491c2183b3430556820d9dbe"
+      },
+      "protanopia": {
+       "path": "renders/flatly-16-minimum_deviation-protanopia.png",
+       "sha256": "4aff1e8835c35db08296c16bfdbf4ef0f8929792859b930ad4d514478a43d211"
+      },
+      "tritanopia": {
+       "path": "renders/flatly-16-minimum_deviation-tritanopia.png",
+       "sha256": "96eb230ddfd5fef365b3148c66dcd07a44d5b959655302a7321df500fe029f62"
+      }
+     },
+     "wcag_failures": 0,
+     "worst_edge": "status-success-info",
+     "worst_scenario": "tritanopia"
+    },
+    "minimum_power": {
+     "assignment": [
+      "#000000",
+      "#000000",
+      "#7a8794",
+      "#697c7d",
+      "#000000",
+      "#878787",
+      "#0a5144",
+      "#360b07",
+      "#3a2503",
+      "#092334",
+      "#1c689c"
+     ],
+     "basis": "lexicographic endpoint (power, separation, fidelity)",
+     "candidate_ids": [
+      "c01",
+      "c01",
+      "c11",
+      "c04",
+      "c01",
+      "c10",
+      "c09",
+      "c01",
+      "c01",
+      "c01",
+      "c03"
+     ],
+     "certification": "certified lexicographic optimum (HiGHS); CP-SAT payoff row equal",
+     "contrast": [
+      {
+       "context": "page-heading",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 5.721
+      },
+      {
+       "context": "page-subtitle",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 4.78
+      },
+      {
+       "context": "panel-headings",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 5.721
+      },
+      {
+       "context": "service-names",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.721
+      },
+      {
+       "context": "status-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 4.78
+      },
+      {
+       "context": "chart-ticks",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 4.78
+      },
+      {
+       "context": "button-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.846
+      },
+      {
+       "context": "chart-bars",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 3.51
+      }
+     ],
+     "critical_failures": 0,
+     "encoded": [
+      136,
+      44372764,
+      2503
+     ],
+     "fidelity_dE00": 44.3728,
+     "power_area_uW": 0.07785,
+     "power_change_pct": -98.16,
+     "power_encoded_uW": 0.07781,
+     "power_full_uW": 0.05287,
+     "scenario_minima_dE00": {
+      "deuteranopia": 6.7633,
+      "normal": 13.4274,
+      "protanopia": 7.1404,
+      "tritanopia": 7.9412
+     },
+     "separation_dE00": 6.7633,
+     "source_render": "experiments/phase3a/renders/flatly-16-minimum_power.png",
+     "views": {
+      "deuteranopia": {
+       "path": "renders/flatly-16-minimum_power-deuteranopia.png",
+       "sha256": "33112852c2ebf8589d87be7ca9ea934e3ab660c77024ad866e96a64cee32ec25"
+      },
+      "normal": {
+       "path": "renders/flatly-16-minimum_power.png",
+       "sha256": "87606e899a5818d9715a926ad6db280c6e6bf40ea4f879f7b3fb37d5c864b479"
+      },
+      "protanopia": {
+       "path": "renders/flatly-16-minimum_power-protanopia.png",
+       "sha256": "27bd3c5b5cb1279ebf9e6bac50bf7e838521befb7006066407f3b04b5224289a"
+      },
+      "tritanopia": {
+       "path": "renders/flatly-16-minimum_power-tritanopia.png",
+       "sha256": "d77b11109048e47d4a7135697a20eb30a3851cdf8d466c8fb11150f6e627a8cc"
+      }
+     },
+     "wcag_failures": 0,
+     "worst_edge": "status-danger-warning",
+     "worst_scenario": "deuteranopia"
+    },
+    "original": {
+     "assignment": [
+      "#ffffff",
+      "#f8f9fa",
+      "#212529",
+      "#95a5a6",
+      "#2c3e50",
+      "#ffffff",
+      "#18bc9c",
+      "#e74c3c",
+      "#f39c12",
+      "#3498db",
+      "#3498db"
+     ],
+     "basis": "input palette",
+     "candidate_ids": [
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00"
+     ],
+     "certification": "not optimized; infeasible (fails annotated WCAG contexts)",
+     "contrast": [
+      {
+       "context": "page-heading",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 15.426
+      },
+      {
+       "context": "page-subtitle",
+       "minimum": 4.5,
+       "passes": false,
+       "ratio": 2.558
+      },
+      {
+       "context": "panel-headings",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 14.634
+      },
+      {
+       "context": "service-names",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 14.634
+      },
+      {
+       "context": "status-labels",
+       "minimum": 4.5,
+       "passes": false,
+       "ratio": 2.426
+      },
+      {
+       "context": "chart-ticks",
+       "minimum": 4.5,
+       "passes": false,
+       "ratio": 2.426
+      },
+      {
+       "context": "button-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 10.983
+      },
+      {
+       "context": "chart-bars",
+       "minimum": 3.0,
+       "passes": false,
+       "ratio": 2.991
+      }
+     ],
+     "critical_failures": 0,
+     "encoded": [
+      130,
+      0,
+      92567
+     ],
+     "fidelity_dE00": 0.0,
+     "power_area_uW": 2.87763,
+     "power_change_pct": 0.0,
+     "power_encoded_uW": 2.87761,
+     "power_full_uW": 2.87763,
+     "scenario_minima_dE00": {
+      "deuteranopia": 13.8586,
+      "normal": 30.7023,
+      "protanopia": 19.9975,
+      "tritanopia": 6.6268
+     },
+     "separation_dE00": 6.6268,
+     "source_render": "experiments/phase3a/renders/flatly-original.png",
+     "views": {
+      "deuteranopia": {
+       "path": "renders/flatly-original-deuteranopia.png",
+       "sha256": "0818f3b0a2aaf44b5e6a7a8938591dd39d9c7340ed2b6a95b16c2fe1f89dc118"
+      },
+      "normal": {
+       "path": "renders/flatly-original.png",
+       "sha256": "1c5418a8a3abe74871bc7f1f4dfc86b28bf5bcfbadf9263bf2f95562830c3196"
+      },
+      "protanopia": {
+       "path": "renders/flatly-original-protanopia.png",
+       "sha256": "d98ab19e7f6d93d94f25b83de0b5814b9f56d9ff53bb2717128eeba6f97e9edf"
+      },
+      "tritanopia": {
+       "path": "renders/flatly-original-tritanopia.png",
+       "sha256": "f9f4ef1d18eed6f238e56224ab125750fc956119f328652df52a8e26294b24de"
+      }
+     },
+     "wcag_failures": 4,
+     "worst_edge": "status-success-info",
+     "worst_scenario": "tritanopia"
+    }
+   },
+   "theme": "flatly"
+  },
+  "flatly-8": {
+   "k": 8,
+   "roles": [
+    "background",
+    "panel",
+    "text-primary",
+    "text-secondary",
+    "button-background",
+    "button-text",
+    "success",
+    "danger",
+    "warning",
+    "info",
+    "chart-series"
+   ],
+   "selections": {
+    "balanced": {
+     "assignment": [
+      "#262626",
+      "#20262d",
+      "#8e99a4",
+      "#95a5a6",
+      "#2c3e50",
+      "#ffffff",
+      "#b7f6e9",
+      "#a32214",
+      "#f39c12",
+      "#258bd0",
+      "#3498db"
+     ],
+     "basis": "selection rule on certified sampled set",
+     "candidate_ids": [
+      "c02",
+      "c02",
+      "c05",
+      "c00",
+      "c00",
+      "c00",
+      "c07",
+      "c03",
+      "c00",
+      "c04",
+      "c00"
+     ],
+     "certification": "certified sampled point (HiGHS); CP-SAT proven nondominated",
+     "contrast": [
+      {
+       "context": "page-heading",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 5.219
+      },
+      {
+       "context": "page-subtitle",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.917
+      },
+      {
+       "context": "panel-headings",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 5.261
+      },
+      {
+       "context": "service-names",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.261
+      },
+      {
+       "context": "status-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.965
+      },
+      {
+       "context": "chart-ticks",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.965
+      },
+      {
+       "context": "button-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 10.983
+      },
+      {
+       "context": "chart-bars",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 4.838
+      }
+     ],
+     "critical_failures": 0,
+     "encoded": [
+      227,
+      21608818,
+      6138
+     ],
+     "fidelity_dE00": 21.6088,
+     "power_area_uW": 0.1908,
+     "power_change_pct": -94.02,
+     "power_encoded_uW": 0.19081,
+     "power_full_uW": 0.17219,
+     "scenario_minima_dE00": {
+      "deuteranopia": 32.3179,
+      "normal": 34.8019,
+      "protanopia": 25.5839,
+      "tritanopia": 27.766
+     },
+     "separation_dE00": 25.5839,
+     "source_render": "experiments/phase3a/renders/flatly-8-balanced.png",
+     "views": {
+      "deuteranopia": {
+       "path": "renders/flatly-8-balanced-deuteranopia.png",
+       "sha256": "7fcf0cdda84157441955d2788405ddae9c4485db6a8d35901cb896a5aa7ab41d"
+      },
+      "normal": {
+       "path": "renders/flatly-8-balanced.png",
+       "sha256": "e7505bd397f8694f8974a169080a1947bc858f9d25eb0e79a2452b8e7c34a9f6"
+      },
+      "protanopia": {
+       "path": "renders/flatly-8-balanced-protanopia.png",
+       "sha256": "7b84f090066a5b22c6c708d90f8e94e86ee289e01023ae1ba5cf276506737830"
+      },
+      "tritanopia": {
+       "path": "renders/flatly-8-balanced-tritanopia.png",
+       "sha256": "42a55b2e63e27b8e9e7bc5fa979b3eeb26f0b5988cb5b819dc31225d30bdf3bd"
+      }
+     },
+     "wcag_failures": 0,
+     "worst_edge": "danger-on-panel",
+     "worst_scenario": "protanopia"
+    },
+    "maximum_separation": {
+     "assignment": [
+      "#737373",
+      "#607386",
+      "#ffffff",
+      "#ffffff",
+      "#2c3e50",
+      "#ffffff",
+      "#4ae8c9",
+      "#a32214",
+      "#e9930c",
+      "#092334",
+      "#badcf3"
+     ],
+     "basis": "lexicographic endpoint (separation, fidelity, power)",
+     "candidate_ids": [
+      "c04",
+      "c04",
+      "c07",
+      "c07",
+      "c00",
+      "c00",
+      "c05",
+      "c03",
+      "c04",
+      "c01",
+      "c07"
+     ],
+     "certification": "certified lexicographic optimum (HiGHS); CP-SAT payoff row equal",
+     "contrast": [
+      {
+       "context": "page-heading",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 4.742
+      },
+      {
+       "context": "page-subtitle",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 4.742
+      },
+      {
+       "context": "panel-headings",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 4.891
+      },
+      {
+       "context": "service-names",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 4.891
+      },
+      {
+       "context": "status-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 4.891
+      },
+      {
+       "context": "chart-ticks",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 4.891
+      },
+      {
+       "context": "button-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 10.983
+      },
+      {
+       "context": "chart-bars",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 3.405
+      }
+     ],
+     "critical_failures": 0,
+     "encoded": [
+      243,
+      24886284,
+      25500
+     ],
+     "fidelity_dE00": 24.8863,
+     "power_area_uW": 0.79276,
+     "power_change_pct": -72.3,
+     "power_encoded_uW": 0.79271,
+     "power_full_uW": 0.79704,
+     "scenario_minima_dE00": {
+      "deuteranopia": 26.9965,
+      "normal": 27.0736,
+      "protanopia": 27.1301,
+      "tritanopia": 27.1331
+     },
+     "separation_dE00": 26.9965,
+     "source_render": "experiments/phase3a/renders/flatly-8-maximum_separation.png",
+     "views": {
+      "deuteranopia": {
+       "path": "renders/flatly-8-maximum_separation-deuteranopia.png",
+       "sha256": "a84bf7d648efd8f1f7c1fce58c06db2d2e5b47a451bbef62394d7f55758ff5ca"
+      },
+      "normal": {
+       "path": "renders/flatly-8-maximum_separation.png",
+       "sha256": "1136d5867a1f311b96f208490c19b94afd4dc618cff120e727bee878f85d0c58"
+      },
+      "protanopia": {
+       "path": "renders/flatly-8-maximum_separation-protanopia.png",
+       "sha256": "56cc117ee1406fb08d10e2c6f8327143baeb5f5e0859f39f2daacda7caa19408"
+      },
+      "tritanopia": {
+       "path": "renders/flatly-8-maximum_separation-tritanopia.png",
+       "sha256": "d347a47b4771271e3f59ceaaae6bfe9477b7494d5a51f0f43561e024ed61b9ca"
+      }
+     },
+     "wcag_failures": 0,
+     "worst_edge": "info-on-panel",
+     "worst_scenario": "deuteranopia"
+    },
+    "minimum_deviation": {
+     "assignment": [
+      "#ffffff",
+      "#ffffff",
+      "#212529",
+      "#465253",
+      "#2c3e50",
+      "#ffffff",
+      "#18bc9c",
+      "#e74c3c",
+      "#f39c12",
+      "#3498db",
+      "#3498db"
+     ],
+     "basis": "lexicographic endpoint (fidelity, separation, power)",
+     "candidate_ids": [
+      "c00",
+      "c07",
+      "c00",
+      "c03",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00"
+     ],
+     "certification": "certified lexicographic optimum (HiGHS); CP-SAT payoff row equal",
+     "contrast": [
+      {
+       "context": "page-heading",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 15.426
+      },
+      {
+       "context": "page-subtitle",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 8.101
+      },
+      {
+       "context": "panel-headings",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 15.426
+      },
+      {
+       "context": "service-names",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 15.426
+      },
+      {
+       "context": "status-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 8.101
+      },
+      {
+       "context": "chart-ticks",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 8.101
+      },
+      {
+       "context": "button-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 10.983
+      },
+      {
+       "context": "chart-bars",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 3.153
+      }
+     ],
+     "critical_failures": 0,
+     "encoded": [
+      27,
+      3095214,
+      94280
+     ],
+     "fidelity_dE00": 3.0952,
+     "power_area_uW": 2.93092,
+     "power_change_pct": 1.74,
+     "power_encoded_uW": 2.93086,
+     "power_full_uW": 2.92756,
+     "scenario_minima_dE00": {
+      "deuteranopia": 13.8586,
+      "normal": 30.7023,
+      "protanopia": 20.7465,
+      "tritanopia": 6.6268
+     },
+     "separation_dE00": 6.6268,
+     "source_render": "experiments/phase3a/renders/flatly-8-minimum_deviation.png",
+     "views": {
+      "deuteranopia": {
+       "path": "renders/flatly-8-minimum_deviation-deuteranopia.png",
+       "sha256": "abde3852c591427095a85ab659f36ec93631005ff751857de9c24009a5ba2a43"
+      },
+      "normal": {
+       "path": "renders/flatly-8-minimum_deviation.png",
+       "sha256": "813eb4fe2afa7738f09f1ef3735c07134737dcfcf56c427284fb3593974e33b8"
+      },
+      "protanopia": {
+       "path": "renders/flatly-8-minimum_deviation-protanopia.png",
+       "sha256": "d98dae2bc550c48aae3f17681c17fadbd8b9e7cd4400309132d1e6f25efe7298"
+      },
+      "tritanopia": {
+       "path": "renders/flatly-8-minimum_deviation-tritanopia.png",
+       "sha256": "829da441a77303f177a531d3f415b4ca876163a63d573dfac0d1c249960cbfb1"
+      }
+     },
+     "wcag_failures": 0,
+     "worst_edge": "status-success-info",
+     "worst_scenario": "tritanopia"
+    },
+    "minimum_power": {
+     "assignment": [
+      "#000000",
+      "#000000",
+      "#8e99a4",
+      "#697c7d",
+      "#000000",
+      "#999999",
+      "#0e6d5a",
+      "#360b07",
+      "#3a2503",
+      "#092334",
+      "#1c689c"
+     ],
+     "basis": "lexicographic endpoint (power, separation, fidelity)",
+     "candidate_ids": [
+      "c01",
+      "c01",
+      "c05",
+      "c04",
+      "c01",
+      "c05",
+      "c02",
+      "c01",
+      "c01",
+      "c01",
+      "c03"
+     ],
+     "certification": "certified lexicographic optimum (HiGHS); CP-SAT payoff row equal",
+     "contrast": [
+      {
+       "context": "page-heading",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 7.243
+      },
+      {
+       "context": "page-subtitle",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 4.78
+      },
+      {
+       "context": "panel-headings",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 7.243
+      },
+      {
+       "context": "service-names",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 7.243
+      },
+      {
+       "context": "status-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 4.78
+      },
+      {
+       "context": "chart-ticks",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 4.78
+      },
+      {
+       "context": "button-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 7.371
+      },
+      {
+       "context": "chart-bars",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 3.51
+      }
+     ],
+     "critical_failures": 0,
+     "encoded": [
+      28,
+      43421838,
+      2576
+     ],
+     "fidelity_dE00": 43.4218,
+     "power_area_uW": 0.0801,
+     "power_change_pct": -98.05,
+     "power_encoded_uW": 0.08008,
+     "power_full_uW": 0.05608,
+     "scenario_minima_dE00": {
+      "deuteranopia": 6.7633,
+      "normal": 13.4274,
+      "protanopia": 7.1404,
+      "tritanopia": 7.9412
+     },
+     "separation_dE00": 6.7633,
+     "source_render": "experiments/phase3a/renders/flatly-8-minimum_power.png",
+     "views": {
+      "deuteranopia": {
+       "path": "renders/flatly-8-minimum_power-deuteranopia.png",
+       "sha256": "02925c142bbe23f83cca39c3e5feff542489756396f5b3fd04a6b7309bceae9f"
+      },
+      "normal": {
+       "path": "renders/flatly-8-minimum_power.png",
+       "sha256": "9d03ff275618fbeab2140ff9ad7958aaaac43b4f9ea2155643f8d60989c5e072"
+      },
+      "protanopia": {
+       "path": "renders/flatly-8-minimum_power-protanopia.png",
+       "sha256": "707f4f6bd244172cdccd906c1e107c254cdd3656960ba424ec29d4a28c105bac"
+      },
+      "tritanopia": {
+       "path": "renders/flatly-8-minimum_power-tritanopia.png",
+       "sha256": "27716d7fbdf549b76943b71e07f5bb9a3113114770464e2cbe3c842d59a2aaf9"
+      }
+     },
+     "wcag_failures": 0,
+     "worst_edge": "status-danger-warning",
+     "worst_scenario": "deuteranopia"
+    },
+    "original": {
+     "assignment": [
+      "#ffffff",
+      "#f8f9fa",
+      "#212529",
+      "#95a5a6",
+      "#2c3e50",
+      "#ffffff",
+      "#18bc9c",
+      "#e74c3c",
+      "#f39c12",
+      "#3498db",
+      "#3498db"
+     ],
+     "basis": "input palette",
+     "candidate_ids": [
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00"
+     ],
+     "certification": "not optimized; infeasible (fails annotated WCAG contexts)",
+     "contrast": [
+      {
+       "context": "page-heading",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 15.426
+      },
+      {
+       "context": "page-subtitle",
+       "minimum": 4.5,
+       "passes": false,
+       "ratio": 2.558
+      },
+      {
+       "context": "panel-headings",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 14.634
+      },
+      {
+       "context": "service-names",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 14.634
+      },
+      {
+       "context": "status-labels",
+       "minimum": 4.5,
+       "passes": false,
+       "ratio": 2.426
+      },
+      {
+       "context": "chart-ticks",
+       "minimum": 4.5,
+       "passes": false,
+       "ratio": 2.426
+      },
+      {
+       "context": "button-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 10.983
+      },
+      {
+       "context": "chart-bars",
+       "minimum": 3.0,
+       "passes": false,
+       "ratio": 2.991
+      }
+     ],
+     "critical_failures": 0,
+     "encoded": [
+      27,
+      0,
+      92567
+     ],
+     "fidelity_dE00": 0.0,
+     "power_area_uW": 2.87763,
+     "power_change_pct": 0.0,
+     "power_encoded_uW": 2.87761,
+     "power_full_uW": 2.87763,
+     "scenario_minima_dE00": {
+      "deuteranopia": 13.8586,
+      "normal": 30.7023,
+      "protanopia": 19.9975,
+      "tritanopia": 6.6268
+     },
+     "separation_dE00": 6.6268,
+     "source_render": "experiments/phase3a/renders/flatly-original.png",
+     "views": {
+      "deuteranopia": {
+       "path": "renders/flatly-original-deuteranopia.png",
+       "sha256": "0818f3b0a2aaf44b5e6a7a8938591dd39d9c7340ed2b6a95b16c2fe1f89dc118"
+      },
+      "normal": {
+       "path": "renders/flatly-original.png",
+       "sha256": "1c5418a8a3abe74871bc7f1f4dfc86b28bf5bcfbadf9263bf2f95562830c3196"
+      },
+      "protanopia": {
+       "path": "renders/flatly-original-protanopia.png",
+       "sha256": "d98ab19e7f6d93d94f25b83de0b5814b9f56d9ff53bb2717128eeba6f97e9edf"
+      },
+      "tritanopia": {
+       "path": "renders/flatly-original-tritanopia.png",
+       "sha256": "f9f4ef1d18eed6f238e56224ab125750fc956119f328652df52a8e26294b24de"
+      }
+     },
+     "wcag_failures": 4,
+     "worst_edge": "status-success-info",
+     "worst_scenario": "tritanopia"
+    }
+   },
+   "theme": "flatly"
+  },
+  "lux-16": {
+   "k": 16,
+   "roles": [
+    "background",
+    "panel",
+    "text-primary",
+    "text-secondary",
+    "button-background",
+    "button-text",
+    "success",
+    "danger",
+    "warning",
+    "info",
+    "chart-series"
+   ],
+   "selections": {
+    "balanced": {
+     "assignment": [
+      "#262626",
+      "#000000",
+      "#82888c",
+      "#919aa1",
+      "#1a1a1a",
+      "#ffffff",
+      "#d9f2e2",
+      "#b02a26",
+      "#ed9b27",
+      "#1f9bcf",
+      "#1f9bcf"
+     ],
+     "basis": "selection rule on certified sampled set",
+     "candidate_ids": [
+      "c02",
+      "c01",
+      "c11",
+      "c00",
+      "c00",
+      "c00",
+      "c15",
+      "c11",
+      "c12",
+      "c00",
+      "c00"
+     ],
+     "certification": "certified sampled point (HiGHS); CP-SAT proven nondominated",
+     "contrast": [
+      {
+       "context": "page-heading",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 4.215
+      },
+      {
+       "context": "page-subtitle",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.29
+      },
+      {
+       "context": "panel-headings",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 5.85
+      },
+      {
+       "context": "service-names",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.85
+      },
+      {
+       "context": "status-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 7.341
+      },
+      {
+       "context": "chart-ticks",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 7.341
+      },
+      {
+       "context": "button-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 17.404
+      },
+      {
+       "context": "chart-bars",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 6.648
+      }
+     ],
+     "critical_failures": 0,
+     "encoded": [
+      1053,
+      21468242,
+      4792
+     ],
+     "fidelity_dE00": 21.4682,
+     "power_area_uW": 0.14894,
+     "power_change_pct": -95.58,
+     "power_encoded_uW": 0.14897,
+     "power_full_uW": 0.12699,
+     "scenario_minima_dE00": {
+      "deuteranopia": 27.5689,
+      "normal": 34.6941,
+      "protanopia": 26.2869,
+      "tritanopia": 28.0965
+     },
+     "separation_dE00": 26.2869,
+     "source_render": "experiments/phase3a/renders/lux-16-balanced.png",
+     "views": {
+      "deuteranopia": {
+       "path": "renders/lux-16-balanced-deuteranopia.png",
+       "sha256": "378ce15bfa33f74fe62cb0c7156171de90ace76a8a6cf7b2b13b92d8f9a04075"
+      },
+      "normal": {
+       "path": "renders/lux-16-balanced.png",
+       "sha256": "8971953eda928f687419c3cf9af66b93d5fe87843ad13608d35fb3afe6e79e50"
+      },
+      "protanopia": {
+       "path": "renders/lux-16-balanced-protanopia.png",
+       "sha256": "9f996bafb7217f5135a635a5111f30487728f27d7ecace16988abed680b606e2"
+      },
+      "tritanopia": {
+       "path": "renders/lux-16-balanced-tritanopia.png",
+       "sha256": "b701956c33d2069a6b4de840199e1fcdf4cb9413bdaf750685b1485be87d65cf"
+      }
+     },
+     "wcag_failures": 0,
+     "worst_edge": "danger-on-panel",
+     "worst_scenario": "protanopia"
+    },
+    "maximum_separation": {
+     "assignment": [
+      "#ffffff",
+      "#73879b",
+      "#141515",
+      "#131516",
+      "#1a1a1a",
+      "#ffffff",
+      "#d9f2e2",
+      "#b02a26",
+      "#ed9b27",
+      "#0c3c50",
+      "#0c3c50"
+     ],
+     "basis": "lexicographic endpoint (separation, fidelity, power)",
+     "candidate_ids": [
+      "c00",
+      "c11",
+      "c08",
+      "c07",
+      "c00",
+      "c00",
+      "c15",
+      "c11",
+      "c12",
+      "c09",
+      "c09"
+     ],
+     "certification": "certified lexicographic optimum (HiGHS); CP-SAT payoff row equal",
+     "contrast": [
+      {
+       "context": "page-heading",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 18.295
+      },
+      {
+       "context": "page-subtitle",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 18.316
+      },
+      {
+       "context": "panel-headings",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 4.938
+      },
+      {
+       "context": "service-names",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 4.938
+      },
+      {
+       "context": "status-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 4.943
+      },
+      {
+       "context": "chart-ticks",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 4.943
+      },
+      {
+       "context": "button-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 17.404
+      },
+      {
+       "context": "chart-bars",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 3.188
+      }
+     ],
+     "critical_failures": 0,
+     "encoded": [
+      1112,
+      19279581,
+      64149
+     ],
+     "fidelity_dE00": 19.2796,
+     "power_area_uW": 1.99417,
+     "power_change_pct": -31.16,
+     "power_encoded_uW": 1.99419,
+     "power_full_uW": 1.9773,
+     "scenario_minima_dE00": {
+      "deuteranopia": 27.5689,
+      "normal": 28.5099,
+      "protanopia": 27.9448,
+      "tritanopia": 27.9189
+     },
+     "separation_dE00": 27.5689,
+     "source_render": "experiments/phase3a/renders/lux-16-maximum_separation.png",
+     "views": {
+      "deuteranopia": {
+       "path": "renders/lux-16-maximum_separation-deuteranopia.png",
+       "sha256": "598f53a9a9e2a60373f690c4c7745c36c0dfa9182bc3e5d37fd6198d331b3119"
+      },
+      "normal": {
+       "path": "renders/lux-16-maximum_separation.png",
+       "sha256": "75851f7f12e62e615bc0037ee9d6e2757b93d4d89c12c65b2236db239fb16307"
+      },
+      "protanopia": {
+       "path": "renders/lux-16-maximum_separation-protanopia.png",
+       "sha256": "bb10ed1fb16fd1ae807191da1d6af79f6c344a1ef57035187775dc2f61772414"
+      },
+      "tritanopia": {
+       "path": "renders/lux-16-maximum_separation-tritanopia.png",
+       "sha256": "94aafebfd7c1aaf09652847bcacf0ae0d4a402e2038c1d19c7fb90994f1f49f1"
+      }
+     },
+     "wcag_failures": 0,
+     "worst_edge": "status-danger-warning",
+     "worst_scenario": "deuteranopia"
+    },
+    "minimum_deviation": {
+     "assignment": [
+      "#ffffff",
+      "#ffffff",
+      "#55595c",
+      "#6a747c",
+      "#1a1a1a",
+      "#ffffff",
+      "#4bbf73",
+      "#d9534f",
+      "#f0ad4e",
+      "#1f9bcf",
+      "#1f9bcf"
+     ],
+     "basis": "lexicographic endpoint (fidelity, separation, power)",
+     "candidate_ids": [
+      "c00",
+      "c07",
+      "c00",
+      "c04",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00"
+     ],
+     "certification": "certified lexicographic optimum (HiGHS); CP-SAT payoff row equal",
+     "contrast": [
+      {
+       "context": "page-heading",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 7.071
+      },
+      {
+       "context": "page-subtitle",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 4.771
+      },
+      {
+       "context": "panel-headings",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 7.071
+      },
+      {
+       "context": "service-names",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 7.071
+      },
+      {
+       "context": "status-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 4.771
+      },
+      {
+       "context": "chart-ticks",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 4.771
+      },
+      {
+       "context": "button-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 17.404
+      },
+      {
+       "context": "chart-bars",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 3.159
+      }
+     ],
+     "critical_failures": 0,
+     "encoded": [
+      160,
+      1390185,
+      94149
+     ],
+     "fidelity_dE00": 1.3902,
+     "power_area_uW": 2.9268,
+     "power_change_pct": 1.86,
+     "power_encoded_uW": 2.92679,
+     "power_full_uW": 2.9259,
+     "scenario_minima_dE00": {
+      "deuteranopia": 9.7207,
+      "normal": 29.8761,
+      "protanopia": 6.6741,
+      "tritanopia": 8.4505
+     },
+     "separation_dE00": 6.6741,
+     "source_render": "experiments/phase3a/renders/lux-16-minimum_deviation.png",
+     "views": {
+      "deuteranopia": {
+       "path": "renders/lux-16-minimum_deviation-deuteranopia.png",
+       "sha256": "8e54f8d161c0a7b4891cd1ca74d834eb90910f1edc1ebe95849675b8e0aebbc8"
+      },
+      "normal": {
+       "path": "renders/lux-16-minimum_deviation.png",
+       "sha256": "30cf0d5defdbf90201ca7b6271b4f1951f0057b488e7d6bf9e8f837d39da6107"
+      },
+      "protanopia": {
+       "path": "renders/lux-16-minimum_deviation-protanopia.png",
+       "sha256": "7d725d61dcf92c59cdf5b1332a61a3713ea7b5cce455be2d069a7fb390f9ad7e"
+      },
+      "tritanopia": {
+       "path": "renders/lux-16-minimum_deviation-tritanopia.png",
+       "sha256": "7381052a949b49d0bc2d3859a4209273a2c8fd7ba70dfcb880b15f724344a3bb"
+      }
+     },
+     "wcag_failures": 0,
+     "worst_edge": "status-success-warning",
+     "worst_scenario": "protanopia"
+    },
+    "minimum_power": {
+     "assignment": [
+      "#000000",
+      "#000000",
+      "#82888c",
+      "#7e8891",
+      "#000000",
+      "#878787",
+      "#102d1a",
+      "#190605",
+      "#382305",
+      "#04141b",
+      "#146485"
+     ],
+     "basis": "lexicographic endpoint (power, separation, fidelity)",
+     "candidate_ids": [
+      "c01",
+      "c01",
+      "c11",
+      "c10",
+      "c01",
+      "c10",
+      "c01",
+      "c08",
+      "c01",
+      "c08",
+      "c10"
+     ],
+     "certification": "certified lexicographic optimum (HiGHS); CP-SAT payoff row equal",
+     "contrast": [
+      {
+       "context": "page-heading",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 5.85
+      },
+      {
+       "context": "page-subtitle",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.818
+      },
+      {
+       "context": "panel-headings",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 5.85
+      },
+      {
+       "context": "service-names",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.85
+      },
+      {
+       "context": "status-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.818
+      },
+      {
+       "context": "chart-ticks",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.818
+      },
+      {
+       "context": "button-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 5.846
+      },
+      {
+       "context": "chart-bars",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 3.191
+      }
+     ],
+     "critical_failures": 0,
+     "encoded": [
+      15,
+      43555907,
+      2257
+     ],
+     "fidelity_dE00": 43.5559,
+     "power_area_uW": 0.07018,
+     "power_change_pct": -98.42,
+     "power_encoded_uW": 0.07016,
+     "power_full_uW": 0.04548,
+     "scenario_minima_dE00": {
+      "deuteranopia": 3.8971,
+      "normal": 7.5696,
+      "protanopia": 2.1436,
+      "tritanopia": 6.7357
+     },
+     "separation_dE00": 2.1436,
+     "source_render": "experiments/phase3a/renders/lux-16-minimum_power.png",
+     "views": {
+      "deuteranopia": {
+       "path": "renders/lux-16-minimum_power-deuteranopia.png",
+       "sha256": "d2dd514f197ae9f852eaf633064a0820739e9efa627dea2fa5752591ba2b4778"
+      },
+      "normal": {
+       "path": "renders/lux-16-minimum_power.png",
+       "sha256": "256b07e4ac9c04c98729d7e36bc94fe5ac832435f322c9d9fa3f2914e258d9f9"
+      },
+      "protanopia": {
+       "path": "renders/lux-16-minimum_power-protanopia.png",
+       "sha256": "cbf09bc305d4771f7da84a1932877cd4106604b266f75e07577bea3db52b9a0b"
+      },
+      "tritanopia": {
+       "path": "renders/lux-16-minimum_power-tritanopia.png",
+       "sha256": "aadf5496957e5b1bc8de8f6db373826041ed8af6e0e511c5837460f54037aa4b"
+      }
+     },
+     "wcag_failures": 0,
+     "worst_edge": "danger-on-panel",
+     "worst_scenario": "protanopia"
+    },
+    "original": {
+     "assignment": [
+      "#ffffff",
+      "#f8f9fa",
+      "#55595c",
+      "#919aa1",
+      "#1a1a1a",
+      "#ffffff",
+      "#4bbf73",
+      "#d9534f",
+      "#f0ad4e",
+      "#1f9bcf",
+      "#1f9bcf"
+     ],
+     "basis": "input palette",
+     "candidate_ids": [
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00"
+     ],
+     "certification": "not optimized; infeasible (fails annotated WCAG contexts)",
+     "contrast": [
+      {
+       "context": "page-heading",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 7.071
+      },
+      {
+       "context": "page-subtitle",
+       "minimum": 4.5,
+       "passes": false,
+       "ratio": 2.861
+      },
+      {
+       "context": "panel-headings",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 6.708
+      },
+      {
+       "context": "service-names",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 6.708
+      },
+      {
+       "context": "status-labels",
+       "minimum": 4.5,
+       "passes": false,
+       "ratio": 2.714
+      },
+      {
+       "context": "chart-ticks",
+       "minimum": 4.5,
+       "passes": false,
+       "ratio": 2.714
+      },
+      {
+       "context": "button-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 17.404
+      },
+      {
+       "context": "chart-bars",
+       "minimum": 3.0,
+       "passes": false,
+       "ratio": 2.997
+      }
+     ],
+     "critical_failures": 0,
+     "encoded": [
+      160,
+      0,
+      92397
+     ],
+     "fidelity_dE00": 0.0,
+     "power_area_uW": 2.87233,
+     "power_change_pct": 0.0,
+     "power_encoded_uW": 2.87233,
+     "power_full_uW": 2.87233,
+     "scenario_minima_dE00": {
+      "deuteranopia": 9.7207,
+      "normal": 29.8061,
+      "protanopia": 6.6741,
+      "tritanopia": 8.4505
+     },
+     "separation_dE00": 6.6741,
+     "source_render": "experiments/phase3a/renders/lux-original.png",
+     "views": {
+      "deuteranopia": {
+       "path": "renders/lux-original-deuteranopia.png",
+       "sha256": "c790208eda909b1aa750ec1b3494c758b92f494bb4b60920e1108c7ecd4d63aa"
+      },
+      "normal": {
+       "path": "renders/lux-original.png",
+       "sha256": "ab3b8490176a7440815c6e7a87a2eb2c3f1b3ff5c9cab80cb63e6f7212c91f46"
+      },
+      "protanopia": {
+       "path": "renders/lux-original-protanopia.png",
+       "sha256": "2de484956480e98255aa536133a5a912d44180b87354097c19f88a136fa5b9bb"
+      },
+      "tritanopia": {
+       "path": "renders/lux-original-tritanopia.png",
+       "sha256": "3559dc9a1e70a639887a841128d98f7616f54dbb2cacfc4c9fd2ca64fec8d458"
+      }
+     },
+     "wcag_failures": 4,
+     "worst_edge": "status-success-warning",
+     "worst_scenario": "protanopia"
+    }
+   },
+   "theme": "lux"
+  },
+  "lux-8": {
+   "k": 8,
+   "roles": [
+    "background",
+    "panel",
+    "text-primary",
+    "text-secondary",
+    "button-background",
+    "button-text",
+    "success",
+    "danger",
+    "warning",
+    "info",
+    "chart-series"
+   ],
+   "selections": {
+    "balanced": {
+     "assignment": [
+      "#4c4c4c",
+      "#404c59",
+      "#bdc0c2",
+      "#bac0c4",
+      "#1a1a1a",
+      "#ffffff",
+      "#c3ead0",
+      "#972421",
+      "#e28c13",
+      "#1f9bcf",
+      "#4eb8e4"
+     ],
+     "basis": "selection rule on certified sampled set",
+     "candidate_ids": [
+      "c03",
+      "c03",
+      "c06",
+      "c05",
+      "c00",
+      "c00",
+      "c07",
+      "c03",
+      "c04",
+      "c00",
+      "c05"
+     ],
+     "certification": "certified sampled point (HiGHS); CP-SAT proven nondominated",
+     "contrast": [
+      {
+       "context": "page-heading",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 4.696
+      },
+      {
+       "context": "page-subtitle",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 4.672
+      },
+      {
+       "context": "panel-headings",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 4.792
+      },
+      {
+       "context": "service-names",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 4.792
+      },
+      {
+       "context": "status-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 4.768
+      },
+      {
+       "context": "chart-ticks",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 4.768
+      },
+      {
+       "context": "button-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 17.404
+      },
+      {
+       "context": "chart-bars",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 3.882
+      }
+     ],
+     "critical_failures": 0,
+     "encoded": [
+      227,
+      19398194,
+      13085
+     ],
+     "fidelity_dE00": 19.3982,
+     "power_area_uW": 0.40672,
+     "power_change_pct": -86.24,
+     "power_encoded_uW": 0.40677,
+     "power_full_uW": 0.39532,
+     "scenario_minima_dE00": {
+      "deuteranopia": 26.7477,
+      "normal": 31.3929,
+      "protanopia": 23.2444,
+      "tritanopia": 24.6511
+     },
+     "separation_dE00": 23.2444,
+     "source_render": "experiments/phase3a/renders/lux-8-balanced.png",
+     "views": {
+      "deuteranopia": {
+       "path": "renders/lux-8-balanced-deuteranopia.png",
+       "sha256": "974bffdd8ca9ea72632db22cd53e15f4e9c45d38594e4abbf29b0c7719dfe457"
+      },
+      "normal": {
+       "path": "renders/lux-8-balanced.png",
+       "sha256": "81fb9d08400801a1a599c04d31b0e95de50debf728beb30f977258d099ccba25"
+      },
+      "protanopia": {
+       "path": "renders/lux-8-balanced-protanopia.png",
+       "sha256": "82cb1ea7bb35fce8197b87eef5c89ade1660b698555821eb69b063b68be524db"
+      },
+      "tritanopia": {
+       "path": "renders/lux-8-balanced-tritanopia.png",
+       "sha256": "9bb46f6ba410e352b701b0d5f2fbef13c136e4c5d0c64344d252170000d25d4a"
+      }
+     },
+     "wcag_failures": 0,
+     "worst_edge": "danger-on-panel",
+     "worst_scenario": "protanopia"
+    },
+    "maximum_separation": {
+     "assignment": [
+      "#737373",
+      "#607386",
+      "#ffffff",
+      "#ffffff",
+      "#1a1a1a",
+      "#ffffff",
+      "#c3ead0",
+      "#972421",
+      "#e28c13",
+      "#082835",
+      "#b8e3f4"
+     ],
+     "basis": "lexicographic endpoint (separation, fidelity, power)",
+     "candidate_ids": [
+      "c04",
+      "c04",
+      "c07",
+      "c06",
+      "c00",
+      "c00",
+      "c07",
+      "c03",
+      "c04",
+      "c01",
+      "c07"
+     ],
+     "certification": "certified lexicographic optimum (HiGHS); CP-SAT payoff row equal",
+     "contrast": [
+      {
+       "context": "page-heading",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 4.742
+      },
+      {
+       "context": "page-subtitle",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 4.742
+      },
+      {
+       "context": "panel-headings",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 4.891
+      },
+      {
+       "context": "service-names",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 4.891
+      },
+      {
+       "context": "status-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 4.891
+      },
+      {
+       "context": "chart-ticks",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 4.891
+      },
+      {
+       "context": "button-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 17.404
+      },
+      {
+       "context": "chart-bars",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 3.571
+      }
+     ],
+     "critical_failures": 0,
+     "encoded": [
+      249,
+      23799705,
+      25525
+     ],
+     "fidelity_dE00": 23.7997,
+     "power_area_uW": 0.79346,
+     "power_change_pct": -72.25,
+     "power_encoded_uW": 0.79349,
+     "power_full_uW": 0.79693,
+     "scenario_minima_dE00": {
+      "deuteranopia": 25.844,
+      "normal": 26.2381,
+      "protanopia": 25.4046,
+      "tritanopia": 26.0215
+     },
+     "separation_dE00": 25.4046,
+     "source_render": "experiments/phase3a/renders/lux-8-maximum_separation.png",
+     "views": {
+      "deuteranopia": {
+       "path": "renders/lux-8-maximum_separation-deuteranopia.png",
+       "sha256": "604a3f38ccdc9e1403ffbdf0f3158bde15563a653d5d55877aeed6dfdfbe2543"
+      },
+      "normal": {
+       "path": "renders/lux-8-maximum_separation.png",
+       "sha256": "28123aafbecdb14ff99b837d0e5cc6171be29694389e0228d5a13c3c83c9eee7"
+      },
+      "protanopia": {
+       "path": "renders/lux-8-maximum_separation-protanopia.png",
+       "sha256": "321d3ccc87fad6507f49932c3466d9482d8b51d5ed3feb2dc7edfeff2d09f8d9"
+      },
+      "tritanopia": {
+       "path": "renders/lux-8-maximum_separation-tritanopia.png",
+       "sha256": "786ec061fd31baeec6c4096b67ca0ec76fb099409ba2431c84e85365a3056d8d"
+      }
+     },
+     "wcag_failures": 0,
+     "worst_edge": "status-danger-info",
+     "worst_scenario": "protanopia"
+    },
+    "minimum_deviation": {
+     "assignment": [
+      "#ffffff",
+      "#ffffff",
+      "#55595c",
+      "#6a747c",
+      "#1a1a1a",
+      "#ffffff",
+      "#4bbf73",
+      "#d9534f",
+      "#f0ad4e",
+      "#1f9bcf",
+      "#1f9bcf"
+     ],
+     "basis": "lexicographic endpoint (fidelity, separation, power)",
+     "candidate_ids": [
+      "c00",
+      "c07",
+      "c00",
+      "c04",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00"
+     ],
+     "certification": "certified lexicographic optimum (HiGHS); CP-SAT payoff row equal",
+     "contrast": [
+      {
+       "context": "page-heading",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 7.071
+      },
+      {
+       "context": "page-subtitle",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 4.771
+      },
+      {
+       "context": "panel-headings",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 7.071
+      },
+      {
+       "context": "service-names",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 7.071
+      },
+      {
+       "context": "status-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 4.771
+      },
+      {
+       "context": "chart-ticks",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 4.771
+      },
+      {
+       "context": "button-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 17.404
+      },
+      {
+       "context": "chart-bars",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 3.159
+      }
+     ],
+     "critical_failures": 0,
+     "encoded": [
+      41,
+      1390185,
+      94149
+     ],
+     "fidelity_dE00": 1.3902,
+     "power_area_uW": 2.9268,
+     "power_change_pct": 1.86,
+     "power_encoded_uW": 2.92679,
+     "power_full_uW": 2.9259,
+     "scenario_minima_dE00": {
+      "deuteranopia": 9.7207,
+      "normal": 29.8761,
+      "protanopia": 6.6741,
+      "tritanopia": 8.4505
+     },
+     "separation_dE00": 6.6741,
+     "source_render": "experiments/phase3a/renders/lux-8-minimum_deviation.png",
+     "views": {
+      "deuteranopia": {
+       "path": "renders/lux-8-minimum_deviation-deuteranopia.png",
+       "sha256": "8e54f8d161c0a7b4891cd1ca74d834eb90910f1edc1ebe95849675b8e0aebbc8"
+      },
+      "normal": {
+       "path": "renders/lux-8-minimum_deviation.png",
+       "sha256": "30cf0d5defdbf90201ca7b6271b4f1951f0057b488e7d6bf9e8f837d39da6107"
+      },
+      "protanopia": {
+       "path": "renders/lux-8-minimum_deviation-protanopia.png",
+       "sha256": "7d725d61dcf92c59cdf5b1332a61a3713ea7b5cce455be2d069a7fb390f9ad7e"
+      },
+      "tritanopia": {
+       "path": "renders/lux-8-minimum_deviation-tritanopia.png",
+       "sha256": "7381052a949b49d0bc2d3859a4209273a2c8fd7ba70dfcb880b15f724344a3bb"
+      }
+     },
+     "wcag_failures": 0,
+     "worst_edge": "status-success-warning",
+     "worst_scenario": "protanopia"
+    },
+    "minimum_power": {
+     "assignment": [
+      "#000000",
+      "#000000",
+      "#959a9d",
+      "#919aa1",
+      "#000000",
+      "#999999",
+      "#205a34",
+      "#320c0b",
+      "#382305",
+      "#082835",
+      "#1878a0"
+     ],
+     "basis": "lexicographic endpoint (power, separation, fidelity)",
+     "candidate_ids": [
+      "c01",
+      "c01",
+      "c05",
+      "c00",
+      "c01",
+      "c05",
+      "c02",
+      "c01",
+      "c01",
+      "c01",
+      "c03"
+     ],
+     "certification": "certified lexicographic optimum (HiGHS); CP-SAT payoff row equal",
+     "contrast": [
+      {
+       "context": "page-heading",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 7.387
+      },
+      {
+       "context": "page-subtitle",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 7.341
+      },
+      {
+       "context": "panel-headings",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 7.387
+      },
+      {
+       "context": "service-names",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 7.387
+      },
+      {
+       "context": "status-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 7.341
+      },
+      {
+       "context": "chart-ticks",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 7.341
+      },
+      {
+       "context": "button-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 7.371
+      },
+      {
+       "context": "chart-bars",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 4.233
+      }
+     ],
+     "critical_failures": 0,
+     "encoded": [
+      31,
+      39956130,
+      2762
+     ],
+     "fidelity_dE00": 39.9561,
+     "power_area_uW": 0.08585,
+     "power_change_pct": -97.81,
+     "power_encoded_uW": 0.08586,
+     "power_full_uW": 0.06288,
+     "scenario_minima_dE00": {
+      "deuteranopia": 7.4284,
+      "normal": 14.3025,
+      "protanopia": 5.7943,
+      "tritanopia": 6.7884
+     },
+     "separation_dE00": 5.7943,
+     "source_render": "experiments/phase3a/renders/lux-8-minimum_power.png",
+     "views": {
+      "deuteranopia": {
+       "path": "renders/lux-8-minimum_power-deuteranopia.png",
+       "sha256": "8cf13ecfdd798eec5fe5c8f70dd9ab82c416d44b696693571cac9aa4ab270142"
+      },
+      "normal": {
+       "path": "renders/lux-8-minimum_power.png",
+       "sha256": "14a09b3d0511fa1097e256ea51d065c9e93098fe777c5eca134c11ad3db8673d"
+      },
+      "protanopia": {
+       "path": "renders/lux-8-minimum_power-protanopia.png",
+       "sha256": "55adbbc40e131b0c0bc3a8048652521ae105d483fea2244c8555f99addfb67e7"
+      },
+      "tritanopia": {
+       "path": "renders/lux-8-minimum_power-tritanopia.png",
+       "sha256": "59ee046c7df8131ac807068e6618afbbcee03396004f97c20eb05661e85d1473"
+      }
+     },
+     "wcag_failures": 0,
+     "worst_edge": "danger-on-panel",
+     "worst_scenario": "protanopia"
+    },
+    "original": {
+     "assignment": [
+      "#ffffff",
+      "#f8f9fa",
+      "#55595c",
+      "#919aa1",
+      "#1a1a1a",
+      "#ffffff",
+      "#4bbf73",
+      "#d9534f",
+      "#f0ad4e",
+      "#1f9bcf",
+      "#1f9bcf"
+     ],
+     "basis": "input palette",
+     "candidate_ids": [
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00",
+      "c00"
+     ],
+     "certification": "not optimized; infeasible (fails annotated WCAG contexts)",
+     "contrast": [
+      {
+       "context": "page-heading",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 7.071
+      },
+      {
+       "context": "page-subtitle",
+       "minimum": 4.5,
+       "passes": false,
+       "ratio": 2.861
+      },
+      {
+       "context": "panel-headings",
+       "minimum": 3.0,
+       "passes": true,
+       "ratio": 6.708
+      },
+      {
+       "context": "service-names",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 6.708
+      },
+      {
+       "context": "status-labels",
+       "minimum": 4.5,
+       "passes": false,
+       "ratio": 2.714
+      },
+      {
+       "context": "chart-ticks",
+       "minimum": 4.5,
+       "passes": false,
+       "ratio": 2.714
+      },
+      {
+       "context": "button-labels",
+       "minimum": 4.5,
+       "passes": true,
+       "ratio": 17.404
+      },
+      {
+       "context": "chart-bars",
+       "minimum": 3.0,
+       "passes": false,
+       "ratio": 2.997
+      }
+     ],
+     "critical_failures": 0,
+     "encoded": [
+      41,
+      0,
+      92397
+     ],
+     "fidelity_dE00": 0.0,
+     "power_area_uW": 2.87233,
+     "power_change_pct": 0.0,
+     "power_encoded_uW": 2.87233,
+     "power_full_uW": 2.87233,
+     "scenario_minima_dE00": {
+      "deuteranopia": 9.7207,
+      "normal": 29.8061,
+      "protanopia": 6.6741,
+      "tritanopia": 8.4505
+     },
+     "separation_dE00": 6.6741,
+     "source_render": "experiments/phase3a/renders/lux-original.png",
+     "views": {
+      "deuteranopia": {
+       "path": "renders/lux-original-deuteranopia.png",
+       "sha256": "c790208eda909b1aa750ec1b3494c758b92f494bb4b60920e1108c7ecd4d63aa"
+      },
+      "normal": {
+       "path": "renders/lux-original.png",
+       "sha256": "ab3b8490176a7440815c6e7a87a2eb2c3f1b3ff5c9cab80cb63e6f7212c91f46"
+      },
+      "protanopia": {
+       "path": "renders/lux-original-protanopia.png",
+       "sha256": "2de484956480e98255aa536133a5a912d44180b87354097c19f88a136fa5b9bb"
+      },
+      "tritanopia": {
+       "path": "renders/lux-original-tritanopia.png",
+       "sha256": "3559dc9a1e70a639887a841128d98f7616f54dbb2cacfc4c9fd2ca64fec8d458"
+      }
+     },
+     "wcag_failures": 4,
+     "worst_edge": "status-success-warning",
+     "worst_scenario": "protanopia"
+    }
+   },
+   "theme": "lux"
+  }
+ },
+ "simulation_notice": "Model-based illustrations (Machado protan/deutan, Brettel tritan); not human perception."
+}

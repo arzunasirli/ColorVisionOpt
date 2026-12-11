@@ -1,0 +1,88 @@
+{
+ "note": "Precomputed data derived from accepted artifacts; regenerate with python3 -B studio/prepare_data.py",
+ "pareto_points_verified": 3625,
+ "pareto_sets": {
+  "darkly-16": {
+   "cover-coarse": 5,
+   "cover-medium": 7,
+   "sampled": 4
+  },
+  "darkly-8": {
+   "cover-coarse": 5,
+   "cover-fine": 25,
+   "cover-medium": 7,
+   "exact": 666,
+   "sampled": 5
+  },
+  "flatly-16": {
+   "cover-coarse": 102,
+   "cover-medium": 183,
+   "sampled": 9
+  },
+  "flatly-8": {
+   "cover-coarse": 42,
+   "cover-fine": 137,
+   "cover-medium": 72,
+   "exact": 1175,
+   "sampled": 7
+  },
+  "lux-16": {
+   "cover-coarse": 78,
+   "cover-medium": 149,
+   "sampled": 8
+  },
+  "lux-8": {
+   "cover-coarse": 33,
+   "cover-fine": 124,
+   "cover-medium": 61,
+   "exact": 714,
+   "sampled": 7
+  }
+ },
+ "sources_sha256": {
+  "benchmarks/results/baseline_runs.csv": "b9d9c29fb51ae7662fea0c26c3f013ec43cdd81151f58ca7f57b623af1ab73e4",
+  "benchmarks/results/summary_best_of_seeds.csv": "74c63743d39560edb32e9bd81850482b29b2daebd707d8f9bc80e28f8fce97df",
+  "data/derived/phase1c/candidates.csv": "7e38775f73b827ae37b992d54a81dd7cd89bf44a49d13188d6758ebaca4fdcb1",
+  "experiments/phase3a/results.json": "e267a3b7e4a4e73eda3bbe74aff2c06ea35b97432c9916f60acd4452c3bc14c5",
+  "experiments/phase4c_fair_benchmark/results/summary.csv": "ea1bc6c4cae65ec78c2174d71d65e05d6704e9e31b99bd7e9ab8bbec91c8d479",
+  "experiments/phase5c_practical_baselines/results/baseline_results.csv": "7fadfad5a4e626f6a88c92de93e77dd5d49d2122b4c6e2c42c8f4970f278af5a",
+  "external_validation/phase4a/human_summary.csv": "452adca0d031e9364e0c01d7b3c84f765c6df03fc00108eae4751b7e7938eaec",
+  "external_validation/phase4a/oled_pooled_summary.csv": "dc10ce6d09081ea8818efabd5a4d1292f7f7059bc886c20dab25011abb37637e",
+  "math10/state/darkly-16-coarse.json": "f54c11f0e1de57b9a53d7ae8fd9cb26b5c7b616a52fa6545ad9f7cc59b76eaa1",
+  "math10/state/darkly-16-medium.json": "2dc77b36bc5be57cb1faf132957c50a7c65abbd22ff896b57a9b2a5fa80f2d5c",
+  "math10/state/darkly-8-coarse.json": "9496370637cfd99af71b3641b886e137eeac47cf34f2b6900aac2ffac7c71f23",
+  "math10/state/darkly-8-fine.json": "7fc6f0decaff26426b30121ed8d723597d1f8ca242fdf9f4952a0fd9b2c61bc3",
+  "math10/state/darkly-8-medium.json": "63b79b8412c4f8da3824606915a793c22bd76e63773818637115a5158bb68fa6",
+  "math10/state/flatly-8-coarse.json": "d386605f4372a6c6e4e7d568830e1db1c2b0cfe44c2e85d4aacdc6a4ff2be453",
+  "math10/state/flatly-8-fine.json": "a443f1719be2ba6cdc8f89f6a08713da7a1f282fecede145fc9a2f1c739b6410",
+  "math10/state/flatly-8-medium.json": "72ba6613ab81f3639e11e46fe43337657b65fb80efd9fe94858ae59272e05101",
+  "math10/state/lux-8-coarse.json": "a862ae6ea44fd99432428f5025f92c4e58ef28574b24771f9f233ae972e67a7f",
+  "math10/state/lux-8-fine.json": "97999337c375b9dd40a10d1ddcdf7a73b050dced99e3bb4740af086a989ca979",
+  "math10/state/lux-8-medium.json": "834d24909d9541d49f23b8aec85fcb8a0b1dd8a1174ca1cce3ff48fddea72280",
+  "math10b/state/flatly-16-coarse.recovery.json": "90ca256437363ae0444c0c215dee4e1d0071abc9b969dae02dda23c2fdfa579b",
+  "math10b/state/flatly-16-medium.recovery.json": "28d711c9b1d5fcc4c76b99303e1f29251ed1c22735071fefd835f2b2153773d2",
+  "math10b/state/lux-16-coarse.recovery.json": "a67b82fded2a38f5b9782aacd647ffcca4f0cf1c2d28aaf82e6f5e1a5b877bb3",
+  "math10b/state/lux-16-medium.recovery.json": "fc64954e1fa1d902ba9b2d8e6fa4da02513077b22376056dd42e8e6689b49fcf",
+  "math13/results/comparison_summary.csv": "a03f5d8c83b75b323a6afddcc81d71aef5b92b171fd46e47a6cf85dabaf646fd",
+  "math13/results/math13_results.json": "2a6dc43182694539ceb0441250fc8d9b094af9ba8c0a9f21c97996def7a243df",
+  "math13b/results/coverage_results.json": "60c5c381d059367773fdac025ef93b75826acecb98e890ea63bd3fa064ef93f4",
+  "math13b/results/inputs.json": "ba94b8724753cc3628756fd24f539bb8bd995218517965021a013c928842fc97",
+  "math7/state/darkly-8.followup.json": "3af671c1ee270260bc6a290042b45163b048fdfdb87f50db75450a8940e18214",
+  "math7/state/flatly-8.json": "10e134c8114b1d5580cdce33a957d4487bb9afd9bcce184e575f76250b142481",
+  "math7/state/lux-8.json": "5ea708b4228fb841cd22acf8fd1a64cb9a2f3603a4ca36d2131f9028f39a5347",
+  "math8/results/benchmark_runs.csv": "dba37eb6f14134f90bcdce6fa7baf191843e963670f726f75bff202973dad4c6",
+  "math9/results/cvd_regret.csv": "bdc5590aac21a0d6b17cd76e2615ac0e801fdcb10b9a173fd054f0486aa6f404",
+  "math9b/results/a_price_of_ignoring_cvd.csv": "fbbf31dc7a3fc659701a173149d2d7ad8648eb44e22a34433685300de56d11e9",
+  "paper/evidence/CLAIM_LEDGER.csv": "5076ee921c0a45a04a577c266cf3305121ac672d373425978d561bfe8a2075fe",
+  "paper/evidence/NEGATIVE_RESULTS.md": "196df7c6951052c2c85e08a8d40e0d414bde722f833d36388fce54d984485100",
+  "paper/evidence/tables/certification_status.csv": "4bc839ff308626a85f7dc8e1c6a5733502e78f2babfa64104aeab9dcf13fe450",
+  "paper/evidence/tables/representative_palettes.csv": "3f682fd322ba95e99e2e2cd4af3d937e6886326a77132bab9e304a4d595ac6a9",
+  "triobjective/instances/darkly-16.json": "de0ea93887f2867ac283432edf74a05d7e77c67e3cd42c1403fa6879597bb3ce",
+  "triobjective/instances/darkly-8.json": "5d9252cfcbb1afc033e714a5c3e764f8d3517050eeca419bf57f1a21f6c838ca",
+  "triobjective/instances/flatly-16.json": "f81d45ed614e450f712c5aa5c66a3c9095b230a3b970c5b585130dfbf21ce23f",
+  "triobjective/instances/flatly-8.json": "0c67b0cfb9c80fe95c68661027552e689b0b4b9aa05d29aea6196ecde001d4df",
+  "triobjective/instances/lux-16.json": "3395d0cfd71cec93afc40bf2a02b062489d21394831f002be6b512e5a74cc829",
+  "triobjective/instances/lux-8.json": "19879747c3017a707535717eefa522cae8e163cffe702cf8cde1184104df7d16",
+  "triobjective/results/math5_results.json": "abd7be26503a9a6d121fb5a14a3b411aaaa37e0f1292a426eda5f6ac7dc59946"
+ }
+}

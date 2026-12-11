@@ -1,0 +1,1287 @@
+{
+ "covers": [
+  {
+   "encoded": "CERTIFIED_COVERED",
+   "encoded_s": 0.048,
+   "instance": "darkly-8",
+   "partial": false,
+   "pending_boxes": 0,
+   "raw": "CERTIFIED_COVERED",
+   "raw_s": 0.046,
+   "representatives": 5,
+   "source": "math10/state/darkly-8-coarse.json",
+   "tolerance": "coarse"
+  },
+  {
+   "encoded": "CERTIFIED_COVERED",
+   "encoded_s": 0.06,
+   "instance": "darkly-8",
+   "partial": false,
+   "pending_boxes": 0,
+   "raw": "CERTIFIED_COVERED",
+   "raw_s": 0.059,
+   "representatives": 7,
+   "source": "math10/state/darkly-8-medium.json",
+   "tolerance": "medium"
+  },
+  {
+   "encoded": "CERTIFIED_COVERED",
+   "encoded_s": 0.096,
+   "instance": "darkly-8",
+   "partial": false,
+   "pending_boxes": 0,
+   "raw": "CERTIFIED_COVERED",
+   "raw_s": 0.085,
+   "representatives": 25,
+   "source": "math10/state/darkly-8-fine.json",
+   "tolerance": "fine"
+  },
+  {
+   "encoded": "CERTIFIED_COVERED",
+   "encoded_s": 0.114,
+   "instance": "flatly-8",
+   "partial": false,
+   "pending_boxes": 0,
+   "raw": "CERTIFIED_COVERED",
+   "raw_s": 0.115,
+   "representatives": 42,
+   "source": "math10/state/flatly-8-coarse.json",
+   "tolerance": "coarse"
+  },
+  {
+   "encoded": "CERTIFIED_COVERED",
+   "encoded_s": 0.105,
+   "instance": "lux-8",
+   "partial": false,
+   "pending_boxes": 0,
+   "raw": "CERTIFIED_COVERED",
+   "raw_s": 0.11,
+   "representatives": 33,
+   "source": "math10/state/lux-8-coarse.json",
+   "tolerance": "coarse"
+  },
+  {
+   "encoded": "CERTIFIED_COVERED",
+   "encoded_s": 0.311,
+   "instance": "darkly-16",
+   "partial": false,
+   "pending_boxes": 0,
+   "raw": "CERTIFIED_COVERED",
+   "raw_s": 0.311,
+   "representatives": 5,
+   "source": "math10/state/darkly-16-coarse.json",
+   "tolerance": "coarse"
+  },
+  {
+   "encoded": "CERTIFIED_COVERED",
+   "encoded_s": 1.164,
+   "instance": "flatly-16",
+   "partial": false,
+   "pending_boxes": 0,
+   "raw": "CERTIFIED_COVERED",
+   "raw_s": 1.212,
+   "representatives": 102,
+   "source": "math10b/state/flatly-16-coarse.recovery.json",
+   "tolerance": "coarse"
+  },
+  {
+   "encoded": "CERTIFIED_COVERED",
+   "encoded_s": 1.25,
+   "instance": "lux-16",
+   "partial": false,
+   "pending_boxes": 0,
+   "raw": "CERTIFIED_COVERED",
+   "raw_s": 1.198,
+   "representatives": 78,
+   "source": "math10b/state/lux-16-coarse.recovery.json",
+   "tolerance": "coarse"
+  },
+  {
+   "encoded": "CERTIFIED_COVERED",
+   "encoded_s": 0.49,
+   "instance": "darkly-16",
+   "partial": false,
+   "pending_boxes": 0,
+   "raw": "CERTIFIED_COVERED",
+   "raw_s": 0.48,
+   "representatives": 7,
+   "source": "math10/state/darkly-16-medium.json",
+   "tolerance": "medium"
+  },
+  {
+   "encoded": "CERTIFIED_COVERED",
+   "encoded_s": 0.151,
+   "instance": "flatly-8",
+   "partial": false,
+   "pending_boxes": 0,
+   "raw": "CERTIFIED_COVERED",
+   "raw_s": 0.146,
+   "representatives": 72,
+   "source": "math10/state/flatly-8-medium.json",
+   "tolerance": "medium"
+  },
+  {
+   "encoded": "CERTIFIED_COVERED",
+   "encoded_s": 0.137,
+   "instance": "lux-8",
+   "partial": false,
+   "pending_boxes": 0,
+   "raw": "CERTIFIED_COVERED",
+   "raw_s": 0.152,
+   "representatives": 61,
+   "source": "math10/state/lux-8-medium.json",
+   "tolerance": "medium"
+  },
+  {
+   "encoded": "CERTIFIED_COVERED",
+   "encoded_s": 0.229,
+   "instance": "flatly-8",
+   "partial": false,
+   "pending_boxes": 0,
+   "raw": "CERTIFIED_COVERED",
+   "raw_s": 0.221,
+   "representatives": 137,
+   "source": "math10/state/flatly-8-fine.json",
+   "tolerance": "fine"
+  },
+  {
+   "encoded": "CERTIFIED_COVERED",
+   "encoded_s": 0.229,
+   "instance": "lux-8",
+   "partial": false,
+   "pending_boxes": 0,
+   "raw": "CERTIFIED_COVERED",
+   "raw_s": 0.231,
+   "representatives": 124,
+   "source": "math10/state/lux-8-fine.json",
+   "tolerance": "fine"
+  },
+  {
+   "encoded": "COUNTEREXAMPLE",
+   "encoded_s": 0.749,
+   "instance": "flatly-16",
+   "partial": true,
+   "pending_boxes": 49,
+   "raw": "COUNTEREXAMPLE",
+   "raw_s": 0.741,
+   "representatives": 183,
+   "source": "math10b/state/flatly-16-medium.recovery.json",
+   "tolerance": "medium"
+  },
+  {
+   "encoded": "COUNTEREXAMPLE",
+   "encoded_s": 0.707,
+   "instance": "lux-16",
+   "partial": true,
+   "pending_boxes": 53,
+   "raw": "COUNTEREXAMPLE",
+   "raw_s": 0.707,
+   "representatives": 149,
+   "source": "math10b/state/lux-16-medium.recovery.json",
+   "tolerance": "medium"
+  }
+ ],
+ "darkly8": {
+  "attained": 666,
+  "complete_certified": true,
+  "completeness_s": 1.123,
+  "completeness_status": "INFEASIBLE",
+  "negative_control": {
+   "dropped": [
+    257,
+    15541022,
+    14937
+   ],
+   "found": [
+    257,
+    15541022,
+    14937
+   ],
+   "status": "CERTIFIED"
+  },
+  "nondominated": 666,
+  "points": 666,
+  "self_enumeration": {
+   "all_in_math7_front": true,
+   "cap_s": 60.0,
+   "equals_math7_front": false,
+   "found": 229,
+   "solves": 230,
+   "status": "UNCERTIFIED",
+   "wall_s": 60.005938916991
+  }
+ },
+ "main": [
+  {
+   "instance": "flatly-8",
+   "wall_s": 1.32
+  },
+  {
+   "instance": "flatly-16",
+   "wall_s": 7.37
+  },
+  {
+   "instance": "darkly-8",
+   "wall_s": 1.16
+  },
+  {
+   "instance": "darkly-16",
+   "wall_s": 5.54
+  },
+  {
+   "instance": "lux-8",
+   "wall_s": 1.22
+  },
+  {
+   "instance": "lux-16",
+   "wall_s": 7.24
+  }
+ ],
+ "main_summary": [
+  {
+   "agree": "3",
+   "group": "math5_payoff",
+   "instance": "flatly-8",
+   "items": "3",
+   "mismatches": "0",
+   "note": "",
+   "uncertified": "0",
+   "wall_s": ""
+  },
+  {
+   "agree": "17",
+   "group": "math5_cells_certified_optimum",
+   "instance": "flatly-8",
+   "items": "17",
+   "mismatches": "0",
+   "note": "",
+   "uncertified": "0",
+   "wall_s": ""
+  },
+  {
+   "agree": "8",
+   "group": "math5_cells_infeasible",
+   "instance": "flatly-8",
+   "items": "8",
+   "mismatches": "0",
+   "note": "",
+   "uncertified": "0",
+   "wall_s": ""
+  },
+  {
+   "agree": "7",
+   "group": "math5_front_nondominance",
+   "instance": "flatly-8",
+   "items": "7",
+   "mismatches": "0",
+   "note": "",
+   "uncertified": "0",
+   "wall_s": "1.32"
+  },
+  {
+   "agree": "3",
+   "group": "math5_payoff",
+   "instance": "flatly-16",
+   "items": "3",
+   "mismatches": "0",
+   "note": "",
+   "uncertified": "0",
+   "wall_s": ""
+  },
+  {
+   "agree": "17",
+   "group": "math5_cells_certified_optimum",
+   "instance": "flatly-16",
+   "items": "17",
+   "mismatches": "0",
+   "note": "",
+   "uncertified": "0",
+   "wall_s": ""
+  },
+  {
+   "agree": "8",
+   "group": "math5_cells_infeasible",
+   "instance": "flatly-16",
+   "items": "8",
+   "mismatches": "0",
+   "note": "",
+   "uncertified": "0",
+   "wall_s": ""
+  },
+  {
+   "agree": "9",
+   "group": "math5_front_nondominance",
+   "instance": "flatly-16",
+   "items": "9",
+   "mismatches": "0",
+   "note": "",
+   "uncertified": "0",
+   "wall_s": "7.37"
+  },
+  {
+   "agree": "3",
+   "group": "math5_payoff",
+   "instance": "darkly-8",
+   "items": "3",
+   "mismatches": "0",
+   "note": "",
+   "uncertified": "0",
+   "wall_s": ""
+  },
+  {
+   "agree": "20",
+   "group": "math5_cells_certified_optimum",
+   "instance": "darkly-8",
+   "items": "20",
+   "mismatches": "0",
+   "note": "",
+   "uncertified": "0",
+   "wall_s": ""
+  },
+  {
+   "agree": "5",
+   "group": "math5_cells_infeasible",
+   "instance": "darkly-8",
+   "items": "5",
+   "mismatches": "0",
+   "note": "",
+   "uncertified": "0",
+   "wall_s": ""
+  },
+  {
+   "agree": "5",
+   "group": "math5_front_nondominance",
+   "instance": "darkly-8",
+   "items": "5",
+   "mismatches": "0",
+   "note": "",
+   "uncertified": "0",
+   "wall_s": "1.16"
+  },
+  {
+   "agree": "3",
+   "group": "math5_payoff",
+   "instance": "darkly-16",
+   "items": "3",
+   "mismatches": "0",
+   "note": "",
+   "uncertified": "0",
+   "wall_s": ""
+  },
+  {
+   "agree": "20",
+   "group": "math5_cells_certified_optimum",
+   "instance": "darkly-16",
+   "items": "20",
+   "mismatches": "0",
+   "note": "",
+   "uncertified": "0",
+   "wall_s": ""
+  },
+  {
+   "agree": "4",
+   "group": "math5_cells_infeasible",
+   "instance": "darkly-16",
+   "items": "4",
+   "mismatches": "0",
+   "note": "",
+   "uncertified": "0",
+   "wall_s": ""
+  },
+  {
+   "agree": "",
+   "group": "math5_cells_math5_uncertified",
+   "instance": "darkly-16",
+   "items": "1",
+   "mismatches": "0",
+   "note": "cpsat certified 1, same vector as math5 incumbent 1",
+   "uncertified": "0",
+   "wall_s": ""
+  },
+  {
+   "agree": "4",
+   "group": "math5_front_nondominance",
+   "instance": "darkly-16",
+   "items": "4",
+   "mismatches": "0",
+   "note": "",
+   "uncertified": "0",
+   "wall_s": "5.54"
+  },
+  {
+   "agree": "3",
+   "group": "math5_payoff",
+   "instance": "lux-8",
+   "items": "3",
+   "mismatches": "0",
+   "note": "",
+   "uncertified": "0",
+   "wall_s": ""
+  },
+  {
+   "agree": "16",
+   "group": "math5_cells_certified_optimum",
+   "instance": "lux-8",
+   "items": "16",
+   "mismatches": "0",
+   "note": "",
+   "uncertified": "0",
+   "wall_s": ""
+  },
+  {
+   "agree": "9",
+   "group": "math5_cells_infeasible",
+   "instance": "lux-8",
+   "items": "9",
+   "mismatches": "0",
+   "note": "",
+   "uncertified": "0",
+   "wall_s": ""
+  },
+  {
+   "agree": "7",
+   "group": "math5_front_nondominance",
+   "instance": "lux-8",
+   "items": "7",
+   "mismatches": "0",
+   "note": "",
+   "uncertified": "0",
+   "wall_s": "1.22"
+  },
+  {
+   "agree": "3",
+   "group": "math5_payoff",
+   "instance": "lux-16",
+   "items": "3",
+   "mismatches": "0",
+   "note": "",
+   "uncertified": "0",
+   "wall_s": ""
+  },
+  {
+   "agree": "15",
+   "group": "math5_cells_certified_optimum",
+   "instance": "lux-16",
+   "items": "15",
+   "mismatches": "0",
+   "note": "",
+   "uncertified": "0",
+   "wall_s": ""
+  },
+  {
+   "agree": "8",
+   "group": "math5_cells_infeasible",
+   "instance": "lux-16",
+   "items": "8",
+   "mismatches": "0",
+   "note": "",
+   "uncertified": "0",
+   "wall_s": ""
+  },
+  {
+   "agree": "",
+   "group": "math5_cells_math5_uncertified",
+   "instance": "lux-16",
+   "items": "2",
+   "mismatches": "0",
+   "note": "cpsat certified 2, same vector as math5 incumbent 2",
+   "uncertified": "0",
+   "wall_s": ""
+  },
+  {
+   "agree": "8",
+   "group": "math5_front_nondominance",
+   "instance": "lux-16",
+   "items": "8",
+   "mismatches": "0",
+   "note": "",
+   "uncertified": "0",
+   "wall_s": "7.24"
+  },
+  {
+   "agree": "1175",
+   "group": "stored_set_nondominance",
+   "instance": "flatly-8",
+   "items": "1175",
+   "mismatches": "0",
+   "note": "math7 partial certified set",
+   "uncertified": "0",
+   "wall_s": "16.47"
+  },
+  {
+   "agree": "714",
+   "group": "stored_set_nondominance",
+   "instance": "lux-8",
+   "items": "714",
+   "mismatches": "0",
+   "note": "math7 partial certified set",
+   "uncertified": "0",
+   "wall_s": "15.6"
+  },
+  {
+   "agree": "5",
+   "group": "stored_set_nondominance",
+   "instance": "darkly-16",
+   "items": "5",
+   "mismatches": "0",
+   "note": "math10 darkly-16-coarse complete=True",
+   "uncertified": "0",
+   "wall_s": "0.17"
+  },
+  {
+   "agree": "7",
+   "group": "stored_set_nondominance",
+   "instance": "darkly-16",
+   "items": "7",
+   "mismatches": "0",
+   "note": "math10 darkly-16-medium complete=True",
+   "uncertified": "0",
+   "wall_s": "0.24"
+  },
+  {
+   "agree": "5",
+   "group": "stored_set_nondominance",
+   "instance": "darkly-8",
+   "items": "5",
+   "mismatches": "0",
+   "note": "math10 darkly-8-coarse complete=True",
+   "uncertified": "0",
+   "wall_s": "0.04"
+  },
+  {
+   "agree": "25",
+   "group": "stored_set_nondominance",
+   "instance": "darkly-8",
+   "items": "25",
+   "mismatches": "0",
+   "note": "math10 darkly-8-fine complete=True",
+   "uncertified": "0",
+   "wall_s": "0.2"
+  },
+  {
+   "agree": "7",
+   "group": "stored_set_nondominance",
+   "instance": "darkly-8",
+   "items": "7",
+   "mismatches": "0",
+   "note": "math10 darkly-8-medium complete=True",
+   "uncertified": "0",
+   "wall_s": "0.05"
+  },
+  {
+   "agree": "64",
+   "group": "stored_set_nondominance",
+   "instance": "flatly-16",
+   "items": "64",
+   "mismatches": "0",
+   "note": "math10 flatly-16-coarse complete=False",
+   "uncertified": "0",
+   "wall_s": "8.57"
+  },
+  {
+   "agree": "66",
+   "group": "stored_set_nondominance",
+   "instance": "flatly-16",
+   "items": "66",
+   "mismatches": "0",
+   "note": "math10 flatly-16-medium complete=False",
+   "uncertified": "0",
+   "wall_s": "7.77"
+  },
+  {
+   "agree": "42",
+   "group": "stored_set_nondominance",
+   "instance": "flatly-8",
+   "items": "42",
+   "mismatches": "0",
+   "note": "math10 flatly-8-coarse complete=True",
+   "uncertified": "0",
+   "wall_s": "0.55"
+  },
+  {
+   "agree": "137",
+   "group": "stored_set_nondominance",
+   "instance": "flatly-8",
+   "items": "137",
+   "mismatches": "0",
+   "note": "math10 flatly-8-fine complete=True",
+   "uncertified": "0",
+   "wall_s": "1.88"
+  },
+  {
+   "agree": "72",
+   "group": "stored_set_nondominance",
+   "instance": "flatly-8",
+   "items": "72",
+   "mismatches": "0",
+   "note": "math10 flatly-8-medium complete=True",
+   "uncertified": "0",
+   "wall_s": "1.05"
+  },
+  {
+   "agree": "41",
+   "group": "stored_set_nondominance",
+   "instance": "lux-16",
+   "items": "41",
+   "mismatches": "0",
+   "note": "math10 lux-16-coarse complete=False",
+   "uncertified": "0",
+   "wall_s": "7.29"
+  },
+  {
+   "agree": "45",
+   "group": "stored_set_nondominance",
+   "instance": "lux-16",
+   "items": "45",
+   "mismatches": "0",
+   "note": "math10 lux-16-medium complete=False",
+   "uncertified": "0",
+   "wall_s": "5.4"
+  },
+  {
+   "agree": "33",
+   "group": "stored_set_nondominance",
+   "instance": "lux-8",
+   "items": "33",
+   "mismatches": "0",
+   "note": "math10 lux-8-coarse complete=True",
+   "uncertified": "0",
+   "wall_s": "0.68"
+  },
+  {
+   "agree": "124",
+   "group": "stored_set_nondominance",
+   "instance": "lux-8",
+   "items": "124",
+   "mismatches": "0",
+   "note": "math10 lux-8-fine complete=True",
+   "uncertified": "0",
+   "wall_s": "2.13"
+  },
+  {
+   "agree": "61",
+   "group": "stored_set_nondominance",
+   "instance": "lux-8",
+   "items": "61",
+   "mismatches": "0",
+   "note": "math10 lux-8-medium complete=True",
+   "uncertified": "0",
+   "wall_s": "1.05"
+  }
+ ],
+ "negative_controls": [
+  {
+   "instance": "darkly-8",
+   "tolerance": "coarse",
+   "verdict": "COUNTEREXAMPLE"
+  },
+  {
+   "instance": "darkly-8",
+   "tolerance": "coarse",
+   "verdict": "COUNTEREXAMPLE"
+  },
+  {
+   "instance": "darkly-8",
+   "tolerance": "coarse",
+   "verdict": "COUNTEREXAMPLE"
+  },
+  {
+   "instance": "darkly-8",
+   "tolerance": "coarse",
+   "verdict": "COUNTEREXAMPLE"
+  },
+  {
+   "instance": "darkly-8",
+   "tolerance": "coarse",
+   "verdict": "COUNTEREXAMPLE"
+  }
+ ],
+ "rule": "Only OPTIMAL, or INFEASIBLE for a feasibility verdict, counts as certified; FEASIBLE, UNKNOWN and timeouts are uncertified.",
+ "runs": {
+  "coverage_rss_mb": 211.0,
+  "coverage_wall_s": 12.3,
+  "exact_rss_mb": 197.0,
+  "exact_wall_s": 239.5
+ },
+ "small": {
+  "checks": 626,
+  "instances": 29,
+  "max_assignments": 177147,
+  "mismatches": 0,
+  "uncertified": 0
+ },
+ "solver": "OR-Tools CP-SAT 9.15.6755",
+ "status_table": [
+  {
+   "box_solves": "-",
+   "checkpoint": "triobjective/results/math5_results.json",
+   "independent_cpsat_coverage_or_completeness": "not applicable (sample)",
+   "independent_cpsat_member_nondominance": "7/7 proven nondominated",
+   "instance": "flatly-8",
+   "milp_calls": "-",
+   "pending_boxes": "-",
+   "primary_certification": "HiGHS: 17 optimal + 8 infeasible of 25 cells; 0 uncertified",
+   "set_type": "sampled nondominated set (5x5 epsilon grid)",
+   "size": "7",
+   "status": "sampled (not complete)",
+   "tolerance": "-",
+   "unresolved_boxes": "-"
+  },
+  {
+   "box_solves": "2000",
+   "checkpoint": "math7/state/flatly-8.json",
+   "independent_cpsat_coverage_or_completeness": "not certified (incomplete)",
+   "independent_cpsat_member_nondominance": "1175/1175 proven nondominated",
+   "instance": "flatly-8",
+   "milp_calls": "22035",
+   "pending_boxes": "128",
+   "primary_certification": "HiGHS; soundness only (pending/unresolved boxes remain)",
+   "set_type": "exact Pareto enumeration (partial certified set)",
+   "size": "1175",
+   "status": "partial",
+   "tolerance": "0",
+   "unresolved_boxes": "5"
+  },
+  {
+   "box_solves": "200",
+   "checkpoint": "math10/state/flatly-8-fine.json",
+   "independent_cpsat_coverage_or_completeness": "coverage certified (encoded and raw exact-epsilon)",
+   "independent_cpsat_member_nondominance": "137/137 proven nondominated",
+   "instance": "flatly-8",
+   "milp_calls": "3578",
+   "pending_boxes": "0",
+   "primary_certification": "HiGHS; coverage theorem",
+   "set_type": "additive epsilon-Pareto cover",
+   "size": "137",
+   "status": "complete",
+   "tolerance": "fine",
+   "unresolved_boxes": "0"
+  },
+  {
+   "box_solves": "105",
+   "checkpoint": "math10/state/flatly-8-medium.json",
+   "independent_cpsat_coverage_or_completeness": "coverage certified (encoded and raw exact-epsilon)",
+   "independent_cpsat_member_nondominance": "72/72 proven nondominated",
+   "instance": "flatly-8",
+   "milp_calls": "1841",
+   "pending_boxes": "0",
+   "primary_certification": "HiGHS; coverage theorem",
+   "set_type": "additive epsilon-Pareto cover",
+   "size": "72",
+   "status": "complete",
+   "tolerance": "medium",
+   "unresolved_boxes": "0"
+  },
+  {
+   "box_solves": "64",
+   "checkpoint": "math10/state/flatly-8-coarse.json",
+   "independent_cpsat_coverage_or_completeness": "coverage certified (encoded and raw exact-epsilon)",
+   "independent_cpsat_member_nondominance": "42/42 proven nondominated",
+   "instance": "flatly-8",
+   "milp_calls": "951",
+   "pending_boxes": "0",
+   "primary_certification": "HiGHS; coverage theorem",
+   "set_type": "additive epsilon-Pareto cover",
+   "size": "42",
+   "status": "complete",
+   "tolerance": "coarse",
+   "unresolved_boxes": "0"
+  },
+  {
+   "box_solves": "-",
+   "checkpoint": "triobjective/results/math5_results.json",
+   "independent_cpsat_coverage_or_completeness": "not applicable (sample)",
+   "independent_cpsat_member_nondominance": "9/9 proven nondominated",
+   "instance": "flatly-16",
+   "milp_calls": "-",
+   "pending_boxes": "-",
+   "primary_certification": "HiGHS: 17 optimal + 8 infeasible of 25 cells; 0 uncertified",
+   "set_type": "sampled nondominated set (5x5 epsilon grid)",
+   "size": "9",
+   "status": "sampled (not complete)",
+   "tolerance": "-",
+   "unresolved_boxes": "-"
+  },
+  {
+   "box_solves": "-",
+   "checkpoint": "-",
+   "independent_cpsat_coverage_or_completeness": "-",
+   "independent_cpsat_member_nondominance": "-",
+   "instance": "flatly-16",
+   "milp_calls": "-",
+   "pending_boxes": "-",
+   "primary_certification": "-",
+   "set_type": "exact Pareto enumeration",
+   "size": "-",
+   "status": "not attempted",
+   "tolerance": "0",
+   "unresolved_boxes": "-"
+  },
+  {
+   "box_solves": "-",
+   "checkpoint": "-",
+   "independent_cpsat_coverage_or_completeness": "-",
+   "independent_cpsat_member_nondominance": "-",
+   "instance": "flatly-16",
+   "milp_calls": "-",
+   "pending_boxes": "-",
+   "primary_certification": "-",
+   "set_type": "additive epsilon-Pareto cover",
+   "size": "-",
+   "status": "not attempted",
+   "tolerance": "fine",
+   "unresolved_boxes": "-"
+  },
+  {
+   "box_solves": "84+181",
+   "checkpoint": "math10b/state/flatly-16-medium.recovery.json",
+   "independent_cpsat_coverage_or_completeness": "counterexample found inside a pending box (not certified)",
+   "independent_cpsat_member_nondominance": "66/66 original members proven nondominated; 117 recovered members HiGHS-certified and re-verified, not CP-SAT-checked",
+   "instance": "flatly-16",
+   "milp_calls": "1918+n/r",
+   "pending_boxes": "49",
+   "primary_certification": "HiGHS (recovery run); partial (pending boxes)",
+   "set_type": "additive epsilon-Pareto cover",
+   "size": "183",
+   "status": "partial",
+   "tolerance": "medium",
+   "unresolved_boxes": "0"
+  },
+  {
+   "box_solves": "83+62",
+   "checkpoint": "math10b/state/flatly-16-coarse.recovery.json",
+   "independent_cpsat_coverage_or_completeness": "coverage certified (encoded and raw exact-epsilon)",
+   "independent_cpsat_member_nondominance": "64/64 original members proven nondominated; 38 recovered members HiGHS-certified and re-verified, not CP-SAT-checked",
+   "instance": "flatly-16",
+   "milp_calls": "1714+n/r",
+   "pending_boxes": "0",
+   "primary_certification": "HiGHS (recovery run); coverage theorem",
+   "set_type": "additive epsilon-Pareto cover",
+   "size": "102",
+   "status": "complete",
+   "tolerance": "coarse",
+   "unresolved_boxes": "0"
+  },
+  {
+   "box_solves": "-",
+   "checkpoint": "triobjective/results/math5_results.json",
+   "independent_cpsat_coverage_or_completeness": "not applicable (sample)",
+   "independent_cpsat_member_nondominance": "5/5 proven nondominated",
+   "instance": "darkly-8",
+   "milp_calls": "-",
+   "pending_boxes": "-",
+   "primary_certification": "HiGHS: 20 optimal + 5 infeasible of 25 cells; 0 uncertified",
+   "set_type": "sampled nondominated set (5x5 epsilon grid)",
+   "size": "5",
+   "status": "sampled (not complete)",
+   "tolerance": "-",
+   "unresolved_boxes": "-"
+  },
+  {
+   "box_solves": "1074",
+   "checkpoint": "math7/state/darkly-8.followup.json",
+   "independent_cpsat_coverage_or_completeness": "completeness certified (covering query INFEASIBLE)",
+   "independent_cpsat_member_nondominance": "666/666 attained; 666/666 proven nondominated",
+   "instance": "darkly-8",
+   "milp_calls": "11239",
+   "pending_boxes": "0",
+   "primary_certification": "HiGHS box enumeration; completeness theorem (no pending or unresolved box)",
+   "set_type": "exact Pareto set (box enumeration)",
+   "size": "666",
+   "status": "complete",
+   "tolerance": "0",
+   "unresolved_boxes": "0"
+  },
+  {
+   "box_solves": "33",
+   "checkpoint": "math10/state/darkly-8-fine.json",
+   "independent_cpsat_coverage_or_completeness": "coverage certified (encoded and raw exact-epsilon)",
+   "independent_cpsat_member_nondominance": "25/25 proven nondominated",
+   "instance": "darkly-8",
+   "milp_calls": "560",
+   "pending_boxes": "0",
+   "primary_certification": "HiGHS; coverage theorem",
+   "set_type": "additive epsilon-Pareto cover",
+   "size": "25",
+   "status": "complete",
+   "tolerance": "fine",
+   "unresolved_boxes": "0"
+  },
+  {
+   "box_solves": "11",
+   "checkpoint": "math10/state/darkly-8-medium.json",
+   "independent_cpsat_coverage_or_completeness": "coverage certified (encoded and raw exact-epsilon)",
+   "independent_cpsat_member_nondominance": "7/7 proven nondominated",
+   "instance": "darkly-8",
+   "milp_calls": "145",
+   "pending_boxes": "0",
+   "primary_certification": "HiGHS; coverage theorem",
+   "set_type": "additive epsilon-Pareto cover",
+   "size": "7",
+   "status": "complete",
+   "tolerance": "medium",
+   "unresolved_boxes": "0"
+  },
+  {
+   "box_solves": "8",
+   "checkpoint": "math10/state/darkly-8-coarse.json",
+   "independent_cpsat_coverage_or_completeness": "coverage certified (encoded and raw exact-epsilon)",
+   "independent_cpsat_member_nondominance": "5/5 proven nondominated",
+   "instance": "darkly-8",
+   "milp_calls": "103",
+   "pending_boxes": "0",
+   "primary_certification": "HiGHS; coverage theorem",
+   "set_type": "additive epsilon-Pareto cover",
+   "size": "5",
+   "status": "complete",
+   "tolerance": "coarse",
+   "unresolved_boxes": "0"
+  },
+  {
+   "box_solves": "-",
+   "checkpoint": "triobjective/results/math5_results.json",
+   "independent_cpsat_coverage_or_completeness": "not applicable (sample)",
+   "independent_cpsat_member_nondominance": "4/4 proven nondominated",
+   "instance": "darkly-16",
+   "milp_calls": "-",
+   "pending_boxes": "-",
+   "primary_certification": "HiGHS: 20 optimal + 4 infeasible of 25 cells; 1 uncertified (later certified, values unchanged)",
+   "set_type": "sampled nondominated set (5x5 epsilon grid)",
+   "size": "4",
+   "status": "sampled (not complete)",
+   "tolerance": "-",
+   "unresolved_boxes": "-"
+  },
+  {
+   "box_solves": "-",
+   "checkpoint": "-",
+   "independent_cpsat_coverage_or_completeness": "-",
+   "independent_cpsat_member_nondominance": "-",
+   "instance": "darkly-16",
+   "milp_calls": "-",
+   "pending_boxes": "-",
+   "primary_certification": "-",
+   "set_type": "exact Pareto enumeration",
+   "size": "-",
+   "status": "not attempted",
+   "tolerance": "0",
+   "unresolved_boxes": "-"
+  },
+  {
+   "box_solves": "-",
+   "checkpoint": "-",
+   "independent_cpsat_coverage_or_completeness": "-",
+   "independent_cpsat_member_nondominance": "-",
+   "instance": "darkly-16",
+   "milp_calls": "-",
+   "pending_boxes": "-",
+   "primary_certification": "-",
+   "set_type": "additive epsilon-Pareto cover",
+   "size": "-",
+   "status": "not attempted",
+   "tolerance": "fine",
+   "unresolved_boxes": "-"
+  },
+  {
+   "box_solves": "10",
+   "checkpoint": "math10/state/darkly-16-medium.json",
+   "independent_cpsat_coverage_or_completeness": "coverage certified (encoded and raw exact-epsilon)",
+   "independent_cpsat_member_nondominance": "7/7 proven nondominated",
+   "instance": "darkly-16",
+   "milp_calls": "171",
+   "pending_boxes": "0",
+   "primary_certification": "HiGHS; coverage theorem",
+   "set_type": "additive epsilon-Pareto cover",
+   "size": "7",
+   "status": "complete",
+   "tolerance": "medium",
+   "unresolved_boxes": "0"
+  },
+  {
+   "box_solves": "9",
+   "checkpoint": "math10/state/darkly-16-coarse.json",
+   "independent_cpsat_coverage_or_completeness": "coverage certified (encoded and raw exact-epsilon)",
+   "independent_cpsat_member_nondominance": "5/5 proven nondominated",
+   "instance": "darkly-16",
+   "milp_calls": "124",
+   "pending_boxes": "0",
+   "primary_certification": "HiGHS; coverage theorem",
+   "set_type": "additive epsilon-Pareto cover",
+   "size": "5",
+   "status": "complete",
+   "tolerance": "coarse",
+   "unresolved_boxes": "0"
+  },
+  {
+   "box_solves": "-",
+   "checkpoint": "triobjective/results/math5_results.json",
+   "independent_cpsat_coverage_or_completeness": "not applicable (sample)",
+   "independent_cpsat_member_nondominance": "7/7 proven nondominated",
+   "instance": "lux-8",
+   "milp_calls": "-",
+   "pending_boxes": "-",
+   "primary_certification": "HiGHS: 16 optimal + 9 infeasible of 25 cells; 0 uncertified",
+   "set_type": "sampled nondominated set (5x5 epsilon grid)",
+   "size": "7",
+   "status": "sampled (not complete)",
+   "tolerance": "-",
+   "unresolved_boxes": "-"
+  },
+  {
+   "box_solves": "1196",
+   "checkpoint": "math7/state/lux-8.json",
+   "independent_cpsat_coverage_or_completeness": "not certified (incomplete)",
+   "independent_cpsat_member_nondominance": "714/714 proven nondominated",
+   "instance": "lux-8",
+   "milp_calls": "13603",
+   "pending_boxes": "133",
+   "primary_certification": "HiGHS; soundness only (pending/unresolved boxes remain)",
+   "set_type": "exact Pareto enumeration (partial certified set)",
+   "size": "714",
+   "status": "partial",
+   "tolerance": "0",
+   "unresolved_boxes": "11"
+  },
+  {
+   "box_solves": "174",
+   "checkpoint": "math10/state/lux-8-fine.json",
+   "independent_cpsat_coverage_or_completeness": "coverage certified (encoded and raw exact-epsilon)",
+   "independent_cpsat_member_nondominance": "124/124 proven nondominated",
+   "instance": "lux-8",
+   "milp_calls": "3112",
+   "pending_boxes": "0",
+   "primary_certification": "HiGHS; coverage theorem",
+   "set_type": "additive epsilon-Pareto cover",
+   "size": "124",
+   "status": "complete",
+   "tolerance": "fine",
+   "unresolved_boxes": "0"
+  },
+  {
+   "box_solves": "84",
+   "checkpoint": "math10/state/lux-8-medium.json",
+   "independent_cpsat_coverage_or_completeness": "coverage certified (encoded and raw exact-epsilon)",
+   "independent_cpsat_member_nondominance": "61/61 proven nondominated",
+   "instance": "lux-8",
+   "milp_calls": "1376",
+   "pending_boxes": "0",
+   "primary_certification": "HiGHS; coverage theorem",
+   "set_type": "additive epsilon-Pareto cover",
+   "size": "61",
+   "status": "complete",
+   "tolerance": "medium",
+   "unresolved_boxes": "0"
+  },
+  {
+   "box_solves": "55",
+   "checkpoint": "math10/state/lux-8-coarse.json",
+   "independent_cpsat_coverage_or_completeness": "coverage certified (encoded and raw exact-epsilon)",
+   "independent_cpsat_member_nondominance": "33/33 proven nondominated",
+   "instance": "lux-8",
+   "milp_calls": "853",
+   "pending_boxes": "0",
+   "primary_certification": "HiGHS; coverage theorem",
+   "set_type": "additive epsilon-Pareto cover",
+   "size": "33",
+   "status": "complete",
+   "tolerance": "coarse",
+   "unresolved_boxes": "0"
+  },
+  {
+   "box_solves": "-",
+   "checkpoint": "triobjective/results/math5_results.json",
+   "independent_cpsat_coverage_or_completeness": "not applicable (sample)",
+   "independent_cpsat_member_nondominance": "8/8 proven nondominated",
+   "instance": "lux-16",
+   "milp_calls": "-",
+   "pending_boxes": "-",
+   "primary_certification": "HiGHS: 15 optimal + 8 infeasible of 25 cells; 2 uncertified (later certified, values unchanged)",
+   "set_type": "sampled nondominated set (5x5 epsilon grid)",
+   "size": "8",
+   "status": "sampled (not complete)",
+   "tolerance": "-",
+   "unresolved_boxes": "-"
+  },
+  {
+   "box_solves": "-",
+   "checkpoint": "-",
+   "independent_cpsat_coverage_or_completeness": "-",
+   "independent_cpsat_member_nondominance": "-",
+   "instance": "lux-16",
+   "milp_calls": "-",
+   "pending_boxes": "-",
+   "primary_certification": "-",
+   "set_type": "exact Pareto enumeration",
+   "size": "-",
+   "status": "not attempted",
+   "tolerance": "0",
+   "unresolved_boxes": "-"
+  },
+  {
+   "box_solves": "-",
+   "checkpoint": "-",
+   "independent_cpsat_coverage_or_completeness": "-",
+   "independent_cpsat_member_nondominance": "-",
+   "instance": "lux-16",
+   "milp_calls": "-",
+   "pending_boxes": "-",
+   "primary_certification": "-",
+   "set_type": "additive epsilon-Pareto cover",
+   "size": "-",
+   "status": "not attempted",
+   "tolerance": "fine",
+   "unresolved_boxes": "-"
+  },
+  {
+   "box_solves": "60+141",
+   "checkpoint": "math10b/state/lux-16-medium.recovery.json",
+   "independent_cpsat_coverage_or_completeness": "counterexample found inside a pending box (not certified)",
+   "independent_cpsat_member_nondominance": "45/45 original members proven nondominated; 104 recovered members HiGHS-certified and re-verified, not CP-SAT-checked",
+   "instance": "lux-16",
+   "milp_calls": "1297+n/r",
+   "pending_boxes": "53",
+   "primary_certification": "HiGHS (recovery run); partial (pending boxes)",
+   "set_type": "additive epsilon-Pareto cover",
+   "size": "149",
+   "status": "partial",
+   "tolerance": "medium",
+   "unresolved_boxes": "0"
+  },
+  {
+   "box_solves": "57+56",
+   "checkpoint": "math10b/state/lux-16-coarse.recovery.json",
+   "independent_cpsat_coverage_or_completeness": "coverage certified (encoded and raw exact-epsilon)",
+   "independent_cpsat_member_nondominance": "41/41 original members proven nondominated; 37 recovered members HiGHS-certified and re-verified, not CP-SAT-checked",
+   "instance": "lux-16",
+   "milp_calls": "1128+n/r",
+   "pending_boxes": "0",
+   "primary_certification": "HiGHS (recovery run); coverage theorem",
+   "set_type": "additive epsilon-Pareto cover",
+   "size": "78",
+   "status": "complete",
+   "tolerance": "coarse",
+   "unresolved_boxes": "0"
+  }
+ ],
+ "stored_sets": [
+  {
+   "dominated": 0,
+   "instance": "flatly-8",
+   "points": 1175,
+   "proven_nondominated": 1175,
+   "source": "math7 partial certified set"
+  },
+  {
+   "dominated": 0,
+   "instance": "lux-8",
+   "points": 714,
+   "proven_nondominated": 714,
+   "source": "math7 partial certified set"
+  },
+  {
+   "dominated": 0,
+   "instance": "darkly-16",
+   "points": 5,
+   "proven_nondominated": 5,
+   "source": "math10 darkly-16-coarse"
+  },
+  {
+   "dominated": 0,
+   "instance": "darkly-16",
+   "points": 7,
+   "proven_nondominated": 7,
+   "source": "math10 darkly-16-medium"
+  },
+  {
+   "dominated": 0,
+   "instance": "darkly-8",
+   "points": 5,
+   "proven_nondominated": 5,
+   "source": "math10 darkly-8-coarse"
+  },
+  {
+   "dominated": 0,
+   "instance": "darkly-8",
+   "points": 25,
+   "proven_nondominated": 25,
+   "source": "math10 darkly-8-fine"
+  },
+  {
+   "dominated": 0,
+   "instance": "darkly-8",
+   "points": 7,
+   "proven_nondominated": 7,
+   "source": "math10 darkly-8-medium"
+  },
+  {
+   "dominated": 0,
+   "instance": "flatly-16",
+   "points": 64,
+   "proven_nondominated": 64,
+   "source": "math10 flatly-16-coarse"
+  },
+  {
+   "dominated": 0,
+   "instance": "flatly-16",
+   "points": 66,
+   "proven_nondominated": 66,
+   "source": "math10 flatly-16-medium"
+  },
+  {
+   "dominated": 0,
+   "instance": "flatly-8",
+   "points": 42,
+   "proven_nondominated": 42,
+   "source": "math10 flatly-8-coarse"
+  },
+  {
+   "dominated": 0,
+   "instance": "flatly-8",
+   "points": 137,
+   "proven_nondominated": 137,
+   "source": "math10 flatly-8-fine"
+  },
+  {
+   "dominated": 0,
+   "instance": "flatly-8",
+   "points": 72,
+   "proven_nondominated": 72,
+   "source": "math10 flatly-8-medium"
+  },
+  {
+   "dominated": 0,
+   "instance": "lux-16",
+   "points": 41,
+   "proven_nondominated": 41,
+   "source": "math10 lux-16-coarse"
+  },
+  {
+   "dominated": 0,
+   "instance": "lux-16",
+   "points": 45,
+   "proven_nondominated": 45,
+   "source": "math10 lux-16-medium"
+  },
+  {
+   "dominated": 0,
+   "instance": "lux-8",
+   "points": 33,
+   "proven_nondominated": 33,
+   "source": "math10 lux-8-coarse"
+  },
+  {
+   "dominated": 0,
+   "instance": "lux-8",
+   "points": 124,
+   "proven_nondominated": 124,
+   "source": "math10 lux-8-fine"
+  },
+  {
+   "dominated": 0,
+   "instance": "lux-8",
+   "points": 61,
+   "proven_nondominated": 61,
+   "source": "math10 lux-8-medium"
+  }
+ ]
+}

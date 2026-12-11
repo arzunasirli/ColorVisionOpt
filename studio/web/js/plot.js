@@ -49,13 +49,29 @@ export function scatter(host, series, opts) {
   const home = { x: ext("x"), y: ext("y") };
   let dom = { x: [...home.x], y: [...home.y] };
   let selected = opts.selected ?? null;
+  let cur = null;                       // keyboard focus: {p, s}
+  const MIN_SPAN = 0.02;                // zoom-in limit: 2% of the full extent (50x)
+  const clampAxis = ([lo, hi], [h0, h1]) => {
+    const full = h1 - h0;
+    const span = Math.min(Math.max(hi - lo, full * MIN_SPAN), full);   // never wider than the data extent
+    let a = (lo + hi) / 2 - span / 2;
+    a = Math.min(Math.max(a, h0), h1 - span);                          // never panned off the data extent
+    return [a, a + span];
+  };
+  const clamp = (d) => ({ x: clampAxis(d.x, home.x), y: clampAxis(d.y, home.y) });
 
   host.innerHTML = "";
   const svg = document.createElementNS(NS, "svg");
   svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
   svg.setAttribute("role", "img");
   svg.setAttribute("aria-label", `Scatter plot of ${opts.yLabel} against ${opts.xLabel}`);
+  svg.setAttribute("tabindex", "0");
   host.appendChild(svg);
+  const live = document.createElement("div");
+  live.className = "sr-only";
+  live.setAttribute("role", "status");
+  live.setAttribute("aria-live", "polite");
+  host.appendChild(live);
 
   const sx = (v) => m.l + ((v - dom.x[0]) / (dom.x[1] - dom.x[0])) * pw;
   const sy = (v) => m.t + ph - ((v - dom.y[0]) / (dom.y[1] - dom.y[0])) * ph;
@@ -76,6 +92,7 @@ export function scatter(host, series, opts) {
       g += `<path d="${d}" fill="${s.color}" fill-opacity="${s.opacity ?? 0.9}" stroke="#fff" stroke-width="1" data-series="${esc(s.id)}"/>`;
     }
     if (selected) g += `<circle class="sel" cx="${sx(selected.x)}" cy="${sy(selected.y)}" r="9"/>`;
+    if (cur) g += `<circle class="focus-ring" cx="${sx(cur.p.x)}" cy="${sy(cur.p.y)}" r="12"/>`;
     g += `</g>`;
     svg.innerHTML = g;
   }
@@ -105,7 +122,7 @@ export function scatter(host, series, opts) {
       if (Math.abs(dx) + Math.abs(dy) > 3) drag.moved = true;
       if (drag.moved) {
         const kx = (drag.dom.x[1] - drag.dom.x[0]) / pw, ky = (drag.dom.y[1] - drag.dom.y[0]) / ph;
-        dom = { x: [drag.dom.x[0] - dx * kx, drag.dom.x[1] - dx * kx], y: [drag.dom.y[0] + dy * ky, drag.dom.y[1] + dy * ky] };
+        dom = clamp({ x: [drag.dom.x[0] - dx * kx, drag.dom.x[1] - dx * kx], y: [drag.dom.y[0] + dy * ky, drag.dom.y[1] + dy * ky] });
         tooltip.hide();
         draw();
         return;
@@ -136,12 +153,44 @@ export function scatter(host, series, opts) {
 
   function zoomAt(f, px = m.l + pw / 2, py = m.t + ph / 2) {
     const cx = ix(px), cy = iy(py);
-    dom = { x: [cx - (cx - dom.x[0]) * f, cx + (dom.x[1] - cx) * f], y: [cy - (cy - dom.y[0]) * f, cy + (dom.y[1] - cy) * f] };
+    dom = clamp({ x: [cx - (cx - dom.x[0]) * f, cx + (dom.x[1] - cx) * f], y: [cy - (cy - dom.y[0]) * f, cy + (dom.y[1] - cy) * f] });
     draw();
   }
 
+  // ---- keyboard: arrows walk the points in order along an axis, Enter inspects, +/- zoom, 0 resets
+  const plain = (html) => html.replace(/<br\s*\/?>/g, ", ").replace(/<[^>]+>/g, "");
+  function focusPoint(next) {
+    cur = next;
+    const inX = cur.p.x >= dom.x[0] && cur.p.x <= dom.x[1], inY = cur.p.y >= dom.y[0] && cur.p.y <= dom.y[1];
+    if (!inX || !inY) {
+      const hx = (dom.x[1] - dom.x[0]) / 2, hy = (dom.y[1] - dom.y[0]) / 2;
+      dom = clamp({ x: [cur.p.x - hx, cur.p.x + hx], y: [cur.p.y - hy, cur.p.y + hy] });
+    }
+    draw();
+    live.textContent = plain(opts.tip(cur.p, cur.s));
+  }
+  svg.addEventListener("keydown", (e) => {
+    const all = series.flatMap((s) => s.points.map((p) => ({ p, s })));
+    const axis = { ArrowRight: ["x", 1], ArrowLeft: ["x", -1], ArrowUp: ["y", 1], ArrowDown: ["y", -1] }[e.key];
+    if (axis && all.length) {
+      e.preventDefault();
+      const [k, dir] = axis, o = k === "x" ? "y" : "x";
+      all.sort((a, b) => a.p[k] - b.p[k] || a.p[o] - b.p[o]);
+      const i = cur ? all.findIndex((q) => q.p === cur.p) : -1;
+      focusPoint(all[i < 0 ? (dir > 0 ? 0 : all.length - 1) : (i + dir + all.length) % all.length]);
+    } else if ((e.key === "Enter" || e.key === " ") && cur) {
+      e.preventDefault();
+      selected = cur.p;
+      draw();
+      opts.onSelect?.(cur.p, cur.s);
+    } else if (e.key === "+" || e.key === "=") { e.preventDefault(); zoomAt(0.8); }
+    else if (e.key === "-") { e.preventDefault(); zoomAt(1.25); }
+    else if (e.key === "0" || e.key === "Escape") { e.preventDefault(); cur = null; api.reset(); }
+  });
+
   const api = {
     reset() { dom = { x: [...home.x], y: [...home.y] }; draw(); },
+    focused: () => cur?.p ?? null,
     zoom(f) { zoomAt(f); },
     select(p) { selected = p; draw(); },
     domain: () => structuredClone(dom),

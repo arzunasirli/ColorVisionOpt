@@ -19,16 +19,17 @@ export const OUTCOME = {
   CONVERGED_NO_DETECTED_VIOLATIONS: ["Converged, no detected violations", "good"],
   REVIEW_REQUIRED: ["Review required", "warn"],
   INFEASIBLE: ["Infeasible — constraints cannot all be met; nothing was relaxed", "bad"],
-  ABSTAINED: ["Abstained", "warn"],
+  ABSTAINED: ["Abstained", "bad"],
   RESOURCE_LIMIT: ["Resource limit reached", "bad"],
   INCOMPLETE_LOAD: ["Page could not be loaded completely", "bad"],
   TIMEOUT: ["Timed out", "bad"],
   CANCELLED: ["Cancelled", "warn"],
   INTERNAL_ERROR: ["Internal error", "bad"],
+  INVALID_CORRECTION: ["Confirmed colour not found on this page", "bad"],
 };
 export function outcomeTag(o) {
   const [label, kind] = OUTCOME[o] ?? [o ?? "—", "warn"];
-  return `<span class="tag ${kind}">${esc(label)}</span> <span class="muted mono small">${esc(o ?? "")}</span>`;
+  return `<span class="tag ${kind}" title="${esc(o ?? "")}">${esc(label)}</span>`;   // the raw status code is kept in the technical details
 }
 
 // ---------------------------------------------------------------- source picker
@@ -38,14 +39,15 @@ export async function sourcePicker(host) {
     <fieldset class="source">
       <legend>Interface source</legend>
       <label class="radio"><input type="radio" name="src" value="example" checked> Bundled example
-        <select id="example">${ex.map((e) => `<option value="${esc(e.id)}">${esc(e.title)}</option>`).join("")}</select></label>
-      <p class="muted small" id="example-note">${esc(ex[0]?.note ?? "")}</p>
+        <select id="example">${ex.map((e) => `<option value="${esc(e.id)}"${e.user_facing ? "" : " hidden"}>${esc(e.title)}</option>`).join("")}</select></label>
+      <p class="muted small" id="example-note">${esc(ex.find((e) => e.user_facing)?.note ?? "")}</p>
       <label class="radio"><input type="radio" name="src" value="files"> Local files
         <input type="file" id="files" multiple accept=".html,.htm,.css" disabled></label>
       <p class="muted small">One HTML file plus its CSS files (flat names, UTF-8, at most 8 files and 2 MB). Archives, scripts from other hosts and
         external requests are refused; uploaded HTML is only rendered inside the isolated engine and never served back to the browser.</p>
     </fieldset>`;
   const sel = host.querySelector("#example"), files = host.querySelector("#files");
+  sel.value = ex.find((e) => e.user_facing)?.id ?? sel.value;   // regression fixtures stay loadable but are not offered
   sel.addEventListener("change", () => (host.querySelector("#example-note").textContent = ex.find((e) => e.id === sel.value)?.note ?? ""));
   host.querySelectorAll('input[name="src"]').forEach((r) => r.addEventListener("change", () => {
     const f = host.querySelector('input[name="src"]:checked').value === "files";
@@ -87,13 +89,13 @@ export function statusPanel(job) {
   const st = job.status, p = job.params;
   const running = !st.final;
   return `<div class="jobbar ${running ? "running" : ""}" id="jobbar" data-state="${esc(st.state)}" data-outcome="${esc(st.outcome ?? "")}">
-    <div><span class="muted small">Job</span><br><span class="mono">${esc(job.id)}</span></div>
     <div><span class="muted small">Source</span><br>${esc(p.label)}</div>
     <div><span class="muted small">State</span><br>${running ? `<span class="spinner" aria-hidden="true"></span> ${esc(st.state)} — ${esc(st.phase)}` : outcomeTag(st.outcome)}</div>
     <div><span class="muted small">Elapsed</span><br>${fmt(st.wall_s ?? st.elapsed_s, 1)} s</div>
     ${running ? `<div><button type="button" class="plain" id="cancel">Stop job</button></div>` : `<div><span class="muted small">Peak memory (worker + browser)</span><br>${fmt(st.group_peak_rss_mb, 0)} MB</div>`}
   </div>
-  ${st.detail ? notice(esc(st.detail), ["TIMEOUT", "INTERNAL_ERROR", "RESOURCE_LIMIT", "INCOMPLETE_LOAD"].includes(st.outcome) ? "error" : "") : ""}
+  ${st.detail ? notice(esc(st.detail), ["TIMEOUT", "INTERNAL_ERROR", "RESOURCE_LIMIT", "INCOMPLETE_LOAD", "INVALID_CORRECTION"].includes(st.outcome) ? "error" : "") : ""}
+  <details class="tech"><summary>Technical details</summary><p class="small">Job <span class="mono">${esc(job.id)}</span> · status code <span class="mono">${esc(st.outcome ?? st.state)}</span>${job.params.parent ? ` · parent <span class="mono">${esc(job.params.parent)}</span>` : ""}${job.params.source_job ? ` · analysed from <span class="mono">${esc(job.params.source_job)}</span>` : ""}</p></details>
   <p class="muted small">Limits: engine deadline ${fmt(p.engine_budget_s, 0)} s, wall clock ${fmt(p.wall_limit_s, 0)} s, memory ${int(p.memory_limit_mb)} MB; one job at a time.</p>`;
 }
 
@@ -106,7 +108,7 @@ export function visionFigure(jobId, stem, label, vision, files) {
   const name = vision === "normal" ? `${stem}.png` : `${stem}-${vision}.png`;
   if (!files.includes(name)) return `<figure class="render">${notice(`No ${esc(vision)} render was produced for ${esc(label.toLowerCase())}.`)}</figure>`;
   return `<figure class="render"><img class="live" src="api/jobs/${esc(jobId)}/files/${esc(name)}" alt="${esc(label)}, ${esc(vision)}" data-file="${esc(name)}">
-    <figcaption><span><strong>${esc(label)}</strong> · ${esc({ normal: "Normal vision", protanopia: "Protan (simulated)", deuteranopia: "Deutan (simulated)", tritanopia: "Tritan (simulated)" }[vision])}</span><span class="mono">${esc(name)}</span></figcaption></figure>`;
+    <figcaption><span><strong>${esc(label)}</strong> · ${esc({ normal: "Normal vision", protanopia: "Protan (simulated)", deuteranopia: "Deutan (simulated)", tritanopia: "Tritan (simulated)" }[vision])}</span><span class="mono render-filename">${esc(name)}</span></figcaption></figure>`;
 }
 
 // ---------------------------------------------------------------- extracted graph

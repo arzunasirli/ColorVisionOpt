@@ -1,8 +1,8 @@
-# ColorVisionOpt Studio — Research Explorer and Live Engine (stages A and B)
+# ColorVisionOpt Studio — Research Explorer, Live Engine, Review and Export (stages A to C)
 
 The **research pages** (overview, visual comparison, Pareto explorer, research results and certificates) show precomputed, accepted evidence.
 The **live-engine pages** (interface analyzer and optimization lab) run the accepted release-patch pipeline locally on bundled examples or uploaded HTML and CSS,
-one job at a time. Approval mutations and CSS export are not part of these stages.
+one job at a time. The optimization lab also carries the semantic review, bound approvals and verified export described below.
 
 ## Start
 
@@ -26,12 +26,12 @@ PYTHONPATH=src:experiments:. .venv/bin/python -B studio/prepare_examples.py
 
 ## Live engine usage
 
-1. **Interface analyzer** (`#/analyze`): choose a bundled example or local files, then click *Analyze interface*. The analyzer shows:
+1. **Upload and Analyze** (`#/optimization`): choose a bundled example or local files, then click *Analyze interface*. The analysis step shows:
    - the full-page render in four vision modes;
    - the extracted colour-role graph;
    - roles, relations, contrast contexts and review items;
    - every unsupported, fixed or flagged element, and any blocked requests.
-2. **Optimization lab** (`#/lab`): choose a source and a strategy, then click *Run optimization*.
+2. **Configure and Optimize:** choose a strategy for the analysed interface (no re-upload; the new job reuses the analysed source), then click *Run optimization*.
    - **Objective order:** minimum design deviation, or separation first.
    - **Semantic policy:** F5 or strict P.
    - **Role budget:** 8–256.
@@ -39,8 +39,8 @@ PYTHONPATH=src:experiments:. .venv/bin/python -B studio/prepare_examples.py
 
    The result shows the engine status, solver certification, original and optimized renders in four vision modes, objective values and three power
    quantities kept apart (engine full render, worker-recomputed original full render, encoded integer). It also shows contrast, semantic and structural
-   checks, and the read-only review groups, design approvals and unsupported contexts. Readiness always comes from the engine. Because no approvals
-   are submitted in this stage, every result is *Not ready to apply*.
+   checks, and the read-only review groups, design approvals and unsupported contexts. Readiness always comes from the engine; a first result is *Not ready to apply* until its review items, design approvals and unsupported-context
+   acknowledgements are resolved as described under "Semantic review and approvals".
 3. Minimum-power and balanced selections stay in the precomputed Pareto explorer, because the live engine does not implement them.
 
 **Outcomes shown explicitly:**
@@ -59,6 +59,43 @@ PYTHONPATH=src:experiments:. .venv/bin/python -B studio/prepare_examples.py
 | `INTERNAL_ERROR` | The worker failed; its traceback is kept in the job folder |
 | `INVALID_INPUT` (HTTP 400) and `BUSY` (HTTP 409) | Refusals at submission |
 
+## Semantic review and approvals
+
+On a finished optimization result the Review step shows the engine's review groups (category, evidence, affected roles, proposed constraint, original
+robust separation) and lets you decide at three levels. An item decision overrides its group decision, which overrides its category decision, and every
+disagreement is reported with the winning level:
+
+| Decision | Effect |
+| --- | --- |
+| Accept (enforceable item) | Becomes a hard separation relation in the next optimization. If the relations cannot all be met the result is `INFEASIBLE`; nothing is relaxed. |
+| Accept (acknowledgement-only item, e.g. mixed-paint selection or translucent paint) | Recorded as an acknowledgement; no constraint is added. The table labels each group as *Hard relation* or *Acknowledgement only*. |
+| Reject | Removes the item from the queue. |
+| Defer | Keeps the item pending, which blocks readiness. |
+| No decision | Pending; nothing is decided for you. |
+
+The workflow has three explicit steps, each a new engine job bound to the one you are viewing (a "parent"):
+
+1. **Re-optimize with these decisions.** The engine applies the decisions through a real re-solve. Decisions bind to the source and the review groups.
+2. **Submit approvals and verify.** On the result that now matters, tick each opacity or other design change you approve (none is pre-selected) and the
+   acknowledgement of the unsupported contexts, then submit. Approvals bind to the source, the result fingerprint, the review groups and the configuration
+   (objective order, policy, role budget and grouping). Review decisions are carried over unchanged from the parent.
+3. **Export.** When the engine reports `ready_to_apply` and its independent fresh-page verification has passed, the verified CSS can be downloaded.
+
+The engine rejects stale or invalid approvals (unknown identifiers, values other than accept, reject or defer, a changed source or result, or a
+membership change in a group), and the Studio additionally rejects approvals made under a different configuration. A rejected approval is reported and
+blocks readiness; it is never applied silently. Changing decisions or configuration produces a different result that needs new approvals.
+
+## Verified export
+
+- `GET /api/jobs/<id>/export/css` returns the engine's `override.css` only when, **on the server**, the engine's own result file reports `ready_to_apply`,
+  the independent verification passed, the configuration binding matches and the file's SHA-256 equals the verified hash. Otherwise it returns
+  409 with the reasons; query parameters, headers and path variants cannot change this. Response headers carry the result fingerprint, source hash
+  and CSS hash.
+- `GET /api/jobs/<id>/export/report` returns a JSON diagnostic report for any finished optimization result. It lists the objectives, configuration, solver
+  status, verification scope, review and approval state, fingerprints, unsupported contexts and limitations. It is labelled
+  `DIAGNOSTIC REPORT ONLY - NOT APPLICATION-READY` unless the same server-side readiness check passes.
+- The CSS is not applied to your files by the Studio; download it and review it first.
+
 ## Safety and isolation
 
 - **Server:** bound to 127.0.0.1. POST requests must be same-origin JSON of at most 3 MB.
@@ -70,17 +107,23 @@ PYTHONPATH=src:experiments:. .venv/bin/python -B studio/prepare_examples.py
 - **No network access for supplied pages:** the page loads in Chromium under an origin that serves only the job's input folder, and every other
   request is blocked and reported. External web-font requests are the one tolerated case, as in the accepted loaders: the page then uses local
   fallback fonts, and the block is reported.
+- **Job artefacts stay out of Git:** `studio/runtime/` (uploads, renders, generated CSS, logs) is ignored by `studio/.gitignore`.
 - **Supplied HTML is never served back:** only generated PNG renders (strict name allowlist) and JSON summaries are served.
 
-## Sections
+## Navigation
 
-| Section | Content | Main sources |
+| Section | Content | Kind |
 | --- | --- | --- |
-| Overview | Problem, objectives, constraints, contributions, 12 key ledger findings | `paper/evidence/CLAIM_LEDGER.csv` |
-| Visual comparison | Theme, K, palette and vision selectors; stored renders of the original and the optimized palette; swatches; metrics with encoded, area-approximation and full-render power kept separate | `experiments/phase3a/results.json`, `experiments/phase3a/renders/`, `paper/evidence/tables/representative_palettes.csv` |
-| Pareto explorer | Exact (complete or partial), sampled and additive ε-cover sets; axis selection; zoom and pan; tolerance selector; point inspector with palette assignment | `math7/state/`, `math10/state/`, `math10b/state/`, `triobjective/results/math5_results.json`, `math13b/results/inputs.json` |
-| Research results | Exact MILP vs heuristics, scalability, evolutionary search, practical baselines, sensitivity, external evidence, negative findings | `benchmarks/`, `math8/`, `experiments/phase4c_fair_benchmark/`, `experiments/phase5c_practical_baselines/`, `math9/`, `math9b/`, `external_validation/phase4a/`, `paper/evidence/NEGATIVE_RESULTS.md` |
-| Certificates | Independent CP-SAT checks; the complete Darkly K = 8 set; 13 certified covers plus 2 partial covers; coverage and member nondominance kept separate | `math13/results/`, `math13b/results/`, `paper/evidence/tables/certification_status.csv` |
+| Overview | Problem, objectives, constraints, four evidence figures, the workflow in one list | stored results |
+| Optimization | One step-by-step workspace: Upload → Analyze → Configure → Optimize → Compare → Review → Verify → Export | **live engine** |
+| Comparison | Stored original and optimized dashboards for the six research instances, four vision modes | stored results |
+| Pareto Explorer | Exact, sampled and ε-cover sets with axis selection, bounded zoom, keyboard inspection and tolerance selector | stored results |
+| Research evidence (secondary link) | Key findings, results and negative findings, sensitivity and external evidence, certificates | stored results |
+
+Main sources: `paper/evidence/CLAIM_LEDGER.csv`, `experiments/phase3a/` (renders), `math7/state/`, `math10/state/`, `math10b/state/`,
+`triobjective/results/math5_results.json`, `math13/results/`, `math13b/results/`, `benchmarks/`, `math8/`, `math9/`, `math9b/`,
+`experiments/phase4c_fair_benchmark/`, `experiments/phase5c_practical_baselines/`, `external_validation/phase4a/`.
+Older addresses (`#/lab`, `#/analyze`, `#/results`, `#/certificates`) redirect to the new sections.
 
 ## Data integrity
 
@@ -127,11 +170,21 @@ The tests use the existing project environment and Chromium; nothing new is inst
 - console errors and failed requests;
 - mobile overflow.
 
-Screenshots are written to `studio/screenshots/`.
+Screenshots are not captured by default; set `STUDIO_SHOTS=1` to write them to `studio/screenshots/`.
 
 ```sh
 PLAYWRIGHT_BROWSERS_PATH="$PWD/.cache/phase1a/chromium" .venv/bin/python -B studio/tests/test_live.py    # about 4 minutes, real engine jobs
+PLAYWRIGHT_BROWSERS_PATH="$PWD/.cache/phase1a/chromium" .venv/bin/python -B studio/tests/test_review.py  # about 5 minutes, review/approval/export
+PLAYWRIGHT_BROWSERS_PATH="$PWD/.cache/phase1a/chromium" .venv/bin/python -B studio/tests/test_final.py   # navigation, stale views, bounded zoom, keyboard, step flow, filters
 ```
+
+`test_review.py` runs the whole review workflow on real jobs and compares against each job's `engine_result.json`. It checks:
+- decision precedence, conflict reporting and reject/defer behaviour;
+- that accepted items appear as compiled constraints and rejected or deferred items do not;
+- stale, invalid and configuration-mismatched approvals, partial design approvals and acknowledgements;
+- direct and tampered export requests;
+- that exported CSS is byte-identical to the engine's file and reproduces the approved render pixel for pixel in a fresh page;
+- genuine infeasibility on the controlled fixture `studio/fixtures/crowded-status-board/`.
 
 The live tests run real jobs through the UI and API. They check:
 - that displayed metrics match each job's `engine_result.json`;

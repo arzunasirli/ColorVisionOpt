@@ -21,7 +21,7 @@ const key = (v) => v.join(",");
 export default async function pareto(host, params) {
   const id = params.get("instance") ?? "darkly-8";
   if (!INSTANCES.includes(id)) {
-    host.innerHTML = `<header class="page"><h1>Pareto explorer</h1></header>${errorBox(`Unknown instance "${id}".`)}<p><a href="#/pareto">Open the default instance</a></p>`;
+    host.innerHTML = `<header class="page"><h1>Pareto Explorer</h1></header>${errorBox(`Unknown instance "${id}".`)}<p><a href="#/pareto">Open the default instance</a></p>`;
     return;
   }
   const [d, pal] = await Promise.all([getJSON(`data/pareto/${id}.json`), getJSON("data/palettes.json")]);
@@ -35,16 +35,21 @@ export default async function pareto(host, params) {
   const show = new Set((params.get("show") ?? "exact,cover,sampled,reps").split(",").filter(Boolean));
   const state = { instance: id, x: xa, y: ya, tol, show: [...show].join(",") };
 
-  // representative palettes (rendered) as their own series
-  const repByKey = {};
-  for (const [name, vec] of Object.entries(d.representatives)) (repByKey[key(vec)] ??= []).push(name);
-  const allByKey = new Map();
+  // A stored render belongs to a point only if BOTH the objective vector and the candidate assignment match.
+  const sels = pal.instances[id].selections;
+  const assign = (n) => sels[n].candidate_ids.map((c) => +c.slice(1));
+  const repsOf = (p) => Object.keys(sels).filter((n) => key(sels[n].encoded) === key(p.v) && assign(n).every((x, i) => x === p.c[i]));
+  const allByKey = new Map();           // objective vector -> membership in each set (set membership is by vector)
   for (const s of d.sets) for (const p of s.points) {
     const e = allByKey.get(key(p.v)) ?? { p, sets: [] };
     e.sets.push(s);
     allByKey.set(key(p.v), e);
   }
-  const repPoints = Object.keys(repByKey).filter((k) => allByKey.has(k)).map((k) => allByKey.get(k).p);
+  const seen = new Set(), repPoints = [];
+  for (const s of d.sets) for (const p of s.points) {
+    const k = `${key(p.v)}|${p.c.join(",")}`;
+    if (!seen.has(k) && repsOf(p).length) { seen.add(k); repPoints.push(p); }
+  }
 
   const mk = (s, style, label) => ({ id: s?.id ?? "reps", label, ...style, points: (s?.points ?? s).map((p) => ({ x: p[xa], y: p[ya], raw: p })) });
   const series = [];
@@ -63,7 +68,7 @@ export default async function pareto(host, params) {
 
   host.innerHTML = `
   <header class="page">
-    <h1>Pareto explorer ${precomputed("Precomputed objective vectors")}</h1>
+    <h1>Pareto Explorer ${precomputed("Precomputed objective vectors")}</h1>
     <p class="lede">Objective vectors stored in the accepted checkpoints, re-evaluated from the instance tables during data preparation.
       Each set type carries a different guarantee: complete, partial, sampled or ε-covering.</p>
   </header>
@@ -79,7 +84,7 @@ export default async function pareto(host, params) {
   ${xa === ya ? notice("Both axes show the same objective; choose different objectives to see a trade-off.") : ""}
   <div class="split">
     <div>
-      <div class="plot-toolbar"><span>Scroll or use the buttons to zoom, drag to pan, click a point to inspect.</span>
+      <div class="plot-toolbar"><span>Scroll or use the buttons to zoom, drag to pan, click a point to inspect. With the plot focused: arrow keys move between points, Enter inspects, + / − zoom, 0 resets.</span>
         <span><button type="button" class="plain" data-zoom="0.7">Zoom in</button> <button type="button" class="plain" data-zoom="1.4">Zoom out</button> <button type="button" class="plain" data-zoom="reset">Reset view</button></span></div>
       <div class="plot" id="pareto-plot"></div>
       ${legendHTML(series.map((s) => ({ label: s.label, color: s.color, shape: s.shape })))}
@@ -117,7 +122,7 @@ export default async function pareto(host, params) {
   const inspector = host.querySelector("#inspector");
   const describe = (p) => {
     const e = allByKey.get(key(p.v));
-    const reps = repByKey[key(p.v)] ?? [];
+    const reps = repsOf(p);
     const pals = pal.instances[id];
     const rendered = reps.map((r) => ({ r, s: pals.selections[r] }));
     inspector.innerHTML = `<h3>Selected point</h3>
@@ -130,7 +135,7 @@ export default async function pareto(host, params) {
       <p class="small"><strong>Member of:</strong> ${e.sets.map((s) => esc(s.label)).join("; ")}</p>
       ${rendered.length ? rendered.map(({ r, s }) => `<p class="small"><strong>${esc(SEL_LABEL[r])}</strong> representative: full-render power ${fmt(s.power_full_uW, 4)} µW/px (${s.power_change_pct > 0 ? "+" : ""}${fmt(s.power_change_pct, 1)}%).
         <a href="#/compare?${new URLSearchParams({ theme: d.theme, k: d.k, palette: r === "original" ? "balanced" : r, vision: "normal" })}">View stored renders</a></p>`).join("")
-        : '<p class="muted small">No render or full-render power is stored for this point; only the representative palettes were rendered.</p>'}
+        : '<p class="muted small">No render or full-render power is stored for this point (a render is attached only when both the objective vector and the candidate assignment match a rendered palette).</p>'}
       <table><thead><tr><th>Role</th><th>Candidate</th><th>Color</th></tr></thead><tbody>
       ${d.roles.map((r, i) => {
         const cid = `c${String(p.c[i]).padStart(2, "0")}`;

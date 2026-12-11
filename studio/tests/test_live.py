@@ -20,6 +20,12 @@ from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).resolve().parents[2]
 JOBS = ROOT / "studio" / "runtime" / "jobs"
 SHOTS = ROOT / "studio" / "screenshots"
+
+def shot(pg, **kw):
+    """Screenshots are opt-in (STUDIO_SHOTS=1); the default run captures none."""
+    if os.environ.get("STUDIO_SHOTS"):
+        pg.screenshot(**kw)
+
 RESULTS = []
 
 
@@ -29,7 +35,7 @@ def check(name, cond, detail=""):
 
 
 def start(port, **env):
-    p = subprocess.Popen([sys.executable, "-B", "studio/server.py", "--port", str(port)], cwd=ROOT, env={**os.environ, **env},
+    p = subprocess.Popen([sys.executable, "-B", "studio/server.py", "--port", str(port)], cwd=ROOT, env={**os.environ, "STUDIO_TEST_JOBS": "1", **env},
                          stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     for _ in range(50):
         try:
@@ -147,14 +153,21 @@ def ui_checks(base):
             page.wait_for_function("document.getElementById('view').dataset.ready === location.hash", timeout=240000)
 
         def run_lab(example, objective="minimum_deviation", policy="F5", budget=64):
-            page.goto(base + "#/lab")
+            page.goto(base + "#/optimization")
             ready()
             page.select_option("#example", example)
+            page.click("#go")                                    # Upload -> Analyze
+            page.wait_for_function("location.hash.includes('job=')")
+            ready()
+            aid = page.url.split("job=")[1].split("&")[0]
+            page.click('.stepper a[href*="step=optimize"]')     # Configure
+            ready()
             page.click(f'[data-seg="objective"] button[data-value="{objective}"]')
             page.click(f'[data-seg="policy"] button[data-value="{policy}"]')
+            page.click("details:has(#budget) > summary")          # role budget lives in Advanced settings
             page.fill("#budget", str(budget))
-            page.click("#go")
-            page.wait_for_url("**job=*")
+            page.click("#go")                                    # Optimize
+            page.wait_for_function("id => !location.hash.includes(id)", arg=aid, timeout=30000)
             page.wait_for_selector("#jobbar")
             jid = page.url.split("job=")[1].split("&")[0]
             running_seen = page.locator("#jobbar.running").count() == 1
@@ -162,7 +175,7 @@ def ui_checks(base):
             return jid, running_seen
 
         # ---------------------------------------------------------------- analyzer
-        page.goto(base + "#/analyze")
+        page.goto(base + "#/optimization")
         ready()
         page.select_option("#example", "operations-dashboard")
         page.click("#go")
@@ -175,14 +188,14 @@ def ui_checks(base):
               f"{len(a['graph']['nodes'])}\ncolour roles" in txt and f"{len(a['graph']['edges'])}\nseparation relations" in txt and f"{len(a['graph']['contexts'])}\ncontrast contexts" in txt)
         check("graph visualises every extracted role", page.locator("#graph .gnode").count() == len(a["graph"]["nodes"]))
         check("blocked external font request is reported", "fonts.googleapis.com" in txt)
-        check("unsupported elements listed", all(w["reason"] in txt for w in a["graph"]["warnings"]))
+        check("unsupported elements listed (collapsed section)", all(w["reason"] in page.text_content("main") for w in a["graph"]["warnings"]))
         page.click('[data-seg="vision"] button[data-value="tritanopia"]')
         ready()
         page.wait_for_function("[...document.querySelectorAll('img.live')].every(i => i.complete && i.naturalWidth > 0)")
         check("analyzer tritan view loads", "original-tritanopia.png" in page.inner_html("main"))
-        page.screenshot(path=SHOTS / "live-analyzer.png", full_page=False)
+        shot(page, path=SHOTS / "live-analyzer.png", full_page=False)
         page.evaluate("document.getElementById('graph').scrollIntoView()")
-        page.screenshot(path=SHOTS / "live-analyzer-graph.png")
+        shot(page, path=SHOTS / "live-analyzer-graph.png")
 
         # ---------------------------------------------------------------- successful optimizations
         outcomes = {}
@@ -191,38 +204,34 @@ def ui_checks(base):
             r = engine(jid)
             s = json.loads((JOBS / jid / "out" / "summary.json").read_text())
             outcomes[f"{ex} {obj} {pol}"] = r["status"]
-            txt = page.inner_text("main")
+            txt = page.text_content("main")   # objective tables are in the collapsed technical section
             check(f"{ex}: job state shown while running", running_seen)
-            check(f"{ex}: engine status displayed", r["status"] in txt, r["status"])
+            check(f"{ex}: engine status displayed (technical details)", r["status"] in page.text_content("main"), r["status"])
             check(f"{ex}: fidelity and CVD separation equal engine output",
                   f"{r['fidelity_delta_e00']:.2f} ΔE00" in txt and f"{r['worst_case_cvd_delta_e00']:.2f} ΔE00" in txt)
             check(f"{ex}: encoded objectives equal engine output", "(" + ", ".join(f"{v:,}" for v in r["objectives"]) + ")" in txt)
             check(f"{ex}: optimized full-render power equals engine output", f"{r['full_render_modeled_power'] * 1000:.4f} µW/px" in txt)
             check(f"{ex}: worker recomputation of optimized power identical", "identical" in txt and s["power"]["worker_full_render_mw_per_px"]["optimized"] == r["full_render_modeled_power"])
             check(f"{ex}: engine readiness false and shown as not ready", r["readiness"]["ready_to_apply"] is False and "Not ready to apply" in txt and "Engine reports ready" not in txt)
-            check(f"{ex}: every blocking reason displayed", all(b in txt for b in r["readiness"]["blocking_reasons"]))
+            check(f"{ex}: every blocking reason displayed", all(b in page.text_content("main") for b in r["readiness"]["blocking_reasons"]))
             check(f"{ex}: pending review items listed", len(r["readiness"]["pending_review_items"]) == 0 or "pending" in txt)
             check(f"{ex}: structure verification shown", "Structure preserved" in txt)
+            page.click('.stepper a[href*="step=results"]')
+            ready()
             for v in ("normal", "protanopia", "deuteranopia", "tritanopia"):
                 page.click(f'[data-seg="vision"] button[data-value="{v}"]')
                 ready()
                 page.wait_for_function("[...document.querySelectorAll('img.live')].length === 2 && [...document.querySelectorAll('img.live')].every(i => i.complete && i.naturalWidth > 0)")
             check(f"{ex}: original and optimized renders load in all four views", True)
-            if ex == "operations-dashboard":
-                page.click('[data-seg="vision"] button[data-value="normal"]')
-                ready()
-                page.screenshot(path=SHOTS / "live-result-success.png")
-                page.evaluate("document.getElementById('readiness').scrollIntoView()")
-                page.screenshot(path=SHOTS / "live-result-readiness.png")
 
         # ---------------------------------------------------------------- blocked workflows
         jid, _ = run_lab("billing-overview", budget=8)
         r = engine(jid)
         txt = page.inner_text("main")
         outcomes["billing-overview budget 8"] = r["status"]
-        check("role budget 8: engine abstains and the UI says so", r["status"] == "ABSTAINED" and "Abstained" in txt and "No optimized palette" in txt and r.get("abstain_reason", "") in txt + r.get("abstain_reason", ""))
+        check("role budget 8: engine abstains and the UI says so", r["status"] == "ABSTAINED" and "Abstained" in txt and "no palette was produced" in txt and r.get("abstain_reason", "") in txt + r.get("abstain_reason", ""))
         check("role budget 8: not ready", "Not ready to apply" in txt)
-        page.screenshot(path=SHOTS / "live-result-blocked.png")
+        shot(page, path=SHOTS / "live-result-blocked.png")
         jid, _ = run_lab("billing-overview", policy="F5")
         r = engine(jid)
         txt = page.inner_text("main")
@@ -230,11 +239,11 @@ def ui_checks(base):
         check("billing F5: review-required outcome displayed with its regression reason",
               r["status"] == "REVIEW_REQUIRED" and "Review required" in txt and "semantic or non-collapse regression detected" in txt)
         check("billing F5: pending design approvals listed as pending", len(r["readiness"]["pending_design_approvals"]) > 0 and "design approvals" in txt)
-        page.screenshot(path=SHOTS / "live-result-review-required.png")
+        shot(page, path=SHOTS / "live-result-review-required.png")
 
         # ---------------------------------------------------------------- uploads through the UI
         def upload(files, mode="analyze", expect_job=True):
-            page.goto(base + f"#/{'analyze' if mode == 'analyze' else 'lab'}")
+            page.goto(base + "#/optimization")
             ready()
             page.check('input[name="src"][value="files"]')
             page.set_input_files("#files", files=[{"name": n, "mimeType": "text/plain", "buffer": b} for n, b in files.items()])
@@ -246,20 +255,20 @@ def ui_checks(base):
         upload({"site.zip": b"PK\x03\x04"}, expect_job=False)
         page.wait_for_selector("#submit-msg .notice.error")
         check("UI shows invalid-input error for an archive", "INVALID_INPUT" in page.inner_text("#submit-msg"))
-        page.screenshot(path=SHOTS / "live-invalid-input.png")
+        shot(page, path=SHOTS / "live-invalid-input.png")
         upload({"index.html": b'<!doctype html><link rel="stylesheet" href="missing.css"><h1>Hi</h1>'})
         txt = page.inner_text("main")
         check("missing local CSS reported as incomplete load", "Page could not be loaded completely" in txt and "missing from the upload" in txt)
         upload({"index.html": b'<!doctype html><link rel="stylesheet" href="s.css"><h1>Hi</h1><img src="https://example.com/x.png">', "s.css": b"h1{color:#333}"})
         txt = page.inner_text("main")
-        check("external request blocked and reported", "example.com" in txt and "INCOMPLETE_LOAD" in txt)
+        check("external request blocked and reported", "example.com" in txt and "INCOMPLETE_LOAD" in page.text_content("main"))
         fixture = (ROOT / "studio/examples/incident-board/index.html").read_bytes()
         upload({"board.html": fixture.replace(b"<style>", b'<link rel="stylesheet" href="extra.css"><style>', 1), "extra.css": b".top h1{letter-spacing:.01em}"})
         txt = page.inner_text("main")
         check("valid HTML + CSS upload analysed", "colour roles" in txt and "Analysed" in txt)
 
         # cancel through the UI
-        page.goto(base + "#/lab")
+        page.goto(base + "#/optimization")
         ready()
         page.select_option("#example", "billing-overview")
         page.click("#go")
@@ -267,7 +276,7 @@ def ui_checks(base):
         page.wait_for_selector("#cancel")
         page.click("#cancel")
         ready()
-        check("Stop job cancels a running optimization explicitly", "Cancelled" in page.inner_text("main"))
+        check("Stop job cancels a running job explicitly", "Cancelled" in page.inner_text("main"))
 
         unexpected = [c for c in console if "Failed to load resource" not in c]
         expected_4xx = [f for f in failed if " 400 " in f" {f} " or f.startswith("400")]
@@ -278,12 +287,12 @@ def ui_checks(base):
         m = browser.new_page(viewport={"width": 390, "height": 844}, device_scale_factor=2, is_mobile=True)
         last = sorted(JOBS.iterdir(), key=lambda d: d.stat().st_mtime)
         ok_job = next(d.name for d in reversed(last) if (d / "out" / "summary.json").is_file() and json.loads((d / "out" / "summary.json").read_text())["engine_status"] == "CONVERGED_NO_DETECTED_VIOLATIONS")
-        for route, name in ((f"lab?job={ok_job}", "lab"), ("analyze", "analyzer")):
+        for route, name in ((f"optimization?job={ok_job}&step=optimize", "lab"), ("optimization", "analyzer")):
             m.goto(base + "#/" + route)
             m.wait_for_function("document.getElementById('view').dataset.ready === location.hash", timeout=60000)
             over = m.evaluate("document.documentElement.scrollWidth - document.documentElement.clientWidth")
             check(f"mobile live {name}: no horizontal overflow", over <= 1, f"{over}px")
-            m.screenshot(path=SHOTS / f"mobile-live-{name}.png")
+            shot(m, path=SHOTS / f"mobile-live-{name}.png")
         browser.close()
     print("ENGINE OUTCOMES:", json.dumps(outcomes, indent=1))
 

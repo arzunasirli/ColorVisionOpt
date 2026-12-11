@@ -7,10 +7,13 @@ Live engine API (Studio B), all JSON:
     GET  /api/examples                 bundled example interfaces
     GET  /api/jobs                     recent jobs
     POST /api/jobs                     submit {mode: analyze|optimize, source: {example}|{files}, options}
+                                       or a review/approval job {mode: optimize, parent: <job id>, review: {...}, options?}
+    GET  /api/jobs/<id>/export/css     verified CSS; refused (409) unless the engine confirms ready_to_apply
+    GET  /api/jobs/<id>/export/report  diagnostic JSON report (labelled not application-ready when blocked)
     GET  /api/jobs/<id>                status, analysis and result summary
     GET  /api/jobs/<id>/files/<png>    generated renders (PNG only; uploaded HTML/CSS is never served)
     POST /api/jobs/<id>/cancel         stop a running job
-Approval mutations and CSS export are not part of this stage and return 501.
+Approvals exist only as bound review jobs; there is no separate approval endpoint.
 
 Usage (repository root):
     python3 studio/server.py [--port 8765]
@@ -71,15 +74,37 @@ class StudioHandler(SimpleHTTPRequestHandler):
             return None
         return super().do_GET()
 
+    def _download(self, code, data, ctype, filename, extra):
+        self.send_response(code)
+        self.send_header("Content-Type", ctype)
+        self.send_header("Content-Length", str(len(data)))
+        self.send_header("Content-Disposition", f'attachment; filename="{filename}"')
+        for k, v in extra.items():
+            self.send_header(k, v)
+        self.end_headers()
+        self.wfile.write(data)
+        return None
+
     def _api_get(self, path):
         parts = path.strip("/").split("/")
         if parts == ["api", "examples"]:
             return self._json(200, jobs_mod.examples())
         if parts == ["api", "jobs"]:
-            return self._json(200, JOBS.list())
+            return self._json(200, JOBS.list("include_test=1" in (urlsplit(self.path).query or "")))
         if len(parts) == 3 and parts[1] == "jobs":
             job = JOBS.get(parts[2])
             return self._json(200, job) if job else self._json(404, {"error": "unknown job"})
+        if len(parts) == 5 and parts[1] == "jobs" and parts[3] == "export" and parts[4] in ("css", "report"):
+            try:
+                if parts[4] == "css":
+                    data, extra = JOBS.export_css(parts[2])
+                    return self._download(200, data, "text/css; charset=utf-8", f"colorvisionopt-{parts[2]}.css", extra)
+                body = json.dumps(JOBS.export_report(parts[2]), indent=1).encode()
+                return self._download(200, body, "application/json", f"colorvisionopt-{parts[2]}-report.json", {})
+            except jobs_mod.NotFound as exc:
+                return self._json(404, {"error": str(exc)})
+            except jobs_mod.ExportRefused as exc:
+                return self._json(409, {"error": "export refused", "outcome": "NOT_READY", "reasons": exc.reasons})
         if len(parts) == 5 and parts[1] == "jobs" and parts[3] == "files":
             data = JOBS.artifact(parts[2], parts[4])
             if data is None:
@@ -90,7 +115,7 @@ class StudioHandler(SimpleHTTPRequestHandler):
             self.end_headers()
             self.wfile.write(data)
             return None
-        return self._json(501, {"error": "Not available in this stage."})
+        return self._json(501, {"error": "Unknown endpoint."})
 
     def do_POST(self):
         path = unquote(urlsplit(self.path).path)
@@ -113,11 +138,13 @@ class StudioHandler(SimpleHTTPRequestHandler):
                 return self._json(202, {"id": JOBS.submit(body if isinstance(body, dict) else {})})
             except jobs_mod.InputError as exc:
                 return self._json(400, {"error": str(exc), "outcome": "INVALID_INPUT"})
+            except jobs_mod.NotFound as exc:
+                return self._json(404, {"error": str(exc), "outcome": "NOT_FOUND"})
             except jobs_mod.Busy as exc:
                 return self._json(409, {"error": str(exc), "outcome": "BUSY"})
         if len(parts) == 4 and parts[1] == "jobs" and parts[3] == "cancel":
             return self._json(202 if JOBS.cancel(parts[2]) else 409, {"id": parts[2]})
-        return self._json(501, {"error": "Not available in this stage (approval mutations and CSS export belong to a later stage)."})
+        return self._json(501, {"error": "Unknown endpoint. Approvals are submitted as review jobs through POST /api/jobs."})
 
     def log_message(self, fmt, *args):  # quiet, single-line logs
         print("[studio]", self.address_string(), fmt % args)

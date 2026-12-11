@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Crowded status board (controlled infeasibility fixture)</title>
+<style>
+body{margin:0;font:16px/1.4 system-ui,sans-serif;background:#f4f4f4;color:#1b1b1b}
+header{background:#222;color:#fff;padding:14px 24px}
+header h1{margin:0;font-size:24px}
+main{padding:20px 24px}
+.board{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.tile{padding:16px;border-radius:6px;font-weight:600}
+.tile-n{float:right}
+.text-bg-success{background:#707070;color:#ffffff}
+.text-bg-danger{background:#717171;color:#ffffff}
+.text-bg-warning{background:#727272;color:#ffffff}
+.text-bg-info{background:#737373;color:#ffffff}
+.text-bg-error{background:#747474;color:#ffffff}
+.text-bg-failed{background:#757575;color:#ffffff}
+.text-bg-passed{background:#767676;color:#ffffff}
+.text-bg-pending{background:#777777;color:#ffffff}
+.text-bg-blocked{background:#787878;color:#ffffff}
+.text-bg-healthy{background:#797979;color:#ffffff}
+.text-bg-degraded{background:#7a7a7a;color:#ffffff}
+.text-bg-resolved{background:#7b7b7b;color:#ffffff}
+</style></head><body>
+<header><h1>Crowded status board</h1></header>
+<main>
+  <p>Twelve status tiles whose backgrounds differ by about 0.5 &#916;E00 each. Every pair of differently labelled states is a hard separation relation under the standard floor.</p>
+  <div class="board">
+    <div class="tile text-bg-success"><span class="tile-name">Success</span> <span class="tile-n">3</span></div>
+    <div class="tile text-bg-danger"><span class="tile-name">Danger</span> <span class="tile-n">4</span></div>
+    <div class="tile text-bg-warning"><span class="tile-name">Warning</span> <span class="tile-n">5</span></div>
+    <div class="tile text-bg-info"><span class="tile-name">Info</span> <span class="tile-n">6</span></div>
+    <div class="tile text-bg-error"><span class="tile-name">Error</span> <span class="tile-n">7</span></div>
+    <div class="tile text-bg-failed"><span class="tile-name">Failed</span> <span class="tile-n">8</span></div>
+    <div class="tile text-bg-passed"><span class="tile-name">Passed</span> <span class="tile-n">9</span></div>
+    <div class="tile text-bg-pending"><span class="tile-name">Pending</span> <span class="tile-n">10</span></div>
+    <div class="tile text-bg-blocked"><span class="tile-name">Blocked</span> <span class="tile-n">11</span></div>
+    <div class="tile text-bg-healthy"><span class="tile-name">Healthy</span> <span class="tile-n">12</span></div>
+    <div class="tile text-bg-degraded"><span class="tile-name">Degraded</span> <span class="tile-n">13</span></div>
+    <div class="tile text-bg-resolved"><span class="tile-name">Resolved</span> <span class="tile-n">14</span></div>
+  </div>
+</main></body></html>

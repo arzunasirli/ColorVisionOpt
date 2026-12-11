@@ -1,8 +1,128 @@
 [
  {
+  "id": "metro-route-planner",
+  "title": "Metro route planner",
+  "note": "Nine unlabelled lines in parallel bundles; the journey is given by line colour only. Synthetic data; original design.",
+  "user_facing": true,
+  "task_groups": [
+   {
+    "name": "Route lines",
+    "property": "background-color",
+    "colors": [
+     "#2b6cb0",
+     "#2f8f8a",
+     "#3c8d2f",
+     "#7a9a2e",
+     "#8a6d3b",
+     "#a5662c",
+     "#b04a6e",
+     "#c8102e",
+     "#d88c1a"
+    ]
+   }
+  ],
+  "files": {
+   "index.html": "7a00eb65eb7ae3c314c9fcda008c622882bcb70f52a4451ea45ce7b51179eaeb"
+  }
+ },
+ {
+  "id": "financial-analytics",
+  "title": "Portfolio analytics dashboard",
+  "note": "Stacked monthly contributions and regional allocation in six series, readable only through the legend colours. Synthetic data; original design.",
+  "user_facing": true,
+  "task_groups": [
+   {
+    "name": "Asset classes",
+    "property": "background-color",
+    "colors": [
+     "#2f6db5",
+     "#3f7fbf",
+     "#4f8fa6",
+     "#b8860b",
+     "#c0703a",
+     "#d6604d"
+    ]
+   }
+  ],
+  "files": {
+   "index.html": "527bacc1535b7a71ed579caa220b03f022bed4bb614ae0f43a49f07dadd1d1ab"
+  }
+ },
+ {
+  "id": "network-monitoring",
+  "title": "Network monitoring dashboard",
+  "note": "Seventy-two device chips and an availability heatmap whose status is shown by colour only. Synthetic data; original design.",
+  "user_facing": true,
+  "task_groups": [
+   {
+    "name": "Status colours",
+    "property": "background-color",
+    "colors": [
+     "#6b9a3a",
+     "#7f8f6a",
+     "#a86a3a",
+     "#b89a2c",
+     "#c78a33"
+    ]
+   }
+  ],
+  "files": {
+   "index.html": "e8a06b7990413b18bcfaae8d585c1ee87bb46e92e08d212063c05b467ea8a2b8"
+  }
+ },
+ {
+  "id": "geographic-explorer",
+  "title": "Land use explorer",
+  "note": "Adjacent numbered parcels in seven zoning categories identified by colour. Synthetic data; original design.",
+  "user_facing": true,
+  "task_groups": [
+   {
+    "name": "Zoning categories",
+    "property": "background-color",
+    "colors": [
+     "#4a90c2",
+     "#5a9e4b",
+     "#8b6f47",
+     "#a3b44a",
+     "#c96b3c",
+     "#d9534f",
+     "#e3a33b"
+    ]
+   }
+  ],
+  "files": {
+   "index.html": "1f57814f613a407433223251497c0d3954ba8b16c0409b574c91c7e68be23811"
+  }
+ },
+ {
+  "id": "resource-scheduling",
+  "title": "Resource scheduling dashboard",
+  "note": "Dense half-day timeline whose task types are identified by colour only. Synthetic data; original design.",
+  "user_facing": true,
+  "task_groups": [
+   {
+    "name": "Task types",
+    "property": "background-color",
+    "colors": [
+     "#4c78a8",
+     "#54a24b",
+     "#5b8fb9",
+     "#88a34b",
+     "#b5746a",
+     "#e45756"
+    ]
+   }
+  ],
+  "files": {
+   "index.html": "91fda46f7f325f48e32eccc7e28a958ce5aaf6c7b378614dc411b81be01ffe81"
+  }
+ },
+ {
   "id": "operations-dashboard",
-  "title": "Operations dashboard (Bootswatch Darkly)",
+  "title": "Regression fixture: operations dashboard (Bootswatch Darkly)",
   "note": "Project-authored page with status tiles, navigation and a chart card; Bootswatch 5.3.8 Darkly theme (MIT).",
+  "user_facing": false,
+  "task_groups": [],
   "files": {
    "index.html": "71f4edc479af34a8574ca80006e9a8b978aeb47a04dacae4996af0744fd8af2c",
    "theme.css": "a8ad973473c2d1dd38be99901c46f4e7474311eaf3d6d3ed104662c331fd3c50"
@@ -10,8 +130,10 @@
  },
  {
   "id": "billing-overview",
-  "title": "Billing overview (Bootswatch Lux)",
+  "title": "Regression fixture: billing overview (Bootswatch Lux)",
   "note": "Project-authored page with status badges and icons; Bootswatch 5.3.8 Lux theme and Bootstrap Icons (MIT).",
+  "user_facing": false,
+  "task_groups": [],
   "files": {
    "bootstrap-icons.css": "3c325075337b768950583012228055ae392e384688d77ec5235e6ca88dcec6ef",
    "fonts/bootstrap-icons.woff2": "76506e128f2b47b7179f5037bd885a1674455ffeb6b5093cdb4c7eefbf436ce8",
@@ -20,9 +142,21 @@
   }
  },
  {
+  "id": "crowded-status-board",
+  "title": "Regression fixture: crowded status board (controlled infeasibility)",
+  "note": "Twelve status tiles in near-identical greys: the hard separation floor between all state pairs cannot be met with the available candidate colours.",
+  "user_facing": false,
+  "task_groups": [],
+  "files": {
+   "index.html": "72e792da6c37288c1463303a8e10b1229f129fbed327377838fbb5630d0660e0"
+  }
+ },
+ {
   "id": "incident-board",
-  "title": "Incident board (self-contained fixture)",
+  "title": "Regression fixture: incident board",
   "note": "Project-constructed fixture with inline CSS and colour-coded incident tiles.",
+  "user_facing": false,
+  "task_groups": [],
   "files": {
    "index.html": "2160a7e8257aa77312b4cfbcc3fa16c25ea4abceaf7737bcb49c3d15092a25f5"
   }

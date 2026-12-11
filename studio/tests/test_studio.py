@@ -9,6 +9,7 @@ Screenshots are written to studio/screenshots/.
 """
 
 import csv
+import os
 import hashlib
 import json
 import subprocess
@@ -21,6 +22,12 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[2]
 SHOTS = ROOT / "studio" / "screenshots"
+
+def shot(pg, **kw):
+    """Screenshots are opt-in (STUDIO_SHOTS=1); the default run captures none."""
+    if os.environ.get("STUDIO_SHOTS"):
+        pg.screenshot(**kw)
+
 PORT = 8799
 BASE = f"http://127.0.0.1:{PORT}/"
 RESULTS = []
@@ -37,7 +44,7 @@ def src_json(p):
 
 def main():
     SHOTS.mkdir(parents=True, exist_ok=True)
-    server = subprocess.Popen([sys.executable, "-B", "studio/server.py", "--port", str(PORT)], cwd=ROOT,
+    server = subprocess.Popen([sys.executable, "-B", "studio/server.py", "--port", str(PORT)], cwd=ROOT, env={**os.environ, "STUDIO_TEST_JOBS": "1"},
                               stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     try:
         for _ in range(50):
@@ -101,10 +108,14 @@ def run():
 
         # ------------------------------------------------------------------ overview
         goto("overview")
-        check("overview heading", "Certified palette optimization" in page.inner_text("h1"))
-        check("overview lists 12 ledger findings", page.locator("ol.findings li").count() == 12)
+        check("overview heading", "stay distinguishable" in page.inner_text("h1"))
+        check("overview is concise: four evidence stats, no long findings list", page.locator(".stats .stat").count() == 4 and page.locator("ol.findings li").count() == 0 and len(page.inner_text("main")) < 3500)
+        check("primary navigation has exactly four sections", page.locator("nav[aria-label=Primary] a").evaluate_all("els => els.map(e => e.firstChild.textContent.trim())") == ["Overview", "Optimization", "Comparison", "Pareto Explorer"])
+        goto("evidence?tab=findings")
+        check("research evidence keeps the 12 ledger findings", page.locator("ol.findings li").count() == 12)
+        goto("overview")
         check("sidebar marks current route", page.get_attribute('nav a[data-route="overview"]', "aria-current") == "page")
-        page.screenshot(path=SHOTS / "desktop-overview.png")
+        shot(page, path=SHOTS / "desktop-overview.png")
 
         # ------------------------------------------------------------------ visual comparison: selectors by clicking
         goto("compare")
@@ -127,7 +138,7 @@ def run():
         check("comparison metrics equal stored render records", all(e in table_text for e in exp), str([e for e in exp if e not in table_text]))
         hexes = page.locator("main table").nth(1).inner_text()
         check("optimized swatches equal stored assignment", all(h in hexes for h in r["metrics"]["assignment"].values()))
-        page.screenshot(path=SHOTS / "desktop-compare.png")
+        shot(page, path=SHOTS / "desktop-compare.png")
 
         # every theme x K x palette x vision combination loads its stored renders
         missing = []
@@ -146,10 +157,14 @@ def run():
         n_exact = len(src_json("math7/state/darkly-8.followup.json")["points"])
         n_coarse = len(src_json("math10/state/darkly-8-coarse.json")["points"])
         n_samp = len(m5["darkly-8"]["front"])
+        roles = list(m5["darkly-8"]["original"]["candidate_ids"])
+        pts = [(tuple(v), [int(x[1:]) if isinstance(x, str) else x for x in c]) for v, c in src_json("math7/state/darkly-8.followup.json")["points"]]
+        pts += [((x["F1_rank"], x["F2_encoded"], x["F3_encoded"]), [int(x["candidate_ids"][r][1:]) for r in roles]) for x in m5["darkly-8"]["front"]]
         reps = {tuple(v) for v in m5["darkly-8"]["representatives"].values()}
-        reps.add((m5["darkly-8"]["original"]["F1_rank"], m5["darkly-8"]["original"]["F2_encoded"], m5["darkly-8"]["original"]["F3_encoded"]))
-        all_vecs = {tuple(v) for v, _ in src_json("math7/state/darkly-8.followup.json")["points"]} | {(x["F1_rank"], x["F2_encoded"], x["F3_encoded"]) for x in m5["darkly-8"]["front"]}
-        n_reps = len(reps & all_vecs)
+        def assign_of(sel):
+            return [int(x[1:]) for x in rec[("darkly-8", sel)]["metrics"]["candidate_ids"].values()]
+        n_reps = sum(1 for sel in ("minimum_deviation", "maximum_separation", "minimum_power", "balanced")
+                     if any(v == tuple(m5["darkly-8"]["representatives"][sel]) and c == assign_of(sel) for v, c in pts))
         got = int(page.get_attribute("#pareto-plot", "data-points"))
         check("darkly-8 plot holds exact + coarse cover + sampled + representatives from checkpoints",
               got == n_exact + n_coarse + n_samp + n_reps, f"{got} vs {n_exact}+{n_coarse}+{n_samp}+{n_reps}")
@@ -183,7 +198,7 @@ def run():
         check("zoom in narrows and reset restores the view", (dom1["x"][1] - dom1["x"][0]) < (dom0["x"][1] - dom0["x"][0]) and dom2 == dom0)
         page.mouse.move(pt["x"], pt["y"])
         check("hover shows a tooltip", page.is_visible("#tooltip"))
-        page.screenshot(path=SHOTS / "desktop-pareto.png")
+        shot(page, path=SHOTS / "desktop-pareto.png")
 
         # non-rendered point: no fabricated render or full-render power
         other = next(v for v, _ in src_json("math7/state/darkly-8.followup.json")["points"] if tuple(v) not in reps)
@@ -204,7 +219,7 @@ def run():
         check("heuristic per-run optimal rate 47.1%", "47.1%" in txt)
         check("results render three plots", page.locator(".plot svg").count() == 3)
         check("negative findings preserved", page.locator("#negative tbody tr").count() >= 20)
-        page.screenshot(path=SHOTS / "desktop-results.png", full_page=True)
+        shot(page, path=SHOTS / "desktop-results.png", full_page=True)
         goto("certificates")
         txt = page.inner_text("main")
         m13 = src_json("math13/results/math13_results.json")
@@ -214,7 +229,7 @@ def run():
         check("certificates show complete darkly-8 set", f"{m13['darkly8']['math7_points']}" in txt and "INFEASIBLE — complete" in txt)
         check("certificates show 13 / 13 covers", f"{n_cert} / {len(cov['covers'])}" in txt and n_cert == 13)
         check("member nondominance shown separately from coverage", "not CP-SAT-checked" in txt)
-        page.screenshot(path=SHOTS / "desktop-certificates.png")
+        shot(page, path=SHOTS / "desktop-certificates.png")
 
         normal_console, normal_failed = list(console), list(failed_req)
         check("no console errors or warnings in normal use", not normal_console, str(normal_console[:3]))
@@ -246,7 +261,7 @@ def run():
             ready(mp)
             overflow = mp.evaluate("document.documentElement.scrollWidth - document.documentElement.clientWidth")
             check(f"mobile {name}: no horizontal page overflow", overflow <= 1, f"{overflow}px")
-            mp.screenshot(path=SHOTS / f"mobile-{name}.png")
+            shot(mp, path=SHOTS / f"mobile-{name}.png")
         check("no page errors on mobile", not merr, str(merr[:2]))
         browser.close()
 

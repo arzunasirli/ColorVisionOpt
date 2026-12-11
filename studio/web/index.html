@@ -3,30 +3,29 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ColorVisionOpt Studio — Research Explorer</title>
+  <title>ColorVisionOpt — Optimization Studio</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="css/studio.css">
 </head>
 <body>
   <aside class="sidebar" aria-label="Sections">
     <div class="brand">
-      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 36 36" width="36" height="36"><rect width="36" height="36" rx="10" fill="#173f3a"/><circle cx="13" cy="13" r="7" fill="#70d5bc"/><circle cx="23" cy="13" r="7" fill="#e8b66a"/><circle cx="18" cy="23" r="7" fill="#84a9df"/></svg></span>
       <div>
         <div class="brand-name">ColorVisionOpt</div>
-        <div class="brand-sub">Research Explorer</div>
+        <div class="brand-sub">Color Optimization Studio</div>
       </div>
     </div>
-    <nav>
+    <span class="nav-caption">Workspace</span><nav aria-label="Primary">
       <a href="#/overview" data-route="overview">Overview</a>
-      <a href="#/compare" data-route="compare">Visual comparison</a>
-      <a href="#/pareto" data-route="pareto">Pareto explorer</a>
-      <a href="#/results" data-route="results">Research results</a>
-      <a href="#/certificates" data-route="certificates">Certificates</a>
-      <span class="nav-group">Live engine</span>
-      <a href="#/analyze" data-route="analyze">Interface analyzer</a>
-      <a href="#/lab" data-route="lab">Optimization lab</a>
+      <a href="#/optimization" data-route="optimization">Optimization <span class="nav-tag">live</span></a>
+      <a href="#/compare" data-route="compare">Comparison <span class="nav-tag">precomputed</span></a>
+      <a href="#/pareto" data-route="pareto">Pareto Explorer <span class="nav-tag">precomputed</span></a>
     </nav>
-    <p class="sidebar-note">Research pages show precomputed results from accepted artifacts. Live-engine pages run the accepted pipeline locally, one job at a time.</p>
+    <div class="sidebar-foot"><span class="nav-caption">Resources</span>
+      <a class="evidence-link" href="#/evidence" data-route="evidence">Research evidence</a>
+      <p class="sidebar-note">Live optimization runs locally. Research views use stored evidence.</p>
+    </div>
   </aside>
   <main id="view" tabindex="-1" aria-live="polite"></main>
   <div id="tooltip" class="tooltip" role="status" hidden></div>

@@ -16,7 +16,7 @@ export default async function compare(host, params) {
   const set = (patch) => go("compare", { ...state, ...patch });
 
   if (!inst || !OPT.includes(sel) || !VIS.includes(vision)) {
-    host.innerHTML = `<header class="page"><h1>Visual comparison</h1></header>${errorBox(`No stored palette for theme "${theme}", K = ${k}, palette "${sel}", view "${vision}".`)}
+    host.innerHTML = `<header class="page"><h1>Comparison</h1></header>${errorBox(`No stored palette for theme "${theme}", K = ${k}, palette "${sel}", view "${vision}".`)}
       <p><a href="#/compare">Show the default comparison</a></p>`;
     return;
   }
@@ -47,9 +47,9 @@ export default async function compare(host, params) {
 
   host.innerHTML = `
   <header class="page">
-    <h1>Visual comparison ${precomputed("Precomputed renders")}</h1>
+    <h1>Comparison ${precomputed("Precomputed renders")}</h1>
     <p class="lede">Stored 960 × 540 renders of each dashboard with its original and optimized palettes, under normal vision and three simulated
-      color-vision deficiencies. Nothing here is re-rendered or re-optimized.</p>
+      color-vision deficiencies. Nothing here is re-rendered or re-optimized; to compare your own interface, use <a href="#/optimization">Optimization</a>.</p>
   </header>
   <div class="controls">
     <div class="control"><span>Theme</span>${seg("theme", Object.entries(THEMES).map(([v, l]) => ({ value: v, label: l })), theme)}</div>
@@ -76,7 +76,7 @@ export default async function compare(host, params) {
     { label: "Changed", render: (i) => (o.assignment[i] !== s.assignment[i] ? '<span class="changed">changed</span>' : '<span class="muted">kept</span>') },
   ], inst.roles.map((_, i) => i))}
 
-  <h2>All representative palettes, ${esc(THEMES[theme])} K = ${esc(k)}</h2>
+  <details open><summary>All representative palettes, ${esc(THEMES[theme])} K = ${esc(k)}</summary>
   ${table([
     { label: "Palette", render: (n) => (n === "original" ? esc(SEL_LABEL[n]) : `<a href="#/compare?${new URLSearchParams({ ...state, palette: n })}">${esc(SEL_LABEL[n])}</a>`) },
     { label: "Colors", render: (n) => `<span class="palette-strip">${inst.selections[n].assignment.map((h, i) => sw(h, `${inst.roles[i]} ${h}`)).join("")}</span>` },
@@ -85,7 +85,7 @@ export default async function compare(host, params) {
     { label: "Full-render power (µW/px)", num: true, render: (n) => fmt(inst.selections[n].power_full_uW, 4) },
     { label: "Change", num: true, render: (n) => pct(inst.selections[n].power_change_pct, 1) },
     { label: "Contrast fails", num: true, render: (n) => int(inst.selections[n].wcag_failures) },
-  ], ["original", ...OPT])}
+  ], ["original", ...OPT])}</details>
 
   <details><summary>Annotated contrast contexts (${esc(SEL_LABEL[sel])})</summary>
   ${table([

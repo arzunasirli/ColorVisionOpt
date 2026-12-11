@@ -67,10 +67,10 @@ export function seg(name, options, value, ariaLabel) {
 }
 
 // Table. cols: [{key, label, num, render(row)}]
-export function table(cols, rows, cls = "") {
+export function table(cols, rows, cls = "", rowAttrs = null) {
   const head = cols.map((c) => `<th${c.num ? ' class="num"' : ""} scope="col">${c.label}</th>`).join("");
   const body = rows
-    .map((r) => `<tr>${cols.map((c) => `<td${c.num ? ' class="num"' : ""}>${c.render ? c.render(r) : esc(r[c.key])}</td>`).join("")}</tr>`)
+    .map((r) => `<tr${rowAttrs ? ` ${rowAttrs(r)}` : ""}>${cols.map((c) => `<td${c.num ? ' class="num"' : ""}>${c.render ? c.render(r) : esc(r[c.key])}</td>`).join("")}</tr>`)
     .join("");
   return `<div class="table-wrap ${cls}"><table><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table></div>`;
 }

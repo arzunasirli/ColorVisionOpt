@@ -1,21 +1,27 @@
-// Hash router. Each view is an async function (host, params) that renders from precomputed data.
+// Hash router. Each render gets its own detached container, so a view that finishes late (after the user navigated on)
+// can only write into a container that is no longer attached, never into the active view.
 import { errorBox, tooltip } from "./util.js";
 import overview from "./views/overview.js";
+import optimization from "./views/optimization.js";
 import compare from "./views/compare.js";
 import pareto from "./views/pareto.js";
-import results from "./views/results.js";
-import certificates from "./views/certificates.js";
-import analyze from "./views/analyze.js";
-import lab from "./views/lab.js";
+import evidence from "./views/evidence.js";
 
-const ROUTES = { overview, compare, pareto, results, certificates, analyze, lab };
-const TITLES = { overview: "Overview", compare: "Visual comparison", pareto: "Pareto explorer", results: "Research results", certificates: "Certificates", analyze: "Interface analyzer", lab: "Optimization lab" };
+const ROUTES = { overview, optimization, compare, pareto, evidence };
+const TITLES = { overview: "Overview", optimization: "Optimization", compare: "Comparison", pareto: "Pareto Explorer", evidence: "Research evidence" };
+const ALIASES = { lab: "optimization", analyze: "optimization", results: "evidence", certificates: "evidence" };
 const view = document.getElementById("view");
 
 function parse() {
-  const h = location.hash.replace(/^#\/?/, "");
-  const [name, q] = h.split("?");
-  return { name: ROUTES[name] ? name : "overview", params: new URLSearchParams(q || "") };
+  const [raw, q] = location.hash.replace(/^#\/?/, "").split("?");
+  const params = new URLSearchParams(q || "");
+  let name = raw;
+  if (ALIASES[raw]) {
+    if (raw === "results" || raw === "certificates") params.set("tab", raw);
+    name = ALIASES[raw];
+    history.replaceState(null, "", `#/${name}?${params}`);   // canonical address; no extra render
+  }
+  return { name: ROUTES[name] ? name : "optimization", params };   // Optimization is the landing page
 }
 
 export function go(name, params = {}) {
@@ -29,18 +35,21 @@ let token = 0;
 async function render() {
   const { name, params } = parse();
   const mine = ++token;
-  document.querySelectorAll("nav a").forEach((a) => (a.dataset.route === name ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
+  const isCurrent = () => mine === token;
+  document.querySelectorAll("nav a, .evidence-link").forEach((a) => (a.dataset.route === name ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
   document.title = `${TITLES[name]} — ColorVisionOpt Studio`;
-  view.removeAttribute("data-ready");
   tooltip.hide();
-  view.innerHTML = '<p class="muted">Loading precomputed data…</p>';
+  view.removeAttribute("data-ready");
+  const holder = document.createElement("div");
+  holder.className = "view-holder";
+  holder.innerHTML = '<p class="muted">Loading…</p>';
+  view.replaceChildren(holder);
   try {
-    await ROUTES[name](view, params, { isCurrent: () => mine === token });
+    await ROUTES[name](holder, params, { isCurrent });
   } catch (e) {
-    if (mine === token) view.innerHTML = errorBox(e.message);
+    if (isCurrent()) holder.innerHTML = errorBox(e.message);
   }
-  // render-complete marker for automation; the hash identifies which state was rendered
-  if (mine === token) view.dataset.ready = location.hash;
+  if (isCurrent()) view.dataset.ready = location.hash;   // render-complete marker for automation
 }
 
 window.addEventListener("hashchange", render);

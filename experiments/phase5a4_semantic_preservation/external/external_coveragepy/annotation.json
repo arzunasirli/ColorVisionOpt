@@ -1,0 +1,25 @@
+{
+ "note": "Hand-authored after the Phase 5A4 freeze from a load-only view of the page; never read by the algorithm. Page: coverage.py 7.11 HTML report bundled in colour-science (colour/htmlcov), largest per-file page.",
+ "roles": {
+  "canvas": ["body", "background-color"],
+  "header_surface": ["header", "background-color"],
+  "run_button": ["button.button_toggle_run", "background-color"],
+  "mis_button": ["button.button_toggle_mis", "background-color"],
+  "exc_button": ["button.button_toggle_exc", "background-color"],
+  "missed_line": ["p.mis:not(.mis2) .t", "background-color"],
+  "line_number": [".n a", "color"]
+ },
+ "contexts": [
+  {"id": "title", "selector": "header h1", "foreground": "#000000", "background": "header_surface", "minimum_ratio": 4.5},
+  {"id": "run-button", "selector": "button.button_toggle_run", "foreground": "#000000", "background": "run_button", "minimum_ratio": 4.5},
+  {"id": "mis-button", "selector": "button.button_toggle_mis", "foreground": "#000000", "background": "mis_button", "minimum_ratio": 4.5},
+  {"id": "exc-button", "selector": "button.button_toggle_exc", "foreground": "#000000", "background": "exc_button", "minimum_ratio": 4.5},
+  {"id": "nav-links", "selector": "header a.nav", "foreground": "#666666", "background": "header_surface", "minimum_ratio": 4.5},
+  {"id": "header-meta", "selector": "header p.text", "foreground": "#666666", "background": "header_surface", "minimum_ratio": 4.5},
+  {"id": "line-numbers", "selector": ".n a", "foreground": "line_number", "background": "canvas", "minimum_ratio": 4.5},
+  {"id": "missed-line-text", "selector": "p.mis .t", "foreground": "#000000", "background": "missed_line", "minimum_ratio": 4.5},
+  {"id": "footer", "selector": "footer p", "foreground": "#666666", "background": "canvas", "minimum_ratio": 4.5}
+ ],
+ "edges": [["run_button", "mis_button", true], ["run_button", "exc_button", true], ["mis_button", "exc_button", true],
+           ["missed_line", "canvas", false], ["header_surface", "canvas", false]]
+}

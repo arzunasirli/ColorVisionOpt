@@ -1,0 +1,2866 @@
+{
+  "nodes": {
+    "r000": {
+      "id": "r000",
+      "kind": "surface",
+      "subtype": "body",
+      "property": "background-color",
+      "hex": "#ffffff",
+      "opacity": 1.0,
+      "family": [],
+      "component_context": [
+        "html",
+        []
+      ],
+      "confidence": "computed",
+      "editable": true,
+      "flags": [],
+      "occurrences": [
+        {
+          "path": "body",
+          "box": [
+            0,
+            0,
+            1280,
+            1404.5
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              "body",
+              "var(--bs-body-bg)"
+            ]
+          ]
+        }
+      ],
+      "selector": "body",
+      "rgba_candidate": false
+    },
+    "r001": {
+      "id": "r001",
+      "kind": "surface",
+      "subtype": "nav",
+      "property": "background-color",
+      "hex": "#f8f9fa",
+      "opacity": 1.0,
+      "family": [
+        "bg-light",
+        "navbar",
+        "navbar-expand-lg",
+        "navbar-light"
+      ],
+      "component_context": [
+        "body",
+        []
+      ],
+      "confidence": "computed",
+      "editable": true,
+      "flags": [],
+      "occurrences": [
+        {
+          "path": "body > :nth-child(1)",
+          "box": [
+            0,
+            0,
+            1280,
+            56
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".bg-light",
+              "rgba(var(--bs-light-rgb), var(--bs-bg-opacity))"
+            ]
+          ]
+        }
+      ],
+      "selector": "body > :nth-child(1)",
+      "rgba_candidate": false
+    },
+    "r002": {
+      "id": "r002",
+      "kind": "control",
+      "subtype": "a",
+      "property": "color",
+      "hex": "#000000",
+      "opacity": 0.9,
+      "family": [
+        "navbar-brand"
+      ],
+      "component_context": [
+        "div",
+        [
+          "container",
+          "px-4",
+          "px-lg-5"
+        ]
+      ],
+      "confidence": "fixed",
+      "editable": false,
+      "flags": [
+        "translucent or unsupported color"
+      ],
+      "occurrences": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+          "box": [
+            118,
+            8,
+            133.13,
+            40
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".navbar-brand",
+              "var(--bs-navbar-brand-color)"
+            ],
+            [
+              "a",
+              "var(--bs-link-color)"
+            ]
+          ]
+        }
+      ],
+      "selector": "body > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+      "rgba_candidate": true
+    },
+    "r003": {
+      "id": "r003",
+      "kind": "control",
+      "subtype": "a",
+      "property": "color",
+      "hex": "#000000",
+      "opacity": 0.9,
+      "family": [
+        "active",
+        "nav-link"
+      ],
+      "component_context": [
+        "li",
+        [
+          "nav-item"
+        ]
+      ],
+      "confidence": "fixed",
+      "editable": false,
+      "flags": [
+        "translucent or unsupported color"
+      ],
+      "occurrences": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+          "box": [
+            291.13,
+            8,
+            59.14,
+            40
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".navbar-nav .show > .nav-link, .navbar-nav .nav-link.active",
+              "var(--bs-navbar-active-color)"
+            ],
+            [
+              ".nav-link",
+              "var(--bs-nav-link-color)"
+            ],
+            [
+              "a",
+              "var(--bs-link-color)"
+            ]
+          ]
+        }
+      ],
+      "selector": "body > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+      "rgba_candidate": true
+    },
+    "r004": {
+      "id": "r004",
+      "kind": "control",
+      "subtype": "a",
+      "property": "color",
+      "hex": "#000000",
+      "opacity": 0.55,
+      "family": [
+        "nav-link"
+      ],
+      "component_context": [
+        "li",
+        [
+          "nav-item"
+        ]
+      ],
+      "confidence": "fixed",
+      "editable": false,
+      "flags": [
+        "translucent or unsupported color"
+      ],
+      "occurrences": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+          "box": [
+            350.27,
+            8,
+            59.66,
+            40
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".nav-link",
+              "var(--bs-nav-link-color)"
+            ],
+            [
+              "a",
+              "var(--bs-link-color)"
+            ]
+          ]
+        }
+      ],
+      "selector": "body > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+      "rgba_candidate": true
+    },
+    "r005": {
+      "id": "r005",
+      "kind": "control",
+      "subtype": "button",
+      "property": "color",
+      "hex": "#000000",
+      "opacity": 0.55,
+      "family": [
+        "dropdown-toggle",
+        "nav-link"
+      ],
+      "component_context": [
+        "li",
+        [
+          "nav-item",
+          "dropdown"
+        ]
+      ],
+      "confidence": "fixed",
+      "editable": false,
+      "flags": [
+        "translucent or unsupported color"
+      ],
+      "occurrences": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(3) > :nth-child(1)",
+          "box": [
+            409.92,
+            8,
+            65.66,
+            40
+          ],
+          "aria_role": "button",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".nav-link",
+              "var(--bs-nav-link-color)"
+            ],
+            [
+              "a",
+              "var(--bs-link-color)"
+            ]
+          ]
+        }
+      ],
+      "selector": "body > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(3) > :nth-child(1)",
+      "rgba_candidate": true
+    },
+    "r006": {
+      "id": "r006",
+      "kind": "control",
+      "subtype": "button",
+      "property": "color",
+      "hex": "#212529",
+      "opacity": 1.0,
+      "family": [
+        "btn",
+        "btn-outline-dark"
+      ],
+      "component_context": [
+        "form",
+        [
+          "d-flex"
+        ]
+      ],
+      "confidence": "computed",
+      "editable": true,
+      "flags": [],
+      "occurrences": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1)",
+          "box": [
+            1048.72,
+            8.91,
+            113.28,
+            38.19
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".btn",
+              "var(--bs-btn-color)"
+            ]
+          ]
+        }
+      ],
+      "selector": "body > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1)",
+      "rgba_candidate": false
+    },
+    "r007": {
+      "id": "r007",
+      "kind": "surface",
+      "subtype": "span",
+      "property": "background-color",
+      "hex": "#212529",
+      "opacity": 1.0,
+      "family": [
+        "badge",
+        "bg-dark",
+        "ms-1",
+        "rounded-pill",
+        "text-white"
+      ],
+      "component_context": [
+        "button",
+        [
+          "btn",
+          "btn-outline-dark"
+        ]
+      ],
+      "confidence": "computed",
+      "editable": true,
+      "flags": [],
+      "occurrences": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(2)",
+          "box": [
+            1125.19,
+            18.72,
+            23.81,
+            20.38
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".bg-dark",
+              "rgba(var(--bs-dark-rgb), var(--bs-bg-opacity))"
+            ]
+          ]
+        }
+      ],
+      "selector": "body > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(2)",
+      "rgba_candidate": false
+    },
+    "r008": {
+      "id": "r008",
+      "kind": "text",
+      "subtype": "span",
+      "property": "color",
+      "hex": "#ffffff",
+      "opacity": 1.0,
+      "family": [
+        "badge",
+        "bg-dark",
+        "ms-1",
+        "rounded-pill",
+        "text-white"
+      ],
+      "component_context": [
+        "button",
+        [
+          "btn",
+          "btn-outline-dark"
+        ]
+      ],
+      "confidence": "computed",
+      "editable": true,
+      "flags": [],
+      "occurrences": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(2)",
+          "box": [
+            1125.19,
+            18.72,
+            23.81,
+            20.38
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".text-white",
+              "rgba(var(--bs-white-rgb), var(--bs-text-opacity))"
+            ],
+            [
+              ".badge",
+              "var(--bs-badge-color)"
+            ]
+          ]
+        }
+      ],
+      "selector": "body > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(2)",
+      "rgba_candidate": false
+    },
+    "r009": {
+      "id": "r009",
+      "kind": "surface",
+      "subtype": "header",
+      "property": "background-color",
+      "hex": "#212529",
+      "opacity": 1.0,
+      "family": [
+        "bg-dark",
+        "py-5"
+      ],
+      "component_context": [
+        "body",
+        []
+      ],
+      "confidence": "computed",
+      "editable": true,
+      "flags": [],
+      "occurrences": [
+        {
+          "path": "body > :nth-child(2)",
+          "box": [
+            0,
+            56,
+            1280,
+            297.19
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".bg-dark",
+              "rgba(var(--bs-dark-rgb), var(--bs-bg-opacity))"
+            ]
+          ]
+        }
+      ],
+      "selector": "body > :nth-child(2)",
+      "rgba_candidate": false
+    },
+    "r010": {
+      "id": "r010",
+      "kind": "text",
+      "subtype": "h1",
+      "property": "color",
+      "hex": "#ffffff",
+      "opacity": 1.0,
+      "family": [
+        "display-4",
+        "fw-bolder"
+      ],
+      "component_context": [
+        "div",
+        [
+          "text-center",
+          "text-white"
+        ]
+      ],
+      "confidence": "computed",
+      "editable": true,
+      "flags": [],
+      "occurrences": [
+        {
+          "path": "body > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+          "box": [
+            118,
+            152,
+            1044,
+            67.19
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": []
+        }
+      ],
+      "selector": "body > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+      "rgba_candidate": false
+    },
+    "r011": {
+      "id": "r011",
+      "kind": "text",
+      "subtype": "p",
+      "property": "color",
+      "hex": "#ffffff",
+      "opacity": 0.5,
+      "family": [
+        "fw-normal",
+        "lead",
+        "mb-0",
+        "text-white-50"
+      ],
+      "component_context": [
+        "div",
+        [
+          "text-center",
+          "text-white"
+        ]
+      ],
+      "confidence": "fixed",
+      "editable": false,
+      "flags": [
+        "translucent or unsupported color"
+      ],
+      "occurrences": [
+        {
+          "path": "body > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(2)",
+          "box": [
+            118,
+            227.19,
+            1044,
+            30
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".text-white-50",
+              "rgba(255, 255, 255, 0.5)"
+            ]
+          ]
+        }
+      ],
+      "selector": "body > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(2)",
+      "rgba_candidate": true
+    },
+    "r012": {
+      "id": "r012",
+      "kind": "surface",
+      "subtype": "div",
+      "property": "background-color",
+      "hex": "#ffffff",
+      "opacity": 1.0,
+      "family": [
+        "card",
+        "h-100"
+      ],
+      "component_context": [
+        "div",
+        [
+          "col",
+          "mb-5"
+        ]
+      ],
+      "confidence": "computed",
+      "editable": true,
+      "flags": [],
+      "occurrences": [
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+          "box": [
+            118,
+            449.19,
+            225,
+            345.66
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".card",
+              "var(--bs-card-bg)"
+            ]
+          ]
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+          "box": [
+            391,
+            449.19,
+            225,
+            345.66
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".card",
+              "var(--bs-card-bg)"
+            ]
+          ]
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1)",
+          "box": [
+            664,
+            449.19,
+            225,
+            345.66
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".card",
+              "var(--bs-card-bg)"
+            ]
+          ]
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1)",
+          "box": [
+            937,
+            449.19,
+            225,
+            345.66
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".card",
+              "var(--bs-card-bg)"
+            ]
+          ]
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(5) > :nth-child(1)",
+          "box": [
+            118,
+            842.84,
+            225,
+            345.66
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".card",
+              "var(--bs-card-bg)"
+            ]
+          ]
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(6) > :nth-child(1)",
+          "box": [
+            391,
+            842.84,
+            225,
+            345.66
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".card",
+              "var(--bs-card-bg)"
+            ]
+          ]
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1)",
+          "box": [
+            664,
+            842.84,
+            225,
+            345.66
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".card",
+              "var(--bs-card-bg)"
+            ]
+          ]
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(8) > :nth-child(1)",
+          "box": [
+            937,
+            842.84,
+            225,
+            345.66
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".card",
+              "var(--bs-card-bg)"
+            ]
+          ]
+        }
+      ],
+      "selector": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(5) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(6) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(8) > :nth-child(1)",
+      "rgba_candidate": false
+    },
+    "r013": {
+      "id": "r013",
+      "kind": "text",
+      "subtype": "div",
+      "property": "color",
+      "hex": "#212529",
+      "opacity": 1.0,
+      "family": [
+        "text-center"
+      ],
+      "component_context": [
+        "div",
+        [
+          "card-body",
+          "p-4"
+        ]
+      ],
+      "confidence": "computed",
+      "editable": true,
+      "flags": [],
+      "occurrences": [
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+          "box": [
+            143,
+            622.84,
+            175,
+            56
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": []
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1)",
+          "box": [
+            416,
+            622.84,
+            175,
+            85
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": []
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(3) > :nth-child(1)",
+          "box": [
+            689,
+            622.84,
+            175,
+            56
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": []
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+          "box": [
+            962,
+            622.84,
+            175,
+            85
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": []
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(5) > :nth-child(1) > :nth-child(3) > :nth-child(1)",
+          "box": [
+            143,
+            1016.5,
+            175,
+            56
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": []
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(6) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+          "box": [
+            416,
+            1016.5,
+            175,
+            56
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": []
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(1)",
+          "box": [
+            689,
+            1016.5,
+            175,
+            85
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": []
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(8) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+          "box": [
+            962,
+            1016.5,
+            175,
+            85
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": []
+        }
+      ],
+      "selector": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(3) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(2) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(5) > :nth-child(1) > :nth-child(3) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(6) > :nth-child(1) > :nth-child(2) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(8) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+      "rgba_candidate": false
+    },
+    "r014": {
+      "id": "r014",
+      "kind": "text",
+      "subtype": "h5",
+      "property": "color",
+      "hex": "#212529",
+      "opacity": 1.0,
+      "family": [
+        "fw-bolder"
+      ],
+      "component_context": [
+        "div",
+        [
+          "text-center"
+        ]
+      ],
+      "confidence": "computed",
+      "editable": true,
+      "flags": [],
+      "occurrences": [
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+          "box": [
+            143,
+            622.84,
+            175,
+            24
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": []
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+          "box": [
+            416,
+            622.84,
+            175,
+            24
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": []
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+          "box": [
+            689,
+            622.84,
+            175,
+            24
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": []
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+          "box": [
+            962,
+            622.84,
+            175,
+            24
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": []
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(5) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+          "box": [
+            143,
+            1016.5,
+            175,
+            24
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": []
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(6) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+          "box": [
+            416,
+            1016.5,
+            175,
+            24
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": []
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+          "box": [
+            689,
+            1016.5,
+            175,
+            24
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": []
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(8) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+          "box": [
+            962,
+            1016.5,
+            175,
+            24
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": []
+        }
+      ],
+      "selector": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(5) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(6) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(8) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+      "rgba_candidate": false
+    },
+    "r015": {
+      "id": "r015",
+      "kind": "control",
+      "subtype": "a",
+      "property": "color",
+      "hex": "#212529",
+      "opacity": 1.0,
+      "family": [
+        "btn",
+        "btn-outline-dark",
+        "mt-auto"
+      ],
+      "component_context": [
+        "div",
+        [
+          "text-center"
+        ]
+      ],
+      "confidence": "computed",
+      "editable": true,
+      "flags": [],
+      "occurrences": [
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+          "box": [
+            170.91,
+            731.84,
+            119.17,
+            38
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".btn",
+              "var(--bs-btn-color)"
+            ],
+            [
+              "a",
+              "var(--bs-link-color)"
+            ]
+          ]
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1)",
+          "box": [
+            450.23,
+            731.84,
+            106.53,
+            38
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".btn",
+              "var(--bs-btn-color)"
+            ],
+            [
+              "a",
+              "var(--bs-link-color)"
+            ]
+          ]
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1)",
+          "box": [
+            723.23,
+            731.84,
+            106.53,
+            38
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".btn",
+              "var(--bs-btn-color)"
+            ],
+            [
+              "a",
+              "var(--bs-link-color)"
+            ]
+          ]
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+          "box": [
+            996.23,
+            731.84,
+            106.53,
+            38
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".btn",
+              "var(--bs-btn-color)"
+            ],
+            [
+              "a",
+              "var(--bs-link-color)"
+            ]
+          ]
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(5) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1)",
+          "box": [
+            177.23,
+            1125.5,
+            106.53,
+            38
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".btn",
+              "var(--bs-btn-color)"
+            ],
+            [
+              "a",
+              "var(--bs-link-color)"
+            ]
+          ]
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(6) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+          "box": [
+            443.91,
+            1125.5,
+            119.17,
+            38
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".btn",
+              "var(--bs-btn-color)"
+            ],
+            [
+              "a",
+              "var(--bs-link-color)"
+            ]
+          ]
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1)",
+          "box": [
+            723.23,
+            1125.5,
+            106.53,
+            38
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".btn",
+              "var(--bs-btn-color)"
+            ],
+            [
+              "a",
+              "var(--bs-link-color)"
+            ]
+          ]
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(8) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+          "box": [
+            996.23,
+            1125.5,
+            106.53,
+            38
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".btn",
+              "var(--bs-btn-color)"
+            ],
+            [
+              "a",
+              "var(--bs-link-color)"
+            ]
+          ]
+        }
+      ],
+      "selector": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(5) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(6) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(8) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+      "rgba_candidate": false
+    },
+    "r016": {
+      "id": "r016",
+      "kind": "surface",
+      "subtype": "div",
+      "property": "background-color",
+      "hex": "#212529",
+      "opacity": 1.0,
+      "family": [
+        "badge",
+        "bg-dark",
+        "position-absolute",
+        "text-white"
+      ],
+      "component_context": [
+        "div",
+        [
+          "card",
+          "h-100"
+        ]
+      ],
+      "confidence": "computed",
+      "editable": true,
+      "flags": [],
+      "occurrences": [
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+          "box": [
+            565.55,
+            458.19,
+            41.45,
+            20.38
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".bg-dark",
+              "rgba(var(--bs-dark-rgb), var(--bs-bg-opacity))"
+            ]
+          ]
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+          "box": [
+            838.55,
+            458.19,
+            41.45,
+            20.38
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".bg-dark",
+              "rgba(var(--bs-dark-rgb), var(--bs-bg-opacity))"
+            ]
+          ]
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(5) > :nth-child(1) > :nth-child(1)",
+          "box": [
+            292.55,
+            851.84,
+            41.45,
+            20.38
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".bg-dark",
+              "rgba(var(--bs-dark-rgb), var(--bs-bg-opacity))"
+            ]
+          ]
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(1)",
+          "box": [
+            838.55,
+            851.84,
+            41.45,
+            20.38
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".bg-dark",
+              "rgba(var(--bs-dark-rgb), var(--bs-bg-opacity))"
+            ]
+          ]
+        }
+      ],
+      "selector": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(5) > :nth-child(1) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(1)",
+      "rgba_candidate": false
+    },
+    "r017": {
+      "id": "r017",
+      "kind": "text",
+      "subtype": "div",
+      "property": "color",
+      "hex": "#ffffff",
+      "opacity": 1.0,
+      "family": [
+        "badge",
+        "bg-dark",
+        "position-absolute",
+        "text-white"
+      ],
+      "component_context": [
+        "div",
+        [
+          "card",
+          "h-100"
+        ]
+      ],
+      "confidence": "computed",
+      "editable": true,
+      "flags": [],
+      "occurrences": [
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+          "box": [
+            565.55,
+            458.19,
+            41.45,
+            20.38
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".text-white",
+              "rgba(var(--bs-white-rgb), var(--bs-text-opacity))"
+            ],
+            [
+              ".badge",
+              "var(--bs-badge-color)"
+            ]
+          ]
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+          "box": [
+            838.55,
+            458.19,
+            41.45,
+            20.38
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".text-white",
+              "rgba(var(--bs-white-rgb), var(--bs-text-opacity))"
+            ],
+            [
+              ".badge",
+              "var(--bs-badge-color)"
+            ]
+          ]
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(5) > :nth-child(1) > :nth-child(1)",
+          "box": [
+            292.55,
+            851.84,
+            41.45,
+            20.38
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".text-white",
+              "rgba(var(--bs-white-rgb), var(--bs-text-opacity))"
+            ],
+            [
+              ".badge",
+              "var(--bs-badge-color)"
+            ]
+          ]
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(1)",
+          "box": [
+            838.55,
+            851.84,
+            41.45,
+            20.38
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".text-white",
+              "rgba(var(--bs-white-rgb), var(--bs-text-opacity))"
+            ],
+            [
+              ".badge",
+              "var(--bs-badge-color)"
+            ]
+          ]
+        }
+      ],
+      "selector": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(5) > :nth-child(1) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(1)",
+      "rgba_candidate": false
+    },
+    "r018": {
+      "id": "r018",
+      "kind": "text",
+      "subtype": "span",
+      "property": "color",
+      "hex": "#6c757d",
+      "opacity": 1.0,
+      "family": [
+        "text-decoration-line-through",
+        "text-muted"
+      ],
+      "component_context": [
+        "div",
+        [
+          "text-center"
+        ]
+      ],
+      "confidence": "computed",
+      "editable": true,
+      "flags": [],
+      "occurrences": [
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(3)",
+          "box": [
+            450.81,
+            686.84,
+            51.59,
+            18
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".text-muted",
+              "rgb(108, 117, 125)"
+            ]
+          ]
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2)",
+          "box": [
+            722.75,
+            657.84,
+            51.83,
+            18
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".text-muted",
+              "rgb(108, 117, 125)"
+            ]
+          ]
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(5) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2)",
+          "box": [
+            176.75,
+            1051.5,
+            51.83,
+            18
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".text-muted",
+              "rgb(108, 117, 125)"
+            ]
+          ]
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(3)",
+          "box": [
+            723.81,
+            1080.5,
+            51.59,
+            18
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".text-muted",
+              "rgb(108, 117, 125)"
+            ]
+          ]
+        }
+      ],
+      "selector": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(3), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(5) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(3)",
+      "rgba_candidate": false
+    },
+    "r019": {
+      "id": "r019",
+      "kind": "surface",
+      "subtype": "footer",
+      "property": "background-color",
+      "hex": "#212529",
+      "opacity": 1.0,
+      "family": [
+        "bg-dark",
+        "py-5"
+      ],
+      "component_context": [
+        "body",
+        []
+      ],
+      "confidence": "computed",
+      "editable": true,
+      "flags": [],
+      "occurrences": [
+        {
+          "path": "body > :nth-child(4)",
+          "box": [
+            0,
+            1284.5,
+            1280,
+            120
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".bg-dark",
+              "rgba(var(--bs-dark-rgb), var(--bs-bg-opacity))"
+            ]
+          ]
+        }
+      ],
+      "selector": "body > :nth-child(4)",
+      "rgba_candidate": false
+    },
+    "r020": {
+      "id": "r020",
+      "kind": "text",
+      "subtype": "p",
+      "property": "color",
+      "hex": "#ffffff",
+      "opacity": 1.0,
+      "family": [
+        "m-0",
+        "text-center",
+        "text-white"
+      ],
+      "component_context": [
+        "div",
+        [
+          "container"
+        ]
+      ],
+      "confidence": "computed",
+      "editable": true,
+      "flags": [],
+      "occurrences": [
+        {
+          "path": "body > :nth-child(4) > :nth-child(1) > :nth-child(1)",
+          "box": [
+            82,
+            1332.5,
+            1116,
+            24
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": [
+            [
+              ".text-white",
+              "rgba(var(--bs-white-rgb), var(--bs-text-opacity))"
+            ]
+          ]
+        }
+      ],
+      "selector": "body > :nth-child(4) > :nth-child(1) > :nth-child(1)",
+      "rgba_candidate": false
+    },
+    "g000": {
+      "id": "g000",
+      "kind": "text",
+      "subtype": "glyph",
+      "property": "color",
+      "hex": "#212529",
+      "opacity": 1.0,
+      "family": [],
+      "component_context": [
+        "glyph",
+        [
+          "bi-cart-fill",
+          "me-1"
+        ]
+      ],
+      "confidence": "computed",
+      "editable": true,
+      "flags": [],
+      "occurrences": [
+        {
+          "path": "body > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+          "box": [
+            1061.72,
+            18.91,
+            16,
+            18
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": []
+        }
+      ],
+      "origin": "phase5a3-verification",
+      "rgba_candidate": false,
+      "selector": "body > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(1)"
+    },
+    "g001": {
+      "id": "g001",
+      "kind": "text",
+      "subtype": "glyph",
+      "property": "color",
+      "hex": "#ffc107",
+      "opacity": 1.0,
+      "family": [],
+      "component_context": [
+        "glyph",
+        [
+          "bi-star-fill"
+        ]
+      ],
+      "confidence": "computed",
+      "editable": true,
+      "flags": [],
+      "occurrences": [
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+          "box": [
+            468.5,
+            654.84,
+            14,
+            21
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": []
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+          "box": [
+            482.5,
+            654.84,
+            14,
+            21
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": []
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(3)",
+          "box": [
+            496.5,
+            654.84,
+            14,
+            21
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": []
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(4)",
+          "box": [
+            510.5,
+            654.84,
+            14,
+            21
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": []
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(5)",
+          "box": [
+            524.5,
+            654.84,
+            14,
+            21
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": []
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+          "box": [
+            1014.5,
+            654.84,
+            14,
+            21
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": []
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+          "box": [
+            1028.5,
+            654.84,
+            14,
+            21
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": []
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(3)",
+          "box": [
+            1042.5,
+            654.84,
+            14,
+            21
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": []
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(4)",
+          "box": [
+            1056.5,
+            654.84,
+            14,
+            21
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": []
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(5)",
+          "box": [
+            1070.5,
+            654.84,
+            14,
+            21
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": []
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+          "box": [
+            741.5,
+            603.5,
+            14,
+            21
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": []
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+          "box": [
+            755.5,
+            603.5,
+            14,
+            21
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": []
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(3)",
+          "box": [
+            769.5,
+            603.5,
+            14,
+            21
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": []
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(4)",
+          "box": [
+            783.5,
+            603.5,
+            14,
+            21
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": []
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(5)",
+          "box": [
+            797.5,
+            603.5,
+            14,
+            21
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": []
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(8) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+          "box": [
+            1014.5,
+            603.5,
+            14,
+            21
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": []
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(8) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(2)",
+          "box": [
+            1028.5,
+            603.5,
+            14,
+            21
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": []
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(8) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(3)",
+          "box": [
+            1042.5,
+            603.5,
+            14,
+            21
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": []
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(8) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(4)",
+          "box": [
+            1056.5,
+            603.5,
+            14,
+            21
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": []
+        },
+        {
+          "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(8) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(5)",
+          "box": [
+            1070.5,
+            603.5,
+            14,
+            21
+          ],
+          "aria_role": "",
+          "aria_label": "",
+          "declaration_hints": []
+        }
+      ],
+      "origin": "phase5a3-verification",
+      "rgba_candidate": false,
+      "selector": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(2), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(3), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(4), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(5), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(2), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(3), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(4), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(5), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(2), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(3), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(4), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(5), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(8) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(1), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(8) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(2), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(8) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(3), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(8) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(4), body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(8) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(5)"
+    }
+  },
+  "edges": [
+    {
+      "left": "r001",
+      "right": "r009",
+      "kind": "geometric_adjacency",
+      "confidence": "ambiguous",
+      "critical": false,
+      "evidence": [
+        "body > :nth-child(1)",
+        "body > :nth-child(2)"
+      ]
+    },
+    {
+      "left": "r007",
+      "right": "r009",
+      "kind": "geometric_adjacency",
+      "confidence": "ambiguous",
+      "critical": false,
+      "evidence": [
+        "body > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(2)",
+        "body > :nth-child(2)"
+      ]
+    },
+    {
+      "left": "r001",
+      "right": "r006",
+      "kind": "R3_outline_control_boundary",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1)",
+        "border painted in text colour"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "g000",
+      "right": "r001",
+      "kind": "R3_graphic_boundary",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+        "glyph"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r012",
+      "right": "r015",
+      "kind": "R3_outline_control_boundary",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+        "border painted in text colour"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "g001",
+      "right": "r012",
+      "kind": "R3_graphic_boundary",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+        "glyph"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r001",
+      "right": "r007",
+      "kind": "R4_component_surface",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(2)",
+        "opaque surface over opaque backing"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r000",
+      "right": "r009",
+      "kind": "R4_component_surface",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(2)",
+        "opaque surface over opaque backing"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r012",
+      "right": "r016",
+      "kind": "R4_component_surface",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+        "opaque surface over opaque backing"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r000",
+      "right": "r019",
+      "kind": "R4_component_surface",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(4)",
+        "opaque surface over opaque backing"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "g000",
+      "right": "r002",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "g000",
+      "right": "r003",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "g000",
+      "right": "r004",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "g000",
+      "right": "r005",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "g000",
+      "right": "r008",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r002",
+      "right": "r006",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r002",
+      "right": "r007",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r002",
+      "right": "r008",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r003",
+      "right": "r006",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r003",
+      "right": "r007",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r003",
+      "right": "r008",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r004",
+      "right": "r006",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r004",
+      "right": "r007",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r004",
+      "right": "r008",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r005",
+      "right": "r006",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r005",
+      "right": "r007",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r005",
+      "right": "r008",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r006",
+      "right": "r008",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r007",
+      "right": "r008",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "g001",
+      "right": "r013",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "g001",
+      "right": "r014",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "g001",
+      "right": "r015",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "g001",
+      "right": "r016",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "g001",
+      "right": "r017",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "g001",
+      "right": "r018",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r013",
+      "right": "r017",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r013",
+      "right": "r018",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r014",
+      "right": "r017",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r014",
+      "right": "r018",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r015",
+      "right": "r017",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r015",
+      "right": "r018",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r016",
+      "right": "r017",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r016",
+      "right": "r018",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r017",
+      "right": "r018",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    }
+  ],
+  "contexts": [
+    {
+      "id": "c0",
+      "path": "body > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+      "foreground": "r002",
+      "background": "r001",
+      "minimum_ratio": 4.5,
+      "foreground_alpha": 0.9,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c1",
+      "path": "body > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+      "foreground": "r003",
+      "background": "r001",
+      "minimum_ratio": 4.5,
+      "foreground_alpha": 0.9,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c2",
+      "path": "body > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+      "foreground": "r004",
+      "background": "r001",
+      "minimum_ratio": 4.5,
+      "foreground_alpha": 0.55,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c3",
+      "path": "body > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(3) > :nth-child(1)",
+      "foreground": "r005",
+      "background": "r001",
+      "minimum_ratio": 4.5,
+      "foreground_alpha": 0.55,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c4",
+      "path": "body > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1)",
+      "foreground": "r006",
+      "background": "r001",
+      "minimum_ratio": 4.5,
+      "foreground_alpha": 1.0,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c5",
+      "path": "body > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(2)",
+      "foreground": "r008",
+      "background": "r007",
+      "minimum_ratio": 4.5,
+      "foreground_alpha": 1.0,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c6",
+      "path": "body > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+      "foreground": "r010",
+      "background": "r009",
+      "minimum_ratio": 3.0,
+      "foreground_alpha": 1.0,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c7",
+      "path": "body > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(2)",
+      "foreground": "r011",
+      "background": "r009",
+      "minimum_ratio": 4.5,
+      "foreground_alpha": 0.5,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c8",
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+      "foreground": "r013",
+      "background": "r012",
+      "minimum_ratio": 4.5,
+      "foreground_alpha": 1.0,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c9",
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+      "foreground": "r014",
+      "background": "r012",
+      "minimum_ratio": 3.0,
+      "foreground_alpha": 1.0,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c10",
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+      "foreground": "r015",
+      "background": "r012",
+      "minimum_ratio": 4.5,
+      "foreground_alpha": 1.0,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c11",
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+      "foreground": "r017",
+      "background": "r016",
+      "minimum_ratio": 4.5,
+      "foreground_alpha": 1.0,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c12",
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1)",
+      "foreground": "r013",
+      "background": "r012",
+      "minimum_ratio": 4.5,
+      "foreground_alpha": 1.0,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c13",
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+      "foreground": "r014",
+      "background": "r012",
+      "minimum_ratio": 3.0,
+      "foreground_alpha": 1.0,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c14",
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(3)",
+      "foreground": "r018",
+      "background": "r012",
+      "minimum_ratio": 4.5,
+      "foreground_alpha": 1.0,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c15",
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1)",
+      "foreground": "r015",
+      "background": "r012",
+      "minimum_ratio": 4.5,
+      "foreground_alpha": 1.0,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c16",
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+      "foreground": "r017",
+      "background": "r016",
+      "minimum_ratio": 4.5,
+      "foreground_alpha": 1.0,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c17",
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(3) > :nth-child(1)",
+      "foreground": "r013",
+      "background": "r012",
+      "minimum_ratio": 4.5,
+      "foreground_alpha": 1.0,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c18",
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+      "foreground": "r014",
+      "background": "r012",
+      "minimum_ratio": 3.0,
+      "foreground_alpha": 1.0,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c19",
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2)",
+      "foreground": "r018",
+      "background": "r012",
+      "minimum_ratio": 4.5,
+      "foreground_alpha": 1.0,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c20",
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1)",
+      "foreground": "r015",
+      "background": "r012",
+      "minimum_ratio": 4.5,
+      "foreground_alpha": 1.0,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c21",
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+      "foreground": "r013",
+      "background": "r012",
+      "minimum_ratio": 4.5,
+      "foreground_alpha": 1.0,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c22",
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+      "foreground": "r014",
+      "background": "r012",
+      "minimum_ratio": 3.0,
+      "foreground_alpha": 1.0,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c23",
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+      "foreground": "r015",
+      "background": "r012",
+      "minimum_ratio": 4.5,
+      "foreground_alpha": 1.0,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c24",
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(5) > :nth-child(1) > :nth-child(1)",
+      "foreground": "r017",
+      "background": "r016",
+      "minimum_ratio": 4.5,
+      "foreground_alpha": 1.0,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c25",
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(1)",
+      "foreground": "r017",
+      "background": "r016",
+      "minimum_ratio": 4.5,
+      "foreground_alpha": 1.0,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c26",
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(5) > :nth-child(1) > :nth-child(3) > :nth-child(1)",
+      "foreground": "r013",
+      "background": "r012",
+      "minimum_ratio": 4.5,
+      "foreground_alpha": 1.0,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c27",
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(5) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+      "foreground": "r014",
+      "background": "r012",
+      "minimum_ratio": 3.0,
+      "foreground_alpha": 1.0,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c28",
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(5) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2)",
+      "foreground": "r018",
+      "background": "r012",
+      "minimum_ratio": 4.5,
+      "foreground_alpha": 1.0,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c29",
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(5) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1)",
+      "foreground": "r015",
+      "background": "r012",
+      "minimum_ratio": 4.5,
+      "foreground_alpha": 1.0,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c30",
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(6) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+      "foreground": "r013",
+      "background": "r012",
+      "minimum_ratio": 4.5,
+      "foreground_alpha": 1.0,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c31",
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(6) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+      "foreground": "r014",
+      "background": "r012",
+      "minimum_ratio": 3.0,
+      "foreground_alpha": 1.0,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c32",
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(6) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+      "foreground": "r015",
+      "background": "r012",
+      "minimum_ratio": 4.5,
+      "foreground_alpha": 1.0,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c33",
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(1)",
+      "foreground": "r013",
+      "background": "r012",
+      "minimum_ratio": 4.5,
+      "foreground_alpha": 1.0,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c34",
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+      "foreground": "r014",
+      "background": "r012",
+      "minimum_ratio": 3.0,
+      "foreground_alpha": 1.0,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c35",
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(3)",
+      "foreground": "r018",
+      "background": "r012",
+      "minimum_ratio": 4.5,
+      "foreground_alpha": 1.0,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c36",
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1)",
+      "foreground": "r015",
+      "background": "r012",
+      "minimum_ratio": 4.5,
+      "foreground_alpha": 1.0,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c37",
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(8) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+      "foreground": "r013",
+      "background": "r012",
+      "minimum_ratio": 4.5,
+      "foreground_alpha": 1.0,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c38",
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(8) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+      "foreground": "r014",
+      "background": "r012",
+      "minimum_ratio": 3.0,
+      "foreground_alpha": 1.0,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c39",
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(8) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(1)",
+      "foreground": "r015",
+      "background": "r012",
+      "minimum_ratio": 4.5,
+      "foreground_alpha": 1.0,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "c40",
+      "path": "body > :nth-child(4) > :nth-child(1) > :nth-child(1)",
+      "foreground": "r020",
+      "background": "r019",
+      "minimum_ratio": 4.5,
+      "foreground_alpha": 1.0,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": []
+    },
+    {
+      "id": "w0-000",
+      "path": "body > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(1)",
+      "foreground": "g000",
+      "background": "r001",
+      "minimum_ratio": 3.0,
+      "foreground_alpha": 1.0,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": [],
+      "correction": "verification-refinement"
+    },
+    {
+      "id": "w0-001",
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+      "foreground": "g001",
+      "background": "r012",
+      "minimum_ratio": 3.0,
+      "foreground_alpha": 1.0,
+      "black_overlay_alpha": 0.0,
+      "confidence": "supported",
+      "flags": [],
+      "correction": "verification-refinement"
+    }
+  ],
+  "warnings": [
+    {
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+      "reason": "image/canvas/SVG interior is fixed"
+    },
+    {
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(2)",
+      "reason": "image/canvas/SVG interior is fixed"
+    },
+    {
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2)",
+      "reason": "image/canvas/SVG interior is fixed"
+    },
+    {
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1) > :nth-child(1)",
+      "reason": "image/canvas/SVG interior is fixed"
+    },
+    {
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(5) > :nth-child(1) > :nth-child(2)",
+      "reason": "image/canvas/SVG interior is fixed"
+    },
+    {
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(6) > :nth-child(1) > :nth-child(1)",
+      "reason": "image/canvas/SVG interior is fixed"
+    },
+    {
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(7) > :nth-child(1) > :nth-child(2)",
+      "reason": "image/canvas/SVG interior is fixed"
+    },
+    {
+      "path": "body > :nth-child(3) > :nth-child(1) > :nth-child(1) > :nth-child(8) > :nth-child(1) > :nth-child(1)",
+      "reason": "image/canvas/SVG interior is fixed"
+    },
+    {
+      "reason": "some stylesheet declarations are not readable via CSSOM",
+      "count": 1
+    }
+  ]
+}

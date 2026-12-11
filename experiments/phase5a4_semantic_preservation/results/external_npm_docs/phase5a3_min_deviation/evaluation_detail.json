@@ -1,0 +1,47 @@
+{
+  "review": null,
+  "quarantined": [],
+  "domain_log": [],
+  "design_property_changes": [],
+  "generic_edges": [
+    {
+      "left": "r000",
+      "right": "r001",
+      "kind": "R4_component_surface",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(1) > :nth-child(2)",
+        "opaque surface over opaque backing"
+      ],
+      "origin": "phase5a3-generic"
+    },
+    {
+      "left": "r013",
+      "right": "r014",
+      "kind": "R5_co_located_paints",
+      "critical": false,
+      "confidence": "supported",
+      "evidence": [
+        "body > :nth-child(2) > :nth-child(3) > :nth-child(2)",
+        "distinct paints inside one component"
+      ],
+      "origin": "phase5a3-generic"
+    }
+  ],
+  "history": [
+    {
+      "iteration": 1,
+      "solver": "OPTIMAL",
+      "certified": true,
+      "solve_s": 0.04858816700289026,
+      "quarantined": 0,
+      "expanded_roles": [],
+      "rgba_roles": [],
+      "detected_violations": 0,
+      "supported": 143,
+      "unsupported": 4,
+      "added": 0
+    }
+  ]
+}

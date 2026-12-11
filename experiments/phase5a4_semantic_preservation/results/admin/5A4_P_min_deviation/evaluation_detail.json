@@ -1,0 +1,47 @@
+{
+  "review": null,
+  "quarantined": [],
+  "design_property_changes": null,
+  "history": [
+    {
+      "iteration": 1,
+      "solver": "INFEASIBLE",
+      "certified": false,
+      "solve_s": 0.017763999989256263,
+      "quarantined": 0,
+      "expanded_roles": [
+        "r008"
+      ],
+      "rgba_roles": [
+        "g000",
+        "g001",
+        "g002",
+        "g003",
+        "g004",
+        "g005",
+        "r009"
+      ]
+    }
+  ],
+  "domain_log": [
+    {
+      "step": "E1_rgb_lightness_ladder",
+      "role": "r008",
+      "context": "c4",
+      "domain_size": 17
+    },
+    {
+      "step": "E2_rgba_candidates",
+      "roles": [
+        "r009",
+        "g000",
+        "g001",
+        "g002",
+        "g003",
+        "g004",
+        "g005"
+      ],
+      "note": "opacity becomes a decision variable; original alpha kept as candidate 0; only higher alphas added"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Framework-free state siblings</title>
+<style>body{margin:0;font:16px system-ui,sans-serif;background:#f5f5f5;color:#222}
+.row{display:flex;gap:12px;padding:20px}
+.tile{padding:16px;border-radius:6px;width:180px;color:#fff}
+.tile[data-state="ok"]{background:#43a047}.tile[data-state="failed"]{background:#e53935}.tile[data-state="pending"]{background:#fb8c00}
+.chip{padding:4px 10px;border-radius:10px;color:#111}
+.c1{background:#90caf9}.c2{background:#ce93d8}
+.note{color:#9e9e9e}</style></head><body>
+<div class="row"><div class="tile" data-state="ok">Build ok</div><div class="tile" data-state="failed">Deploy failed</div><div class="tile" data-state="pending">Tests pending</div></div>
+<div class="row"><span class="chip c1">alpha</span><span class="chip c2">beta two</span><span class="chip c1" aria-label="warning chip">gamma</span></div>
+<p class="note" style="padding:0 20px">Low contrast note text</p></body></html>

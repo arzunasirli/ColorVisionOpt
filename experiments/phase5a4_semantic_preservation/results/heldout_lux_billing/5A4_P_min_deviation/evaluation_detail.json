@@ -1,0 +1,69 @@
+{
+  "review": null,
+  "quarantined": [],
+  "design_property_changes": [
+    {
+      "role": "r007",
+      "property": "opacity (alpha of color)",
+      "original_alpha": 0.75,
+      "selected_alpha": 0.9
+    },
+    {
+      "role": "r015",
+      "property": "opacity (alpha of color)",
+      "original_alpha": 0.75,
+      "selected_alpha": 0.9
+    },
+    {
+      "role": "r033",
+      "property": "opacity (alpha of color)",
+      "original_alpha": 0.75,
+      "selected_alpha": 0.9
+    }
+  ],
+  "history": [
+    {
+      "iteration": 1,
+      "solver": "OPTIMAL",
+      "certified": true,
+      "solve_s": 0.1810196660226211,
+      "quarantined": 0,
+      "expanded_roles": [
+        "r000",
+        "r011"
+      ],
+      "rgba_roles": [
+        "r007",
+        "r015",
+        "r033"
+      ],
+      "detected_violations": 0,
+      "supported": 55,
+      "unsupported": 3,
+      "added": 0
+    }
+  ],
+  "domain_log": [
+    {
+      "step": "E1_rgb_lightness_ladder",
+      "role": "r000",
+      "context": "c6",
+      "domain_size": 17
+    },
+    {
+      "step": "E1_rgb_lightness_ladder",
+      "role": "r011",
+      "context": "c11",
+      "domain_size": 17
+    },
+    {
+      "step": "E2_rgba_candidates",
+      "roles": [
+        "r007",
+        "r015",
+        "r033"
+      ],
+      "note": "opacity becomes a decision variable; original alpha kept as candidate 0; only higher alphas added"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+ "note": "Hand-authored after the Phase 5A4 freeze from a load-only view of the page; never read by the algorithm. Page: npm 11.9.0 bundled documentation, commands/npm-install.html. It has no status semantics, so it tests for spurious relations.",
+ "roles": {
+  "canvas": ["body", "background-color"],
+  "banner": ["#banner > div:nth-child(2)", "background-color"],
+  "code_surface": ["pre", "background-color"],
+  "version_ink": ["span.version", "color"]
+ },
+ "contexts": [
+  {"id": "banner-title", "selector": "div.title", "foreground": "#dddddd", "background": "banner", "minimum_ratio": 4.5},
+  {"id": "page-title", "selector": "h1", "foreground": "#24292e", "background": "canvas", "minimum_ratio": 3},
+  {"id": "version", "selector": "span.version", "foreground": "version_ink", "background": "canvas", "minimum_ratio": 3},
+  {"id": "body-text", "selector": "#content p", "foreground": "#24292e", "background": "canvas", "minimum_ratio": 4.5},
+  {"id": "code-blocks", "selector": "pre code", "foreground": "#393a34", "background": "code_surface", "minimum_ratio": 4.5},
+  {"id": "links", "selector": "#content a", "foreground": "#000000", "background": "canvas", "minimum_ratio": 4.5}
+ ],
+ "edges": [["banner", "canvas", false], ["code_surface", "canvas", false]]
+}

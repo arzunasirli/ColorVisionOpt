@@ -1,0 +1,218 @@
+{
+  "policy": "F5",
+  "high_confidence": 3,
+  "uncertain": 0,
+  "compiled_critical": [
+    {
+      "a": "body > :nth-child(2) > :nth-child(6) > :nth-child(2) > :nth-child(1) > :nth-child(4) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(6) > :nth-child(2) > :nth-child(2) > :nth-child(4) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "success",
+        "danger"
+      ],
+      "evidence": [
+        [
+          "class:bg-success"
+        ],
+        [
+          "class:bg-danger"
+        ]
+      ],
+      "original_robust_de00": 9.720745310675703,
+      "reason": "different structured states",
+      "family": "span|badge.bg-*||td",
+      "roles": [
+        "r027",
+        "r029"
+      ],
+      "floor": 5.0
+    },
+    {
+      "a": "body > :nth-child(2) > :nth-child(6) > :nth-child(2) > :nth-child(1) > :nth-child(4) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(6) > :nth-child(2) > :nth-child(3) > :nth-child(4) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "success",
+        "secondary"
+      ],
+      "evidence": [
+        [
+          "class:bg-success"
+        ],
+        [
+          "class:bg-secondary"
+        ]
+      ],
+      "original_robust_de00": 26.852762058531304,
+      "reason": "different structured states",
+      "family": "span|badge.bg-*||td",
+      "roles": [
+        "r027",
+        "r031"
+      ],
+      "floor": 5.0
+    },
+    {
+      "a": "body > :nth-child(2) > :nth-child(6) > :nth-child(2) > :nth-child(2) > :nth-child(4) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(6) > :nth-child(2) > :nth-child(3) > :nth-child(4) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "danger",
+        "secondary"
+      ],
+      "evidence": [
+        [
+          "class:bg-danger"
+        ],
+        [
+          "class:bg-secondary"
+        ]
+      ],
+      "original_robust_de00": 35.75926181392203,
+      "reason": "different structured states",
+      "family": "span|badge.bg-*||td",
+      "roles": [
+        "r029",
+        "r031"
+      ],
+      "floor": 5.0
+    }
+  ],
+  "not_compiled_critical": [],
+  "suggestions_for_review": [],
+  "families": [
+    {
+      "key": "a|nav-link||li",
+      "members": 2,
+      "states": []
+    },
+    {
+      "key": "div|card.h-100.plan-card||div",
+      "members": 3,
+      "states": []
+    },
+    {
+      "key": "div|card-header||div",
+      "members": 3,
+      "states": []
+    },
+    {
+      "key": "h2|price||div",
+      "members": 3,
+      "states": []
+    },
+    {
+      "key": "p|small.text-muted||div",
+      "members": 3,
+      "states": []
+    },
+    {
+      "key": "li|||ul",
+      "members": 6,
+      "states": []
+    },
+    {
+      "key": "a|btn.btn-outline-*.w-100||div",
+      "members": 2,
+      "states": [
+        "primary"
+      ]
+    },
+    {
+      "key": "th|||tr",
+      "members": 4,
+      "states": []
+    },
+    {
+      "key": "td|||tr",
+      "members": 16,
+      "states": []
+    },
+    {
+      "key": "span|badge.bg-*||td",
+      "members": 4,
+      "states": [
+        "danger",
+        "secondary",
+        "success"
+      ]
+    }
+  ],
+  "individually_infeasible_relations": [],
+  "audit_high": [
+    {
+      "a": "body > :nth-child(2) > :nth-child(6) > :nth-child(2) > :nth-child(1) > :nth-child(4) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(6) > :nth-child(2) > :nth-child(2) > :nth-child(4) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "success",
+        "danger"
+      ],
+      "evidence": [
+        [
+          "class:bg-success"
+        ],
+        [
+          "class:bg-danger"
+        ]
+      ],
+      "original_robust_de00": 9.720745310675703,
+      "reason": "different structured states",
+      "family": "span|badge.bg-*||td",
+      "rendered_robust_de00": 6.361570305175598,
+      "required": 5.0,
+      "status": "preserved"
+    },
+    {
+      "a": "body > :nth-child(2) > :nth-child(6) > :nth-child(2) > :nth-child(1) > :nth-child(4) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(6) > :nth-child(2) > :nth-child(3) > :nth-child(4) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "success",
+        "secondary"
+      ],
+      "evidence": [
+        [
+          "class:bg-success"
+        ],
+        [
+          "class:bg-secondary"
+        ]
+      ],
+      "original_robust_de00": 26.852762058531304,
+      "reason": "different structured states",
+      "family": "span|badge.bg-*||td",
+      "rendered_robust_de00": 53.67571939363823,
+      "required": 5.0,
+      "status": "preserved"
+    },
+    {
+      "a": "body > :nth-child(2) > :nth-child(6) > :nth-child(2) > :nth-child(2) > :nth-child(4) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(6) > :nth-child(2) > :nth-child(3) > :nth-child(4) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "danger",
+        "secondary"
+      ],
+      "evidence": [
+        [
+          "class:bg-danger"
+        ],
+        [
+          "class:bg-secondary"
+        ]
+      ],
+      "original_robust_de00": 35.75926181392203,
+      "reason": "different structured states",
+      "family": "span|badge.bg-*||td",
+      "rendered_robust_de00": 52.82036047681982,
+      "required": 5.0,
+      "status": "preserved"
+    }
+  ],
+  "audit_uncertain": [],
+  "critical_regressions": 0,
+  "uncertain_regressions": 0,
+  "audit_unsupported": 0
+}

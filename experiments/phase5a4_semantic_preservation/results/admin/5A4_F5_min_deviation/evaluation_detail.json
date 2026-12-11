@@ -1,0 +1,108 @@
+{
+  "review": [
+    {
+      "relation": [
+        "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(5) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(1)",
+        "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(1) > :nth-child(5) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(1)"
+      ],
+      "states": [
+        null,
+        null
+      ],
+      "rendered_robust_de00": 0.0,
+      "required": 5.0,
+      "reason": "uncertain semantic regression"
+    }
+  ],
+  "quarantined": [],
+  "design_property_changes": [
+    {
+      "role": "r009",
+      "property": "opacity (alpha of color)",
+      "original_alpha": 0.25,
+      "selected_alpha": 0.5
+    },
+    {
+      "role": "g003",
+      "property": "opacity (alpha of fill)",
+      "original_alpha": 0.25,
+      "selected_alpha": 0.5
+    },
+    {
+      "role": "g000",
+      "property": "opacity (alpha of fill)",
+      "original_alpha": 0.25,
+      "selected_alpha": 0.5
+    },
+    {
+      "role": "g005",
+      "property": "opacity (alpha of fill)",
+      "original_alpha": 0.25,
+      "selected_alpha": 0.5
+    },
+    {
+      "role": "g001",
+      "property": "opacity (alpha of fill)",
+      "original_alpha": 0.25,
+      "selected_alpha": 0.5
+    },
+    {
+      "role": "g004",
+      "property": "opacity (alpha of fill)",
+      "original_alpha": 0.25,
+      "selected_alpha": 0.5
+    },
+    {
+      "role": "g002",
+      "property": "opacity (alpha of fill)",
+      "original_alpha": 0.25,
+      "selected_alpha": 0.5
+    }
+  ],
+  "history": [
+    {
+      "iteration": 1,
+      "solver": "OPTIMAL",
+      "certified": true,
+      "solve_s": 0.2031312920153141,
+      "quarantined": 0,
+      "expanded_roles": [
+        "r008"
+      ],
+      "rgba_roles": [
+        "g000",
+        "g001",
+        "g002",
+        "g003",
+        "g004",
+        "g005",
+        "r009"
+      ],
+      "detected_violations": 0,
+      "supported": 114,
+      "unsupported": 8,
+      "added": 0
+    }
+  ],
+  "domain_log": [
+    {
+      "step": "E1_rgb_lightness_ladder",
+      "role": "r008",
+      "context": "c4",
+      "domain_size": 17
+    },
+    {
+      "step": "E2_rgba_candidates",
+      "roles": [
+        "r009",
+        "g000",
+        "g001",
+        "g002",
+        "g003",
+        "g004",
+        "g005"
+      ],
+      "note": "opacity becomes a decision variable; original alpha kept as candidate 0; only higher alphas added"
+    }
+  ]
+}

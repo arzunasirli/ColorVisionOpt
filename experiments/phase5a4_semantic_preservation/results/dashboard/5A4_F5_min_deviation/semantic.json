@@ -1,0 +1,354 @@
+{
+  "policy": "F5",
+  "high_confidence": 6,
+  "uncertain": 0,
+  "compiled_critical": [
+    {
+      "a": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "success",
+        "danger"
+      ],
+      "evidence": [
+        [
+          "class:status-success"
+        ],
+        [
+          "class:status-danger"
+        ]
+      ],
+      "original_robust_de00": 22.795107118181296,
+      "reason": "different structured states",
+      "family": "span|status-*.status-dot||div",
+      "roles": [
+        "r007",
+        "r010"
+      ],
+      "floor": 5.0
+    },
+    {
+      "a": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(4) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "success",
+        "warning"
+      ],
+      "evidence": [
+        [
+          "class:status-success"
+        ],
+        [
+          "class:status-warning"
+        ]
+      ],
+      "original_robust_de00": 21.030948481910055,
+      "reason": "different structured states",
+      "family": "span|status-*.status-dot||div",
+      "roles": [
+        "r007",
+        "r011"
+      ],
+      "floor": 5.0
+    },
+    {
+      "a": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(5) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "success",
+        "info"
+      ],
+      "evidence": [
+        [
+          "class:status-success"
+        ],
+        [
+          "class:status-info"
+        ]
+      ],
+      "original_robust_de00": 6.626767055208064,
+      "reason": "different structured states",
+      "family": "span|status-*.status-dot||div",
+      "roles": [
+        "r007",
+        "r012"
+      ],
+      "floor": 5.0
+    },
+    {
+      "a": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(4) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "danger",
+        "warning"
+      ],
+      "evidence": [
+        [
+          "class:status-danger"
+        ],
+        [
+          "class:status-warning"
+        ]
+      ],
+      "original_robust_de00": 13.858581356899911,
+      "reason": "different structured states",
+      "family": "span|status-*.status-dot||div",
+      "roles": [
+        "r010",
+        "r011"
+      ],
+      "floor": 5.0
+    },
+    {
+      "a": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(5) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "danger",
+        "info"
+      ],
+      "evidence": [
+        [
+          "class:status-danger"
+        ],
+        [
+          "class:status-info"
+        ]
+      ],
+      "original_robust_de00": 45.98744828199775,
+      "reason": "different structured states",
+      "family": "span|status-*.status-dot||div",
+      "roles": [
+        "r010",
+        "r012"
+      ],
+      "floor": 5.0
+    },
+    {
+      "a": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(4) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(5) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "warning",
+        "info"
+      ],
+      "evidence": [
+        [
+          "class:status-warning"
+        ],
+        [
+          "class:status-info"
+        ]
+      ],
+      "original_robust_de00": 51.473066119835586,
+      "reason": "different structured states",
+      "family": "span|status-*.status-dot||div",
+      "roles": [
+        "r011",
+        "r012"
+      ],
+      "floor": 5.0
+    }
+  ],
+  "not_compiled_critical": [],
+  "suggestions_for_review": [],
+  "families": [
+    {
+      "key": "button|fixture-action||div",
+      "members": 2,
+      "states": []
+    },
+    {
+      "key": "section|fixture-panel||div",
+      "members": 2,
+      "states": []
+    },
+    {
+      "key": "h2|||section",
+      "members": 2,
+      "states": []
+    },
+    {
+      "key": "span|status-*.status-dot||div",
+      "members": 4,
+      "states": [
+        "danger",
+        "info",
+        "success",
+        "warning"
+      ]
+    },
+    {
+      "key": "strong|||div",
+      "members": 4,
+      "states": []
+    },
+    {
+      "key": "span|muted||div",
+      "members": 4,
+      "states": [
+        "degraded",
+        "offline"
+      ]
+    },
+    {
+      "key": "span|chart-bar||div",
+      "members": 5,
+      "states": []
+    },
+    {
+      "key": "span|||div",
+      "members": 5,
+      "states": []
+    }
+  ],
+  "individually_infeasible_relations": [],
+  "audit_high": [
+    {
+      "a": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "success",
+        "danger"
+      ],
+      "evidence": [
+        [
+          "class:status-success"
+        ],
+        [
+          "class:status-danger"
+        ]
+      ],
+      "original_robust_de00": 22.795107118181296,
+      "reason": "different structured states",
+      "family": "span|status-*.status-dot||div",
+      "rendered_robust_de00": 22.795107118181296,
+      "required": 5.0,
+      "status": "preserved"
+    },
+    {
+      "a": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(4) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "success",
+        "warning"
+      ],
+      "evidence": [
+        [
+          "class:status-success"
+        ],
+        [
+          "class:status-warning"
+        ]
+      ],
+      "original_robust_de00": 21.030948481910055,
+      "reason": "different structured states",
+      "family": "span|status-*.status-dot||div",
+      "rendered_robust_de00": 21.030948481910055,
+      "required": 5.0,
+      "status": "preserved"
+    },
+    {
+      "a": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(2) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(5) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "success",
+        "info"
+      ],
+      "evidence": [
+        [
+          "class:status-success"
+        ],
+        [
+          "class:status-info"
+        ]
+      ],
+      "original_robust_de00": 6.626767055208064,
+      "reason": "different structured states",
+      "family": "span|status-*.status-dot||div",
+      "rendered_robust_de00": 6.626767055208064,
+      "required": 5.0,
+      "status": "preserved"
+    },
+    {
+      "a": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(4) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "danger",
+        "warning"
+      ],
+      "evidence": [
+        [
+          "class:status-danger"
+        ],
+        [
+          "class:status-warning"
+        ]
+      ],
+      "original_robust_de00": 13.858581356899911,
+      "reason": "different structured states",
+      "family": "span|status-*.status-dot||div",
+      "rendered_robust_de00": 13.858581356899911,
+      "required": 5.0,
+      "status": "preserved"
+    },
+    {
+      "a": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(3) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(5) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "danger",
+        "info"
+      ],
+      "evidence": [
+        [
+          "class:status-danger"
+        ],
+        [
+          "class:status-info"
+        ]
+      ],
+      "original_robust_de00": 45.98744828199775,
+      "reason": "different structured states",
+      "family": "span|status-*.status-dot||div",
+      "rendered_robust_de00": 45.98744828199775,
+      "required": 5.0,
+      "status": "preserved"
+    },
+    {
+      "a": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(4) > :nth-child(1)",
+      "b": "body > :nth-child(2) > :nth-child(2) > :nth-child(1) > :nth-child(5) > :nth-child(1)",
+      "property": "background-color",
+      "states": [
+        "warning",
+        "info"
+      ],
+      "evidence": [
+        [
+          "class:status-warning"
+        ],
+        [
+          "class:status-info"
+        ]
+      ],
+      "original_robust_de00": 51.473066119835586,
+      "reason": "different structured states",
+      "family": "span|status-*.status-dot||div",
+      "rendered_robust_de00": 51.473066119835586,
+      "required": 5.0,
+      "status": "preserved"
+    }
+  ],
+  "audit_uncertain": [],
+  "critical_regressions": 0,
+  "uncertain_regressions": 0,
+  "audit_unsupported": 0
+}

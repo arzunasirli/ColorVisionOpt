@@ -1,0 +1,10 @@
+:root:not(#cvo-inactive) :is(body > :nth-child(1)) {background-color: #f8f8f8 !important;}
+:root:not(#cvo-inactive) :is(body > :nth-child(1) > :nth-child(1) > :nth-child(1)) {color: #000000 !important;}
+:root:not(#cvo-inactive) :is(body > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1)) {color: #000000 !important;}
+:root:not(#cvo-inactive) :is(body > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(2) > :nth-child(2)) {color: #666666 !important;}
+:root:not(#cvo-inactive) :is(body > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1)) {background-color: #ffffff !important;}
+:root:not(#cvo-inactive) :is(body > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(1)) {color: #000000 !important;}
+:root:not(#cvo-inactive) :is(body > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(2), body > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(3)) {background-color: #bfbfbf !important;}
+:root:not(#cvo-inactive) :is(body > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(2), body > :nth-child(1) > :nth-child(1) > :nth-child(4) > :nth-child(3)) {color: #000000 !important;}
+:root:not(#cvo-inactive) :is(body > :nth-child(1) > :nth-child(1) > :nth-child(5)) {color: #666666 !important;}
+:root:not(#cvo-inactive) :is(body > :nth-child(1) > :nth-child(1) > :nth-child(5) > :nth-child(1)) {color: #666666 !important;}

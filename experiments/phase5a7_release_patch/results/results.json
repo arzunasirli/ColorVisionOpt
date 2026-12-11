@@ -1,0 +1,809 @@
+{
+  "queue": [
+    {
+      "interface": "up_semanticui_bootstrap",
+      "old_raw_items": 147,
+      "new_raw_items": 156,
+      "groups": 109,
+      "groups_by_category": {
+        "P1_STATE_BELOW_FLOOR": 87,
+        "P2_STATE_VARIANT": 17,
+        "P3_MIXED_PAINT_SELECTION": 0,
+        "P4_UNLABELLED_REPEAT": 0,
+        "P5_UNMEASURABLE": 5
+      },
+      "items_by_category": {
+        "P1_STATE_BELOW_FLOOR": 98,
+        "P2_STATE_VARIANT": 48,
+        "P3_MIXED_PAINT_SELECTION": 0,
+        "P4_UNLABELLED_REPEAT": 0,
+        "P5_UNMEASURABLE": 10
+      },
+      "old_high": 0,
+      "new_high": 3,
+      "lost_review_items": [],
+      "promoted_to_high": 3,
+      "lost_high_relations": [],
+      "new_high_relations": 3,
+      "conflicting_pairs_in_high_and_queue": 0,
+      "pairs_with_conflicting_properties": 0,
+      "largest_groups": [
+        {
+          "group_id": "624b49f7b601",
+          "category": "P1_STATE_BELOW_FLOOR",
+          "size": 10,
+          "roles": null,
+          "proposed_constraint": {
+            "type": "critical robust CVD floor (all primary scenarios)",
+            "policy": "F5",
+            "floor": null,
+            "enforceable": false
+          }
+        },
+        {
+          "group_id": "226703d49a8b",
+          "category": "P1_STATE_BELOW_FLOOR",
+          "size": 2,
+          "roles": null,
+          "proposed_constraint": {
+            "type": "critical robust CVD floor (all primary scenarios)",
+            "policy": "F5",
+            "floor": null,
+            "enforceable": false
+          }
+        },
+        {
+          "group_id": "b9f788e3e16a",
+          "category": "P1_STATE_BELOW_FLOOR",
+          "size": 2,
+          "roles": null,
+          "proposed_constraint": {
+            "type": "critical robust CVD floor (all primary scenarios)",
+            "policy": "F5",
+            "floor": null,
+            "enforceable": false
+          }
+        },
+        {
+          "group_id": "00c37b947dff",
+          "category": "P1_STATE_BELOW_FLOOR",
+          "size": 1,
+          "roles": [
+            "r043",
+            "r063"
+          ],
+          "proposed_constraint": {
+            "type": "critical robust CVD floor (all primary scenarios)",
+            "policy": "F5",
+            "floor": 5.0,
+            "enforceable": true
+          }
+        },
+        {
+          "group_id": "02ab010493b3",
+          "category": "P1_STATE_BELOW_FLOOR",
+          "size": 1,
+          "roles": [
+            "r039",
+            "r045"
+          ],
+          "proposed_constraint": {
+            "type": "critical robust CVD floor (all primary scenarios)",
+            "policy": "F5",
+            "floor": 5.0,
+            "enforceable": true
+          }
+        }
+      ]
+    },
+    {
+      "interface": "up_spectre_labels",
+      "old_raw_items": 22,
+      "new_raw_items": 18,
+      "groups": 18,
+      "groups_by_category": {
+        "P1_STATE_BELOW_FLOOR": 2,
+        "P2_STATE_VARIANT": 15,
+        "P3_MIXED_PAINT_SELECTION": 0,
+        "P4_UNLABELLED_REPEAT": 1,
+        "P5_UNMEASURABLE": 0
+      },
+      "items_by_category": {
+        "P1_STATE_BELOW_FLOOR": 2,
+        "P2_STATE_VARIANT": 15,
+        "P3_MIXED_PAINT_SELECTION": 0,
+        "P4_UNLABELLED_REPEAT": 1,
+        "P5_UNMEASURABLE": 0
+      },
+      "old_high": 6,
+      "new_high": 10,
+      "lost_review_items": [],
+      "promoted_to_high": 4,
+      "lost_high_relations": [],
+      "new_high_relations": 4,
+      "conflicting_pairs_in_high_and_queue": 0,
+      "pairs_with_conflicting_properties": 0,
+      "largest_groups": [
+        {
+          "group_id": "632562baa0d2",
+          "category": "P1_STATE_BELOW_FLOOR",
+          "size": 1,
+          "roles": [
+            "r017",
+            "r021"
+          ],
+          "proposed_constraint": {
+            "type": "critical robust CVD floor (all primary scenarios)",
+            "policy": "F5",
+            "floor": 5.0,
+            "enforceable": true
+          }
+        },
+        {
+          "group_id": "efccbabfb73d",
+          "category": "P1_STATE_BELOW_FLOOR",
+          "size": 1,
+          "roles": [
+            "r021",
+            "r039"
+          ],
+          "proposed_constraint": {
+            "type": "critical robust CVD floor (all primary scenarios)",
+            "policy": "F5",
+            "floor": 5.0,
+            "enforceable": true
+          }
+        },
+        {
+          "group_id": "1dccf359d55c",
+          "category": "P2_STATE_VARIANT",
+          "size": 1,
+          "roles": [
+            "r021",
+            "r041"
+          ],
+          "proposed_constraint": {
+            "type": "critical robust CVD floor (all primary scenarios)",
+            "policy": "F5",
+            "floor": 5.0,
+            "enforceable": true
+          }
+        },
+        {
+          "group_id": "1f82eb02b5d1",
+          "category": "P2_STATE_VARIANT",
+          "size": 1,
+          "roles": [
+            "r002",
+            "r004"
+          ],
+          "proposed_constraint": {
+            "type": "critical robust CVD floor (all primary scenarios)",
+            "policy": "F5",
+            "floor": 5.0,
+            "enforceable": true
+          }
+        },
+        {
+          "group_id": "20ffd8bdf7db",
+          "category": "P2_STATE_VARIANT",
+          "size": 1,
+          "roles": [
+            "r039",
+            "r041"
+          ],
+          "proposed_constraint": {
+            "type": "critical robust CVD floor (all primary scenarios)",
+            "policy": "F5",
+            "floor": 5.0,
+            "enforceable": true
+          }
+        }
+      ]
+    },
+    {
+      "interface": "up_spectre_pagination",
+      "old_raw_items": 3,
+      "new_raw_items": 7,
+      "groups": 4,
+      "groups_by_category": {
+        "P1_STATE_BELOW_FLOOR": 0,
+        "P2_STATE_VARIANT": 2,
+        "P3_MIXED_PAINT_SELECTION": 1,
+        "P4_UNLABELLED_REPEAT": 1,
+        "P5_UNMEASURABLE": 0
+      },
+      "items_by_category": {
+        "P1_STATE_BELOW_FLOOR": 0,
+        "P2_STATE_VARIANT": 2,
+        "P3_MIXED_PAINT_SELECTION": 4,
+        "P4_UNLABELLED_REPEAT": 1,
+        "P5_UNMEASURABLE": 0
+      },
+      "old_high": 0,
+      "new_high": 0,
+      "lost_review_items": [],
+      "promoted_to_high": 0,
+      "lost_high_relations": [],
+      "new_high_relations": 0,
+      "conflicting_pairs_in_high_and_queue": 0,
+      "pairs_with_conflicting_properties": 0,
+      "largest_groups": [
+        {
+          "group_id": "1f82eb02b5d1",
+          "category": "P2_STATE_VARIANT",
+          "size": 1,
+          "roles": [
+            "r002",
+            "r004"
+          ],
+          "proposed_constraint": {
+            "type": "critical robust CVD floor (all primary scenarios)",
+            "policy": "F5",
+            "floor": 5.0,
+            "enforceable": true
+          }
+        },
+        {
+          "group_id": "b411e65a5678",
+          "category": "P2_STATE_VARIANT",
+          "size": 1,
+          "roles": [
+            "r012",
+            "r016"
+          ],
+          "proposed_constraint": {
+            "type": "critical robust CVD floor (all primary scenarios)",
+            "policy": "F5",
+            "floor": 5.0,
+            "enforceable": true
+          }
+        },
+        {
+          "group_id": "9c4d94f68575",
+          "category": "P3_MIXED_PAINT_SELECTION",
+          "size": 4,
+          "roles": null,
+          "proposed_constraint": {
+            "type": "critical robust CVD floor (all primary scenarios)",
+            "policy": "F5",
+            "floor": null,
+            "enforceable": false
+          }
+        },
+        {
+          "group_id": "c71eb8aed0c0",
+          "category": "P4_UNLABELLED_REPEAT",
+          "size": 1,
+          "roles": [
+            "r021",
+            "r034"
+          ],
+          "proposed_constraint": {
+            "type": "critical robust CVD floor (all primary scenarios)",
+            "policy": "F5",
+            "floor": 5.0,
+            "enforceable": true
+          }
+        }
+      ]
+    },
+    {
+      "interface": "admin",
+      "old_raw_items": 4,
+      "new_raw_items": 4,
+      "groups": 4,
+      "groups_by_category": {
+        "P1_STATE_BELOW_FLOOR": 0,
+        "P2_STATE_VARIANT": 4,
+        "P3_MIXED_PAINT_SELECTION": 0,
+        "P4_UNLABELLED_REPEAT": 0,
+        "P5_UNMEASURABLE": 0
+      },
+      "items_by_category": {
+        "P1_STATE_BELOW_FLOOR": 0,
+        "P2_STATE_VARIANT": 4,
+        "P3_MIXED_PAINT_SELECTION": 0,
+        "P4_UNLABELLED_REPEAT": 0,
+        "P5_UNMEASURABLE": 0
+      },
+      "old_high": 7,
+      "new_high": 7,
+      "lost_review_items": [],
+      "promoted_to_high": 0,
+      "lost_high_relations": [],
+      "new_high_relations": 0,
+      "conflicting_pairs_in_high_and_queue": 0,
+      "pairs_with_conflicting_properties": 0,
+      "largest_groups": [
+        {
+          "group_id": "2fa594eb0d69",
+          "category": "P2_STATE_VARIANT",
+          "size": 1,
+          "roles": [
+            "r027",
+            "r030"
+          ],
+          "proposed_constraint": {
+            "type": "critical robust CVD floor (all primary scenarios)",
+            "policy": "F5",
+            "floor": 5.0,
+            "enforceable": true
+          }
+        },
+        {
+          "group_id": "3fcf1749f2e0",
+          "category": "P2_STATE_VARIANT",
+          "size": 1,
+          "roles": [
+            "r024",
+            "r030"
+          ],
+          "proposed_constraint": {
+            "type": "critical robust CVD floor (all primary scenarios)",
+            "policy": "F5",
+            "floor": 5.0,
+            "enforceable": true
+          }
+        },
+        {
+          "group_id": "61e167f5d1e7",
+          "category": "P2_STATE_VARIANT",
+          "size": 1,
+          "roles": [
+            "r021",
+            "r030"
+          ],
+          "proposed_constraint": {
+            "type": "critical robust CVD floor (all primary scenarios)",
+            "policy": "F5",
+            "floor": 5.0,
+            "enforceable": true
+          }
+        },
+        {
+          "group_id": "fb7c62e12c07",
+          "category": "P2_STATE_VARIANT",
+          "size": 1,
+          "roles": [
+            "r017",
+            "r030"
+          ],
+          "proposed_constraint": {
+            "type": "critical robust CVD floor (all primary scenarios)",
+            "policy": "F5",
+            "floor": 5.0,
+            "enforceable": true
+          }
+        }
+      ]
+    },
+    {
+      "interface": "ext_python_docs_marshal",
+      "old_raw_items": 5,
+      "new_raw_items": 5,
+      "groups": 5,
+      "groups_by_category": {
+        "P1_STATE_BELOW_FLOOR": 1,
+        "P2_STATE_VARIANT": 0,
+        "P3_MIXED_PAINT_SELECTION": 0,
+        "P4_UNLABELLED_REPEAT": 4,
+        "P5_UNMEASURABLE": 0
+      },
+      "items_by_category": {
+        "P1_STATE_BELOW_FLOOR": 1,
+        "P2_STATE_VARIANT": 0,
+        "P3_MIXED_PAINT_SELECTION": 0,
+        "P4_UNLABELLED_REPEAT": 4,
+        "P5_UNMEASURABLE": 0
+      },
+      "old_high": 0,
+      "new_high": 0,
+      "lost_review_items": [],
+      "promoted_to_high": 0,
+      "lost_high_relations": [],
+      "new_high_relations": 0,
+      "conflicting_pairs_in_high_and_queue": 0,
+      "pairs_with_conflicting_properties": 0,
+      "largest_groups": [
+        {
+          "group_id": "64668d6c8188",
+          "category": "P1_STATE_BELOW_FLOOR",
+          "size": 1,
+          "roles": [
+            "r026",
+            "r055"
+          ],
+          "proposed_constraint": {
+            "type": "critical robust CVD floor (all primary scenarios)",
+            "policy": "F5",
+            "floor": 5.0,
+            "enforceable": true
+          }
+        },
+        {
+          "group_id": "1438ab173d3b",
+          "category": "P4_UNLABELLED_REPEAT",
+          "size": 1,
+          "roles": [
+            "r019",
+            "r025"
+          ],
+          "proposed_constraint": {
+            "type": "critical robust CVD floor (all primary scenarios)",
+            "policy": "F5",
+            "floor": 5.0,
+            "enforceable": true
+          }
+        },
+        {
+          "group_id": "4cfc93e43c4a",
+          "category": "P4_UNLABELLED_REPEAT",
+          "size": 1,
+          "roles": [
+            "r011",
+            "r019"
+          ],
+          "proposed_constraint": {
+            "type": "critical robust CVD floor (all primary scenarios)",
+            "policy": "F5",
+            "floor": 5.0,
+            "enforceable": true
+          }
+        },
+        {
+          "group_id": "a64f5bbc0352",
+          "category": "P4_UNLABELLED_REPEAT",
+          "size": 1,
+          "roles": [
+            "r048",
+            "r059"
+          ],
+          "proposed_constraint": {
+            "type": "critical robust CVD floor (all primary scenarios)",
+            "policy": "F5",
+            "floor": 5.0,
+            "enforceable": true
+          }
+        },
+        {
+          "group_id": "cea817542cc9",
+          "category": "P4_UNLABELLED_REPEAT",
+          "size": 1,
+          "roles": [
+            "r011",
+            "r025"
+          ],
+          "proposed_constraint": {
+            "type": "critical robust CVD floor (all primary scenarios)",
+            "policy": "F5",
+            "floor": 5.0,
+            "enforceable": true
+          }
+        }
+      ]
+    }
+  ],
+  "flows": {
+    "ext_coveragepy_index": {
+      "run1_review": {
+        "status": "CONVERGED_NO_DETECTED_VIOLATIONS",
+        "ready_to_apply": false,
+        "blocking": [
+          "1 review items pending in 1 groups",
+          "2 unsupported contexts not acknowledged for this result"
+        ],
+        "pending_items": 1,
+        "pending_groups": 1,
+        "pending_design": [],
+        "stale": [],
+        "verification": {
+          "run": false
+        },
+        "decisions_applied": {
+          "accepted": [],
+          "rejected": [],
+          "accepted_unenforced": [],
+          "deferred": [],
+          "unknown_ids": []
+        },
+        "design_changes": 0,
+        "fingerprints": {
+          "source_sha256": "4b59ee0542f7fa636a92af28509334fdce283fd949bf974fb5beaa9aabf8079f",
+          "result": "becac939e726365f",
+          "design_changes": {},
+          "unsupported": "41472eb849060297"
+        },
+        "critical_regressions": 0,
+        "uncertain_regressions": 0,
+        "raw_items": 1,
+        "groups": 1
+      },
+      "run2_decisions_reoptimised": {
+        "status": "CONVERGED_NO_DETECTED_VIOLATIONS",
+        "ready_to_apply": false,
+        "blocking": [
+          "2 unsupported contexts not acknowledged for this result",
+          "1 stale and 0 invalid approvals"
+        ],
+        "pending_items": 0,
+        "pending_groups": 0,
+        "pending_design": [],
+        "stale": [
+          {
+            "kind": "result",
+            "reason": "approvals reviewed a different optimised result"
+          }
+        ],
+        "verification": {
+          "run": false
+        },
+        "decisions_applied": {
+          "accepted": [
+            "e6683850e012"
+          ],
+          "rejected": [],
+          "accepted_unenforced": [],
+          "deferred": [],
+          "unknown_ids": []
+        },
+        "design_changes": 0,
+        "fingerprints": {
+          "source_sha256": "4b59ee0542f7fa636a92af28509334fdce283fd949bf974fb5beaa9aabf8079f",
+          "result": "c5f1ae776ebdcda6",
+          "design_changes": {},
+          "unsupported": "41472eb849060297"
+        },
+        "critical_regressions": 0,
+        "uncertain_regressions": 0
+      },
+      "run3_bound_approvals": {
+        "status": "CONVERGED_NO_DETECTED_VIOLATIONS",
+        "ready_to_apply": true,
+        "blocking": [],
+        "pending_items": 0,
+        "pending_groups": 0,
+        "pending_design": [],
+        "stale": [],
+        "verification": {
+          "run": true,
+          "detected_after": 0,
+          "new_violations": 0,
+          "critical_regressions": 0,
+          "uncertain_regressions": 0,
+          "structure_preserved": true,
+          "supported_contexts": 504,
+          "scroll_positions": 3,
+          "passed": true
+        },
+        "decisions_applied": {
+          "accepted": [
+            "e6683850e012"
+          ],
+          "rejected": [],
+          "accepted_unenforced": [],
+          "deferred": [],
+          "unknown_ids": []
+        },
+        "design_changes": 0,
+        "fingerprints": {
+          "source_sha256": "4b59ee0542f7fa636a92af28509334fdce283fd949bf974fb5beaa9aabf8079f",
+          "result": "c5f1ae776ebdcda6",
+          "design_changes": {},
+          "unsupported": "41472eb849060297"
+        },
+        "critical_regressions": 0,
+        "uncertain_regressions": 0
+      }
+    },
+    "admin": {
+      "run1_review": {
+        "status": "CONVERGED_NO_DETECTED_VIOLATIONS",
+        "ready_to_apply": false,
+        "blocking": [
+          "4 review items pending in 4 groups",
+          "7 opacity changes need a bound approval",
+          "13 unsupported contexts not acknowledged for this result"
+        ],
+        "pending_items": 4,
+        "pending_groups": 4,
+        "pending_design": [
+          "g005",
+          "r009",
+          "g003",
+          "g002",
+          "g004",
+          "g000",
+          "g001"
+        ],
+        "stale": [],
+        "verification": {
+          "run": false
+        },
+        "decisions_applied": {
+          "accepted": [],
+          "rejected": [],
+          "accepted_unenforced": [],
+          "deferred": [],
+          "unknown_ids": []
+        },
+        "design_changes": 7,
+        "fingerprints": {
+          "source_sha256": "a36d16e845e4059a628711147840cd834ad77796ec78b369d00b393e214d7be6",
+          "result": "67c42d573a6afb0d",
+          "design_changes": {
+            "g005": "e67708d8358e1360",
+            "r009": "9977bd43252ce4cb",
+            "g003": "c8d9690863f99936",
+            "g002": "6f3c5db2157837d4",
+            "g004": "1f667ba7afd5409a",
+            "g000": "8987b9ea26e3b6de",
+            "g001": "da283806c8ad5968"
+          },
+          "unsupported": "9fbb923b0cb4b7b0"
+        },
+        "critical_regressions": 0,
+        "uncertain_regressions": 0,
+        "raw_items": 4,
+        "groups": 4
+      },
+      "run2_decisions_reoptimised": {
+        "status": "CONVERGED_NO_DETECTED_VIOLATIONS",
+        "ready_to_apply": false,
+        "blocking": [
+          "7 opacity changes need a bound approval",
+          "13 unsupported contexts not acknowledged for this result"
+        ],
+        "pending_items": 0,
+        "pending_groups": 0,
+        "pending_design": [
+          "g005",
+          "r009",
+          "g003",
+          "g002",
+          "g004",
+          "g000",
+          "g001"
+        ],
+        "stale": [],
+        "verification": {
+          "run": false
+        },
+        "decisions_applied": {
+          "accepted": [
+            "06121cb45fa4",
+            "c05c398c0741",
+            "bfb566112400",
+            "054b7daa3e5e"
+          ],
+          "rejected": [],
+          "accepted_unenforced": [],
+          "deferred": [],
+          "unknown_ids": []
+        },
+        "design_changes": 7,
+        "fingerprints": {
+          "source_sha256": "a36d16e845e4059a628711147840cd834ad77796ec78b369d00b393e214d7be6",
+          "result": "67c42d573a6afb0d",
+          "design_changes": {
+            "g005": "e67708d8358e1360",
+            "r009": "9977bd43252ce4cb",
+            "g003": "c8d9690863f99936",
+            "g002": "6f3c5db2157837d4",
+            "g004": "1f667ba7afd5409a",
+            "g000": "8987b9ea26e3b6de",
+            "g001": "da283806c8ad5968"
+          },
+          "unsupported": "9fbb923b0cb4b7b0"
+        },
+        "critical_regressions": 0,
+        "uncertain_regressions": 0
+      },
+      "run3_bound_approvals": {
+        "status": "CONVERGED_NO_DETECTED_VIOLATIONS",
+        "ready_to_apply": true,
+        "blocking": [],
+        "pending_items": 0,
+        "pending_groups": 0,
+        "pending_design": [],
+        "stale": [],
+        "verification": {
+          "run": true,
+          "detected_after": 0,
+          "new_violations": 0,
+          "critical_regressions": 0,
+          "uncertain_regressions": 0,
+          "structure_preserved": true,
+          "supported_contexts": 114,
+          "scroll_positions": 2,
+          "passed": true
+        },
+        "decisions_applied": {
+          "accepted": [
+            "06121cb45fa4",
+            "c05c398c0741",
+            "bfb566112400",
+            "054b7daa3e5e"
+          ],
+          "rejected": [],
+          "accepted_unenforced": [],
+          "deferred": [],
+          "unknown_ids": []
+        },
+        "design_changes": 7,
+        "fingerprints": {
+          "source_sha256": "a36d16e845e4059a628711147840cd834ad77796ec78b369d00b393e214d7be6",
+          "result": "67c42d573a6afb0d",
+          "design_changes": {
+            "g005": "e67708d8358e1360",
+            "r009": "9977bd43252ce4cb",
+            "g003": "c8d9690863f99936",
+            "g002": "6f3c5db2157837d4",
+            "g004": "1f667ba7afd5409a",
+            "g000": "8987b9ea26e3b6de",
+            "g001": "da283806c8ad5968"
+          },
+          "unsupported": "9fbb923b0cb4b7b0"
+        },
+        "critical_regressions": 0,
+        "uncertain_regressions": 0
+      }
+    }
+  },
+  "stale": {
+    "admin_approvals_on_separation_first_result": {
+      "ready_to_apply": false,
+      "stale": [
+        {
+          "kind": "result",
+          "reason": "approvals reviewed a different optimised result"
+        }
+      ],
+      "blocking": [
+        "1 stale and 0 invalid approvals"
+      ]
+    },
+    "admin_approvals_on_coverage_source": {
+      "ready_to_apply": false,
+      "stale": [
+        {
+          "kind": "source",
+          "reason": "approvals were made for a different source state; none applied"
+        }
+      ],
+      "blocking": [
+        "1 review items pending in 1 groups",
+        "2 unsupported contexts not acknowledged for this result",
+        "1 stale and 0 invalid approvals"
+      ]
+    }
+  },
+  "regression": {
+    "darkly_separation_first": {
+      "status": "CONVERGED_NO_DETECTED_VIOLATIONS",
+      "n2": [
+        {
+          "roles": [
+            "r000",
+            "r018"
+          ],
+          "floor": 3.0,
+          "original_robust_de00": 4.432818224730403,
+          "original_normal_de00": 4.432840635509349,
+          "rule": "N2_subtle_surface",
+          "evidence": "body > :nth-child(1) > :nth-child(2) > :nth-child(3)",
+          "selected_robust_de00": 21.499342701727247,
+          "status": "preserved"
+        }
+      ],
+      "critical_regressions": 0,
+      "uncertain_regressions": 0
+    }
+  },
+  "receipt": {
+    "elapsed_s": 122.22546391698415,
+    "budget_s": 180.0,
+    "error": null,
+    "implementation_sha256": "303e348f2ffbaceee5d19601e4eed58a7c0381c5d3fc88b5453b4dff24408cd3"
+  }
+}

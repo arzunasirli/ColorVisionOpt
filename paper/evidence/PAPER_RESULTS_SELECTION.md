@@ -100,7 +100,7 @@ Optional if space allows: `experiments/phase5c_practical_baselines/results/figur
 1. **Fresh-environment reproduction is pending for every selected experiment** (see [REPRODUCTION_MATRIX.md](REPRODUCTION_MATRIX.md)). `ROADMAP.md` requires it before submission on December 13, 2026. [MAIN_CLAIMS_ARTIFACTS.sha256](MAIN_CLAIMS_ARTIFACTS.sha256) (77 files) checks only that the stored outputs are unchanged. It is not a reproduction. Reproduction statuses are in the matrix; hash-only verification is never counted as reproduction.
 2. **The LaTeX tables have not been checked in the IEEE template,** because the host has no TeX engine. This includes the new `representative_palettes.tex` and `certification_status.tex`; the certification table is wide and will probably need trimming to fit.
 3. **The prior-work reference list is not yet assembled.** `references/` contains only the formulation note. The primary sources named in the reports (Machado 2009, Brettel 1997, Sharma, PowerTutor/Zhang 2013, Regan 1994, the OSF and AndroWatts deposits, WCAG 2.2) still need verified citations.
-4. **Closed (research phase R1): the recovered ε-cover members now have an independent nondominance check** (H12, C06). It covers individual vectors only; flatly-16 and lux-16 medium remain partial covers.
+4. **Closed (research phase R1): the recovered ε-cover members now have an independent nondominance check** (H12, C06). It covers individual vectors only. The two medium covers that were partial at that time were completed and certified in research phase R5 (E07).
 5. **The README and audit notes cover only the bi-objective stage.** The new files are listed in §5 but not yet linked from `README.md`.
 
 ## 5. Evidence package files

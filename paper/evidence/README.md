@@ -64,7 +64,7 @@ The table CSVs preserve input precision. The LaTeX fragments round values for di
 | Effects of floors 3/5/10, area weighting and Brettel/Machado cross-scoring, including Flatly-16 at encoded cap 13,917,423 and 26.08 versus 25.28 ΔE00 under Brettel scoring | Use `variant`, `point`, `encoded_cap`, `brettel_separation_delta_e2000`, `equal_fidelity_delta_e2000`, and `area_fidelity_delta_e2000`. [Point CSV](../../results/generated/phase2b/sensitivity.csv) · [Floor and weights table](tables/sensitivity.csv) · [Tritan table](tables/tritan_sensitivity.csv) |
 | Six presolve-on status-0 vectors, eight one-color equalities with activity zero, presolve-off status 2 and six certified full-budget recoveries | Each case records options, raw statuses, vectors, row residuals and bounds, plus the accepted marginal comparison. [Threshold diagnostics JSON](../../results/generated/phase2b/threshold_diagnostics.json) · [Diagnostic note](DIAGNOSTICS.md) |
 
-## Research finalization (R1, R2, R2B)
+## Research finalization (R1, R2, R2B, R5)
 
 These records post-date the accepted Phase 1A–2B packet. They add evidence and do not change any accepted result or hashed file.
 
@@ -74,8 +74,9 @@ These records post-date the accepted Phase 1A–2B packet. They add evidence and
 | [R2 report](../../research_finalization/R2_REPORT.md) · [R2B report](../../research_finalization/R2B_REPORT.md) · `research_finalization/r2_receipts/` | Fresh reproduction of the matrix in a clean clone, one receipt per command, with the status of all 18 rows and the confirmed defects. |
 | [REPRODUCTION_MATRIX.md](REPRODUCTION_MATRIX.md) | Commands, invariants and the actual status of each row. It separates fresh execution, checkpoint continuation and stored-result verification. |
 | [external_validation/ACQUISITION.md](../../external_validation/ACQUISITION.md) | Where the four third-party archives come from, their hashes, and why they must not be redistributed. |
+| [R5 report](../../research_finalization/R5_REPORT.md) · [certificates](../../research_finalization/r5/certificates/certificates.json) · [table](tables/r5_medium_cover_certification.csv) | The flatly-16 and lux-16 medium ε-covers, completed and independently certified (claim E07): +108 and +115 representatives, each attained and nondominated, with encoded and raw exact-ε coverage certificates. Adopted checkpoints are in `research_finalization/r5/state/`. Records: 3,808 (3,363 unique instance–vector pairs). |
 
-Nondominance of a stored vector (C04, C06) is not ε-coverage of the feasible set (E02, E03) and not completeness of a front (C03). Only darkly-8 has a complete front.
+Nondominance of a stored vector (C04, C06) is not ε-coverage of the feasible set (E02, E03, E07) and not completeness of a front (C03). Only darkly-8 has a complete front.
 
 ## Tests, preservation and reproduction
 

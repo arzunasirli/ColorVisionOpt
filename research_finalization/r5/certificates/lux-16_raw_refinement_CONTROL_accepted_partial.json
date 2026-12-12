@@ -1,0 +1,52 @@
+{
+ "instance": "lux-16",
+ "tolerance": "medium",
+ "state": "math10b/state/lux-16-medium.recovery.json",
+ "verdict": "GENUINE_RAW_COUNTEREXAMPLE",
+ "exclusions": 0,
+ "standard_raw_certificate": "fails when exclusions > 0 (conservative slack); this refinement is separate",
+ "iterations": [
+  {
+   "iteration": 0,
+   "vector": [
+    141,
+    8274076,
+    86918
+   ],
+   "assignment": [
+    "c14",
+    "c00",
+    "c00",
+    "c09",
+    "c00",
+    "c00",
+    "c05",
+    "c00",
+    "c10",
+    "c15",
+    "c11"
+   ],
+   "runtime_s": 0.731210750003811,
+   "encoded_covered_by_set": false,
+   "raw": [
+    6.23033430585191,
+    8.274075717883848,
+    0.002701966539824679
+   ],
+   "best_covering_representative": [
+    970,
+    7682058,
+    94144
+   ],
+   "margins_raw_units": [
+    -19.357084428306045,
+    -0.842018589814221,
+    0.00011268343390647122
+   ],
+   "raw_covered_strictly": false
+  }
+ ],
+ "wall_s": 3.4891612499777693,
+ "strict_margin": -1e-12,
+ "note": "every exclusion is an assignment verified by two evaluators and by exact unrounded evaluation to be raw-covered"
+}

@@ -6,7 +6,8 @@ Every value below is in [CLAIM_LEDGER.csv](CLAIM_LEDGER.csv) under the listed cl
 | --- | --- | --- | --- |
 | Exact enumeration | A 5 × 5 ε-constraint grid misses almost all exact Pareto vectors | 5/666 (0.75%) of the darkly-8 vectors, but 83.7% of its hypervolume | P03 |
 | Exact enumeration | Complete enumeration did not finish on two K = 8 instances and was not attempted for K = 16 | flatly-8: 128 pending, 5 unresolved boxes; lux-8: 133 pending, 11 unresolved | P02 |
-| ε-covers | Two medium-tolerance K = 16 covers remain partial; CP-SAT finds counterexamples inside their pending boxes | 49 and 53 pending boxes | E03, E04 |
+| ε-covers | Two medium-tolerance K = 16 covers were partial in the accepted runs, and CP-SAT found counterexamples inside their pending boxes. They were completed and certified later (E07) | 49 and 53 pending boxes before; 0 after | E03, E04, E07 |
+| ε-covers | The standard conservative raw exact-ε certificate fails for the completed lux-16 medium cover; only a refined certificate with one verified exclusion succeeds | 1 exclusion; margins −1.95, −3.82 ΔE00 and −3.05e-7 mW/pixel | E07 |
 | ε-covers | Small certified covers score worse than dense evolutionary archives on density metrics | darkly-8 coarse IGD+ 0.157 vs 0.003 (NSGA-II) | N03 |
 | Formulation | Conflict aggregation tightens the LP bound but does not reduce solve time | K = 64 median 0.387 s (aggregated) vs 0.188 s (pairwise) | S01 |
 | Formulation | Dynamic constraint generation brings no runtime benefit | 11 runs uncertified within 15 s; the full model certifies 27/27 | N02 |

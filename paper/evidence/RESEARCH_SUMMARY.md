@@ -70,17 +70,13 @@ OR-Tools CP-SAT 9.15 shares no code with the HiGHS models. Only OPTIMAL, or INFE
 | ε-constraint payoff rows and cells | 18/18 payoff rows, 105/105 certified cells and 42/42 infeasible cells equal; 3 HiGHS-uncertified cells certified, values unchanged [C02, T02] | Six main instances |
 | darkly-8 completeness | Covering query INFEASIBLE; 666/666 attained and proven nondominated [C03] | `math7/state/darkly-8.followup.json` |
 | Nondominance of stored members | 3,289/3,289 proven nondominated [C04] (Math 13); plus 296/296 for the members added by recovery [C06] (research phase R1): 3,585 verification records, 3,183 unique instance–vector pairs | C04: partial exact sets for flatly-8 (1,175) and lux-8 (714); darkly-8 (666); the 15 **original** ε-enumeration checkpoints (734 members). C06: the 296 recovered members (38 + 37 coarse, 117 + 104 medium). Individual nondominance and attainability only: not ε-coverage, not completeness |
-| ε-coverage, encoded and raw exact-ε | 13/13 and 13/13; 5/5 negative controls and 2/2 partial covers give verified counterexamples [E02, E03] | 11 original covers plus the 2 recovered coarse covers |
+| ε-coverage, encoded and raw exact-ε | 13/13 and 13/13; 5/5 negative controls and 2/2 partial covers give verified counterexamples [E02, E03]. Research phase R5 adds the flatly-16 and lux-16 medium covers, completed and certified [E07]: 15 of 18 covers complete, 0 partial, 3 (K = 16 fine) not attempted | 11 original covers plus the 2 recovered coarse covers; E07: encoded certified for both, raw exact-ε standard for flatly-16 and refined (1 exclusion) for lux-16 |
 
-**Not covered by the independent nondominance check:** the members added by the recovery runs [C04, E04]:
-- 38 (flatly-16 coarse) and 37 (lux-16 coarse) in the certified covers;
-- 117 and 104 in the partial medium covers.
-
-Their soundness rests on HiGHS certification, the proved soundness theorem and independent re-evaluation.
+**Members added by recovery and by completion of the medium covers.** The 296 members added by the Math 10B recovery runs are independently verified as attained and nondominated [C06]: 38 and 37 in the certified coarse covers, 117 and 104 in the medium covers. Completing the two medium covers added 108 and 115 more, verified the same way [E07]. Verification records: 3,289 + 296 + 223 = 3,808, which are 3,363 unique instance–vector pairs. These are individual-vector checks; the coverage statements are separate [E02, E07].
 
 **Remaining partial sets:**
 - The exact sets for flatly-8 and lux-8 are partial [P02]. Their ε-covers, however, are complete and certified.
-- The flatly-16 and lux-16 medium covers are partial [E04].
+- The flatly-16 and lux-16 medium covers were partial in the accepted evidence [E04] and are completed and certified in research phase R5 [E07]. The K = 16 fine covers were not attempted.
 - No exact enumeration was attempted for K = 16.
 
 The consolidated status of every set is in `tables/certification_status.csv`.

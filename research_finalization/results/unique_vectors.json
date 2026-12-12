@@ -32,5 +32,20 @@
   }
  },
  "r1_added_vectors_new_to_historical_set": 252,
+ "r5": {
+  "records_added": 223,
+  "records_total": 3808,
+  "unique_instance_vectors_added": 223,
+  "unique_instance_vectors_all": 3363,
+  "unique_by_instance_all": {
+   "darkly-16": 11,
+   "darkly-8": 666,
+   "flatly-16": 332,
+   "flatly-8": 1278,
+   "lux-16": 307,
+   "lux-8": 769
+  },
+  "r5_vectors_new_to_historical_and_r1": 180
+ },
  "note": "unique = distinct (instance, objective vector); a vector in several sets is one unique vector"
 }

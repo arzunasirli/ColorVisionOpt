@@ -1,0 +1,29 @@
+$ PYTHONPATH=src:. .venv/bin/python -B -m math9.run_math9
+--- stdout ---
+[   1.5s] A1 CVD re-evaluation done
+[   1.8s] B1 OLED re-evaluation done
+[  12.3s] B1b OLED front reselection done
+[  18.5s] A2 CVD limited reoptimization done
+[  26.8s] B2 OLED minimum-power reoptimization done
+total 26.8s of 180.0s
+
+--- stderr ---
+       27.86 real        26.49 user         3.62 sys
+           247169024  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               70118  page reclaims
+                3964  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                1961  voluntary context switches
+               14207  involuntary context switches
+        349857503274  instructions retired
+         92855627389  cycles elapsed
+           144672512  peak memory footprint
+

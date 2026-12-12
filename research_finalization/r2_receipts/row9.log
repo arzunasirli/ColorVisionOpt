@@ -1,0 +1,45 @@
+$ PYTHONPATH=src:. .venv/bin/python -B -m math13b.extract_inputs && PYTHONPATH=. math13/.venv/bin/python -B -m math13b.coverage
+--- stdout ---
+{'darkly-8': 640, 'flatly-8': 640, 'lux-8': 640, 'darkly-16': 2560, 'flatly-16': 2560, 'lux-16': 2560} {'fine': {'eps1': 0.5, 'eps2': 0.1, 'eps3': 5.579911795428242e-05, 'E2': 100000, 'E3': 1794}, 'medium': {'eps1': 1.0, 'eps2': 0.25, 'eps3': 0.00011197127744856484, 'E2': 250000, 'E3': 3601}, 'coarse': {'eps1': 2.0, 'eps2': 0.5, 'eps3': 0.0002239425548971297, 'E2': 500000, 'E3': 7203}}
+[   0.1s] darkly-8 coarse: |R|=5 encoded CERTIFIED_COVERED (0.08s), raw CERTIFIED_COVERED (0.05s)
+[   0.3s] darkly-8 medium: |R|=7 encoded CERTIFIED_COVERED (0.06s), raw CERTIFIED_COVERED (0.06s)
+[   0.5s] darkly-8 fine: |R|=25 encoded CERTIFIED_COVERED (0.09s), raw CERTIFIED_COVERED (0.09s)
+[   0.7s] control drop [247, 4906077, 4917]: COUNTEREXAMPLE [222, 13895213, 24279]
+[   0.7s] control drop [180, 3072446, 5963]: COUNTEREXAMPLE [180, 4358892, 6598]
+[   0.7s] control drop [150, 2405640, 5962]: COUNTEREXAMPLE [150, 2405640, 5962]
+[   0.7s] control drop [97, 1754803, 5963]: COUNTEREXAMPLE [97, 1754803, 5963]
+[   0.7s] control drop [53, 919426, 5958]: COUNTEREXAMPLE [21, 975191, 5893]
+[   1.0s] flatly-8 coarse: |R|=42 encoded CERTIFIED_COVERED (0.13s), raw CERTIFIED_COVERED (0.13s)
+[   1.2s] lux-8 coarse: |R|=33 encoded CERTIFIED_COVERED (0.10s), raw CERTIFIED_COVERED (0.11s)
+[   1.8s] darkly-16 coarse: |R|=5 encoded CERTIFIED_COVERED (0.31s), raw CERTIFIED_COVERED (0.31s)
+[   4.1s] flatly-16 coarse: |R|=102 encoded CERTIFIED_COVERED (1.16s), raw CERTIFIED_COVERED (1.06s)
+[   6.7s] lux-16 coarse: |R|=78 encoded CERTIFIED_COVERED (1.33s), raw CERTIFIED_COVERED (1.28s)
+[   7.7s] darkly-16 medium: |R|=7 encoded CERTIFIED_COVERED (0.44s), raw CERTIFIED_COVERED (0.45s)
+[   7.9s] flatly-8 medium: |R|=72 encoded CERTIFIED_COVERED (0.14s), raw CERTIFIED_COVERED (0.14s)
+[   8.3s] lux-8 medium: |R|=61 encoded CERTIFIED_COVERED (0.17s), raw CERTIFIED_COVERED (0.17s)
+[   8.8s] flatly-8 fine: |R|=137 encoded CERTIFIED_COVERED (0.22s), raw CERTIFIED_COVERED (0.23s)
+[   9.2s] lux-8 fine: |R|=124 encoded CERTIFIED_COVERED (0.23s), raw CERTIFIED_COVERED (0.22s)
+[  10.8s] partial flatly-16 medium: encoded COUNTEREXAMPLE True
+[  12.3s] partial lux-16 medium: encoded COUNTEREXAMPLE True
+[  12.3s] total 12.3s, peak RSS 233 MB
+
+--- stderr ---
+       14.42 real        61.23 user         0.75 sys
+           244776960  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               43968  page reclaims
+                4088  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                2604  voluntary context switches
+               45850  involuntary context switches
+            27385463  instructions retired
+             9851897  cycles elapsed
+             1147520  peak memory footprint
+

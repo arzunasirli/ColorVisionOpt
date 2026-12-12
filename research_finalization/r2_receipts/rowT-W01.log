@@ -1,0 +1,42 @@
+$ PYTHONPATH=src:. .venv/bin/python -B -m unittest discover -s oled_model -p powertutor_tests.py -v
+--- stdout ---
+
+--- stderr ---
+test_against_exact_rational_values (powertutor_tests.KnownAnswers.test_against_exact_rational_values) ... ok
+test_dissertation_sampling_figures_are_reproduced (powertutor_tests.KnownAnswers.test_dissertation_sampling_figures_are_reproduced) ... ok
+test_framebuffer_byte_order (powertutor_tests.KnownAnswers.test_framebuffer_byte_order) ... ok
+test_hand_values (powertutor_tests.KnownAnswers.test_hand_values) ... ok
+test_java_and_native_expression_equivalence (powertutor_tests.KnownAnswers.test_java_and_native_expression_equivalence) ... ok
+test_max_power_formula_consistency (powertutor_tests.KnownAnswers.test_max_power_formula_consistency) ... ok
+test_brightness_scaling_and_validation (powertutor_tests.ModelProperties.test_brightness_scaling_and_validation) ... ok
+test_documented_non_monotonicity (powertutor_tests.ModelProperties.test_documented_non_monotonicity) ... ok
+test_held_pixel_bound_covers_any_color (powertutor_tests.ModelProperties.test_held_pixel_bound_covers_any_color) ... ok
+test_interface_power_hand_example (powertutor_tests.ModelProperties.test_interface_power_hand_example) ... ok
+test_nonnegative_and_bounded_by_white (powertutor_tests.ModelProperties.test_nonnegative_and_bounded_by_white) ... ok
+test_white_is_the_largest_cube_vertex (powertutor_tests.ModelProperties.test_white_is_the_largest_cube_vertex) ... ok
+test_constants_match_pinned_source_record (powertutor_tests.Provenance.test_constants_match_pinned_source_record) ... ok
+test_results_reproduce_and_bounds_hold (powertutor_tests.RenderEvaluation.test_results_reproduce_and_bounds_hold) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.531s
+
+OK
+        0.58 real         0.47 user         0.09 sys
+           144752640  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               10917  page reclaims
+                  66  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  38  voluntary context switches
+                 308  involuntary context switches
+          6388330663  instructions retired
+          1785973408  cycles elapsed
+            70485120  peak memory footprint
+

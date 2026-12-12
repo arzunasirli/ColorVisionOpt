@@ -1,0 +1,16 @@
+{
+ "row": "5",
+ "label": "Representative palette rendering (T03, W02)",
+ "command": "export PLAYWRIGHT_BROWSERS_PATH=\"$PWD/.cache/phase1a/chromium\" PYTHONPATH=src:experiments:experiments/phase3a:. MPLCONFIGDIR=.cache/phase1a/matplotlib; .venv/bin/python -B experiments/phase3a/evaluate.py && python3 -B paper/evidence/build_consolidated_tables.py",
+ "clone_head": "fb51d72c44c99507fec84afaa95055adb5e4230a",
+ "return_code": 0,
+ "timed_out": false,
+ "wall_s": 25.37,
+ "peak_rss_mb": 324.2,
+ "tracked_files_changed": 0,
+ "new_untracked_files": [],
+ "file_comparisons": [],
+ "preexisting_dirty_state": "?? research_finalization/",
+ "log": "row5.log",
+ "stdout_tail": "flatly evaluated\ndarkly evaluated\nlux evaluated\nrepresentative rows: 30\ncertification rows: 30\n"
+}

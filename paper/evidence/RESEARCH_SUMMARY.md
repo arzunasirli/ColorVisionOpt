@@ -69,7 +69,7 @@ OR-Tools CP-SAT 9.15 shares no code with the HiGHS models. Only OPTIMAL, or INFE
 | Agreement with exhaustive enumeration | 626 checks, 0 mismatches [C01] | 29 instances, up to 177,147 assignments |
 | ε-constraint payoff rows and cells | 18/18 payoff rows, 105/105 certified cells and 42/42 infeasible cells equal; 3 HiGHS-uncertified cells certified, values unchanged [C02, T02] | Six main instances |
 | darkly-8 completeness | Covering query INFEASIBLE; 666/666 attained and proven nondominated [C03] | `math7/state/darkly-8.followup.json` |
-| Nondominance of stored members | 3,289/3,289 proven nondominated [C04] | Partial exact sets for flatly-8 (1,175) and lux-8 (714); darkly-8 (666); the 15 **original** ε-enumeration checkpoints (734 members) |
+| Nondominance of stored members | 3,289/3,289 proven nondominated [C04] (Math 13); plus 296/296 for the members added by recovery [C06] (research phase R1): 3,585 verification records, 3,183 unique instance–vector pairs | C04: partial exact sets for flatly-8 (1,175) and lux-8 (714); darkly-8 (666); the 15 **original** ε-enumeration checkpoints (734 members). C06: the 296 recovered members (38 + 37 coarse, 117 + 104 medium). Individual nondominance and attainability only: not ε-coverage, not completeness |
 | ε-coverage, encoded and raw exact-ε | 13/13 and 13/13; 5/5 negative controls and 2/2 partial covers give verified counterexamples [E02, E03] | 11 original covers plus the 2 recovered coarse covers |
 
 **Not covered by the independent nondominance check:** the members added by the recovery runs [C04, E04]:

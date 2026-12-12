@@ -1,0 +1,16 @@
+{
+ "row": "15",
+ "label": "External empirical evaluation (V01-V03), fresh download",
+ "command": "PYTHONPATH=src:. MPLCONFIGDIR=.cache/phase1a/matplotlib .venv/bin/python -B external_validation/phase4a/analyze.py",
+ "clone_head": "fb51d72c44c99507fec84afaa95055adb5e4230a",
+ "return_code": 0,
+ "timed_out": false,
+ "wall_s": 17.83,
+ "peak_rss_mb": 406.0,
+ "tracked_files_changed": 0,
+ "new_untracked_files": [],
+ "file_comparisons": [],
+ "preexisting_dirty_state": "?? research_finalization/",
+ "log": "row15.log",
+ "stdout_tail": ""
+}

@@ -1,0 +1,52 @@
+$ PYTHONPATH=src:. .venv/bin/python -B -m math11.run_math11
+--- stdout ---
+[  14.5s] witnesses verified
+[  14.8s] darkly-8 coarse math10: complete reps=5 calls=103 wall=0.3s
+[  15.2s] darkly-8 coarse internal: complete reps=5 calls=102 wall=0.3s
+[  15.5s] darkly-8 coarse hybrid_ea: complete reps=5 calls=97 wall=0.3s
+[  15.9s] darkly-8 medium math10: complete reps=7 calls=145 wall=0.4s
+[  16.4s] darkly-8 medium internal: complete reps=7 calls=142 wall=0.4s
+[  16.8s] darkly-8 medium hybrid_ea: complete reps=7 calls=136 wall=0.4s
+[  22.3s] flatly-8 coarse math10: complete reps=42 calls=951 wall=5.4s
+[  27.8s] flatly-8 coarse internal: complete reps=42 calls=946 wall=5.4s
+[  31.7s] flatly-8 coarse hybrid_ea: complete reps=42 calls=885 wall=3.8s
+[  42.3s] flatly-8 medium math10: complete reps=72 calls=1841 wall=10.5s
+[  52.1s] flatly-8 medium internal: complete reps=72 calls=1797 wall=9.7s
+[  59.7s] flatly-8 medium hybrid_ea: complete reps=72 calls=1700 wall=7.5s
+[  63.8s] lux-8 coarse math10: complete reps=33 calls=853 wall=4.0s
+[  67.9s] lux-8 coarse internal: complete reps=33 calls=835 wall=4.1s
+[  71.9s] lux-8 coarse hybrid_ea: complete reps=33 calls=804 wall=4.0s
+[  78.3s] lux-8 medium math10: complete reps=61 calls=1376 wall=6.3s
+[  85.2s] lux-8 medium internal: complete reps=61 calls=1355 wall=6.8s
+[  91.8s] lux-8 medium hybrid_ea: complete reps=61 calls=1325 wall=6.6s
+[  92.8s] darkly-16 coarse math10: complete reps=5 calls=124 wall=1.0s
+[  93.8s] darkly-16 coarse internal: complete reps=5 calls=120 wall=1.0s
+[  94.8s] darkly-16 coarse hybrid_ea: complete reps=5 calls=112 wall=1.0s
+[ 111.9s] flatly-16 coarse math10 (matched 20.0s): time_limit reps=40 pending=21 known_uncovered=301
+[ 129.1s] flatly-16 coarse internal (matched 20.0s): time_limit reps=41 pending=23 known_uncovered=301
+[ 144.5s] flatly-16 coarse hybrid_ea (matched 20.0s): time_limit reps=38 pending=21 known_uncovered=307
+[ 162.4s] lux-16 coarse math10 (matched 20.0s): time_limit reps=26 pending=20 known_uncovered=267
+[ 179.5s] lux-16 coarse internal (matched 20.0s): time_limit reps=21 pending=17 known_uncovered=301
+[ 194.1s] lux-16 coarse hybrid_ea (matched 20.0s): time_limit reps=17 pending=14 known_uncovered=331
+total 194.1s of 300.0s
+
+--- stderr ---
+      195.53 real       245.64 user        17.31 sys
+           215793664  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              168978  page reclaims
+                6181  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                3042  voluntary context switches
+              210497  involuntary context switches
+       2781295435210  instructions retired
+        812905069552  cycles elapsed
+           171247360  peak memory footprint
+

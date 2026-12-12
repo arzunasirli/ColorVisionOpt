@@ -2,7 +2,11 @@
 
     PYTHONPATH=src .venv/bin/python -B -m math7.run_part_a validate      # reduced instances vs oracle
     PYTHONPATH=src .venv/bin/python -B -m math7.run_part_a enumerate     # full instances, bounded, resumable
-    PYTHONPATH=src .venv/bin/python -B -m math7.run_part_a compare       # exact/partial fronts vs Math 5 samples
+    PYTHONPATH=src .venv/bin/python -B -m math7.run_part_a compare --out DIR   # exact/partial fronts vs Math 5 samples
+
+`enumerate` RESUMES from math7/state/<instance>.json and rewrites it in place: run it only in a scratch clone (see
+paper/evidence/REPRODUCTION_MATRIX.md). `compare` refuses to overwrite the accepted files in math7/results/ unless the
+content is identical; use --out DIR to write elsewhere.
 
 Reuses (read-only): benchmarks.common (Math 5 instances), solver_prototype.milp_prototype,
 benchmarks.backends (presolve-off fallback), triobjective.run_math5.verify, verification oracle.
@@ -12,6 +16,7 @@ Power values are MODELED historical Nexus One (PowerTutor) values; CVD separatio
 from __future__ import annotations
 
 import csv
+import io
 import json
 import sys
 import time
@@ -114,11 +119,18 @@ def enumerate_full(ids=None):
     return out
 
 
-def compare():
+def checkpoint_path(cid):
+    """Accepted checkpoint of an instance. A `<cid>.followup.json` (darkly-8: its last unresolved box was retried by
+    math7.followup_darkly8 and the front is complete) supersedes `<cid>.json`, which is kept unchanged as history."""
+    follow = STATE / f"{cid}.followup.json"
+    return follow if follow.exists() else STATE / f"{cid}.json"
+
+
+def compare(out=None):
     """Exact (or partial certified) fronts versus the Math 5 sampled epsilon-constraint fronts."""
     rows, fronts = [], {}
     for cid in ORDER:
-        path = STATE / f"{cid}.json"
+        path = checkpoint_path(cid)
         if not path.exists():
             continue
         e = pb.Enumerator(lambda *a: None, json.loads(path.read_text()))
@@ -158,13 +170,21 @@ def compare():
         rows.append(row)
         fronts[cid] = {"front_type": row["front_type"], "vectors": [list(v) for v in e.front()],
                        "sampled_math5": sorted(map(list, sampled))}
-    RES.mkdir(parents=True, exist_ok=True)
-    with (RES / "part_a_fronts_summary.csv").open("w", newline="") as handle:
-        keys = list(dict.fromkeys(k for r in rows for k in r))
-        w = csv.DictWriter(handle, fieldnames=keys)
-        w.writeheader()
-        w.writerows(rows)
-    (RES / "part_a_fronts.json").write_text(json.dumps(fronts, indent=1) + "\n")
+    target = Path(out) if out else RES
+    buf = io.StringIO(newline="")
+    keys = list(dict.fromkeys(k for r in rows for k in r))
+    w = csv.DictWriter(buf, fieldnames=keys)
+    w.writeheader()
+    w.writerows(rows)
+    texts = {"part_a_fronts_summary.csv": buf.getvalue(), "part_a_fronts.json": json.dumps(fronts, indent=1) + "\n"}
+    if target.resolve() == RES.resolve():     # never silently change the accepted, hash-pinned outputs
+        changed = [n for n, t in texts.items() if (RES / n).exists() and (RES / n).read_bytes() != t.encode()]
+        if changed:
+            raise SystemExit(f"refusing to overwrite accepted {changed} in {RES}; the recomputed content differs "
+                             "(darkly-8 now uses the complete follow-up checkpoint). Re-run with --out DIR.")
+    target.mkdir(parents=True, exist_ok=True)
+    for name, text in texts.items():
+        (target / name).write_bytes(text.encode())
     for r in rows:
         print({k: (round(v, 4) if isinstance(v, float) else v) for k, v in r.items() if k not in ("ideal", "nadir")})
     return rows
@@ -177,4 +197,4 @@ if __name__ == "__main__":
     elif cmd == "enumerate":
         enumerate_full(sys.argv[2:] or None)
     elif cmd == "compare":
-        compare()
+        compare(sys.argv[sys.argv.index("--out") + 1] if "--out" in sys.argv else None)

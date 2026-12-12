@@ -1,0 +1,41 @@
+$ export PLAYWRIGHT_BROWSERS_PATH="$PWD/.cache/phase1a/chromium" OPENBLAS_NUM_THREADS=1 MPLCONFIGDIR=.cache/phase1a/matplotlib PYTHONPATH=src:experiments:.; .venv/bin/python -B -m experiments.phase5a7_final_release.run /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/out17a
+--- stdout ---
+   6.6s up_spectre_labels          original                       None             corr=4 det=30 new=0 crit=0 unc=0 refcrit=0 ready=None
+  18.1s up_spectre_labels          5A6_default                    CONVERGED_NO_DET corr=0 det=0 new=0 crit=0 unc=0 refcrit=0 ready=None
+  30.3s up_spectre_labels          5A7_default                    CONVERGED_NO_DET corr=0 det=0 new=0 crit=0 unc=0 refcrit=0 ready=False
+  34.7s up_spectre_pagination      original                       None             corr=1 det=77 new=0 crit=0 unc=0 refcrit=0 ready=None
+  46.0s up_spectre_pagination      5A6_default                    CONVERGED_NO_DET corr=0 det=0 new=0 crit=0 unc=0 refcrit=0 ready=None
+  57.4s up_spectre_pagination      5A7_default                    CONVERGED_NO_DET corr=0 det=0 new=0 crit=0 unc=0 refcrit=0 ready=False
+  63.9s up_semanticui_bootstrap    original                       None             corr=2 det=11 new=0 crit=0 unc=0 refcrit=1 ready=None
+  78.2s up_semanticui_bootstrap    5A6_default                    CONVERGED_NO_DET corr=0 det=0 new=0 crit=0 unc=0 refcrit=1 ready=None
+  94.0s up_semanticui_bootstrap    5A7_default                    CONVERGED_NO_DET corr=0 det=0 new=0 crit=0 unc=0 refcrit=1 ready=False
+ 104.4s heldout_darkly_ops         5A7_default                    CONVERGED_NO_DET corr=0 det=0 new=0 crit=0 unc=0 refcrit=0 ready=False
+ 114.7s heldout_darkly_ops         5A6_separation_first           CONVERGED_NO_DET corr=1 det=0 new=0 crit=0 unc=0 refcrit=0 ready=None
+ 125.4s heldout_darkly_ops         5A7_separation_first           CONVERGED_NO_DET corr=1 det=0 new=0 crit=0 unc=0 refcrit=0 ready=False
+ 137.6s ext_python_docs_marshal    5A7_default                    CONVERGED_NO_DET corr=0 det=0 new=0 crit=0 unc=0 refcrit=1 ready=False
+ 153.1s admin                      5A7_default                    CONVERGED_NO_DET corr=0 det=0 new=0 crit=0 unc=0 refcrit=0 ready=False
+ 172.2s ext_coveragepy_index       5A7_default                    CONVERGED_NO_DET corr=0 det=0 new=0 crit=0 unc=0 refcrit=1 ready=False
+ 191.6s ext_coveragepy_index       5A7_review_accept              CONVERGED_NO_DET corr=0 det=0 new=0 crit=0 unc=0 refcrit=0 ready=False
+ 210.5s ext_coveragepy_index       5A7_review_reject              CONVERGED_NO_DET corr=0 det=0 new=0 crit=0 unc=0 refcrit=1 ready=False
+elapsed 210.6 error None
+
+--- stderr ---
+      212.09 real       146.15 user        10.68 sys
+           301285376  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             1693567  page reclaims
+               42428  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+               27742  messages sent
+               15241  messages received
+                   0  signals received
+               11913  voluntary context switches
+              431136  involuntary context switches
+            26959972  instructions retired
+             9908801  cycles elapsed
+             1049216  peak memory footprint
+

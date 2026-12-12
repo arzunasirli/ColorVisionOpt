@@ -1,0 +1,26 @@
+{
+ "row": "4",
+ "label": "Resolve three uncertified eps-cells",
+ "command": "PYTHONPATH=src:. .venv/bin/python -B -m benchmarks.resolve_uncertified",
+ "clone_head": "fb51d72c44c99507fec84afaa95055adb5e4230a",
+ "return_code": 0,
+ "timed_out": false,
+ "wall_s": 69.93,
+ "peak_rss_mb": 340.2,
+ "tracked_files_changed": 1,
+ "new_untracked_files": [],
+ "file_comparisons": [
+  {
+   "file": "benchmarks/results/uncertified_resolution.json",
+   "accepted_sha256": "322b87d09481721edcba2abe0ce8041d8425b07d1f3698e9c1bb92fcdb7c684d",
+   "new_sha256": "59032a0115211b8a2a5c997f1c12afcf3c921a1273e7426b2193be9baf5df3f1",
+   "volatile_fields_differing": 72,
+   "substantive_differences": 0,
+   "first_differences": [],
+   "verdict": "equal_up_to_volatile_fields"
+  }
+ ],
+ "preexisting_dirty_state": "?? research_finalization/",
+ "log": "row4.log",
+ "stdout_tail": "darkly-16 cell (4,0): RESOLVED by threshold/presolve=False/reduce=False, threshold/presolve=False/reduce=True, marginal/presolve=True/reduce=False, marginal/presolve=False/reduce=False, marginal/presolve=True/reduce=True, marginal/presolve=False/reduce=True\nlux-16 cell (3,1): RESOLVED by threshold/presolve=False/reduce=False, threshold/presolve=False/reduce=True, marginal/presolve=False/reduce=False, marginal/presolve=False/reduce=True\nlux-16 cell (4,1): RESOLVED by threshold/presolve=False/reduce=False, threshold/presolve=False/reduce=True, marginal/presolve=False/reduce=False, marginal/presolve=False/reduce=True\n"
+}

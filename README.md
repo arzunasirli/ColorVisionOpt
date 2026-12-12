@@ -4,6 +4,22 @@ Robust Graph-Based Multi-Objective Color Assignment Optimization for Color Visio
 
 University Optimization Theory and Applications term project. Submission deadline is **December 13, 2026**. See [PROJECT_SPEC.md](PROJECT_SPEC.md) for the research design and [ROADMAP.md](ROADMAP.md) for phase acceptance criteria.
 
+## Reproduce from a clean clone
+
+Run reproduction experiments in a scratch clone, never in this working tree: several accepted checkpoints are hash-pinned and
+some commands resume from them and rewrite them in place (`math7.run_part_a enumerate`, `math10.run_math10`, `math10b.recover`).
+
+```sh
+research_finalization/setup_scratch_clone.sh "$HOME/cvo-scratch" --with-browser   # finds CPython 3.13 on PATH; add --include-working-tree for uncommitted files
+cd "$HOME/cvo-scratch"
+python3 external_validation/fetch_raw.py                                           # only for the external validation (about 350 MB; see external_validation/ACQUISITION.md)
+```
+
+The script also fetches the Sharma CIEDE2000 reference file (git-ignored, SHA-256 pinned in `data/phase1b-sources.json`) that
+`tests/test_color_metrics.py` needs, and verifies the accepted hash manifests. Per-experiment commands, expected invariants and
+the reproduction status of every row are in [paper/evidence/REPRODUCTION_MATRIX.md](paper/evidence/REPRODUCTION_MATRIX.md); the
+evidence index is [paper/evidence/README.md](paper/evidence/README.md).
+
 ## Reproduce Phase 1A
 
 Run from the repository root with CPython 3.13 on your `PATH`. The reference host runs CPython 3.13.11 on macOS 15.1.1 arm64. Installation needs access to PyPI, Chromium downloads, and the npm registry. The render and tests run offline after setup.
@@ -75,7 +91,7 @@ Use the accepted Phase 1C and 2A outputs, the existing lock, and the pinned comp
 ```sh
 PYTHONPATH=src MPLCONFIGDIR="$PWD/.cache/phase1a/matplotlib" .venv/bin/python -B -m experiments.diagnose_phase2b
 PYTHONPATH=src MPLCONFIGDIR="$PWD/.cache/phase1a/matplotlib" .venv/bin/python -B -m experiments.run_phase2b
-MPLCONFIGDIR="$PWD/.cache/phase1a/matplotlib" .venv/bin/python -B -m experiments.plot_phase2b.py
+MPLCONFIGDIR="$PWD/.cache/phase1a/matplotlib" .venv/bin/python -B -m experiments.plot_phase2b
 PYTHONPATH=src MPLCONFIGDIR="$PWD/.cache/phase1a/matplotlib" .venv/bin/python -B -m pytest -q tests/test_phase2b.py
 ```
 

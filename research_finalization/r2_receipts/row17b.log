@@ -1,0 +1,33 @@
+$ export PLAYWRIGHT_BROWSERS_PATH="$PWD/.cache/phase1a/chromium" OPENBLAS_NUM_THREADS=1 MPLCONFIGDIR=.cache/phase1a/matplotlib PYTHONPATH=src:experiments:.; .venv/bin/python -B -m experiments.phase5a7_release_patch.run /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/out17b
+--- stdout ---
+   5.5s queue up_semanticui_bootstrap
+   7.3s queue up_spectre_labels
+   9.1s queue up_spectre_pagination
+  11.9s queue admin
+  13.6s queue ext_python_docs_marshal
+  57.8s flow ext_coveragepy_index ready=True
+  90.9s flow admin ready=True
+ 113.7s stale checks
+ 121.4s darkly
+elapsed 121.4 error None
+
+--- stderr ---
+      122.93 real        93.06 user         5.38 sys
+           355221504  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              818997  page reclaims
+               18011  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+               11536  messages sent
+                6982  messages received
+                   0  signals received
+                8194  voluntary context switches
+              169489  involuntary context switches
+            26689418  instructions retired
+             9145239  cycles elapsed
+             1147520  peak memory footprint
+

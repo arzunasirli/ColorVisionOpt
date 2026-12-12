@@ -1,0 +1,32 @@
+$ PYTHONPATH=src:. .venv/bin/python -B -m math9b.run_math9b
+--- stdout ---
+[   2.7s] A flatly-8 done
+[   4.0s] A darkly-8 done
+[   5.3s] A lux-8 done
+[  11.2s] B done (736 palettes)
+[  20.3s] C done
+[  23.4s] A flatly-16 done
+[  26.1s] A darkly-16 done
+[  29.2s] A lux-16 done
+total 29.2s of 180.0s; K=16 complete: True
+
+--- stderr ---
+       30.55 real        31.02 user         1.38 sys
+           168132608  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               46513  page reclaims
+                5991  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                2926  voluntary context switches
+               16253  involuntary context switches
+        390736564505  instructions retired
+        100144430574  cycles elapsed
+           136529600  peak memory footprint
+

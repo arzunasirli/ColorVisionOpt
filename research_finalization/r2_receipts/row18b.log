@@ -1,0 +1,33 @@
+$ PYTHONPATH=src:. .venv/bin/python -B -m math12.run_benchmark
+--- stdout ---
+[  22.8s] flatly-32: S1/full_pairwise=OPTIMAL(0.87s,1it), S1/full_aggregated=OPTIMAL(0.08s,1it), S1/dynamic_A=OPTIMAL(0.17s,53it), S1/dynamic_B=OPTIMAL(0.03s,6it), S2/full_pairwise=OPTIMAL(0.05s,1it), S2/full_aggregated=OPTIMAL(0.09s,1it), S2/dynamic_A=OPTIMAL(2.61s,88it), S2/dynamic_B=OPTIMAL(0.07s,7it), S3/full_pairwise=OPTIMAL(0.14s,1it), S3/full_aggregated=OPTIMAL(0.24s,1it), S3/dynamic_A=UNKNOWN(15.01s,111it), S3/dynamic_B=OPTIMAL(3.43s,28it)
+[  25.7s] darkly-32: S1/full_pairwise=OPTIMAL(0.04s,1it), S1/full_aggregated=OPTIMAL(0.06s,1it), S1/dynamic_A=OPTIMAL(0.04s,11it), S1/dynamic_B=OPTIMAL(0.02s,3it), S2/full_pairwise=OPTIMAL(0.05s,1it), S2/full_aggregated=OPTIMAL(0.06s,1it), S2/dynamic_A=OPTIMAL(0.68s,55it), S2/dynamic_B=OPTIMAL(0.12s,6it), S3/full_pairwise=OPTIMAL(0.06s,1it), S3/full_aggregated=OPTIMAL(0.08s,1it), S3/dynamic_A=OPTIMAL(1.49s,55it), S3/dynamic_B=OPTIMAL(0.16s,6it)
+[  70.3s] lux-32: S1/full_pairwise=OPTIMAL(0.16s,1it), S1/full_aggregated=OPTIMAL(0.08s,1it), S1/dynamic_A=OPTIMAL(0.11s,31it), S1/dynamic_B=OPTIMAL(0.03s,5it), S2/full_pairwise=OPTIMAL(0.09s,1it), S2/full_aggregated=OPTIMAL(0.16s,1it), S2/dynamic_A=UNKNOWN(14.96s,210it), S2/dynamic_B=OPTIMAL(1.88s,29it), S3/full_pairwise=OPTIMAL(0.17s,1it), S3/full_aggregated=OPTIMAL(0.66s,1it), S3/dynamic_A=UNKNOWN(15.00s,88it), S3/dynamic_B=OPTIMAL(11.21s,34it)
+[ 120.1s] flatly-64: S1/full_pairwise=OPTIMAL(0.16s,1it), S1/full_aggregated=OPTIMAL(0.32s,1it), S1/dynamic_A=OPTIMAL(0.80s,153it), S1/dynamic_B=OPTIMAL(0.09s,9it), S2/full_pairwise=OPTIMAL(0.26s,1it), S2/full_aggregated=OPTIMAL(0.55s,1it), S2/dynamic_A=UNKNOWN(15.01s,215it), S2/dynamic_B=OPTIMAL(0.23s,11it), S3/full_pairwise=OPTIMAL(0.74s,1it), S3/full_aggregated=OPTIMAL(1.56s,1it), S3/dynamic_A=UNKNOWN(15.01s,99it), S3/dynamic_B=UNKNOWN(15.02s,47it)
+[ 133.4s] darkly-64: S1/full_pairwise=OPTIMAL(0.15s,1it), S1/full_aggregated=OPTIMAL(0.31s,1it), S1/dynamic_A=OPTIMAL(0.15s,29it), S1/dynamic_B=OPTIMAL(0.06s,4it), S2/full_pairwise=OPTIMAL(0.18s,1it), S2/full_aggregated=OPTIMAL(0.27s,1it), S2/dynamic_A=OPTIMAL(5.22s,182it), S2/dynamic_B=OPTIMAL(0.20s,11it), S3/full_pairwise=OPTIMAL(0.17s,1it), S3/full_aggregated=OPTIMAL(0.25s,1it), S3/dynamic_A=OPTIMAL(5.88s,183it), S3/dynamic_B=OPTIMAL(0.23s,11it)
+[ 197.4s] lux-64: S1/full_pairwise=OPTIMAL(0.20s,1it), S1/full_aggregated=OPTIMAL(0.36s,1it), S1/dynamic_A=OPTIMAL(0.49s,94it), S1/dynamic_B=OPTIMAL(0.08s,7it), S2/full_pairwise=OPTIMAL(0.27s,1it), S2/full_aggregated=OPTIMAL(1.07s,1it), S2/dynamic_A=UNKNOWN(15.01s,167it), S2/dynamic_B=OPTIMAL(11.24s,47it), S3/full_pairwise=OPTIMAL(1.72s,1it), S3/full_aggregated=OPTIMAL(3.42s,1it), S3/dynamic_A=UNKNOWN(15.02s,88it), S3/dynamic_B=UNKNOWN(15.01s,35it)
+[ 213.6s] flatly-16: S1/full_pairwise=OPTIMAL(0.02s,1it), S1/full_aggregated=OPTIMAL(0.02s,1it), S1/dynamic_A=OPTIMAL(0.06s,26it), S1/dynamic_B=OPTIMAL(0.02s,4it), S2/full_pairwise=OPTIMAL(0.02s,1it), S2/full_aggregated=OPTIMAL(0.03s,1it), S2/dynamic_A=OPTIMAL(0.33s,46it), S2/dynamic_B=OPTIMAL(0.05s,8it), S3/full_pairwise=OPTIMAL(0.03s,1it), S3/full_aggregated=OPTIMAL(0.03s,1it), S3/dynamic_A=UNKNOWN(14.95s,134it), S3/dynamic_B=OPTIMAL(0.46s,17it)
+[ 214.2s] darkly-16: S1/full_pairwise=OPTIMAL(0.02s,1it), S1/full_aggregated=OPTIMAL(0.02s,1it), S1/dynamic_A=OPTIMAL(0.02s,5it), S1/dynamic_B=OPTIMAL(0.01s,3it), S2/full_pairwise=OPTIMAL(0.02s,1it), S2/full_aggregated=OPTIMAL(0.02s,1it), S2/dynamic_A=OPTIMAL(0.15s,29it), S2/dynamic_B=OPTIMAL(0.04s,5it), S3/full_pairwise=OPTIMAL(0.02s,1it), S3/full_aggregated=OPTIMAL(0.02s,1it), S3/dynamic_A=OPTIMAL(0.21s,29it), S3/dynamic_B=OPTIMAL(0.04s,5it)
+[ 240.0s] lux-16: S1/full_pairwise=OPTIMAL(0.02s,1it), S1/full_aggregated=OPTIMAL(0.02s,1it), S1/dynamic_A=OPTIMAL(0.03s,10it), S1/dynamic_B=OPTIMAL(0.02s,4it), S2/full_pairwise=OPTIMAL(0.04s,1it), S2/full_aggregated=OPTIMAL(0.04s,1it), S2/dynamic_A=OPTIMAL(9.02s,113it), S2/dynamic_B=OPTIMAL(0.27s,17it), S3/full_pairwise=OPTIMAL(0.03s,1it), S3/full_aggregated=OPTIMAL(0.04s,1it), S3/dynamic_A=UNKNOWN(15.00s,99it), S3/dynamic_B=OPTIMAL(1.29s,19it)
+total 240.0s of 300.0s
+
+--- stderr ---
+      241.38 real       309.66 user        24.89 sys
+           322994176  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              206970  page reclaims
+                5651  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                3071  voluntary context switches
+              203255  involuntary context switches
+       3073121152733  instructions retired
+       1035984399701  cycles elapsed
+           222218240  peak memory footprint
+

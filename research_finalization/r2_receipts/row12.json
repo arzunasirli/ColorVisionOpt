@@ -1,0 +1,18 @@
+{
+ "row": "12",
+ "label": "Matched-budget NSGA-II (B03)",
+ "command": "OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OMP_NUM_THREADS=1 MPLCONFIGDIR=.cache/phase1a/matplotlib PYTHONPATH=src:. .venv/bin/python -B -m experiments.phase4c_fair_benchmark.benchmark --output experiments/phase4c_fair_benchmark/reproduction",
+ "clone_head": "fb51d72c44c99507fec84afaa95055adb5e4230a",
+ "return_code": 0,
+ "timed_out": false,
+ "wall_s": 58.58,
+ "peak_rss_mb": 175.7,
+ "tracked_files_changed": 0,
+ "new_untracked_files": [
+  "experiments/phase4c_fair_benchmark/reproduction/"
+ ],
+ "file_comparisons": [],
+ "preexisting_dirty_state": "?? research_finalization/",
+ "log": "row12.log",
+ "stdout_tail": "flatly-8: 30 runs, 300,000 evaluations, 10 Phase 4B matches, 9.0 s.\ndarkly-8: 30 runs, 300,000 evaluations, 10 Phase 4B matches, 8.4 s.\nlux-8: 30 runs, 300,000 evaluations, 10 Phase 4B matches, 8.8 s.\nflatly-16: 30 runs, 300,000 evaluations, 10 Phase 4B matches, 9.8 s.\ndarkly-16: 30 runs, 300,000 evaluations, 10 Phase 4B matches, 10.6 s.\nlux-16: 30 runs, 300,000 evaluations, 10 Phase 4B matches, 9.9 s.\nCompleted in 58.39 s.\n"
+}

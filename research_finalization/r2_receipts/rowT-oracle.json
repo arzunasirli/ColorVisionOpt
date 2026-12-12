@@ -1,0 +1,16 @@
+{
+ "row": "T-oracle",
+ "label": "T-oracle",
+ "command": "PYTHONPATH=src:. .venv/bin/python -B -m pytest -q -p no:cacheprovider verification/oracle_tests.py",
+ "clone_head": "fb51d72c44c99507fec84afaa95055adb5e4230a",
+ "return_code": 0,
+ "timed_out": false,
+ "wall_s": 0.8,
+ "peak_rss_mb": 34.0,
+ "tracked_files_changed": 0,
+ "new_untracked_files": [],
+ "file_comparisons": [],
+ "preexisting_dirty_state": "?? research_finalization/",
+ "log": "rowT-oracle.log",
+ "stdout_tail": "................................                                         [100%]\n32 passed in 0.55s\n"
+}

@@ -1,0 +1,77 @@
+{
+ "row": "18a",
+ "label": "math11 hybrid NSGA-II witnesses (N01)",
+ "command": "PYTHONPATH=src:. .venv/bin/python -B -m math11.run_math11",
+ "clone_head": "fb51d72c44c99507fec84afaa95055adb5e4230a",
+ "return_code": 0,
+ "timed_out": false,
+ "wall_s": 195.55,
+ "peak_rss_mb": 205.8,
+ "tracked_files_changed": 3,
+ "new_untracked_files": [],
+ "file_comparisons": [
+  {
+   "file": "math11/results/meta.json",
+   "accepted_sha256": "24ff365c3db5683b16ae622d9ab753c137e3e8eac159d5bb2d4cbaffbdb958d6",
+   "new_sha256": "6a39da13751f0cc2b76d796f54b148c8d3218750e83679dfca2a6fba95c1cfb5",
+   "volatile_fields_differing": 1,
+   "substantive_differences": 0,
+   "first_differences": [],
+   "verdict": "equal_up_to_volatile_fields"
+  },
+  {
+   "file": "math11/results/runs.csv",
+   "accepted_sha256": "d8723041ad791d4a821edd7955b2f2c97ca352e9e52e454ac5b84779ec3c604d",
+   "new_sha256": "cf4357979149569a06649cf1deb8d89e4390244cdd37666c4ef7d95e6e8152d8",
+   "volatile_fields_differing": 90,
+   "substantive_differences": 38,
+   "first_differences": [
+    [
+     "[21]/box_records",
+     "'[[[17414517, 24795], \"CERTIFIED\", [391, 16944723, 10964]], [' vs '[[[16579048, 38086], \"CERTIFIED\", [608, 15317902, 35386]], ['"
+    ],
+    [
+     "[21]/box_solves",
+     "'42' vs '46'"
+    ],
+    [
+     "[21]/known_uncovered",
+     "'307' vs '301'"
+    ],
+    [
+     "[21]/milp_calls",
+     "'956' vs '1026'"
+    ],
+    [
+     "[21]/pending",
+     "'24' vs '21'"
+    ],
+    [
+     "[21]/representative_vectors",
+     "'[[130, 17829493, 6133], [130, 20619822, 3748], [391, 1694472' vs '[[130, 17829493, 6133], [130, 20619822, 3748], [260, 1667769'"
+    ],
+    [
+     "[21]/representatives",
+     "'38' vs '40'"
+    ],
+    [
+     "[22]/box_records",
+     "'[[[17459660, 51877], \"CERTIFIED\", [864, 14713002, 49302]], [' vs '[[[16579048, 20784], \"CERTIFIED\", [130, 16279818, 10962]], ['"
+    ]
+   ],
+   "verdict": "DIFFERS"
+  },
+  {
+   "file": "math11/results/witnesses.csv",
+   "accepted_sha256": "d202c04f908e119ecaffd45e011247aeaab67d656689ae37a76cc6f6048c741e",
+   "new_sha256": "32db530548218353020c448ee0efb56a259da3ed96d7c704e50f97cbe3d633d7",
+   "volatile_fields_differing": 6,
+   "substantive_differences": 0,
+   "first_differences": [],
+   "verdict": "equal_up_to_volatile_fields"
+  }
+ ],
+ "preexisting_dirty_state": "?? research_finalization/",
+ "log": "row18a.log",
+ "stdout_tail": "all=3.8s\n[  42.3s] flatly-8 medium math10: complete reps=72 calls=1841 wall=10.5s\n[  52.1s] flatly-8 medium internal: complete reps=72 calls=1797 wall=9.7s\n[  59.7s] flatly-8 medium hybrid_ea: complete reps=72 calls=1700 wall=7.5s\n[  63.8s] lux-8 coarse math10: complete reps=33 calls=853 wall=4.0s\n[  67.9s] lux-8 coarse internal: complete reps=33 calls=835 wall=4.1s\n[  71.9s] lux-8 coarse hybrid_ea: complete reps=33 calls=804 wall=4.0s\n[  78.3s] lux-8 medium math10: complete reps=61 calls=1376 wall=6.3s\n[  85.2s] lux-8 medium internal: complete reps=61 calls=1355 wall=6.8s\n[  91.8s] lux-8 medium hybrid_ea: complete reps=61 calls=1325 wall=6.6s\n[  92.8s] darkly-16 coarse math10: complete reps=5 calls=124 wall=1.0s\n[  93.8s] darkly-16 coarse internal: complete reps=5 calls=120 wall=1.0s\n[  94.8s] darkly-16 coarse hybrid_ea: complete reps=5 calls=112 wall=1.0s\n[ 111.9s] flatly-16 coarse math10 (matched 20.0s): time_limit reps=40 pending=21 known_uncovered=301\n[ 129.1s] flatly-16 coarse internal (matched 20.0s): time_limit reps=41 pending=23 known_uncovered=301\n[ 144.5s] flatly-16 coarse hybrid_ea (matched 20.0s): time_limit reps=38 pending=21 known_uncovered=307\n[ 162.4s] lux-16 coarse math10 (matched 20.0s): time_limit reps=26 pending=20 known_uncovered=267\n[ 179.5s] lux-16 coarse internal (matched 20.0s): time_limit reps=21 pending=17 known_uncovered=301\n[ 194.1s] lux-16 coarse hybrid_ea (matched 20.0s): time_limit reps=17 pending=14 known_uncovered=331\ntotal 194.1s of 300.0s\n"
+}

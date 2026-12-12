@@ -1,0 +1,316 @@
+{
+ "receipts": {
+  "row10": {
+   "row": "10",
+   "label": "Formulation scalability K=32/64 (S01)",
+   "rc": 0,
+   "wall_s": 164.96,
+   "peak_rss_mb": 802.4,
+   "command": "PYTHONPATH=src:. .venv/bin/python -B -m math8.instances 32 64 && PYTHONPATH=src:. .venv/bin/python -B -m math8.run_benchmark"
+  },
+  "row11": {
+   "row": "11",
+   "label": "Exact MILP vs heuristics (B01, B02)",
+   "rc": 0,
+   "wall_s": 309.43,
+   "peak_rss_mb": 199.4,
+   "command": "PYTHONPATH=src:. .venv/bin/python -B -m benchmarks.run_benchmark"
+  },
+  "row12": {
+   "row": "12",
+   "label": "Matched-budget NSGA-II (B03)",
+   "rc": 0,
+   "wall_s": 58.58,
+   "peak_rss_mb": 175.7,
+   "command": "OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OMP_NUM_THREADS=1 MPLCONFIGDIR=.cache/phase1a/matplotlib PYTHONPATH=src:. .venv/bin/python -B -m experiments.phase4c_fair_benchmark.benchmark --output experiments/phase4c_fair_benchmark/reproduction"
+  },
+  "row13": {
+   "row": "13",
+   "label": "Practical baselines (B04, B05)",
+   "rc": 0,
+   "wall_s": 26.94,
+   "peak_rss_mb": 341.6,
+   "command": "export PLAYWRIGHT_BROWSERS_PATH=\"$PWD/.cache/phase1a/chromium\" PYTHONPATH=src:experiments:. MPLCONFIGDIR=.cache/phase1a/matplotlib OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1; .venv/bin/python -B -m experiments.phase5c_practical_baselines.benchmark --output experiments/phase5c_practical_baselines/reproduction"
+  },
+  "row14a": {
+   "row": "14a",
+   "label": "math9b: CVD ablation and multi-severity (R01, N06)",
+   "rc": 0,
+   "wall_s": 30.57,
+   "peak_rss_mb": 160.3,
+   "command": "PYTHONPATH=src:. .venv/bin/python -B -m math9b.run_math9b"
+  },
+  "row14b": {
+   "row": "14b",
+   "label": "math9: CVD models and PowerTutor perturbation (R02-R04)",
+   "rc": 0,
+   "wall_s": 27.88,
+   "peak_rss_mb": 235.7,
+   "command": "PYTHONPATH=src:. .venv/bin/python -B -m math9.run_math9"
+  },
+  "row15": {
+   "row": "15",
+   "label": "External empirical evaluation (V01-V03), fresh download",
+   "rc": 0,
+   "wall_s": 17.83,
+   "peak_rss_mb": 406.0,
+   "command": "PYTHONPATH=src:. MPLCONFIGDIR=.cache/phase1a/matplotlib .venv/bin/python -B external_validation/phase4a/analyze.py"
+  },
+  "row16a": {
+   "row": "16a",
+   "label": "Real templates acquisition",
+   "rc": 1,
+   "wall_s": 0.94,
+   "peak_rss_mb": 26.5,
+   "command": "export PLAYWRIGHT_BROWSERS_PATH=\"$PWD/.cache/phase1a/chromium\" PYTHONPATH=src:. MPLCONFIGDIR=.cache/phase1a/matplotlib OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1; .venv/bin/python -B -m experiments.phase4d_real_interfaces.acquire"
+  },
+  "row16b": {
+   "row": "16b",
+   "label": "Real templates benchmark (fresh)",
+   "rc": 0,
+   "wall_s": 65.01,
+   "peak_rss_mb": 340.6,
+   "command": "export PLAYWRIGHT_BROWSERS_PATH=\"$PWD/.cache/phase1a/chromium\" PYTHONPATH=src:experiments:. MPLCONFIGDIR=.cache/phase1a/matplotlib OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1; .venv/bin/python -B -m experiments.phase4d_real_interfaces.benchmark --output experiments/phase4d_real_interfaces/reproduction"
+  },
+  "row17a": {
+   "row": "17a",
+   "label": "Final repair pipeline (I03, I04, N07)",
+   "rc": 0,
+   "wall_s": 212.11,
+   "peak_rss_mb": 287.3,
+   "command": "export PLAYWRIGHT_BROWSERS_PATH=\"$PWD/.cache/phase1a/chromium\" OPENBLAS_NUM_THREADS=1 MPLCONFIGDIR=.cache/phase1a/matplotlib PYTHONPATH=src:experiments:.; .venv/bin/python -B -m experiments.phase5a7_final_release.run /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/out17a"
+  },
+  "row17b": {
+   "row": "17b",
+   "label": "Release patch approval gate (I04)",
+   "rc": 0,
+   "wall_s": 122.95,
+   "peak_rss_mb": 338.8,
+   "command": "export PLAYWRIGHT_BROWSERS_PATH=\"$PWD/.cache/phase1a/chromium\" OPENBLAS_NUM_THREADS=1 MPLCONFIGDIR=.cache/phase1a/matplotlib PYTHONPATH=src:experiments:.; .venv/bin/python -B -m experiments.phase5a7_release_patch.run /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/out17b"
+  },
+  "row18a": {
+   "row": "18a",
+   "label": "math11 hybrid NSGA-II witnesses (N01)",
+   "rc": 0,
+   "wall_s": 195.55,
+   "peak_rss_mb": 205.8,
+   "command": "PYTHONPATH=src:. .venv/bin/python -B -m math11.run_math11"
+  },
+  "row18b": {
+   "row": "18b",
+   "label": "math12 dynamic constraint generation (N02)",
+   "rc": 0,
+   "wall_s": 241.4,
+   "peak_rss_mb": 308.0,
+   "command": "PYTHONPATH=src:. .venv/bin/python -B -m math12.run_benchmark"
+  },
+  "row1a": {
+   "row": "1a",
+   "label": "Bootswatch acquisition (row 1)",
+   "rc": 0,
+   "wall_s": 1.33,
+   "peak_rss_mb": 34.7,
+   "command": "PLAYWRIGHT_BROWSERS_PATH=\"$PWD/.cache/phase1a/chromium\" PYTHONPATH=src:. MPLCONFIGDIR=.cache/phase1a/matplotlib .venv/bin/python experiments/acquire_themes.py"
+  },
+  "row1b": {
+   "row": "1b",
+   "label": "Dashboard rendering (row 1)",
+   "rc": 0,
+   "wall_s": 4.35,
+   "peak_rss_mb": 126.4,
+   "command": "PLAYWRIGHT_BROWSERS_PATH=\"$PWD/.cache/phase1a/chromium\" PYTHONPATH=src:. MPLCONFIGDIR=.cache/phase1a/matplotlib .venv/bin/python experiments/render_themes.py"
+  },
+  "row2": {
+   "row": "2",
+   "label": "Corrected instances and original palettes (run_phase1c; D02-D04)",
+   "rc": 0,
+   "wall_s": 3.34,
+   "peak_rss_mb": 155.8,
+   "command": "PYTHONPATH=src:. MPLCONFIGDIR=.cache/phase1a/matplotlib .venv/bin/python -B -m experiments.run_phase1c"
+  },
+  "row3": {
+   "row": "3",
+   "label": "Tri-objective eps-constraint sampling",
+   "rc": 0,
+   "wall_s": 57.77,
+   "peak_rss_mb": 259.8,
+   "command": "PYTHONPATH=src:. .venv/bin/python -B -m triobjective.run_math5"
+  },
+  "row4": {
+   "row": "4",
+   "label": "Resolve three uncertified eps-cells",
+   "rc": 0,
+   "wall_s": 69.93,
+   "peak_rss_mb": 340.2,
+   "command": "PYTHONPATH=src:. .venv/bin/python -B -m benchmarks.resolve_uncertified"
+  },
+  "row5": {
+   "row": "5",
+   "label": "Representative palette rendering (T03, W02)",
+   "rc": 0,
+   "wall_s": 25.37,
+   "peak_rss_mb": 324.2,
+   "command": "export PLAYWRIGHT_BROWSERS_PATH=\"$PWD/.cache/phase1a/chromium\" PYTHONPATH=src:experiments:experiments/phase3a:. MPLCONFIGDIR=.cache/phase1a/matplotlib; .venv/bin/python -B experiments/phase3a/evaluate.py && python3 -B paper/evidence/build_consolidated_tables.py"
+  },
+  "row6-7c": {
+   "row": "6-7c",
+   "label": "Bounded continuation checks on copies (rows 6 and 7)",
+   "rc": 0,
+   "wall_s": 309.09,
+   "peak_rss_mb": 243.9,
+   "command": "PYTHONPATH=src:. .venv/bin/python -B -m research_finalization.continuation_check --scratch /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/contscratch --out /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/regen/continuation_check.json"
+  },
+  "row6a": {
+   "row": "6a",
+   "label": "math7 validate vs exhaustive oracle",
+   "rc": 0,
+   "wall_s": 34.72,
+   "peak_rss_mb": 192.7,
+   "command": "PYTHONPATH=src:. .venv/bin/python -B -m math7.run_part_a validate"
+  },
+  "row6b": {
+   "row": "6b",
+   "label": "math7 darkly-8 followup (1 unresolved box) + compare",
+   "rc": 0,
+   "wall_s": 10.6,
+   "peak_rss_mb": 204.2,
+   "command": "PYTHONPATH=src:. .venv/bin/python -B -m math7.followup_darkly8 && PYTHONPATH=src:. .venv/bin/python -B -m math7.run_part_a compare"
+  },
+  "row6f": {
+   "row": "6f",
+   "label": "Fresh bounded enumeration: flatly-8 (2000-solve cap) and darkly-8 + follow-up, state removed in clone",
+   "rc": 0,
+   "wall_s": 767.13,
+   "peak_rss_mb": 205.2,
+   "command": "rm -f math7/state/flatly-8.json math7/state/darkly-8.json math7/state/darkly-8.followup.json math7/results/part_a_runs.json && PYTHONPATH=src:. .venv/bin/python -B -m math7.run_part_a enumerate flatly-8 darkly-8 && PYTHONPATH=src:. .venv/bin/python -B -m math7.followup_darkly8"
+  },
+  "row7": {
+   "row": "7",
+   "label": "math10 additive eps-covers from scratch (state removed in clone)",
+   "rc": 0,
+   "wall_s": 222.11,
+   "peak_rss_mb": 203.3,
+   "command": "rm -f math10/state/*.json && PYTHONPATH=src:. .venv/bin/python -B -m math10.run_math10"
+  },
+  "row7_resumed_NOT_FRESH": {
+   "row": "7",
+   "label": "math10 additive eps-covers (E01,E04,E05), original run only",
+   "rc": 0,
+   "wall_s": 128.69,
+   "peak_rss_mb": 216.8,
+   "command": "PYTHONPATH=src:. .venv/bin/python -B -m math10.run_math10"
+  },
+  "row8": {
+   "row": "8",
+   "label": "Independent CP-SAT certification (math13)",
+   "rc": 0,
+   "wall_s": 240.06,
+   "peak_rss_mb": 168.6,
+   "command": "PYTHONPATH=. math13/.venv/bin/python -B -m math13.run_math13"
+  },
+  "row9": {
+   "row": "9",
+   "label": "Independent CP-SAT eps-coverage certification (math13b)",
+   "rc": 0,
+   "wall_s": 14.43,
+   "peak_rss_mb": 233.4,
+   "command": "PYTHONPATH=src:. .venv/bin/python -B -m math13b.extract_inputs && PYTHONPATH=. math13/.venv/bin/python -B -m math13b.coverage"
+  },
+  "rowT-17": {
+   "row": "T-17",
+   "label": "Row 17 focused tests",
+   "rc": 0,
+   "wall_s": 6.59,
+   "peak_rss_mb": 164.2,
+   "command": "export PLAYWRIGHT_BROWSERS_PATH=\"$PWD/.cache/phase1a/chromium\" OPENBLAS_NUM_THREADS=1 MPLCONFIGDIR=.cache/phase1a/matplotlib PYTHONPATH=src:experiments:.; .venv/bin/python -B -m pytest -q -p no:cacheprovider experiments/phase5a7_final_release/test_phase5a7.py experiments/phase5a6_release_gate/test_phase5a6.py experiments/phase5a7_release_patch/test_release_patch.py experiments/phase5c_practical_baselines/test_phase5c.py experiments/phase4d_real_interfaces/test_phase4d.py experiments/phase3a/test_phase3a.py"
+  },
+  "rowT-D04": {
+   "row": "T-D04",
+   "label": "T-D04",
+   "rc": 1,
+   "wall_s": 1.56,
+   "peak_rss_mb": 151.8,
+   "command": "PYTHONPATH=src:. MPLCONFIGDIR=.cache/phase1a/matplotlib .venv/bin/python -B -m pytest -q -p no:cacheprovider tests/test_color_metrics.py"
+  },
+  "rowT-D04b": {
+   "row": "T-D04b",
+   "label": "D04 rerun after documented Sharma fetch",
+   "rc": 0,
+   "wall_s": 1.49,
+   "peak_rss_mb": 150.4,
+   "command": "PYTHONPATH=src:. MPLCONFIGDIR=.cache/phase1a/matplotlib .venv/bin/python -B -m pytest -q -p no:cacheprovider tests/test_color_metrics.py"
+  },
+  "rowT-W01": {
+   "row": "T-W01",
+   "label": "T-W01",
+   "rc": 0,
+   "wall_s": 0.6,
+   "peak_rss_mb": 138.0,
+   "command": "PYTHONPATH=src:. .venv/bin/python -B -m unittest discover -s oled_model -p powertutor_tests.py -v"
+  },
+  "rowT-math10": {
+   "row": "T-math10",
+   "label": "T-math10",
+   "rc": 0,
+   "wall_s": 11.38,
+   "peak_rss_mb": 213.4,
+   "command": "PYTHONPATH=src:. .venv/bin/python -B -m pytest -q -p no:cacheprovider math10/math10_tests.py math10b/math10b_tests.py"
+  },
+  "rowT-math13": {
+   "row": "T-math13",
+   "label": "T-math13",
+   "rc": 0,
+   "wall_s": 1.7,
+   "peak_rss_mb": 105.2,
+   "command": "PYTHONPATH=. math13/.venv/bin/python -B -m unittest math13.math13_tests math13b.math13b_tests research_finalization.finalization_tests"
+  },
+  "rowT-math5": {
+   "row": "T-math5",
+   "label": "T-math5",
+   "rc": 0,
+   "wall_s": 12.18,
+   "peak_rss_mb": 237.6,
+   "command": "PYTHONPATH=src:. .venv/bin/python -B -m pytest -q -p no:cacheprovider triobjective/math5_tests.py"
+  },
+  "rowT-math7": {
+   "row": "T-math7",
+   "label": "T-math7",
+   "rc": 1,
+   "wall_s": 5.43,
+   "peak_rss_mb": 162.2,
+   "command": "PYTHONPATH=src:. .venv/bin/python -B -m pytest -q -p no:cacheprovider math7/math7_tests.py"
+  },
+  "rowT-math9": {
+   "row": "T-math9",
+   "label": "T-math9",
+   "rc": 0,
+   "wall_s": 5.08,
+   "peak_rss_mb": 224.2,
+   "command": "PYTHONPATH=src:. .venv/bin/python -B -m pytest -q -p no:cacheprovider math9/math9_tests.py math9b/math9b_tests.py"
+  },
+  "rowT-oracle": {
+   "row": "T-oracle",
+   "label": "T-oracle",
+   "rc": 0,
+   "wall_s": 0.8,
+   "peak_rss_mb": 34.0,
+   "command": "PYTHONPATH=src:. .venv/bin/python -B -m pytest -q -p no:cacheprovider verification/oracle_tests.py"
+  },
+  "rowV-math7": {
+   "row": "V-math7",
+   "label": "Final validation: math7 tests incl. new checkpoint tests",
+   "rc": 0,
+   "wall_s": 27.41,
+   "peak_rss_mb": 208.1,
+   "command": "PYTHONPATH=src:. .venv/bin/python -B -m pytest -q -p no:cacheprovider math7/math7_tests.py"
+  },
+  "rowV-plot": {
+   "row": "V-plot",
+   "label": "Final validation: README module command (experiments.plot_phase2b)",
+   "rc": 0,
+   "wall_s": 1.52,
+   "peak_rss_mb": 118.4,
+   "command": "MPLCONFIGDIR=.cache/phase1a/matplotlib PYTHONPATH=src:. .venv/bin/python -B -m experiments.plot_phase2b"
+  }
+ }
+}

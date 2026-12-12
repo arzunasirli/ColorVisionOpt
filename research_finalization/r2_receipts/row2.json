@@ -1,0 +1,16 @@
+{
+ "row": "2",
+ "label": "Corrected instances and original palettes (run_phase1c; D02-D04)",
+ "command": "PYTHONPATH=src:. MPLCONFIGDIR=.cache/phase1a/matplotlib .venv/bin/python -B -m experiments.run_phase1c",
+ "clone_head": "fb51d72c44c99507fec84afaa95055adb5e4230a",
+ "return_code": 0,
+ "timed_out": false,
+ "wall_s": 3.34,
+ "peak_rss_mb": 155.8,
+ "tracked_files_changed": 0,
+ "new_untracked_files": [],
+ "file_comparisons": [],
+ "preexisting_dirty_state": "?? research_finalization/",
+ "log": "row2.log",
+ "stdout_tail": "flatly-8 FEASIBLE\nflatly-16 FEASIBLE\ndarkly-8 FEASIBLE\ndarkly-16 FEASIBLE\nlux-8 FEASIBLE\nlux-16 FEASIBLE\n"
+}

@@ -1,0 +1,23 @@
+$ PYTHONPATH=src:. MPLCONFIGDIR=.cache/phase1a/matplotlib .venv/bin/python -B external_validation/phase4a/analyze.py
+--- stdout ---
+
+--- stderr ---
+       17.82 real        13.71 user         1.02 sys
+           425672704  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               61046  page reclaims
+                6440  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                3502  voluntary context switches
+                7181  involuntary context switches
+        154077965440  instructions retired
+         45252597321  cycles elapsed
+           287721536  peak memory footprint
+

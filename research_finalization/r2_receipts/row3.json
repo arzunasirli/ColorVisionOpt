@@ -1,0 +1,26 @@
+{
+ "row": "3",
+ "label": "Tri-objective eps-constraint sampling",
+ "command": "PYTHONPATH=src:. .venv/bin/python -B -m triobjective.run_math5",
+ "clone_head": "fb51d72c44c99507fec84afaa95055adb5e4230a",
+ "return_code": 0,
+ "timed_out": false,
+ "wall_s": 57.77,
+ "peak_rss_mb": 259.8,
+ "tracked_files_changed": 1,
+ "new_untracked_files": [],
+ "file_comparisons": [
+  {
+   "file": "triobjective/results/math5_results.json",
+   "accepted_sha256": "abd7be26503a9a6d121fb5a14a3b411aaaa37e0f1292a426eda5f6ac7dc59946",
+   "new_sha256": "411ba4cf1d9cf15ffd9529caa9e0bbaa60efc74bba355b9ba61c3a6c75054114",
+   "volatile_fields_differing": 522,
+   "substantive_differences": 0,
+   "first_differences": [],
+   "verdict": "equal_up_to_volatile_fields"
+  }
+ ],
+ "preexisting_dirty_state": "?? research_finalization/",
+ "log": "row3.log",
+ "stdout_tail": "flatly-8: 7 nondominated points, 17/25 cells certified, 2.2s\nflatly-16: 9 nondominated points, 17/25 cells certified, 12.0s\ndarkly-8: 5 nondominated points, 20/25 cells certified, 1.6s\ndarkly-16: 4 nondominated points, 20/25 cells certified, 8.4s\nlux-8: 7 nondominated points, 16/25 cells certified, 1.8s\nlux-16: 8 nondominated points, 15/25 cells certified, 12.9s\ntotal 40.2s\n"
+}

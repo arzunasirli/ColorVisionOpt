@@ -1,0 +1,24 @@
+$ PLAYWRIGHT_BROWSERS_PATH="$PWD/.cache/phase1a/chromium" PYTHONPATH=src:. MPLCONFIGDIR=.cache/phase1a/matplotlib .venv/bin/python experiments/acquire_themes.py
+--- stdout ---
+data/raw/bootswatch-5.3.8
+
+--- stderr ---
+        1.31 real         0.15 user         0.05 sys
+            36339712  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                2842  page reclaims
+                 414  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                  22  messages sent
+                1007  messages received
+                   0  signals received
+                 171  voluntary context switches
+                 743  involuntary context switches
+          1086558014  instructions retired
+           442158889  cycles elapsed
+            24184192  peak memory footprint
+

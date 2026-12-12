@@ -1,0 +1,16 @@
+{
+ "row": "T-math7",
+ "label": "T-math7",
+ "command": "PYTHONPATH=src:. .venv/bin/python -B -m pytest -q -p no:cacheprovider math7/math7_tests.py",
+ "clone_head": "fb51d72c44c99507fec84afaa95055adb5e4230a",
+ "return_code": 1,
+ "timed_out": false,
+ "wall_s": 5.43,
+ "peak_rss_mb": 162.2,
+ "tracked_files_changed": 0,
+ "new_untracked_files": [],
+ "file_comparisons": [],
+ "preexisting_dirty_state": "?? research_finalization/",
+ "log": "rowT-math7.log",
+ "stdout_tail": "erified\nmath7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified\nmath7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified\nmath7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified\nmath7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified\nmath7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified\n  /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/clone/.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'\n    parser.resetCache()\n\nmath7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified\n  /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/clone/.venv/lib/python3.13/site-packages/matplotlib/_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'\n    ParserElement.enablePackrat()\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED math7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified\n1 failed, 11 passed, 14 warnings in 5.01s\n"
+}

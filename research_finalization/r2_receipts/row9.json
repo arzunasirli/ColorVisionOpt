@@ -1,0 +1,65 @@
+{
+ "row": "9",
+ "label": "Independent CP-SAT eps-coverage certification (math13b)",
+ "command": "PYTHONPATH=src:. .venv/bin/python -B -m math13b.extract_inputs && PYTHONPATH=. math13/.venv/bin/python -B -m math13b.coverage",
+ "clone_head": "fb51d72c44c99507fec84afaa95055adb5e4230a",
+ "return_code": 0,
+ "timed_out": false,
+ "wall_s": 14.43,
+ "peak_rss_mb": 233.4,
+ "tracked_files_changed": 2,
+ "new_untracked_files": [],
+ "file_comparisons": [
+  {
+   "file": "math13b/results/coverage_results.json",
+   "accepted_sha256": "60c5c381d059367773fdac025ef93b75826acecb98e890ea63bd3fa064ef93f4",
+   "new_sha256": "baa4b09f0a4164cbd7869c6815a0f2abf2d0a5f6df10a1d68b9bfe37d22d3a57",
+   "volatile_fields_differing": 37,
+   "substantive_differences": 56,
+   "first_differences": [
+    [
+     "/negative_controls[0]/counterexample/assignment[0]",
+     "'c00' vs 'c04'"
+    ],
+    [
+     "/negative_controls[0]/counterexample/assignment[4]",
+     "'c02' vs 'c00'"
+    ],
+    [
+     "/negative_controls[0]/counterexample/assignment[7]",
+     "'c01' vs 'c03'"
+    ],
+    [
+     "/negative_controls[0]/counterexample/assignment[8]",
+     "'c03' vs 'c04'"
+    ],
+    [
+     "/negative_controls[0]/counterexample/assignment[10]",
+     "'c01' vs 'c07'"
+    ],
+    [
+     "/negative_controls[0]/counterexample/vector[0]",
+     "209 vs 222"
+    ],
+    [
+     "/negative_controls[0]/counterexample/vector[1]",
+     "18040836 vs 13895213"
+    ],
+    [
+     "/negative_controls[0]/counterexample/vector[2]",
+     "11001 vs 24279"
+    ]
+   ],
+   "verdict": "DIFFERS"
+  },
+  {
+   "file": "math13b/results/run_log.txt",
+   "accepted_sha256": "05bc4ac806929c482844d577277d034c3dfa3a4f3fb4bafacc8706d6a37c0f1a",
+   "new_sha256": "196d7a6ff62880602b494127af45f81d95ac40c7dc74f87535cf1ce1160ccc17",
+   "verdict": "changed_unparsed"
+  }
+ ],
+ "preexisting_dirty_state": "?? research_finalization/",
+ "log": "row9.log",
+ "stdout_tail": " COUNTEREXAMPLE [222, 13895213, 24279]\n[   0.7s] control drop [180, 3072446, 5963]: COUNTEREXAMPLE [180, 4358892, 6598]\n[   0.7s] control drop [150, 2405640, 5962]: COUNTEREXAMPLE [150, 2405640, 5962]\n[   0.7s] control drop [97, 1754803, 5963]: COUNTEREXAMPLE [97, 1754803, 5963]\n[   0.7s] control drop [53, 919426, 5958]: COUNTEREXAMPLE [21, 975191, 5893]\n[   1.0s] flatly-8 coarse: |R|=42 encoded CERTIFIED_COVERED (0.13s), raw CERTIFIED_COVERED (0.13s)\n[   1.2s] lux-8 coarse: |R|=33 encoded CERTIFIED_COVERED (0.10s), raw CERTIFIED_COVERED (0.11s)\n[   1.8s] darkly-16 coarse: |R|=5 encoded CERTIFIED_COVERED (0.31s), raw CERTIFIED_COVERED (0.31s)\n[   4.1s] flatly-16 coarse: |R|=102 encoded CERTIFIED_COVERED (1.16s), raw CERTIFIED_COVERED (1.06s)\n[   6.7s] lux-16 coarse: |R|=78 encoded CERTIFIED_COVERED (1.33s), raw CERTIFIED_COVERED (1.28s)\n[   7.7s] darkly-16 medium: |R|=7 encoded CERTIFIED_COVERED (0.44s), raw CERTIFIED_COVERED (0.45s)\n[   7.9s] flatly-8 medium: |R|=72 encoded CERTIFIED_COVERED (0.14s), raw CERTIFIED_COVERED (0.14s)\n[   8.3s] lux-8 medium: |R|=61 encoded CERTIFIED_COVERED (0.17s), raw CERTIFIED_COVERED (0.17s)\n[   8.8s] flatly-8 fine: |R|=137 encoded CERTIFIED_COVERED (0.22s), raw CERTIFIED_COVERED (0.23s)\n[   9.2s] lux-8 fine: |R|=124 encoded CERTIFIED_COVERED (0.23s), raw CERTIFIED_COVERED (0.22s)\n[  10.8s] partial flatly-16 medium: encoded COUNTEREXAMPLE True\n[  12.3s] partial lux-16 medium: encoded COUNTEREXAMPLE True\n[  12.3s] total 12.3s, peak RSS 233 MB\n"
+}

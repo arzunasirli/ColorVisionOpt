@@ -1,0 +1,35 @@
+{
+ "row": "14a",
+ "label": "math9b: CVD ablation and multi-severity (R01, N06)",
+ "command": "PYTHONPATH=src:. .venv/bin/python -B -m math9b.run_math9b",
+ "clone_head": "fb51d72c44c99507fec84afaa95055adb5e4230a",
+ "return_code": 0,
+ "timed_out": false,
+ "wall_s": 30.57,
+ "peak_rss_mb": 160.3,
+ "tracked_files_changed": 2,
+ "new_untracked_files": [],
+ "file_comparisons": [
+  {
+   "file": "math9b/results/a_price_of_ignoring_cvd.csv",
+   "accepted_sha256": "2a0af2502c16b1d1658fb9b6cda69ccdf498acc894d27e069204308e4df875b2",
+   "new_sha256": "23d3ade38d4584dd7d37a9c43a6484bc3aa7f0300474b21497ec4b19cfb9e8a4",
+   "volatile_fields_differing": 90,
+   "substantive_differences": 0,
+   "first_differences": [],
+   "verdict": "equal_up_to_volatile_fields"
+  },
+  {
+   "file": "math9b/results/meta.json",
+   "accepted_sha256": "72b3f17aa03d43b92a995da078fe0132b6ba19f012174ab0e1b706f91b971cc8",
+   "new_sha256": "ba5853dff3354659a90b4ffd1b5a95d0c65b8c58b6f0e70b9586197c833f18a5",
+   "volatile_fields_differing": 2,
+   "substantive_differences": 0,
+   "first_differences": [],
+   "verdict": "equal_up_to_volatile_fields"
+  }
+ ],
+ "preexisting_dirty_state": "?? research_finalization/",
+ "log": "row14a.log",
+ "stdout_tail": "[   2.7s] A flatly-8 done\n[   4.0s] A darkly-8 done\n[   5.3s] A lux-8 done\n[  11.2s] B done (736 palettes)\n[  20.3s] C done\n[  23.4s] A flatly-16 done\n[  26.1s] A darkly-16 done\n[  29.2s] A lux-16 done\ntotal 29.2s of 180.0s; K=16 complete: True\n"
+}

@@ -64,6 +64,19 @@ The table CSVs preserve input precision. The LaTeX fragments round values for di
 | Effects of floors 3/5/10, area weighting and Brettel/Machado cross-scoring, including Flatly-16 at encoded cap 13,917,423 and 26.08 versus 25.28 ΔE00 under Brettel scoring | Use `variant`, `point`, `encoded_cap`, `brettel_separation_delta_e2000`, `equal_fidelity_delta_e2000`, and `area_fidelity_delta_e2000`. [Point CSV](../../results/generated/phase2b/sensitivity.csv) · [Floor and weights table](tables/sensitivity.csv) · [Tritan table](tables/tritan_sensitivity.csv) |
 | Six presolve-on status-0 vectors, eight one-color equalities with activity zero, presolve-off status 2 and six certified full-budget recoveries | Each case records options, raw statuses, vectors, row residuals and bounds, plus the accepted marginal comparison. [Threshold diagnostics JSON](../../results/generated/phase2b/threshold_diagnostics.json) · [Diagnostic note](DIAGNOSTICS.md) |
 
+## Research finalization (R1, R2, R2B)
+
+These records post-date the accepted Phase 1A–2B packet. They add evidence and do not change any accepted result or hashed file.
+
+| Item | Content |
+| --- | --- |
+| [R1 report](../../research_finalization/R1_REPORT.md) · [results](../../research_finalization/results/results.json) · [table](tables/r1_additional_verification.csv) | Independent CP-SAT verification of the 296 representatives added by Math 10B recovery (claim C06): attainability and nondominance of individual vectors. The 3,289 historical records of C04 are unchanged: 3,289 + 296 = 3,585 verification records, which are 3,183 unique instance–vector pairs ([count script](../../research_finalization/count_unique_vectors.py)). |
+| [R2 report](../../research_finalization/R2_REPORT.md) · [R2B report](../../research_finalization/R2B_REPORT.md) · `research_finalization/r2_receipts/` | Fresh reproduction of the matrix in a clean clone, one receipt per command, with the status of all 18 rows and the confirmed defects. |
+| [REPRODUCTION_MATRIX.md](REPRODUCTION_MATRIX.md) | Commands, invariants and the actual status of each row. It separates fresh execution, checkpoint continuation and stored-result verification. |
+| [external_validation/ACQUISITION.md](../../external_validation/ACQUISITION.md) | Where the four third-party archives come from, their hashes, and why they must not be redistributed. |
+
+Nondominance of a stored vector (C04, C06) is not ε-coverage of the feasible set (E02, E03) and not completeness of a front (C03). Only darkly-8 has a complete front.
+
 ## Tests, preservation and reproduction
 
 The historical phase reports recorded 14, 35, 41, 45 and 49 project tests respectively for Phase 1A, 1B, 1C, 2A and 2B. The corresponding tests remain in [tests/](../../tests). Historical pytest output and timings were reported in chat. Separate repository receipts for those invocations are unavailable. The [Phase 2C test receipt](test_receipt.json) captures a fresh run of the five unchanged suites.

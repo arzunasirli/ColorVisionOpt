@@ -1,0 +1,41 @@
+{
+ "row": "8",
+ "label": "Independent CP-SAT certification (math13)",
+ "command": "PYTHONPATH=. math13/.venv/bin/python -B -m math13.run_math13",
+ "clone_head": "fb51d72c44c99507fec84afaa95055adb5e4230a",
+ "return_code": 0,
+ "timed_out": false,
+ "wall_s": 240.06,
+ "peak_rss_mb": 168.6,
+ "tracked_files_changed": 2,
+ "new_untracked_files": [],
+ "file_comparisons": [
+  {
+   "file": "math13/results/math13_results.json",
+   "accepted_sha256": "2a6dc43182694539ceb0441250fc8d9b094af9ba8c0a9f21c97996def7a243df",
+   "new_sha256": "3178b5c053212efc6219c907f4805f91e7d09e2bd324d9dfd70783e4bc33f8f9",
+   "volatile_fields_differing": 267,
+   "substantive_differences": 2,
+   "first_differences": [
+    [
+     "/darkly8/self_enumeration/found",
+     "229 vs 230"
+    ],
+    [
+     "/darkly8/self_enumeration/solves",
+     "230 vs 231"
+    ]
+   ],
+   "verdict": "DIFFERS"
+  },
+  {
+   "file": "math13/results/run_log.txt",
+   "accepted_sha256": "ae942b97855824b77107c22ac7c824b7e0e682811c8fa6f58f1ab6a31555d6cf",
+   "new_sha256": "67e0f9c3b4d88cc64cb6989cdae85d5bf66c414ea675bd68d1d8c5030a12ceac",
+   "verdict": "changed_unparsed"
+  }
+ ],
+ "preexisting_dirty_state": "?? research_finalization/",
+ "log": "row8.log",
+ "stdout_tail": " payoff agree 3/3, cells agree 25/25, front nondominated 5/5, 1.1s\n[   83.9s] main darkly-16: payoff agree 3/3, cells agree 24/24, front nondominated 4/4, 5.6s\n[   85.6s] main lux-8: payoff agree 3/3, cells agree 25/25, front nondominated 7/7, 1.6s\n[   93.7s] main lux-16: payoff agree 3/3, cells agree 23/23, front nondominated 8/8, 8.1s\n[  170.9s] darkly-8: attained 666/666, nondominated 666, completeness INFEASIBLE, self-enumeration UNCERTIFIED 230\n[  187.3s] math7 flatly-8: 1175/1175 proven nondominated\n[  202.6s] math7 lux-8: 714/714 proven nondominated\n[  202.8s] math10 darkly-16-coarse: 5/5 proven nondominated\n[  203.0s] math10 darkly-16-medium: 7/7 proven nondominated\n[  203.1s] math10 darkly-8-coarse: 5/5 proven nondominated\n[  203.3s] math10 darkly-8-fine: 25/25 proven nondominated\n[  203.3s] math10 darkly-8-medium: 7/7 proven nondominated\n[  211.8s] math10 flatly-16-coarse: 64/64 proven nondominated\n[  219.5s] math10 flatly-16-medium: 66/66 proven nondominated\n[  220.1s] math10 flatly-8-coarse: 42/42 proven nondominated\n[  221.9s] math10 flatly-8-fine: 137/137 proven nondominated\n[  223.0s] math10 flatly-8-medium: 72/72 proven nondominated\n[  230.3s] math10 lux-16-coarse: 41/41 proven nondominated\n[  235.6s] math10 lux-16-medium: 45/45 proven nondominated\n[  236.3s] math10 lux-8-coarse: 33/33 proven nondominated\n[  238.4s] math10 lux-8-fine: 124/124 proven nondominated\n[  239.4s] math10 lux-8-medium: 61/61 proven nondominated\n[  239.4s] total 239.4s, peak RSS 169 MB\n"
+}

@@ -1,0 +1,175 @@
+{
+ "note": "continuation checks on copies; not fresh reproductions; no front or cover was completed",
+ "row6": [
+  {
+   "instance": "flatly-8",
+   "kind": "continuation_on_copy",
+   "loaded_summary_matches_accepted": true,
+   "accepted": {
+    "points": 1175,
+    "pending": 128,
+    "unresolved": 5,
+    "box_solves": 2000
+   },
+   "before": {
+    "points": 1175,
+    "pending_boxes": 128,
+    "unresolved_boxes": 5,
+    "box_solves": 2000
+   },
+   "stop": "time_limit",
+   "wall_s": 90.1,
+   "limits": {
+    "max_box_solves": 150,
+    "max_seconds": 90
+   },
+   "after": {
+    "points": 1229,
+    "pending_boxes": 116,
+    "unresolved_boxes": 7,
+    "box_solves": 2102
+   },
+   "new_box_solves": 102,
+   "complete": false,
+   "accepted_points_and_witnesses_retained": true,
+   "accepted_box_records_unchanged": true,
+   "accepted_witnesses_reverified": true,
+   "new_points": 54,
+   "new_points_reverified": true,
+   "mutually_nondominated": true,
+   "checkpoint_roundtrip": true,
+   "accepted_file_sha256_unchanged": true
+  },
+  {
+   "instance": "lux-8",
+   "kind": "continuation_on_copy",
+   "loaded_summary_matches_accepted": true,
+   "accepted": {
+    "points": 714,
+    "pending": 133,
+    "unresolved": 11,
+    "box_solves": 1196
+   },
+   "before": {
+    "points": 714,
+    "pending_boxes": 133,
+    "unresolved_boxes": 11,
+    "box_solves": 1196
+   },
+   "stop": "time_limit",
+   "wall_s": 90.7,
+   "limits": {
+    "max_box_solves": 150,
+    "max_seconds": 90
+   },
+   "after": {
+    "points": 778,
+    "pending_boxes": 143,
+    "unresolved_boxes": 14,
+    "box_solves": 1314
+   },
+   "new_box_solves": 118,
+   "complete": false,
+   "accepted_points_and_witnesses_retained": true,
+   "accepted_box_records_unchanged": true,
+   "accepted_witnesses_reverified": true,
+   "new_points": 64,
+   "new_points_reverified": true,
+   "mutually_nondominated": true,
+   "checkpoint_roundtrip": true,
+   "accepted_file_sha256_unchanged": true
+  }
+ ],
+ "row7": [
+  {
+   "instance": "flatly-16",
+   "tolerance": "medium",
+   "kind": "continuation_on_copy",
+   "loaded_summary_matches_accepted": true,
+   "accepted": {
+    "points": 183,
+    "pending": 49,
+    "unresolved": 0
+   },
+   "before": {
+    "points": 183,
+    "pending_boxes": 49,
+    "unresolved_boxes": 0
+   },
+   "after": {
+    "points": 291,
+    "pending_boxes": 0,
+    "unresolved_boxes": 0
+   },
+   "stop": "complete",
+   "wall_s": 55.3,
+   "complete_cover": true,
+   "residual_before": {
+    "known_vectors": 1043,
+    "known_uncovered": 152,
+    "uncovered_outside_open_boxes": 0,
+    "open_boxes": 49
+   },
+   "residual_after_theorem4": {
+    "known_vectors": 1043,
+    "known_uncovered": 0,
+    "uncovered_outside_open_boxes": 0,
+    "open_boxes": 0
+   },
+   "accepted_points_and_witnesses_retained": true,
+   "accepted_box_records_unchanged": true,
+   "accepted_witnesses_reverified": true,
+   "new_points": 108,
+   "new_points_reverified": true,
+   "mutually_nondominated": true,
+   "checkpoint_roundtrip": true,
+   "accepted_file_unchanged": true
+  },
+  {
+   "instance": "lux-16",
+   "tolerance": "medium",
+   "kind": "continuation_on_copy",
+   "loaded_summary_matches_accepted": true,
+   "accepted": {
+    "points": 149,
+    "pending": 53,
+    "unresolved": 0
+   },
+   "before": {
+    "points": 149,
+    "pending_boxes": 53,
+    "unresolved_boxes": 0
+   },
+   "after": {
+    "points": 264,
+    "pending_boxes": 0,
+    "unresolved_boxes": 0
+   },
+   "stop": "complete",
+   "wall_s": 55.8,
+   "complete_cover": true,
+   "residual_before": {
+    "known_vectors": 933,
+    "known_uncovered": 193,
+    "uncovered_outside_open_boxes": 0,
+    "open_boxes": 53
+   },
+   "residual_after_theorem4": {
+    "known_vectors": 933,
+    "known_uncovered": 0,
+    "uncovered_outside_open_boxes": 0,
+    "open_boxes": 0
+   },
+   "accepted_points_and_witnesses_retained": true,
+   "accepted_box_records_unchanged": true,
+   "accepted_witnesses_reverified": true,
+   "new_points": 115,
+   "new_points_reverified": true,
+   "mutually_nondominated": true,
+   "checkpoint_roundtrip": true,
+   "accepted_file_unchanged": true
+  }
+ ],
+ "wall_s": 307.7,
+ "peak_rss_mb": 243.9
+}

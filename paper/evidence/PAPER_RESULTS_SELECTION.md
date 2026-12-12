@@ -80,7 +80,7 @@ Optional if space allows: `experiments/phase5c_practical_baselines/results/figur
 | H9 | **The Phase 5A storefront separation of "100.00 ΔE00"** is an artifact of a one-edge graph. | Do not report it. |
 | H10 | **Optimality after domain expansion is overclaimed** in the Phase 5A3 formulation (erratum). | Claim monotonicity only for pure candidate expansion with an otherwise identical model. |
 | H11 | **Two tritan scenarios.** Phase 1B used a Machado tritanomaly proxy; Brettel tritan is primary from Phase 1C on. | Use Brettel as the primary tritan model. Mention the proxy only in the sensitivity material. |
-| H12 | **Scope of the 3,289 nondominance checks.** They cover the partial exact sets (flatly-8, lux-8), the darkly-8 set and the 15 *original* ε-enumeration checkpoints. The recovered members (38 + 37 in the certified coarse covers, 117 + 104 in the partial medium covers) were not checked by CP-SAT. | State the scope as in C04 and the summary §4. |
+| H12 | **Scope of the 3,289 nondominance checks.** C04 covers the partial exact sets (flatly-8, lux-8), the darkly-8 set and the 15 *original* ε-enumeration checkpoints, and that count is unchanged. The 296 members added by recovery (38 + 37 coarse, 117 + 104 medium) were checked in research phase R1 (C06): 296/296 attained and proven nondominated. **Closed**, with the scope kept explicit. | Report C04 and C06 as separate records: 3,289 + 296 = 3,585 verification records (3,183 unique instance–vector pairs). Say that nondominance is not ε-coverage (E02, E03) and not completeness. |
 | H13 | **Coverage is not nondominance.** The 13/13 CP-SAT certificates show that every feasible vector is ε-covered; they do not show that each representative is nondominated. | Keep the two certificate types in separate columns and sentences (T3 does). |
 | H14 | **Severity regret.** The largest relative regret is not the 13.1% headline for maximum-separation palettes: the lux-16 minimum-power palette reaches 58.8% (3.51 ΔE00) because its separation is small. | Quote both values, or scope the statement to the maximum-separation palettes (R02). |
 
@@ -97,17 +97,17 @@ Optional if space allows: `experiments/phase5c_practical_baselines/results/figur
 
 ## 4. Remaining blockers before writing
 
-1. **Fresh-environment reproduction is pending for every selected experiment** (see [REPRODUCTION_MATRIX.md](REPRODUCTION_MATRIX.md)). `ROADMAP.md` requires it before submission on December 13, 2026. [MAIN_CLAIMS_ARTIFACTS.sha256](MAIN_CLAIMS_ARTIFACTS.sha256) (77 files) checks only that the stored outputs are unchanged. It is not a reproduction.
+1. **Fresh-environment reproduction is pending for every selected experiment** (see [REPRODUCTION_MATRIX.md](REPRODUCTION_MATRIX.md)). `ROADMAP.md` requires it before submission on December 13, 2026. [MAIN_CLAIMS_ARTIFACTS.sha256](MAIN_CLAIMS_ARTIFACTS.sha256) (77 files) checks only that the stored outputs are unchanged. It is not a reproduction. Reproduction statuses are in the matrix; hash-only verification is never counted as reproduction.
 2. **The LaTeX tables have not been checked in the IEEE template,** because the host has no TeX engine. This includes the new `representative_palettes.tex` and `certification_status.tex`; the certification table is wide and will probably need trimming to fit.
 3. **The prior-work reference list is not yet assembled.** `references/` contains only the formulation note. The primary sources named in the reports (Machado 2009, Brettel 1997, Sharma, PowerTutor/Zhang 2013, Regan 1994, the OSF and AndroWatts deposits, WCAG 2.2) still need verified citations.
-4. **The recovered ε-cover members have no independent nondominance check** (H12). Either state this limitation, or check them with the existing CP-SAT queries. That second option would be a new verification run, which this preparation did not perform.
+4. **Closed (research phase R1): the recovered ε-cover members now have an independent nondominance check** (H12, C06). It covers individual vectors only; flatly-16 and lux-16 medium remain partial covers.
 5. **The README and audit notes cover only the bi-objective stage.** The new files are listed in §5 but not yet linked from `README.md`.
 
 ## 5. Evidence package files
 
 | File | Purpose |
 | --- | --- |
-| [CLAIM_LEDGER.csv](CLAIM_LEDGER.csv) | 47 claims with sources, fields, executable commands, status and limitations |
+| [CLAIM_LEDGER.csv](CLAIM_LEDGER.csv) | 48 claims with sources, fields, executable commands, status and limitations |
 | [RESEARCH_SUMMARY.md](RESEARCH_SUMMARY.md) | Consolidated academic summary |
 | [NEGATIVE_RESULTS.md](NEGATIVE_RESULTS.md) | Compact table of negative and limiting findings |
 | [REPRODUCTION_MATRIX.md](REPRODUCTION_MATRIX.md) | Commands, dependencies, data, invariants and reproduction status |

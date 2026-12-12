@@ -1,0 +1,55 @@
+{
+ "row": "V-plot",
+ "label": "Final validation: README module command (experiments.plot_phase2b)",
+ "command": "MPLCONFIGDIR=.cache/phase1a/matplotlib PYTHONPATH=src:. .venv/bin/python -B -m experiments.plot_phase2b",
+ "clone_head": "fb51d72c44c99507fec84afaa95055adb5e4230a",
+ "return_code": 0,
+ "timed_out": false,
+ "wall_s": 1.52,
+ "peak_rss_mb": 118.4,
+ "tracked_files_changed": 6,
+ "new_untracked_files": [
+  "external_validation/fetch_raw.py"
+ ],
+ "file_comparisons": [
+  {
+   "file": "README.md",
+   "accepted_sha256": "f7d517d8b76bb4958264fe321ce706570a5e3c35869c65588308cffdbc37fced",
+   "new_sha256": "73680d4954b3260d54d411f934037be1777134c8e8518e58ed6503fb42814136",
+   "verdict": "changed_unparsed"
+  },
+  {
+   "file": "figures/generated/phase2b/sensitivity-effects.pdf",
+   "accepted_sha256": "813e9906b6ac06a310425c9ed94ada6559b11e107673d4f414fa245011411216",
+   "new_sha256": "2c647d1fd48d738a2d45211e7bb4e4e73c4f4a5fb5de9b15dc8a7539818d06ac",
+   "verdict": "changed_unparsed"
+  },
+  {
+   "file": "figures/generated/phase2b/sensitivity-tradeoffs.pdf",
+   "accepted_sha256": "6eb236ec18acb657d898b307b6037108b05001a2c9fb7af2363023d646273ff5",
+   "new_sha256": "830191ac27334a15fde55106d3ea7d4023bf8b3f792bd39536ba82cf240b0106",
+   "verdict": "changed_unparsed"
+  },
+  {
+   "file": "math13/README.md",
+   "accepted_sha256": "88ef1ff3c43c210f4fec310fe5a35e7dcb514e928f3813b060b0e7ad40a45380",
+   "new_sha256": "521fbb0096c2f7b949cabe6a0277842241fd07deea4184e26494b9fbe7ab3165",
+   "verdict": "changed_unparsed"
+  },
+  {
+   "file": "math7/math7_tests.py",
+   "accepted_sha256": "051d729ff6e5660c6702711e149b0b710428a9061fda21642fb2c825f57bdeb2",
+   "new_sha256": "423fc99b53dda3c90f8932c5bad190efd6455e6033890de0e1e3f0fdd98040e2",
+   "verdict": "changed_unparsed"
+  },
+  {
+   "file": "math7/run_part_a.py",
+   "accepted_sha256": "0d078f8c87c644c136dd8f9f207fe119bfa7c8acf181bbb8689aad8a6387269f",
+   "new_sha256": "6efac482822b0a7ac0479076576028fe2e698bf3e763a4bc475e3989b6181f1c",
+   "verdict": "changed_unparsed"
+  }
+ ],
+ "preexisting_dirty_state": "M README.md\n M math13/README.md\n M math7/math7_tests.py\n M math7/run_part_a.py\n?? external_validation/fetch_raw.py\n?? research_finalization/",
+ "log": "rowV-plot.log",
+ "stdout_tail": ""
+}

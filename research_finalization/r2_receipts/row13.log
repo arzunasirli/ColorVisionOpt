@@ -1,0 +1,28 @@
+$ export PLAYWRIGHT_BROWSERS_PATH="$PWD/.cache/phase1a/chromium" PYTHONPATH=src:experiments:. MPLCONFIGDIR=.cache/phase1a/matplotlib OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1; .venv/bin/python -B -m experiments.phase5c_practical_baselines.benchmark --output experiments/phase5c_practical_baselines/reproduction
+--- stdout ---
+flatly 18 audited palettes
+darkly 18 audited palettes
+lux 18 audited palettes
+shop 18 audited palettes
+admin 18 audited palettes
+
+--- stderr ---
+       26.93 real        14.26 user         2.13 sys
+           358236160  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              256818  page reclaims
+               16844  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                4602  messages sent
+                2778  messages received
+                   0  signals received
+                4377  voluntary context switches
+               60139  involuntary context switches
+            26661567  instructions retired
+             9296431  cycles elapsed
+             1114880  peak memory footprint
+

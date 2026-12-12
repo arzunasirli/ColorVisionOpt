@@ -1,0 +1,68 @@
+{
+ "row": "6f",
+ "label": "Fresh bounded enumeration: flatly-8 (2000-solve cap) and darkly-8 + follow-up, state removed in clone",
+ "command": "rm -f math7/state/flatly-8.json math7/state/darkly-8.json math7/state/darkly-8.followup.json math7/results/part_a_runs.json && PYTHONPATH=src:. .venv/bin/python -B -m math7.run_part_a enumerate flatly-8 darkly-8 && PYTHONPATH=src:. .venv/bin/python -B -m math7.followup_darkly8",
+ "clone_head": "fb51d72c44c99507fec84afaa95055adb5e4230a",
+ "return_code": 0,
+ "timed_out": false,
+ "wall_s": 767.13,
+ "peak_rss_mb": 205.2,
+ "tracked_files_changed": 6,
+ "new_untracked_files": [
+  "external_validation/fetch_raw.py",
+  "math7/results/part_a_runs.json"
+ ],
+ "file_comparisons": [
+  {
+   "file": "math7/math7_tests.py",
+   "accepted_sha256": "051d729ff6e5660c6702711e149b0b710428a9061fda21642fb2c825f57bdeb2",
+   "new_sha256": "423fc99b53dda3c90f8932c5bad190efd6455e6033890de0e1e3f0fdd98040e2",
+   "verdict": "changed_unparsed"
+  },
+  {
+   "file": "math7/results/followup_darkly8.json",
+   "accepted_sha256": "64546bfea8852cc205854ba79e14e619a01b16f35d2db421d0913f9d423bfb58",
+   "new_sha256": "32a7e341b05d5a1ef56db0b9a0d5bfb9dfa37d2ab686a96b3b74945cab1d0c5f",
+   "volatile_fields_differing": 2,
+   "substantive_differences": 0,
+   "first_differences": [],
+   "verdict": "equal_up_to_volatile_fields"
+  },
+  {
+   "file": "math7/run_part_a.py",
+   "accepted_sha256": "0d078f8c87c644c136dd8f9f207fe119bfa7c8acf181bbb8689aad8a6387269f",
+   "new_sha256": "6efac482822b0a7ac0479076576028fe2e698bf3e763a4bc475e3989b6181f1c",
+   "verdict": "changed_unparsed"
+  },
+  {
+   "file": "math7/state/darkly-8.followup.json",
+   "accepted_sha256": "3af671c1ee270260bc6a290042b45163b048fdfdb87f50db75450a8940e18214",
+   "new_sha256": "9e23b6d6da89b8dd4191efa1dbc9fd5ab676f299e29c343326d47961dbe8db3a",
+   "volatile_fields_differing": 1074,
+   "substantive_differences": 0,
+   "first_differences": [],
+   "verdict": "equal_up_to_volatile_fields"
+  },
+  {
+   "file": "math7/state/darkly-8.json",
+   "accepted_sha256": "9794211b7b7c8b4c3c18f0d916813b8e51ceee9398c50a162e0412021609e185",
+   "new_sha256": "e206b162375520da92ebb209933e2ffaef593bd1e72bc056a955b67e440df29d",
+   "volatile_fields_differing": 1074,
+   "substantive_differences": 0,
+   "first_differences": [],
+   "verdict": "equal_up_to_volatile_fields"
+  },
+  {
+   "file": "math7/state/flatly-8.json",
+   "accepted_sha256": "10e134c8114b1d5580cdce33a957d4487bb9afd9bcce184e575f76250b142481",
+   "new_sha256": "4410fa59ec3c5acd3a02257aab93a392bc8a1689dd7dd6ebda581a9c5638ac6f",
+   "volatile_fields_differing": 2001,
+   "substantive_differences": 0,
+   "first_differences": [],
+   "verdict": "equal_up_to_volatile_fields"
+  }
+ ],
+ "preexisting_dirty_state": "M math7/math7_tests.py\n M math7/run_part_a.py\n?? external_validation/fetch_raw.py\n?? research_finalization/",
+ "log": "row6f.log",
+ "stdout_tail": "flatly-8: solve_limit {'complete': False, 'points': 1175, 'pending_boxes': 128, 'unresolved_boxes': 5, 'distinct_boxes_processed': 20403, 'box_solves': 2000, 'solver_calls': 22035, 'inherited': 17114, 'inherited_infeasible': 1289, 'duplicate_vectors': 737, 'solve_time_s': 237.82199641354964}\ndarkly-8: unresolved_boxes {'complete': False, 'points': 666, 'pending_boxes': 0, 'unresolved_boxes': 1, 'distinct_boxes_processed': 7780, 'box_solves': 1073, 'solver_calls': 11223, 'inherited': 5975, 'inherited_infeasible': 732, 'duplicate_vectors': 325, 'solve_time_s': 48.06841151168919}\n{\n \"instance\": \"darkly-8\",\n \"budget_s\": 120.0,\n \"wall_s\": 1.2691813750134315,\n \"within_budget\": true,\n \"stop\": \"complete\",\n \"target_boxes\": [\n  [\n   5213700,\n   3532\n  ]\n ],\n \"before\": {\n  \"points\": 666,\n  \"pending\": 0,\n  \"unresolved\": 1,\n  \"box_solves\": 1073\n },\n \"after\": {\n  \"points\": 666,\n  \"pending\": 0,\n  \"unresolved\": 0,\n  \"box_solves\": 1074\n },\n \"complete\": true,\n \"accepted_checkpoint_sha256_unchanged\": true,\n \"exact_front\": {\n  \"front_type\": \"complete_encoded_front\",\n  \"points\": 666,\n  \"sampled_points\": 5,\n  \"coverage_exact_vectors\": 0.0075075075075075074,\n  \"hv_exact\": 1.2013236567406553,\n  \"hv_sampled\": 1.005226893815273,\n  \"hv_ratio\": 0.8367660856214071,\n  \"ideal\": [\n   257,\n   521546,\n   2148\n  ],\n  \"nadir\": [\n   16,\n   26463157,\n   14937\n  ]\n }\n}\n"
+}

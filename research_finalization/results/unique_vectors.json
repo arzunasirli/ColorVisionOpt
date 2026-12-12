@@ -1,0 +1,36 @@
+{
+ "records": {
+  "historical_math13": 3289,
+  "r1_added": 296,
+  "total": 3585
+ },
+ "unique_instance_vectors": {
+  "historical_math13": 2931,
+  "r1_added": 294,
+  "all": 3183
+ },
+ "unique_by_instance": {
+  "historical_math13": {
+   "darkly-16": 11,
+   "darkly-8": 666,
+   "flatly-16": 124,
+   "flatly-8": 1278,
+   "lux-16": 83,
+   "lux-8": 769
+  },
+  "r1_added": {
+   "flatly-16": 153,
+   "lux-16": 141
+  },
+  "all": {
+   "darkly-16": 11,
+   "darkly-8": 666,
+   "flatly-16": 248,
+   "flatly-8": 1278,
+   "lux-16": 211,
+   "lux-8": 769
+  }
+ },
+ "r1_added_vectors_new_to_historical_set": 252,
+ "note": "unique = distinct (instance, objective vector); a vector in several sets is one unique vector"
+}

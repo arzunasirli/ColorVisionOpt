@@ -1,0 +1,29 @@
+$ export PLAYWRIGHT_BROWSERS_PATH="$PWD/.cache/phase1a/chromium" PYTHONPATH=src:experiments:. MPLCONFIGDIR=.cache/phase1a/matplotlib OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1; .venv/bin/python -B -m experiments.phase4d_real_interfaces.benchmark --output experiments/phase4d_real_interfaces/reproduction
+--- stdout ---
+shop: 10 measured roles, 5 separation edges.
+admin: 13 measured roles, 11 separation edges.
+shop-8: complete; 4 representatives, 1.19 s.
+admin-8: complete; 4 representatives, 2.88 s.
+shop-16: complete; 4 representatives, 9.52 s.
+admin-16: complete; 4 representatives, 17.90 s.
+
+--- stderr ---
+       64.99 real        54.85 user         3.53 sys
+           357154816  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              274938  page reclaims
+               17472  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                2494  messages sent
+                1338  messages received
+                   0  signals received
+                4435  voluntary context switches
+               73234  involuntary context switches
+            26682814  instructions retired
+             9210105  cycles elapsed
+             1114880  peak memory footprint
+

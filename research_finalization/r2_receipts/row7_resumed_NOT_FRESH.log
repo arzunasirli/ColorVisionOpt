@@ -1,0 +1,42 @@
+$ PYTHONPATH=src:. .venv/bin/python -B -m math10.run_math10
+--- stdout ---
+[   4.4s] V flatly-8 validated
+[   8.5s] V darkly-8 validated
+[  12.1s] V lux-8 validated
+[  12.1s] darkly-8 coarse: complete, 5 reps, pending=0 unresolved=0, solves=8
+[  12.1s] darkly-8 medium: complete, 7 reps, pending=0 unresolved=0, solves=11
+[  12.1s] darkly-8 fine: complete, 25 reps, pending=0 unresolved=0, solves=33
+[  12.1s] flatly-8 medium: complete, 72 reps, pending=0 unresolved=0, solves=105
+[  12.1s] lux-8 medium: complete, 61 reps, pending=0 unresolved=0, solves=84
+[  32.6s] flatly-16 coarse: unresolved_boxes, 102 reps, pending=0 unresolved=1, solves=143
+[  32.6s] darkly-16 coarse: complete, 5 reps, pending=0 unresolved=0, solves=9
+[  43.6s] lux-16 coarse: unresolved_boxes, 72 reps, pending=0 unresolved=1, solves=106
+[  43.6s] flatly-8 coarse: complete, 42 reps, pending=0 unresolved=0, solves=64
+[  43.6s] lux-8 coarse: complete, 33 reps, pending=0 unresolved=0, solves=55
+[  73.6s] flatly-16 medium: time_limit, 117 reps, pending=47 unresolved=2, solves=159
+[  73.6s] darkly-16 medium: complete, 7 reps, pending=0 unresolved=0, solves=10
+[ 103.6s] lux-16 medium: time_limit, 95 reps, pending=51 unresolved=2, solves=126
+[ 103.6s] flatly-8 fine: complete, 137 reps, pending=0 unresolved=0, solves=200
+[ 103.6s] lux-8 fine: complete, 124 reps, pending=0 unresolved=0, solves=174
+experiments 103.6s of 300.0s (+24.0s post-processing)
+
+--- stderr ---
+      128.68 real       155.26 user         8.68 sys
+           227328000  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              103892  page reclaims
+                3740  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                2055  voluntary context switches
+               70943  involuntary context switches
+       1860655615315  instructions retired
+        509327071883  cycles elapsed
+           177522304  peak memory footprint
+

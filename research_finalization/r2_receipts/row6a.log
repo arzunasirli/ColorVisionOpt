@@ -1,0 +1,35 @@
+$ PYTHONPATH=src:. .venv/bin/python -B -m math7.run_part_a validate
+--- stdout ---
+flatly-8 keep=2: |N|=18 equal=True complete=True solves=37 inherited=18
+flatly-8 keep=3: |N|=76 equal=True complete=True solves=144 inherited=230
+darkly-8 keep=2: |N|=14 equal=True complete=True solves=29 inherited=2
+darkly-8 keep=3: |N|=36 equal=True complete=True solves=70 inherited=32
+lux-8 keep=2: |N|=16 equal=True complete=True solves=33 inherited=6
+lux-8 keep=3: |N|=73 equal=True complete=True solves=139 inherited=227
+flatly-16 keep=2: |N|=18 equal=True complete=True solves=37 inherited=18
+flatly-16 keep=3: |N|=76 equal=True complete=True solves=144 inherited=230
+darkly-16 keep=2: |N|=14 equal=True complete=True solves=29 inherited=2
+darkly-16 keep=3: |N|=36 equal=True complete=True solves=70 inherited=32
+lux-16 keep=2: |N|=16 equal=True complete=True solves=33 inherited=6
+lux-16 keep=3: |N|=73 equal=True complete=True solves=139 inherited=227
+
+--- stderr ---
+       34.71 real        36.33 user         1.76 sys
+           202014720  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               59558  page reclaims
+                3947  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                2333  voluntary context switches
+               25733  involuntary context switches
+        467904527474  instructions retired
+        117825951955  cycles elapsed
+           166233472  peak memory footprint
+

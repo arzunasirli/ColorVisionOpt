@@ -1,0 +1,147 @@
+{
+ "exact_front": {
+  "state": "research_finalization/r6g/state/darkly-16.r6g.json",
+  "vectors": 3990
+ },
+ "epsilon_covers": {
+  "coarse": {
+   "state": "math10/state/darkly-16-coarse.json",
+   "representatives": 5,
+   "compression_ratio_exact_over_reps": 798.0,
+   "reps_in_exact_front": 5,
+   "reps_weakly_dominated_by_exact_vector": 5
+  },
+  "medium": {
+   "state": "math10/state/darkly-16-medium.json",
+   "representatives": 7,
+   "compression_ratio_exact_over_reps": 570.0,
+   "reps_in_exact_front": 7,
+   "reps_weakly_dominated_by_exact_vector": 7
+  },
+  "fine": {
+   "state": "research_finalization/r6a/state/darkly-16-fine.json",
+   "representatives": 39,
+   "compression_ratio_exact_over_reps": 102.31,
+   "reps_in_exact_front": 39,
+   "reps_weakly_dominated_by_exact_vector": 39
+  }
+ },
+ "nsga2": {
+  "runs": [
+   {
+    "seed": 0,
+    "archive": 400,
+    "hypervolume": 1.181001933228406,
+    "igd_plus": 0.004910378798041383,
+    "outside_hv_box": 0,
+    "reference_overlap": 61
+   },
+   {
+    "seed": 1,
+    "archive": 354,
+    "hypervolume": 1.1912866059031424,
+    "igd_plus": 0.0052101458482170385,
+    "outside_hv_box": 0,
+    "reference_overlap": 36
+   },
+   {
+    "seed": 2,
+    "archive": 415,
+    "hypervolume": 1.1841765442055334,
+    "igd_plus": 0.0038240522509179935,
+    "outside_hv_box": 0,
+    "reference_overlap": 84
+   },
+   {
+    "seed": 3,
+    "archive": 485,
+    "hypervolume": 1.1807966869988098,
+    "igd_plus": 0.004043765079123322,
+    "outside_hv_box": 0,
+    "reference_overlap": 38
+   },
+   {
+    "seed": 4,
+    "archive": 355,
+    "hypervolume": 1.1934263707617205,
+    "igd_plus": 0.0046365282334618636,
+    "outside_hv_box": 0,
+    "reference_overlap": 42
+   },
+   {
+    "seed": 5,
+    "archive": 417,
+    "hypervolume": 1.188425172064259,
+    "igd_plus": 0.004366324006710624,
+    "outside_hv_box": 0,
+    "reference_overlap": 46
+   },
+   {
+    "seed": 6,
+    "archive": 393,
+    "hypervolume": 1.176198030558622,
+    "igd_plus": 0.005202172824972047,
+    "outside_hv_box": 0,
+    "reference_overlap": 27
+   },
+   {
+    "seed": 7,
+    "archive": 364,
+    "hypervolume": 1.1363670795241154,
+    "igd_plus": 0.009624251207051663,
+    "outside_hv_box": 0,
+    "reference_overlap": 93
+   },
+   {
+    "seed": 8,
+    "archive": 434,
+    "hypervolume": 1.1652572969641177,
+    "igd_plus": 0.005965761274202515,
+    "outside_hv_box": 0,
+    "reference_overlap": 24
+   },
+   {
+    "seed": 9,
+    "archive": 521,
+    "hypervolume": 1.1770250181744597,
+    "igd_plus": 0.005249532054981923,
+    "outside_hv_box": 0,
+    "reference_overlap": 50
+   }
+  ],
+  "final_archives_checked": 30,
+  "archive_vectors_not_weakly_dominated_by_exact_front": 0,
+  "exact_front_hv": 1.208356745079521,
+  "exact_outside_hv_box": 95,
+  "stored_reference": {
+   "type": "matched_pooled_empirical",
+   "count": 1271,
+   "in_exact_front": 451,
+   "strictly_dominated_by_exact_front": 820
+  },
+  "median": {
+   "archive_size": 407.5,
+   "exact_recovered": 44.0,
+   "exact_recovery_rate": 0.011027568922305764,
+   "hypervolume": 1.1808993101136078,
+   "hv_fraction_of_exact": 0.9772770458081018,
+   "igd_plus": 0.005056275811506715
+  }
+ },
+ "stored_reference_note": "darkly-16 stored Phase 4C reference was matched_pooled_empirical; IGD+/recovery here use the exact front as reference",
+ "k8_vs_k16": {
+  "darkly": {
+   "k8_exact": 666,
+   "k16_exact": 3990,
+   "ratio": 5.99
+  },
+  "flatly": {
+   "k8_exact": 1680,
+   "k16": "incomplete; see certificates (lower bound only, no ratio)"
+  },
+  "lux": {
+   "k8_exact": 1050,
+   "k16": "incomplete; see certificates (lower bound only, no ratio)"
+  }
+ }
+}

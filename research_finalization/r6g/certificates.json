@@ -1,0 +1,83 @@
+{
+ "phase": "R6G",
+ "instances": {
+  "darkly-16": {
+   "r6f_label": "partial front; individual checks incomplete",
+   "r6f_state_sha256": "72217706f0ad65e6de763a4d6c68e33d66219869636cb96d8fd7eb903a173963",
+   "milp_checkpoint": {
+    "complete": true,
+    "pending": 0,
+    "unresolved": 0
+   },
+   "vectors": 3990,
+   "verified": 3990,
+   "unchecked": 0,
+   "r6g_state": "research_finalization/r6g/state/darkly-16.r6g.json",
+   "r6g_state_sha256": "a91843cbd535b7f82ef12b529ac5b3e1d0eed7c4baeb5ef6cbc69d05e7d8b8df",
+   "closure_verified": 769,
+   "recovery_new_vectors": [
+    [
+     1001,
+     4177283,
+     4561
+    ]
+   ],
+   "global_query": "INFEASIBLE",
+   "leave_one_out_pass": true,
+   "label": "complete independently certified front (encoded Pareto)"
+  },
+  "flatly-16": {
+   "r6f_label": "partial front; individual checks incomplete",
+   "r6f_state_sha256": "e53e5619d7540f443814a19b562ea54e9afa8e9a7ed1c7c682034b22a2e75f0c",
+   "milp_checkpoint": {
+    "complete": false,
+    "pending": 692,
+    "unresolved": 0
+   },
+   "vectors": 3228,
+   "verified": 3228,
+   "unchecked": 0,
+   "closure_verified": 67,
+   "global_query": "CERTIFIED",
+   "label": "certified partial front (a verified feasible counterexample shows it is incomplete)"
+  },
+  "lux-16": {
+   "r6f_label": "certified partial front (a verified feasible counterexample shows it is incomplete)",
+   "r6f_state_sha256": "b61518e93dd9f81fe24fb1503e1154702f6fc3b848e008cbbcd4f3669f5c710b",
+   "milp_checkpoint": {
+    "complete": false,
+    "pending": 439,
+    "unresolved": 1
+   },
+   "vectors": 2156,
+   "verified": 2156,
+   "unchecked": 0,
+   "global_query": "CERTIFIED",
+   "label": "certified partial front (a verified feasible counterexample shows it is incomplete)",
+   "unresolved_box_inspection": {
+    "box": [
+     18841445,
+     68130
+    ],
+    "record": {
+     "status": "UNRESOLVED",
+     "source": "solved",
+     "calls": 31,
+     "runtime_s": 73.41989833299886,
+     "notes": [
+      "FEASIBLE with default",
+      "FEASIBLE with aggregated",
+      "FEASIBLE with aggregated+presolve_off",
+      "FEASIBLE with presolve_off",
+      "NUMERICAL_FAILURE with marginal",
+      "FEASIBLE with marginal/aggregated",
+      "NUMERICAL_FAILURE with marginal/aggregated+presolve_off",
+      "NUMERICAL_FAILURE with marginal/presolve_off",
+      "stage 1 NUMERICAL_FAILURE"
+     ]
+    },
+    "cause": "stage 1 NUMERICAL_FAILURE: default, aggregated, aggregated-presolve-off and presolve-off MILP only reached FEASIBLE within the 20 s stage limit; the marginal formulations returned NUMERICAL_FAILURE; the box took 73.4 s over 31 solver calls; not re-solved in R6G"
+   }
+  }
+ }
+}

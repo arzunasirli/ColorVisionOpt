@@ -1,0 +1,546 @@
+{
+ "phase": "R6G-recovery",
+ "budget_s": 600.0,
+ "instance": "darkly-16",
+ "wall_s": 158.2,
+ "peak_rss_mb": 533.0,
+ "r6f_state_sha256": "72217706f0ad65e6de763a4d6c68e33d66219869636cb96d8fd7eb903a173963",
+ "state": "research_finalization/r6g/state/darkly-16.r6g.json",
+ "state_sha256": "a91843cbd535b7f82ef12b529ac5b3e1d0eed7c4baeb5ef6cbc69d05e7d8b8df",
+ "six_boxes": [
+  {
+   "box": [
+    8794787,
+    2362
+   ],
+   "r6f_record": {
+    "status": "UNRESOLVED",
+    "source": "solved",
+    "calls": 41,
+    "runtime_s": 5.104078583011869,
+    "notes": [
+     "FEASIBLE with default",
+     "FEASIBLE with aggregated",
+     "FEASIBLE with aggregated+presolve_off",
+     "FEASIBLE with presolve_off",
+     "NUMERICAL_FAILURE with marginal",
+     "NUMERICAL_FAILURE with marginal/aggregated",
+     "NUMERICAL_FAILURE with marginal/aggregated+presolve_off",
+     "NUMERICAL_FAILURE with marginal/presolve_off",
+     "stage 1 NUMERICAL_FAILURE"
+    ]
+   },
+   "r6g_record": {
+    "status": "CERTIFIED",
+    "source": "solved",
+    "calls": 3,
+    "runtime_s": 0.39462833301513456,
+    "notes": [
+     "CP-SAT lex ['OPTIMAL', 'OPTIMAL', 'OPTIMAL']"
+    ],
+    "vector": [
+     819,
+     8702628,
+     2362
+    ]
+   }
+  },
+  {
+   "box": [
+    4815789,
+    4561
+   ],
+   "r6f_record": {
+    "status": "UNRESOLVED",
+    "source": "solved",
+    "calls": 12,
+    "runtime_s": 0.12380791699979454,
+    "notes": [
+     "stage 3 INFEASIBLE"
+    ]
+   },
+   "r6g_record": {
+    "status": "CERTIFIED",
+    "source": "solved",
+    "calls": 3,
+    "runtime_s": 0.23762620901106857,
+    "notes": [
+     "CP-SAT lex ['OPTIMAL', 'OPTIMAL', 'OPTIMAL']"
+    ],
+    "vector": [
+     1001,
+     4177283,
+     4561
+    ]
+   }
+  },
+  {
+   "box": [
+    4774660,
+    4561
+   ],
+   "r6f_record": {
+    "status": "UNRESOLVED",
+    "source": "solved",
+    "calls": 11,
+    "runtime_s": 0.105684125010157,
+    "notes": [
+     "stage 3 INFEASIBLE"
+    ]
+   },
+   "r6g_record": {
+    "status": "CERTIFIED",
+    "vector": [
+     1001,
+     4177283,
+     4561
+    ],
+    "source": "inherited:(4815789, 4561)"
+   }
+  },
+  {
+   "box": [
+    4742019,
+    4561
+   ],
+   "r6f_record": {
+    "status": "UNRESOLVED",
+    "source": "solved",
+    "calls": 12,
+    "runtime_s": 0.11660683300578967,
+    "notes": [
+     "stage 3 INFEASIBLE"
+    ]
+   },
+   "r6g_record": {
+    "status": "CERTIFIED",
+    "vector": [
+     1001,
+     4177283,
+     4561
+    ],
+    "source": "inherited:(4815789, 4561)"
+   }
+  },
+  {
+   "box": [
+    4679645,
+    4561
+   ],
+   "r6f_record": {
+    "status": "UNRESOLVED",
+    "source": "solved",
+    "calls": 13,
+    "runtime_s": 0.11509245898923837,
+    "notes": [
+     "stage 3 INFEASIBLE"
+    ]
+   },
+   "r6g_record": {
+    "status": "CERTIFIED",
+    "vector": [
+     1001,
+     4177283,
+     4561
+    ],
+    "source": "inherited:(4815789, 4561)"
+   }
+  },
+  {
+   "box": [
+    4647004,
+    4561
+   ],
+   "r6f_record": {
+    "status": "UNRESOLVED",
+    "source": "solved",
+    "calls": 12,
+    "runtime_s": 0.11689004098298028,
+    "notes": [
+     "stage 3 INFEASIBLE"
+    ]
+   },
+   "r6g_record": {
+    "status": "CERTIFIED",
+    "vector": [
+     1001,
+     4177283,
+     4561
+    ],
+    "source": "inherited:(4815789, 4561)"
+   }
+  }
+ ],
+ "before": {
+  "points": 3989,
+  "pending": 6,
+  "done_boxes": 159962
+ },
+ "after": {
+  "points": 3990,
+  "pending": 0,
+  "unresolved": 0,
+  "done_boxes": 160306
+ },
+ "stats_delta": {
+  "box_solves": 8,
+  "solver_calls": 24,
+  "inherited": 331,
+  "inherited_infeasible": 5
+ },
+ "solve_time_cumulative_s": 961.545529060706,
+ "recovery_steps": [
+  {
+   "box": [
+    8794787,
+    2362
+   ],
+   "status": "CERTIFIED",
+   "source": "solved",
+   "vector": [
+    819,
+    8702628,
+    2362
+   ],
+   "new_vector": false,
+   "notes": [
+    "CP-SAT lex ['OPTIMAL', 'OPTIMAL', 'OPTIMAL']"
+   ],
+   "s": 0.4
+  },
+  {
+   "box": [
+    4815789,
+    4561
+   ],
+   "status": "CERTIFIED",
+   "source": "solved",
+   "vector": [
+    1001,
+    4177283,
+    4561
+   ],
+   "new_vector": true,
+   "notes": [
+    "CP-SAT lex ['OPTIMAL', 'OPTIMAL', 'OPTIMAL']"
+   ],
+   "s": 0.24
+  },
+  {
+   "box": [
+    4815789,
+    4560
+   ],
+   "status": "CERTIFIED",
+   "source": "solved",
+   "vector": [
+    1001,
+    4383788,
+    4555
+   ],
+   "new_vector": false,
+   "notes": [
+    "CP-SAT lex ['OPTIMAL', 'OPTIMAL', 'OPTIMAL']"
+   ],
+   "s": 0.26
+  },
+  {
+   "box": [
+    4774660,
+    4561
+   ],
+   "status": "CERTIFIED",
+   "source": "inherited:(4815789, 4561)",
+   "vector": [
+    1001,
+    4177283,
+    4561
+   ],
+   "new_vector": false,
+   "notes": null,
+   "s": 0.0
+  },
+  {
+   "box": [
+    4742019,
+    4561
+   ],
+   "status": "CERTIFIED",
+   "source": "inherited:(4815789, 4561)",
+   "vector": [
+    1001,
+    4177283,
+    4561
+   ],
+   "new_vector": false,
+   "notes": null,
+   "s": 0.0
+  },
+  {
+   "box": [
+    4679645,
+    4561
+   ],
+   "status": "CERTIFIED",
+   "source": "inherited:(4815789, 4561)",
+   "vector": [
+    1001,
+    4177283,
+    4561
+   ],
+   "new_vector": false,
+   "notes": null,
+   "s": 0.0
+  },
+  {
+   "box": [
+    4647004,
+    4561
+   ],
+   "status": "CERTIFIED",
+   "source": "inherited:(4815789, 4561)",
+   "vector": [
+    1001,
+    4177283,
+    4561
+   ],
+   "new_vector": false,
+   "notes": null,
+   "s": 0.0
+  },
+  {
+   "box": [
+    4383787,
+    4560
+   ],
+   "status": "CERTIFIED",
+   "source": "solved",
+   "vector": [
+    997,
+    4369424,
+    4558
+   ],
+   "new_vector": false,
+   "notes": [
+    "CP-SAT lex ['OPTIMAL', 'OPTIMAL', 'OPTIMAL']"
+   ],
+   "s": 0.26
+  },
+  {
+   "box": [
+    4369423,
+    4560
+   ],
+   "status": "CERTIFIED",
+   "source": "solved",
+   "vector": [
+    956,
+    3984039,
+    4560
+   ],
+   "new_vector": false,
+   "notes": [
+    "CP-SAT lex ['OPTIMAL', 'OPTIMAL', 'OPTIMAL']"
+   ],
+   "s": 0.27
+  },
+  {
+   "box": [
+    4369423,
+    4559
+   ],
+   "status": "CERTIFIED",
+   "source": "solved",
+   "vector": [
+    956,
+    4190544,
+    4554
+   ],
+   "new_vector": false,
+   "notes": [
+    "CP-SAT lex ['OPTIMAL', 'OPTIMAL', 'OPTIMAL']"
+   ],
+   "s": 0.25
+  },
+  {
+   "box": [
+    4190543,
+    4559
+   ],
+   "status": "CERTIFIED",
+   "source": "solved",
+   "vector": [
+    923,
+    4020904,
+    4557
+   ],
+   "new_vector": false,
+   "notes": [
+    "CP-SAT lex ['OPTIMAL', 'OPTIMAL', 'OPTIMAL']"
+   ],
+   "s": 0.23
+  },
+  {
+   "box": [
+    4177282,
+    4561
+   ],
+   "status": "CERTIFIED",
+   "source": "solved",
+   "vector": [
+    956,
+    3951398,
+    4561
+   ],
+   "new_vector": false,
+   "notes": [
+    "CP-SAT lex ['OPTIMAL', 'OPTIMAL', 'OPTIMAL']"
+   ],
+   "s": 0.26
+  }
+ ],
+ "r6f_vectors_and_witnesses_preserved": true,
+ "index_final": {
+  "infeasible_maximal": 188,
+  "distinct_vectors": 3990,
+  "certified_maximal": 5641
+ },
+ "complete_milp_checkpoint_flag": true,
+ "unresolved_boxes": [],
+ "new_vectors": [
+  [
+   1001,
+   4177283,
+   4561
+  ]
+ ],
+ "global_rounds": [
+  {
+   "t_s": 54.9,
+   "vectors": 3990,
+   "pending": 0,
+   "unresolved": 0,
+   "query": {
+    "status": "INFEASIBLE",
+    "raw_statuses": [
+     "INFEASIBLE"
+    ],
+    "runtime_s": 46.86,
+    "counterexample": null
+   }
+  }
+ ],
+ "global_query": {
+  "status": "INFEASIBLE",
+  "raw_statuses": [
+   "INFEASIBLE"
+  ],
+  "runtime_s": 46.86,
+  "limit_s": 100.0,
+  "note": "",
+  "counterexample": null,
+  "counterexample_assignment": null
+ },
+ "leave_one_out": {
+  "sampled": 4,
+  "rows": [
+   {
+    "removed": [
+     403,
+     9910762,
+     2134
+    ],
+    "verdict": "COUNTEREXAMPLE",
+    "verified": true
+   },
+   {
+    "removed": [
+     819,
+     11896321,
+     2130
+    ],
+    "verdict": "COUNTEREXAMPLE",
+    "verified": true
+   },
+   {
+    "removed": [
+     445,
+     8220074,
+     2234
+    ],
+    "verdict": "COUNTEREXAMPLE",
+    "verified": true
+   },
+   {
+    "removed": [
+     237,
+     1655337,
+     4550
+    ],
+    "verdict": "COUNTEREXAMPLE",
+    "verified": true
+   }
+  ],
+  "counterexamples": 4,
+  "unresolved": 0,
+  "pass": true
+ },
+ "independent_completeness": true,
+ "individual_certification": {
+  "vectors": 3990,
+  "reused_by_identity": 3989,
+  "newly_checked": 1,
+  "newly_verified": 1,
+  "dominated": 0,
+  "unresolved_checks": 0,
+  "verified_total": 3990,
+  "unchecked": 0,
+  "unchecked_vectors": [],
+  "records": [
+   {
+    "vector": [
+     1001,
+     4177283,
+     4561
+    ],
+    "witness": [
+     "c08",
+     "c08",
+     "c00",
+     "c11",
+     "c00",
+     "c00",
+     "c13",
+     "c11",
+     "c12",
+     "c04",
+     "c00"
+    ],
+    "witness_verified": true,
+    "witness_error": null,
+    "attainer_status": "CERTIFIED",
+    "attainer_raw": [
+     "OPTIMAL"
+    ],
+    "attainer_s": 0.04145529100787826,
+    "attainer_vector": [
+     1001,
+     4177283,
+     4561
+    ],
+    "attained": true,
+    "dominator_status": "INFEASIBLE",
+    "dominator_raw": [
+     "INFEASIBLE"
+    ],
+    "dominator_s": 0.04086333297891542,
+    "dominator_vector": null,
+    "nondominated_proven": true,
+    "dominated": false,
+    "unresolved": false,
+    "verified": true
+   }
+  ]
+ },
+ "label": "complete independently certified front (encoded Pareto)"
+}

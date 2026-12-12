@@ -1,0 +1,1242 @@
+{
+ "phase": "R6B",
+ "budget_s": 900.0,
+ "stage_limit_s": 20.0,
+ "start_margin_s": 15.0,
+ "initialization": "empty exact-enumeration state (root box); no warm start",
+ "wall_s": 887.7,
+ "peak_rss_mb": 255.7,
+ "instances": {
+  "darkly-16": {
+   "state": "research_finalization/r6b/state/darkly-16.json",
+   "stop": "time_limit",
+   "complete": false,
+   "summary": {
+    "complete": false,
+    "points": 724,
+    "pending_boxes": 284,
+    "unresolved_boxes": 0,
+    "distinct_boxes_processed": 44074,
+    "box_solves": 900,
+    "solver_calls": 11839,
+    "inherited": 42654,
+    "inherited_infeasible": 520,
+    "duplicate_vectors": 156,
+    "solve_time_s": 196.3847107522015
+   },
+   "slots": [
+    {
+     "allotted_s": 299.9,
+     "used_s": 293.0,
+     "stop": "time_limit",
+     "points": 724,
+     "pending": 284,
+     "unresolved": 0,
+     "new_points": 724,
+     "box_solves": 900,
+     "solver_calls": 11839
+    }
+   ],
+   "timeline": [
+    {
+     "t_s": 5.4,
+     "points": 20,
+     "pending": 21,
+     "unresolved": 0,
+     "box_solves": 20
+    },
+    {
+     "t_s": 9.7,
+     "points": 40,
+     "pending": 41,
+     "unresolved": 0,
+     "box_solves": 40
+    },
+    {
+     "t_s": 13.0,
+     "points": 60,
+     "pending": 61,
+     "unresolved": 0,
+     "box_solves": 60
+    },
+    {
+     "t_s": 15.4,
+     "points": 80,
+     "pending": 81,
+     "unresolved": 0,
+     "box_solves": 80
+    },
+    {
+     "t_s": 17.9,
+     "points": 100,
+     "pending": 101,
+     "unresolved": 0,
+     "box_solves": 100
+    },
+    {
+     "t_s": 20.4,
+     "points": 120,
+     "pending": 121,
+     "unresolved": 0,
+     "box_solves": 120
+    },
+    {
+     "t_s": 23.0,
+     "points": 140,
+     "pending": 141,
+     "unresolved": 0,
+     "box_solves": 140
+    },
+    {
+     "t_s": 25.4,
+     "points": 160,
+     "pending": 161,
+     "unresolved": 0,
+     "box_solves": 160
+    },
+    {
+     "t_s": 28.2,
+     "points": 180,
+     "pending": 181,
+     "unresolved": 0,
+     "box_solves": 180
+    },
+    {
+     "t_s": 31.1,
+     "points": 200,
+     "pending": 201,
+     "unresolved": 0,
+     "box_solves": 200
+    },
+    {
+     "t_s": 33.6,
+     "points": 220,
+     "pending": 221,
+     "unresolved": 0,
+     "box_solves": 220
+    },
+    {
+     "t_s": 36.1,
+     "points": 240,
+     "pending": 241,
+     "unresolved": 0,
+     "box_solves": 240
+    },
+    {
+     "t_s": 39.9,
+     "points": 258,
+     "pending": 255,
+     "unresolved": 0,
+     "box_solves": 260
+    },
+    {
+     "t_s": 51.3,
+     "points": 270,
+     "pending": 260,
+     "unresolved": 0,
+     "box_solves": 280
+    },
+    {
+     "t_s": 61.6,
+     "points": 283,
+     "pending": 264,
+     "unresolved": 0,
+     "box_solves": 300
+    },
+    {
+     "t_s": 71.5,
+     "points": 296,
+     "pending": 268,
+     "unresolved": 0,
+     "box_solves": 320
+    },
+    {
+     "t_s": 81.7,
+     "points": 308,
+     "pending": 272,
+     "unresolved": 0,
+     "box_solves": 340
+    },
+    {
+     "t_s": 90.5,
+     "points": 320,
+     "pending": 275,
+     "unresolved": 0,
+     "box_solves": 360
+    },
+    {
+     "t_s": 99.8,
+     "points": 333,
+     "pending": 278,
+     "unresolved": 0,
+     "box_solves": 380
+    },
+    {
+     "t_s": 108.3,
+     "points": 345,
+     "pending": 281,
+     "unresolved": 0,
+     "box_solves": 400
+    },
+    {
+     "t_s": 120.0,
+     "points": 357,
+     "pending": 284,
+     "unresolved": 0,
+     "box_solves": 420
+    },
+    {
+     "t_s": 128.3,
+     "points": 370,
+     "pending": 287,
+     "unresolved": 0,
+     "box_solves": 440
+    },
+    {
+     "t_s": 137.0,
+     "points": 384,
+     "pending": 291,
+     "unresolved": 0,
+     "box_solves": 460
+    },
+    {
+     "t_s": 144.8,
+     "points": 397,
+     "pending": 292,
+     "unresolved": 0,
+     "box_solves": 480
+    },
+    {
+     "t_s": 148.4,
+     "points": 407,
+     "pending": 285,
+     "unresolved": 0,
+     "box_solves": 500
+    },
+    {
+     "t_s": 151.9,
+     "points": 424,
+     "pending": 282,
+     "unresolved": 0,
+     "box_solves": 520
+    },
+    {
+     "t_s": 157.9,
+     "points": 443,
+     "pending": 281,
+     "unresolved": 0,
+     "box_solves": 540
+    },
+    {
+     "t_s": 163.6,
+     "points": 461,
+     "pending": 280,
+     "unresolved": 0,
+     "box_solves": 560
+    },
+    {
+     "t_s": 169.0,
+     "points": 478,
+     "pending": 279,
+     "unresolved": 0,
+     "box_solves": 580
+    },
+    {
+     "t_s": 177.1,
+     "points": 496,
+     "pending": 277,
+     "unresolved": 0,
+     "box_solves": 600
+    },
+    {
+     "t_s": 184.2,
+     "points": 512,
+     "pending": 279,
+     "unresolved": 0,
+     "box_solves": 620
+    },
+    {
+     "t_s": 190.9,
+     "points": 527,
+     "pending": 279,
+     "unresolved": 0,
+     "box_solves": 640
+    },
+    {
+     "t_s": 196.6,
+     "points": 539,
+     "pending": 280,
+     "unresolved": 0,
+     "box_solves": 660
+    },
+    {
+     "t_s": 202.9,
+     "points": 557,
+     "pending": 280,
+     "unresolved": 0,
+     "box_solves": 680
+    },
+    {
+     "t_s": 210.0,
+     "points": 569,
+     "pending": 279,
+     "unresolved": 0,
+     "box_solves": 700
+    },
+    {
+     "t_s": 217.2,
+     "points": 583,
+     "pending": 282,
+     "unresolved": 0,
+     "box_solves": 720
+    },
+    {
+     "t_s": 224.3,
+     "points": 601,
+     "pending": 282,
+     "unresolved": 0,
+     "box_solves": 740
+    },
+    {
+     "t_s": 232.1,
+     "points": 618,
+     "pending": 282,
+     "unresolved": 0,
+     "box_solves": 760
+    },
+    {
+     "t_s": 241.0,
+     "points": 631,
+     "pending": 282,
+     "unresolved": 0,
+     "box_solves": 780
+    },
+    {
+     "t_s": 247.9,
+     "points": 647,
+     "pending": 283,
+     "unresolved": 0,
+     "box_solves": 800
+    },
+    {
+     "t_s": 257.1,
+     "points": 663,
+     "pending": 282,
+     "unresolved": 0,
+     "box_solves": 820
+    },
+    {
+     "t_s": 265.8,
+     "points": 678,
+     "pending": 282,
+     "unresolved": 0,
+     "box_solves": 840
+    },
+    {
+     "t_s": 274.5,
+     "points": 691,
+     "pending": 283,
+     "unresolved": 0,
+     "box_solves": 860
+    },
+    {
+     "t_s": 282.9,
+     "points": 707,
+     "pending": 284,
+     "unresolved": 0,
+     "box_solves": 880
+    },
+    {
+     "t_s": 293.2,
+     "points": 724,
+     "pending": 284,
+     "unresolved": 0,
+     "box_solves": 900
+    }
+   ],
+   "boxes_certified_by_fallback": 83,
+   "pending_boxes": 284,
+   "unresolved_boxes": [],
+   "unresolved_last_notes": {}
+  },
+  "flatly-16": {
+   "state": "research_finalization/r6b/state/flatly-16.json",
+   "stop": "time_limit",
+   "complete": false,
+   "summary": {
+    "complete": false,
+    "points": 754,
+    "pending_boxes": 372,
+    "unresolved_boxes": 0,
+    "distinct_boxes_processed": 30643,
+    "box_solves": 1140,
+    "solver_calls": 15001,
+    "inherited": 28939,
+    "inherited_infeasible": 564,
+    "duplicate_vectors": 364,
+    "solve_time_s": 197.19240800334956
+   },
+   "slots": [
+    {
+     "allotted_s": 303.4,
+     "used_s": 292.0,
+     "stop": "time_limit",
+     "points": 754,
+     "pending": 372,
+     "unresolved": 0,
+     "new_points": 754,
+     "box_solves": 1140,
+     "solver_calls": 15001
+    }
+   ],
+   "timeline": [
+    {
+     "t_s": 297.4,
+     "points": 20,
+     "pending": 21,
+     "unresolved": 0,
+     "box_solves": 20
+    },
+    {
+     "t_s": 301.1,
+     "points": 40,
+     "pending": 41,
+     "unresolved": 0,
+     "box_solves": 40
+    },
+    {
+     "t_s": 304.1,
+     "points": 60,
+     "pending": 61,
+     "unresolved": 0,
+     "box_solves": 60
+    },
+    {
+     "t_s": 306.9,
+     "points": 80,
+     "pending": 81,
+     "unresolved": 0,
+     "box_solves": 80
+    },
+    {
+     "t_s": 309.7,
+     "points": 100,
+     "pending": 101,
+     "unresolved": 0,
+     "box_solves": 100
+    },
+    {
+     "t_s": 312.4,
+     "points": 120,
+     "pending": 121,
+     "unresolved": 0,
+     "box_solves": 120
+    },
+    {
+     "t_s": 315.6,
+     "points": 140,
+     "pending": 141,
+     "unresolved": 0,
+     "box_solves": 140
+    },
+    {
+     "t_s": 318.2,
+     "points": 160,
+     "pending": 161,
+     "unresolved": 0,
+     "box_solves": 160
+    },
+    {
+     "t_s": 321.1,
+     "points": 180,
+     "pending": 181,
+     "unresolved": 0,
+     "box_solves": 180
+    },
+    {
+     "t_s": 323.4,
+     "points": 200,
+     "pending": 201,
+     "unresolved": 0,
+     "box_solves": 200
+    },
+    {
+     "t_s": 325.9,
+     "points": 220,
+     "pending": 221,
+     "unresolved": 0,
+     "box_solves": 220
+    },
+    {
+     "t_s": 328.3,
+     "points": 240,
+     "pending": 241,
+     "unresolved": 0,
+     "box_solves": 240
+    },
+    {
+     "t_s": 330.6,
+     "points": 260,
+     "pending": 261,
+     "unresolved": 0,
+     "box_solves": 260
+    },
+    {
+     "t_s": 331.9,
+     "points": 273,
+     "pending": 260,
+     "unresolved": 0,
+     "box_solves": 280
+    },
+    {
+     "t_s": 335.2,
+     "points": 281,
+     "pending": 264,
+     "unresolved": 0,
+     "box_solves": 300
+    },
+    {
+     "t_s": 338.5,
+     "points": 291,
+     "pending": 267,
+     "unresolved": 0,
+     "box_solves": 320
+    },
+    {
+     "t_s": 341.9,
+     "points": 299,
+     "pending": 271,
+     "unresolved": 0,
+     "box_solves": 340
+    },
+    {
+     "t_s": 345.6,
+     "points": 309,
+     "pending": 274,
+     "unresolved": 0,
+     "box_solves": 360
+    },
+    {
+     "t_s": 350.1,
+     "points": 317,
+     "pending": 278,
+     "unresolved": 0,
+     "box_solves": 380
+    },
+    {
+     "t_s": 354.4,
+     "points": 327,
+     "pending": 281,
+     "unresolved": 0,
+     "box_solves": 400
+    },
+    {
+     "t_s": 359.9,
+     "points": 336,
+     "pending": 285,
+     "unresolved": 0,
+     "box_solves": 420
+    },
+    {
+     "t_s": 364.0,
+     "points": 346,
+     "pending": 288,
+     "unresolved": 0,
+     "box_solves": 440
+    },
+    {
+     "t_s": 368.4,
+     "points": 360,
+     "pending": 289,
+     "unresolved": 0,
+     "box_solves": 460
+    },
+    {
+     "t_s": 373.1,
+     "points": 369,
+     "pending": 292,
+     "unresolved": 0,
+     "box_solves": 480
+    },
+    {
+     "t_s": 378.0,
+     "points": 379,
+     "pending": 296,
+     "unresolved": 0,
+     "box_solves": 500
+    },
+    {
+     "t_s": 382.6,
+     "points": 391,
+     "pending": 299,
+     "unresolved": 0,
+     "box_solves": 520
+    },
+    {
+     "t_s": 388.2,
+     "points": 401,
+     "pending": 303,
+     "unresolved": 0,
+     "box_solves": 540
+    },
+    {
+     "t_s": 393.4,
+     "points": 413,
+     "pending": 304,
+     "unresolved": 0,
+     "box_solves": 560
+    },
+    {
+     "t_s": 399.5,
+     "points": 422,
+     "pending": 308,
+     "unresolved": 0,
+     "box_solves": 580
+    },
+    {
+     "t_s": 403.8,
+     "points": 435,
+     "pending": 309,
+     "unresolved": 0,
+     "box_solves": 600
+    },
+    {
+     "t_s": 409.3,
+     "points": 443,
+     "pending": 314,
+     "unresolved": 0,
+     "box_solves": 620
+    },
+    {
+     "t_s": 415.1,
+     "points": 455,
+     "pending": 317,
+     "unresolved": 0,
+     "box_solves": 640
+    },
+    {
+     "t_s": 419.3,
+     "points": 466,
+     "pending": 321,
+     "unresolved": 0,
+     "box_solves": 660
+    },
+    {
+     "t_s": 424.8,
+     "points": 476,
+     "pending": 325,
+     "unresolved": 0,
+     "box_solves": 680
+    },
+    {
+     "t_s": 431.2,
+     "points": 487,
+     "pending": 330,
+     "unresolved": 0,
+     "box_solves": 700
+    },
+    {
+     "t_s": 436.4,
+     "points": 500,
+     "pending": 332,
+     "unresolved": 0,
+     "box_solves": 720
+    },
+    {
+     "t_s": 442.0,
+     "points": 513,
+     "pending": 335,
+     "unresolved": 0,
+     "box_solves": 740
+    },
+    {
+     "t_s": 448.2,
+     "points": 524,
+     "pending": 337,
+     "unresolved": 0,
+     "box_solves": 760
+    },
+    {
+     "t_s": 454.5,
+     "points": 538,
+     "pending": 337,
+     "unresolved": 0,
+     "box_solves": 780
+    },
+    {
+     "t_s": 459.9,
+     "points": 551,
+     "pending": 342,
+     "unresolved": 0,
+     "box_solves": 800
+    },
+    {
+     "t_s": 466.9,
+     "points": 561,
+     "pending": 346,
+     "unresolved": 0,
+     "box_solves": 820
+    },
+    {
+     "t_s": 473.2,
+     "points": 573,
+     "pending": 347,
+     "unresolved": 0,
+     "box_solves": 840
+    },
+    {
+     "t_s": 479.4,
+     "points": 586,
+     "pending": 348,
+     "unresolved": 0,
+     "box_solves": 860
+    },
+    {
+     "t_s": 485.8,
+     "points": 598,
+     "pending": 348,
+     "unresolved": 0,
+     "box_solves": 880
+    },
+    {
+     "t_s": 492.0,
+     "points": 612,
+     "pending": 353,
+     "unresolved": 0,
+     "box_solves": 900
+    },
+    {
+     "t_s": 499.1,
+     "points": 623,
+     "pending": 356,
+     "unresolved": 0,
+     "box_solves": 920
+    },
+    {
+     "t_s": 507.1,
+     "points": 635,
+     "pending": 358,
+     "unresolved": 0,
+     "box_solves": 940
+    },
+    {
+     "t_s": 515.2,
+     "points": 647,
+     "pending": 361,
+     "unresolved": 0,
+     "box_solves": 960
+    },
+    {
+     "t_s": 522.7,
+     "points": 659,
+     "pending": 362,
+     "unresolved": 0,
+     "box_solves": 980
+    },
+    {
+     "t_s": 530.7,
+     "points": 672,
+     "pending": 361,
+     "unresolved": 0,
+     "box_solves": 1000
+    },
+    {
+     "t_s": 539.0,
+     "points": 685,
+     "pending": 363,
+     "unresolved": 0,
+     "box_solves": 1020
+    },
+    {
+     "t_s": 546.0,
+     "points": 695,
+     "pending": 366,
+     "unresolved": 0,
+     "box_solves": 1040
+    },
+    {
+     "t_s": 553.4,
+     "points": 707,
+     "pending": 366,
+     "unresolved": 0,
+     "box_solves": 1060
+    },
+    {
+     "t_s": 560.3,
+     "points": 722,
+     "pending": 368,
+     "unresolved": 0,
+     "box_solves": 1080
+    },
+    {
+     "t_s": 568.7,
+     "points": 733,
+     "pending": 371,
+     "unresolved": 0,
+     "box_solves": 1100
+    },
+    {
+     "t_s": 576.6,
+     "points": 742,
+     "pending": 373,
+     "unresolved": 0,
+     "box_solves": 1120
+    },
+    {
+     "t_s": 585.2,
+     "points": 754,
+     "pending": 372,
+     "unresolved": 0,
+     "box_solves": 1140
+    }
+   ],
+   "boxes_certified_by_fallback": 101,
+   "pending_boxes": 372,
+   "unresolved_boxes": [],
+   "unresolved_last_notes": {}
+  },
+  "lux-16": {
+   "state": "research_finalization/r6b/state/lux-16.json",
+   "stop": "time_limit",
+   "complete": false,
+   "summary": {
+    "complete": false,
+    "points": 788,
+    "pending_boxes": 262,
+    "unresolved_boxes": 0,
+    "distinct_boxes_processed": 12728,
+    "box_solves": 1160,
+    "solver_calls": 15096,
+    "inherited": 10924,
+    "inherited_infeasible": 644,
+    "duplicate_vectors": 342,
+    "solve_time_s": 268.56802969423006
+   },
+   "slots": [
+    {
+     "allotted_s": 314.8,
+     "used_s": 302.5,
+     "stop": "time_limit",
+     "points": 788,
+     "pending": 262,
+     "unresolved": 0,
+     "new_points": 788,
+     "box_solves": 1160,
+     "solver_calls": 15096
+    }
+   ],
+   "timeline": [
+    {
+     "t_s": 590.0,
+     "points": 20,
+     "pending": 21,
+     "unresolved": 0,
+     "box_solves": 20
+    },
+    {
+     "t_s": 594.2,
+     "points": 40,
+     "pending": 41,
+     "unresolved": 0,
+     "box_solves": 40
+    },
+    {
+     "t_s": 597.9,
+     "points": 60,
+     "pending": 61,
+     "unresolved": 0,
+     "box_solves": 60
+    },
+    {
+     "t_s": 601.6,
+     "points": 80,
+     "pending": 81,
+     "unresolved": 0,
+     "box_solves": 80
+    },
+    {
+     "t_s": 605.4,
+     "points": 100,
+     "pending": 101,
+     "unresolved": 0,
+     "box_solves": 100
+    },
+    {
+     "t_s": 608.7,
+     "points": 120,
+     "pending": 121,
+     "unresolved": 0,
+     "box_solves": 120
+    },
+    {
+     "t_s": 611.3,
+     "points": 140,
+     "pending": 141,
+     "unresolved": 0,
+     "box_solves": 140
+    },
+    {
+     "t_s": 613.8,
+     "points": 160,
+     "pending": 161,
+     "unresolved": 0,
+     "box_solves": 160
+    },
+    {
+     "t_s": 616.2,
+     "points": 180,
+     "pending": 181,
+     "unresolved": 0,
+     "box_solves": 180
+    },
+    {
+     "t_s": 618.5,
+     "points": 200,
+     "pending": 201,
+     "unresolved": 0,
+     "box_solves": 200
+    },
+    {
+     "t_s": 620.0,
+     "points": 216,
+     "pending": 210,
+     "unresolved": 0,
+     "box_solves": 220
+    },
+    {
+     "t_s": 636.7,
+     "points": 226,
+     "pending": 205,
+     "unresolved": 0,
+     "box_solves": 240
+    },
+    {
+     "t_s": 641.3,
+     "points": 237,
+     "pending": 203,
+     "unresolved": 0,
+     "box_solves": 260
+    },
+    {
+     "t_s": 644.9,
+     "points": 246,
+     "pending": 203,
+     "unresolved": 0,
+     "box_solves": 280
+    },
+    {
+     "t_s": 649.3,
+     "points": 260,
+     "pending": 204,
+     "unresolved": 0,
+     "box_solves": 300
+    },
+    {
+     "t_s": 671.0,
+     "points": 276,
+     "pending": 203,
+     "unresolved": 0,
+     "box_solves": 320
+    },
+    {
+     "t_s": 674.8,
+     "points": 289,
+     "pending": 202,
+     "unresolved": 0,
+     "box_solves": 340
+    },
+    {
+     "t_s": 678.2,
+     "points": 304,
+     "pending": 203,
+     "unresolved": 0,
+     "box_solves": 360
+    },
+    {
+     "t_s": 692.5,
+     "points": 319,
+     "pending": 202,
+     "unresolved": 0,
+     "box_solves": 380
+    },
+    {
+     "t_s": 695.9,
+     "points": 332,
+     "pending": 202,
+     "unresolved": 0,
+     "box_solves": 400
+    },
+    {
+     "t_s": 699.8,
+     "points": 342,
+     "pending": 204,
+     "unresolved": 0,
+     "box_solves": 420
+    },
+    {
+     "t_s": 706.3,
+     "points": 356,
+     "pending": 205,
+     "unresolved": 0,
+     "box_solves": 440
+    },
+    {
+     "t_s": 724.1,
+     "points": 366,
+     "pending": 206,
+     "unresolved": 0,
+     "box_solves": 460
+    },
+    {
+     "t_s": 729.6,
+     "points": 377,
+     "pending": 207,
+     "unresolved": 0,
+     "box_solves": 480
+    },
+    {
+     "t_s": 735.1,
+     "points": 390,
+     "pending": 208,
+     "unresolved": 0,
+     "box_solves": 500
+    },
+    {
+     "t_s": 738.8,
+     "points": 402,
+     "pending": 211,
+     "unresolved": 0,
+     "box_solves": 520
+    },
+    {
+     "t_s": 750.7,
+     "points": 416,
+     "pending": 211,
+     "unresolved": 0,
+     "box_solves": 540
+    },
+    {
+     "t_s": 755.7,
+     "points": 426,
+     "pending": 216,
+     "unresolved": 0,
+     "box_solves": 560
+    },
+    {
+     "t_s": 769.0,
+     "points": 437,
+     "pending": 218,
+     "unresolved": 0,
+     "box_solves": 580
+    },
+    {
+     "t_s": 772.4,
+     "points": 449,
+     "pending": 219,
+     "unresolved": 0,
+     "box_solves": 600
+    },
+    {
+     "t_s": 776.1,
+     "points": 461,
+     "pending": 220,
+     "unresolved": 0,
+     "box_solves": 620
+    },
+    {
+     "t_s": 781.7,
+     "points": 474,
+     "pending": 222,
+     "unresolved": 0,
+     "box_solves": 640
+    },
+    {
+     "t_s": 785.7,
+     "points": 488,
+     "pending": 223,
+     "unresolved": 0,
+     "box_solves": 660
+    },
+    {
+     "t_s": 789.2,
+     "points": 497,
+     "pending": 224,
+     "unresolved": 0,
+     "box_solves": 680
+    },
+    {
+     "t_s": 792.3,
+     "points": 511,
+     "pending": 226,
+     "unresolved": 0,
+     "box_solves": 700
+    },
+    {
+     "t_s": 795.8,
+     "points": 524,
+     "pending": 227,
+     "unresolved": 0,
+     "box_solves": 720
+    },
+    {
+     "t_s": 799.5,
+     "points": 535,
+     "pending": 228,
+     "unresolved": 0,
+     "box_solves": 740
+    },
+    {
+     "t_s": 803.9,
+     "points": 548,
+     "pending": 232,
+     "unresolved": 0,
+     "box_solves": 760
+    },
+    {
+     "t_s": 815.5,
+     "points": 560,
+     "pending": 234,
+     "unresolved": 0,
+     "box_solves": 780
+    },
+    {
+     "t_s": 819.1,
+     "points": 574,
+     "pending": 235,
+     "unresolved": 0,
+     "box_solves": 800
+    },
+    {
+     "t_s": 822.5,
+     "points": 585,
+     "pending": 235,
+     "unresolved": 0,
+     "box_solves": 820
+    },
+    {
+     "t_s": 826.2,
+     "points": 595,
+     "pending": 238,
+     "unresolved": 0,
+     "box_solves": 840
+    },
+    {
+     "t_s": 829.7,
+     "points": 608,
+     "pending": 239,
+     "unresolved": 0,
+     "box_solves": 860
+    },
+    {
+     "t_s": 833.2,
+     "points": 622,
+     "pending": 241,
+     "unresolved": 0,
+     "box_solves": 880
+    },
+    {
+     "t_s": 836.5,
+     "points": 634,
+     "pending": 241,
+     "unresolved": 0,
+     "box_solves": 900
+    },
+    {
+     "t_s": 840.1,
+     "points": 644,
+     "pending": 239,
+     "unresolved": 0,
+     "box_solves": 920
+    },
+    {
+     "t_s": 843.6,
+     "points": 657,
+     "pending": 242,
+     "unresolved": 0,
+     "box_solves": 940
+    },
+    {
+     "t_s": 847.5,
+     "points": 669,
+     "pending": 243,
+     "unresolved": 0,
+     "box_solves": 960
+    },
+    {
+     "t_s": 850.9,
+     "points": 683,
+     "pending": 246,
+     "unresolved": 0,
+     "box_solves": 980
+    },
+    {
+     "t_s": 855.2,
+     "points": 694,
+     "pending": 249,
+     "unresolved": 0,
+     "box_solves": 1000
+    },
+    {
+     "t_s": 859.2,
+     "points": 707,
+     "pending": 249,
+     "unresolved": 0,
+     "box_solves": 1020
+    },
+    {
+     "t_s": 862.9,
+     "points": 718,
+     "pending": 246,
+     "unresolved": 0,
+     "box_solves": 1040
+    },
+    {
+     "t_s": 866.9,
+     "points": 730,
+     "pending": 249,
+     "unresolved": 0,
+     "box_solves": 1060
+    },
+    {
+     "t_s": 871.3,
+     "points": 742,
+     "pending": 251,
+     "unresolved": 0,
+     "box_solves": 1080
+    },
+    {
+     "t_s": 875.4,
+     "points": 754,
+     "pending": 252,
+     "unresolved": 0,
+     "box_solves": 1100
+    },
+    {
+     "t_s": 879.7,
+     "points": 764,
+     "pending": 256,
+     "unresolved": 0,
+     "box_solves": 1120
+    },
+    {
+     "t_s": 883.9,
+     "points": 776,
+     "pending": 257,
+     "unresolved": 0,
+     "box_solves": 1140
+    },
+    {
+     "t_s": 887.7,
+     "points": 788,
+     "pending": 262,
+     "unresolved": 0,
+     "box_solves": 1160
+    }
+   ],
+   "boxes_certified_by_fallback": 68,
+   "pending_boxes": 262,
+   "unresolved_boxes": [],
+   "unresolved_last_notes": {}
+  }
+ }
+}

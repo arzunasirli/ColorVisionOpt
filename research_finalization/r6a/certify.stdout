@@ -1,0 +1,17 @@
+[   0.0s] complete covers to certify: ['darkly-16', 'flatly-16', 'lux-16']
+[   0.0s] darkly-16: integrity ok=True reps=39 pending=0 unresolved=0 missing_children=0
+[   1.7s] darkly-16: encoded CERTIFIED_COVERED (1.1s) raw COUNTEREXAMPLE (0.6s)
+[   7.2s] darkly-16: standard raw query gave a counterexample; refined verdict CERTIFIED_COVERED_WITH_EXCLUSIONS exclusions 2
+[  12.7s] darkly-16: controls LOO pass=True (7 counterexamples, 1 redundant) corrupted rejected=True
+[  13.0s] flatly-16: integrity ok=True reps=549 pending=0 unresolved=0 missing_children=0
+[  21.7s] flatly-16: encoded CERTIFIED_COVERED (6.5s) raw COUNTEREXAMPLE (2.0s)
+[  88.2s] flatly-16: standard raw query gave a counterexample; refined verdict CERTIFIED_COVERED_WITH_EXCLUSIONS exclusions 26
+[ 120.0s] flatly-16: controls LOO pass=False (4 counterexamples, 2 redundant) corrupted rejected=True
+[ 120.3s] lux-16: integrity ok=True reps=473 pending=0 unresolved=0 missing_children=0
+[ 129.3s] lux-16: encoded CERTIFIED_COVERED (6.9s) raw COUNTEREXAMPLE (1.8s)
+[ 179.3s] lux-16: standard raw query gave a counterexample; refined verdict CERTIFIED_COVERED_WITH_EXCLUSIONS exclusions 19
+[ 199.3s] lux-16: controls LOO pass=False (6 counterexamples, 0 redundant) corrupted rejected=True
+[ 298.1s] darkly-16: representative checks {'representatives': 39, 'checked': 39, 'not_checked': 0, 'verified': 39, 'dominated': 0, 'unresolved': 0, 'all_verified': True}
+[ 298.1s] flatly-16: representative checks {'representatives': 549, 'checked': 190, 'not_checked': 359, 'verified': 190, 'dominated': 0, 'unresolved': 0, 'all_verified': False}
+[ 298.1s] lux-16: representative checks {'representatives': 473, 'checked': 181, 'not_checked': 292, 'verified': 181, 'dominated': 0, 'unresolved': 0, 'all_verified': False}
+[ 298.1s] wall 298.1 s; peak RSS 276.0 MB

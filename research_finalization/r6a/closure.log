@@ -1,0 +1,10 @@
+[   0.0s] flatly-16: re-querying 2 of 8 stored leave-one-out rows (sample identity confirmed)
+[   8.9s] flatly-16: row 6 UNRESOLVED -> REDUNDANT_REPRESENTATIVE verified=True ['INFEASIBLE'] 8.84s
+[  16.9s] flatly-16: row 7 NOT_RUN -> REDUNDANT_REPRESENTATIVE verified=True ['INFEASIBLE'] 7.99s
+[  16.9s] lux-16: re-querying 2 of 8 stored leave-one-out rows (sample identity confirmed)
+[  22.4s] lux-16: row 6 UNRESOLVED -> COUNTEREXAMPLE verified=True ['OPTIMAL'] 5.5s
+[  29.3s] lux-16: row 7 NOT_RUN -> REDUNDANT_REPRESENTATIVE verified=True ['INFEASIBLE'] 6.91s
+[  29.3s] flatly-16: 190 historical records (190 verified); 359 representatives unchecked by vector identity
+[  97.9s] flatly-16: representatives {'representatives': 549, 'checked': 549, 'not_checked': 0, 'verified': 549, 'dominated': 0, 'unresolved': 0, 'records_identity_matches_state_exactly_once': True, 'newly_checked_in_closure': 359, 'newly_verified_in_closure': 359, 'all_verified': True}
+[  97.9s] lux-16: 181 historical records (181 verified); 292 representatives unchecked by vector identity
+[ 162.5s] lux-16: representatives {'representatives': 473, 'checked': 473, 'not_checked': 0, 'verified': 473, 'dominated': 0, 'unresolved': 0, 'records_identity_matches_state_exactly_once': True, 'newly_checked_in_closure': 292, 'newly_verified_in_closure': 292, 'all_verified': True}

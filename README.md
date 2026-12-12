@@ -4,6 +4,22 @@ Robust Graph-Based Multi-Objective Color Assignment Optimization for Color Visio
 
 University Optimization Theory and Applications term project. Submission deadline is **December 13, 2026**. See [PROJECT_SPEC.md](PROJECT_SPEC.md) for the research design and [ROADMAP.md](ROADMAP.md) for phase acceptance criteria.
 
+## Research status (computational phase closed)
+
+Final adopted results, all in encoded objectives, with their evidence in [paper/evidence/](paper/evidence/README.md):
+
+- **Exact Pareto fronts, six instances, 15,862 individually certified vectors.** Complete and independently certified: flatly-8 (1,680), darkly-8 (666), lux-8 (1,050) and darkly-16 (3,990). Certified partial (lower bounds, verified counterexamples preserved): flatly-16 (5,303) and lux-16 (3,173).
+- **18 of 18 additive ε-cover configurations complete and coverage-certified** (14 standard raw certificates, four refined double-precision certificates).
+- **Indexed inheritance lookup** for the exact box enumerator, validated with 0 mismatches over 151,764 replayed decisions, with matched end-to-end speedups of 6.3×, 4.2× and 2.2×.
+
+The authoritative table is [paper/evidence/tables/final_results.csv](paper/evidence/tables/final_results.csv); the manuscript inputs are [paper/FINAL_RESEARCH_FACTS.md](paper/FINAL_RESEARCH_FACTS.md) and [paper/PAPER_FIGURE_TABLE_PLAN.md](paper/PAPER_FIGURE_TABLE_PLAN.md). Modeled OLED power is not measured energy, simulated CVD is not clinical or human perceptual validation, and annotated contrast checks are not full WCAG conformance. Experiments after the accepted Phase 1A–5 set were independently certified but not reproduced from scratch; see the status vocabulary in the reproduction matrix.
+
+Recompute and check every adopted count from the stored artifacts (standard library only, no solver, about a minute):
+
+```sh
+python3 research_finalization/r7_accounting.py --check
+```
+
 ## Reproduce from a clean clone
 
 Run reproduction experiments in a scratch clone, never in this working tree: several accepted checkpoints are hash-pinned and
@@ -14,6 +30,8 @@ research_finalization/setup_scratch_clone.sh "$HOME/cvo-scratch" --with-browser 
 cd "$HOME/cvo-scratch"
 python3 external_validation/fetch_raw.py                                           # only for the external validation (about 350 MB; see external_validation/ACQUISITION.md)
 ```
+
+The CP-SAT environment used for certification is separate from the project environment (`math13/.venv`, ortools 9.15.6755, from `math13/requirements-math13.lock`); `setup_scratch_clone.sh` creates both. The research-finalization drivers write into their own `research_finalization/r*/` directories, so run them only in a scratch clone.
 
 The script also fetches the Sharma CIEDE2000 reference file (git-ignored, SHA-256 pinned in `data/phase1b-sources.json`) that
 `tests/test_color_metrics.py` needs, and verifies the accepted hash manifests. Per-experiment commands, expected invariants and

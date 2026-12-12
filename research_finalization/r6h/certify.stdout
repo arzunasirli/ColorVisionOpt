@@ -1,0 +1,8 @@
+[   6.2s] flatly-16: 5303 vectors, witnesses failing 0, mutually nondominated True, pending 697
+[  14.9s] flatly-16: global query CERTIFIED ['OPTIMAL'] 8.72s counterexample [130, 13896312, 31118]
+[  18.6s] lux-16: 3173 vectors, witnesses failing 0, mutually nondominated True, pending 657
+[  24.2s] lux-16: global query CERTIFIED ['OPTIMAL'] 5.57s counterexample [279, 13743594, 59254]
+[ 898.4s] individual certification stopped at 898.4s (positions {'flatly-16': 1484, 'lux-16': 909}, of [1944, 909])
+[ 898.4s] flatly-16: individual {'vectors': 5303, 'reused_by_identity': 3359, 'newly_checked': 1484, 'newly_verified': 1484, 'dominated': 0, 'unresolved_checks': 0, 'verified_total': 4843, 'unchecked': 460} -> partial front; individual checks incomplete
+[ 898.4s] lux-16: individual {'vectors': 3173, 'reused_by_identity': 2264, 'newly_checked': 909, 'newly_verified': 909, 'dominated': 0, 'unresolved_checks': 0, 'verified_total': 3173, 'unchecked': 0} -> certified partial front (a verified feasible counterexample shows it is incomplete)
+[ 898.4s] wall 898.4 s; peak RSS 457.8 MB

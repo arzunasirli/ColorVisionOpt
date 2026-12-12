@@ -1,0 +1,49 @@
+.................................................                        [100%]
+=============================== warnings summary ===============================
+.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:64
+  /Users/arzu/ColorVisionOpt/.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:64: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'
+    prop = Group((name + Suppress("=") + comma_separated(value)) | oneOf(_CONSTANTS))
+
+.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:85
+.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:85
+.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:85
+.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:85
+.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:85
+.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:85
+  /Users/arzu/ColorVisionOpt/.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:85: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+    parse = parser.parseString(pattern)
+
+.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89
+.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89
+.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89
+.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89
+.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89
+.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89
+  /Users/arzu/ColorVisionOpt/.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+    parser.resetCache()
+
+.venv/lib/python3.13/site-packages/matplotlib/_mathtext.py:45
+  /Users/arzu/ColorVisionOpt/.venv/lib/python3.13/site-packages/matplotlib/_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'
+    ParserElement.enablePackrat()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+49 passed, 14 warnings in 14.87s
+
+       15.42 real        13.29 user         1.82 sys
+           231194624  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               97405  page reclaims
+               15844  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                 523  messages sent
+                 332  messages received
+                   0  signals received
+                4762  voluntary context switches
+               50746  involuntary context switches
+        124029043714  instructions retired
+         38670686691  cycles elapsed
+           192120640  peak memory footprint

@@ -1,0 +1,38 @@
+PASS invalid colour group refused: 2 to 12
+PASS invalid colour group refused: #rrggbb
+PASS invalid colour group refused: short name
+PASS invalid colour group refused: more than one group
+PASS a colour that is not on the page fails explicitly, nothing is skipped
+PASS every confirmed pair is compiled as a critical edge in the engine's graph, including below-floor pairs
+PASS roles sharing a confirmed colour are merged so legend keys and lines stay one colour
+PASS certified solve and every confirmed pair at least 5 ΔE00 (recomputed independently from the palette)
+PASS worst confirmed pair improved from 1.82 ΔE00
+PASS confirmed groups bind the configuration
+PASS review and approval jobs inherit the confirmed groups unchanged
+PASS readiness is still decided by the engine (pending review items keep it blocked)
+PASS colour picker lists the page's colours with nothing selected
+PASS confirming without a selection is refused
+PASS confirmed group is listed
+PASS result shows the group's worst pair before and after and that every pair meets the floor
+PASS the UI submitted exactly the confirmed colours
+PASS no page errors
+
+18/18 checks passed
+       56.82 real        36.97 user         6.44 sys
+           305086464  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              885937  page reclaims
+               14520  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                6988  messages sent
+                4149  messages received
+                   0  signals received
+                6406  voluntary context switches
+              115932  involuntary context switches
+          9238286550  instructions retired
+          3568523453  cycles elapsed
+           134727488  peak memory footprint

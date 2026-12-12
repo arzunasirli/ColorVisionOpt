@@ -33,6 +33,8 @@ python3 external_validation/fetch_raw.py                                        
 
 The CP-SAT environment used for certification is separate from the project environment (`math13/.venv`, ortools 9.15.6755, from `math13/requirements-math13.lock`); `setup_scratch_clone.sh` creates both. The research-finalization drivers write into their own `research_finalization/r*/` directories, so run them only in a scratch clone.
 
+The Bootswatch theme sources are git-ignored and are **not** fetched by the script. Before running `pytest tests` in a clean clone, fetch them once (needs access to the npm registry): `PYTHONPATH=src:experiments:. .venv/bin/python experiments/acquire_themes.py`. Without it the renderer integration test in `tests/test_phase1a.py` fails (48 of 49 tests pass).
+
 The script also fetches the Sharma CIEDE2000 reference file (git-ignored, SHA-256 pinned in `data/phase1b-sources.json`) that
 `tests/test_color_metrics.py` needs, and verifies the accepted hash manifests. Per-experiment commands, expected invariants and
 the reproduction status of every row are in [paper/evidence/REPRODUCTION_MATRIX.md](paper/evidence/REPRODUCTION_MATRIX.md); the

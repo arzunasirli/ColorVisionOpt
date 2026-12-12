@@ -1,0 +1,40 @@
+{'instance': 'flatly-8', 'front_type': 'partial_certified_set', 'certified_points': 1175, 'pending_boxes': 128, 'unresolved_boxes': 5, 'box_solves': 2000, 'solver_calls': 22035, 'inherited': 17114, 'duplicate_vectors': 737, 'solve_time_s': 250.8184, 'sampled_points': 7, 'sampled_in_certified_set': 5, 'sampled_not_in_certified_set': 2, 'coverage_of_certified_subset': 0.0059, 'hv_certified_subset': 0.9434, 'hv_sampled': 0.859, 'hv_ratio_vs_certified_subset': 0.9106}
+{'instance': 'darkly-8', 'front_type': 'complete_encoded_front', 'certified_points': 666, 'pending_boxes': 0, 'unresolved_boxes': 0, 'box_solves': 1074, 'solver_calls': 11239, 'inherited': 5978, 'duplicate_vectors': 326, 'solve_time_s': 50.844, 'sampled_points': 5, 'sampled_in_certified_set': 5, 'sampled_not_in_certified_set': 0, 'coverage_exact_vectors': 0.0075, 'hv_exact': 1.2013, 'hv_sampled': 1.0052, 'hv_ratio': 0.8368}
+{'instance': 'lux-8', 'front_type': 'partial_certified_set', 'certified_points': 714, 'pending_boxes': 133, 'unresolved_boxes': 11, 'box_solves': 1196, 'solver_calls': 13603, 'inherited': 6666, 'duplicate_vectors': 397, 'solve_time_s': 325.4413, 'sampled_points': 7, 'sampled_in_certified_set': 5, 'sampled_not_in_certified_set': 2, 'coverage_of_certified_subset': 0.0098, 'hv_certified_subset': 0.9236, 'hv_sampled': 0.7577, 'hv_ratio_vs_certified_subset': 0.8204}
+
+/Users/arzu/ColorVisionOpt/.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:64: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'
+  prop = Group((name + Suppress("=") + comma_separated(value)) | oneOf(_CONSTANTS))
+/Users/arzu/ColorVisionOpt/.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:85: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  parse = parser.parseString(pattern)
+/Users/arzu/ColorVisionOpt/.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  parser.resetCache()
+/Users/arzu/ColorVisionOpt/.venv/lib/python3.13/site-packages/matplotlib/_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'
+  ParserElement.enablePackrat()
+In /Users/arzu/ColorVisionOpt/.venv/lib/python3.13/site-packages/matplotlib/mpl-data/stylelib/classic.mplstyle: 'parseString' deprecated - use 'parse_string'
+In /Users/arzu/ColorVisionOpt/.venv/lib/python3.13/site-packages/matplotlib/mpl-data/stylelib/classic.mplstyle: 'resetCache' deprecated - use 'reset_cache'
+/Users/arzu/ColorVisionOpt/math7/math7_tests.py:204: ResourceWarning: unclosed file <_io.TextIOWrapper name='/var/folders/6k/kxf_37fn4mgbczs7_59z3rf40000gn/T/tmpga68prjj/part_a_fronts_summary.csv' mode='r' encoding='UTF-8'>
+  self.assertEqual(len(list(csv.DictReader(open(Path(tmp) / "part_a_fronts_summary.csv")))), 3)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+..............
+----------------------------------------------------------------------
+Ran 14 tests in 26.535s
+
+OK
+       26.73 real        26.42 user         0.63 sys
+           186253312  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               67054  page reclaims
+                 503  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 161  voluntary context switches
+               20432  involuntary context switches
+        314072803864  instructions retired
+         83399489196  cycles elapsed
+           186041728  peak memory footprint

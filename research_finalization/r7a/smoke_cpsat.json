@@ -1,0 +1,48 @@
+{
+ "stage": "cpsat",
+ "instance": "darkly-8 reduced (first 3 candidates per role)",
+ "checks": [
+  {
+   "check": "load reduced real instance",
+   "pass": true,
+   "detail": "roles=11 assignments=177147 conflicts=41 edges=11"
+  },
+  {
+   "check": "exhaustive oracle front",
+   "pass": true,
+   "detail": "36 nondominated vectors, hard-feasible=216"
+  },
+  {
+   "check": "CP-SAT lexicographic optimum order (1, 2, 3) equals oracle",
+   "pass": true,
+   "detail": "CERTIFIED (134, 9337287, 3990)"
+  },
+  {
+   "check": "CP-SAT lexicographic optimum order (3, 1, 2) equals oracle",
+   "pass": true,
+   "detail": "CERTIFIED (24, 20669960, 3753)"
+  },
+  {
+   "check": "CP-SAT lexicographic optimum order (2, 1, 3) equals oracle",
+   "pass": true,
+   "detail": "CERTIFIED (21, 1659745, 4002)"
+  },
+  {
+   "check": "global completeness query on the true front is INFEASIBLE (complete)",
+   "pass": true,
+   "detail": "INFEASIBLE"
+  },
+  {
+   "check": "negative control: dropping one vector gives a verified counterexample",
+   "pass": true,
+   "detail": "CERTIFIED (84, 5434015, 3994)"
+  },
+  {
+   "check": "partial set is labeled incomplete (not INFEASIBLE)",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "all_pass": true,
+ "wall_s": 9.5
+}

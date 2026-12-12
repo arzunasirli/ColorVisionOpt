@@ -1,0 +1,96 @@
+PASS resource-scheduling: every task colour is offered in the picker
+PASS resource-scheduling: ticked but unconfirmed colours block the run with an explanation (no silent drop)
+PASS resource-scheduling: the verified task group is suggested but not applied until confirmed
+PASS resource-scheduling: confirmed group survives step navigation
+PASS resource-scheduling: request payload carries the confirmed group
+PASS resource-scheduling: backend configuration stores the group
+PASS resource-scheduling: all 15 confirmed pairs are critical edges in the solved graph
+PASS resource-scheduling: certified feasible result meets the 5 ΔE00 floor on every pair (recomputed: 6.25)
+PASS resource-scheduling: the optimized render actually shows every solved task colour
+PASS resource-scheduling: replaced task colours no longer appear in the optimized render
+PASS resource-scheduling: every confirmed colour keeps its visibility against its real backdrop (min(3:1, original))
+PASS resource-scheduling: displayed result matches the solution
+PASS resource-scheduling: changed-colour count and task separation shown as computed
+PASS resource-scheduling: compare step lists the solved colours
+   resource-scheduling: worst 1.25 -> 6.25 ΔE00, deviation 2.93
+PASS metro-route-planner: every task colour is offered in the picker
+PASS metro-route-planner: ticked but unconfirmed colours block the run with an explanation (no silent drop)
+PASS metro-route-planner: the verified task group is suggested but not applied until confirmed
+PASS metro-route-planner: confirmed group survives step navigation
+PASS metro-route-planner: request payload carries the confirmed group
+PASS metro-route-planner: backend configuration stores the group
+PASS metro-route-planner: all 36 confirmed pairs are critical edges in the solved graph
+PASS metro-route-planner: certified feasible result meets the 5 ΔE00 floor on every pair (recomputed: 5.42)
+PASS metro-route-planner: the optimized render actually shows every solved task colour
+PASS metro-route-planner: replaced task colours no longer appear in the optimized render
+PASS metro-route-planner: every confirmed colour keeps its visibility against its real backdrop (min(3:1, original))
+PASS metro-route-planner: displayed result matches the solution
+PASS metro-route-planner: changed-colour count and task separation shown as computed
+PASS metro-route-planner: compare step lists the solved colours
+   metro-route-planner: worst 1.82 -> 5.42 ΔE00, deviation 3.71
+PASS financial-analytics: every task colour is offered in the picker
+PASS financial-analytics: ticked but unconfirmed colours block the run with an explanation (no silent drop)
+PASS financial-analytics: the verified task group is suggested but not applied until confirmed
+PASS financial-analytics: confirmed group survives step navigation
+PASS financial-analytics: request payload carries the confirmed group
+PASS financial-analytics: backend configuration stores the group
+PASS financial-analytics: all 15 confirmed pairs are critical edges in the solved graph
+PASS financial-analytics: certified feasible result meets the 5 ΔE00 floor on every pair (recomputed: 5.41)
+PASS financial-analytics: the optimized render actually shows every solved task colour
+PASS financial-analytics: replaced task colours no longer appear in the optimized render
+PASS financial-analytics: every confirmed colour keeps its visibility against its real backdrop (min(3:1, original))
+PASS financial-analytics: displayed result matches the solution
+PASS financial-analytics: changed-colour count and task separation shown as computed
+PASS financial-analytics: compare step lists the solved colours
+   financial-analytics: worst 2.64 -> 5.41 ΔE00, deviation 1.59
+PASS network-monitoring: every task colour is offered in the picker
+PASS network-monitoring: ticked but unconfirmed colours block the run with an explanation (no silent drop)
+PASS network-monitoring: the verified task group is suggested but not applied until confirmed
+PASS network-monitoring: confirmed group survives step navigation
+PASS network-monitoring: request payload carries the confirmed group
+PASS network-monitoring: backend configuration stores the group
+PASS network-monitoring: all 10 confirmed pairs are critical edges in the solved graph
+PASS network-monitoring: certified feasible result meets the 5 ΔE00 floor on every pair (recomputed: 5.66)
+PASS network-monitoring: the optimized render actually shows every solved task colour
+PASS network-monitoring: replaced task colours no longer appear in the optimized render
+PASS network-monitoring: every confirmed colour keeps its visibility against its real backdrop (min(3:1, original))
+PASS network-monitoring: displayed result matches the solution
+PASS network-monitoring: changed-colour count and task separation shown as computed
+PASS network-monitoring: compare step lists the solved colours
+   network-monitoring: worst 0.91 -> 5.66 ΔE00, deviation 2.53
+PASS geographic-explorer: every task colour is offered in the picker
+PASS geographic-explorer: ticked but unconfirmed colours block the run with an explanation (no silent drop)
+PASS geographic-explorer: the verified task group is suggested but not applied until confirmed
+PASS geographic-explorer: confirmed group survives step navigation
+PASS geographic-explorer: request payload carries the confirmed group
+PASS geographic-explorer: backend configuration stores the group
+PASS geographic-explorer: all 21 confirmed pairs are critical edges in the solved graph
+PASS geographic-explorer: certified feasible result meets the 5 ΔE00 floor on every pair (recomputed: 5.63)
+PASS geographic-explorer: the optimized render actually shows every solved task colour
+PASS geographic-explorer: replaced task colours no longer appear in the optimized render
+PASS geographic-explorer: every confirmed colour keeps its visibility against its real backdrop (min(3:1, original))
+PASS geographic-explorer: displayed result matches the solution
+PASS geographic-explorer: changed-colour count and task separation shown as computed
+PASS geographic-explorer: compare step lists the solved colours
+   geographic-explorer: worst 0.95 -> 5.63 ΔE00, deviation 2.47
+PASS no page errors
+
+71/71 checks passed
+       86.07 real        55.12 user        11.20 sys
+           302923776  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             1479646  page reclaims
+               29757  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+               18601  messages sent
+               10892  messages received
+                   0  signals received
+               14742  voluntary context switches
+              269975  involuntary context switches
+         30434909815  instructions retired
+          8774675350  cycles elapsed
+           154027776  peak memory footprint

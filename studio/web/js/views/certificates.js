@@ -89,7 +89,7 @@ export default async function certificates(host) {
     <h2>Limitations</h2>
     <ul>
       <li>All certificates concern the encoded objectives on fixed candidate domains: simulated CVD separation and a historical modeled power function. They are not physical, perceptual or universal optimality claims.</li>
-      <li>Only Darkly, K = 8 has a complete exact Pareto set. No exact enumeration was attempted for K = 16; fine-tolerance covers were not attempted for K = 16.</li>
+      <li>Scope: this page shows the stored accepted-phase certificates (Phases 1–5), in which only Darkly, K = 8 has a complete exact Pareto set. Later research phases extended them: flatly-8 (1,680 vectors), lux-8 (1,050) and darkly-16 (3,990) are complete encoded Pareto fronts, flatly-16 (5,303) and lux-16 (3,173) are certified partial fronts, and all 18 ε-covers are complete and coverage-certified. Those larger sets are not loaded here; the final table is the repository file paper/evidence/tables/final_results.csv (not served by the Studio). Completeness is in encoded objectives, and a certified partial front is a lower bound, not a complete front.</li>
       <li>Exhaustive cross-checks are limited to instances with at most ${int(c.small.max_assignments)} assignments.</li>
       <li>The CP-SAT model shares its input parser and one of its two evaluators with the enumeration oracle.</li>
     </ul>

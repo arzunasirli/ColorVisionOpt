@@ -1,0 +1,81 @@
+PASS exactly four primary sections
+PASS research evidence is a separate secondary link
+PASS legacy route #/lab resolves to #/optimization
+PASS legacy route #/analyze resolves to #/optimization
+PASS legacy route #/results resolves to #/evidence?tab=results
+PASS legacy route #/certificates resolves to #/evidence?tab=certificates
+PASS evidence keeps results, negative findings and external evidence
+PASS evidence keeps the certificates
+PASS compare: precomputed vs live is labelled
+PASS pareto: precomputed vs live is labelled
+PASS optimization: precomputed vs live is labelled
+PASS a late response from a previous view does not overwrite the active view
+PASS darkly-8: rendered palettes matched by vector and assignment (0 vector-only decoys)
+PASS flatly-8: rendered palettes matched by vector and assignment (0 vector-only decoys)
+PASS lux-8: rendered palettes matched by vector and assignment (0 vector-only decoys)
+PASS flatly-16: rendered palettes matched by vector and assignment (0 vector-only decoys)
+PASS darkly-16: rendered palettes matched by vector and assignment (0 vector-only decoys)
+PASS lux-16: rendered palettes matched by vector and assignment (0 vector-only decoys)
+PASS zoom-in is bounded at 2% of the data extent
+PASS zoom-out never exceeds the data extent
+PASS panning is clamped to the data extent
+PASS the plot is keyboard focusable
+PASS arrow keys move point focus and announce its objectives
+PASS focus moves along x, and up/down also yield focused points
+PASS Enter inspects the focused point (objectives, palette, URL)
+PASS + zooms and 0 resets from the keyboard
+PASS 0 restores the full view and clears focus
+PASS unknown source job refused (404)
+PASS no job yet: only Upload is available
+PASS Select step shows the analysis result after upload
+PASS only Select and Optimize are enabled after analysis
+PASS parent and source_job together are refused
+PASS defaults are minimum design deviation and F5, explained in plain English
+PASS Configure shows the engine-supported strategy only
+PASS the optimization reuses the analysed source without re-upload
+PASS all three steps are enabled after optimization
+PASS Results show engine status and readiness
+PASS Results shows both renders with the live metrics
+PASS review lists every group before filtering
+PASS search narrows the groups
+PASS status filter shows no deferred groups before any decision
+PASS category, status and enforceable filters combine
+PASS review row shows original and optimized swatches and the element selector from the engine
+PASS review row shows evidence and whether the item is enforceable
+PASS raw group and item IDs are inside collapsed technical details
+PASS remaining decisions are counted and explained
+PASS 'Show unresolved' filters to pending items
+PASS hidden rows are really hidden
+PASS decisions survive filtering
+PASS pending/regression result is amber, not red or green-ready
+PASS the next step is a clear button pointing at the unresolved decisions
+PASS job id and status code are not in the main view
+PASS sidebar subtitle reads Color Optimization Studio
+PASS a converged result is shown green as a success while decisions stay pending (amber)
+PASS the engine's success is a green job state
+PASS an infeasible result is red
+PASS job history is collapsed by default and hides test jobs
+PASS this run's test jobs are not listed in the user history
+PASS a normal (non-test) job does appear in the user history
+PASS they remain reachable for diagnostics
+PASS no unexpected console errors
+
+61/61 checks passed
+       46.44 real        28.85 user         5.72 sys
+           294354944  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              741243  page reclaims
+               17353  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                8358  messages sent
+                4797  messages received
+                   0  signals received
+                9488  voluntary context switches
+              121116  involuntary context switches
+          1803768084  instructions retired
+           899681554  cycles elapsed
+            36652672  peak memory footprint

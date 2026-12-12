@@ -1,0 +1,42 @@
+{
+ "phase": "R7B",
+ "status": "PASS",
+ "active_wall_clock_s": 410,
+ "budget_s": 600,
+ "test_review": {
+  "command": "PLAYWRIGHT_BROWSERS_PATH=$PWD/.cache/phase1a/chromium .venv/bin/python -B studio/tests/test_review.py",
+  "returncode": 0,
+  "passed": 78,
+  "failed": 0,
+  "unexecuted": 0,
+  "note": "complete rerun; the R7A estimate of about 69 checks was a source-grep undercount (actual 78)"
+ },
+ "studio_views": {
+  "test_studio": "51/51 after final edits",
+  "routes_checked": [
+   "#/overview",
+   "#/pareto flatly-8",
+   "#/pareto darkly-16",
+   "#/certificates",
+   "#/evidence"
+  ],
+  "console_pageerror_requestfailed_errors": 0,
+  "evidence_view_contains_stale_statements": false
+ },
+ "manifests": {
+  "accepted_inputs": "70/70",
+  "main_claims": "77/77"
+ },
+ "r7_accounting_check": "PASS",
+ "links": {
+  "shop_renders": "intentionally git-ignored local renders; both reports now label the links as local only"
+ },
+ "defects": [],
+ "changed_files": [
+  "studio/web/js/views/certificates.js",
+  "studio/web/js/views/pareto.js",
+  "studio/web/js/views/overview.js",
+  "experiments/phase4d_real_interfaces/REAL_INTERFACE_GENERALIZATION_REPORT.md",
+  "experiments/phase5c_practical_baselines/PRACTICAL_BASELINE_REPORT.md"
+ ]
+}

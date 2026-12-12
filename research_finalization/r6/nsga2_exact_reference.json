@@ -1,0 +1,315 @@
+{
+ "darkly-8": {
+  "exact_front_vectors": 666,
+  "exact_front_source": "math7/state/darkly-8.followup.json",
+  "exact_front_hv": 1.201323656740656,
+  "exact_outside_hv_box": 0,
+  "stored_reference_type": "complete_encoded",
+  "stored_reference_count": 666,
+  "stored_pooled_reference_vs_exact_front": null,
+  "final_archives_checked": 30,
+  "final_archive_vectors_not_weakly_dominated_by_exact_front": 0,
+  "nsga2_runs": [
+   {
+    "seed": 0,
+    "archive": 269,
+    "hypervolume": 1.1953632340895695,
+    "igd_plus": 0.0029719548353177297,
+    "outside_hv_box": 0,
+    "reference_overlap": 156
+   },
+   {
+    "seed": 1,
+    "archive": 325,
+    "hypervolume": 1.1667055784416511,
+    "igd_plus": 0.003277233217559554,
+    "outside_hv_box": 0,
+    "reference_overlap": 267
+   },
+   {
+    "seed": 2,
+    "archive": 296,
+    "hypervolume": 1.1933944770349398,
+    "igd_plus": 0.002372422536617708,
+    "outside_hv_box": 0,
+    "reference_overlap": 206
+   },
+   {
+    "seed": 3,
+    "archive": 336,
+    "hypervolume": 1.1831283109588393,
+    "igd_plus": 0.002783118659913669,
+    "outside_hv_box": 0,
+    "reference_overlap": 222
+   },
+   {
+    "seed": 4,
+    "archive": 338,
+    "hypervolume": 1.1960280362618334,
+    "igd_plus": 0.001646747232445232,
+    "outside_hv_box": 0,
+    "reference_overlap": 269
+   },
+   {
+    "seed": 5,
+    "archive": 306,
+    "hypervolume": 1.1903104418951658,
+    "igd_plus": 0.002705237819282044,
+    "outside_hv_box": 0,
+    "reference_overlap": 191
+   },
+   {
+    "seed": 6,
+    "archive": 320,
+    "hypervolume": 1.1927141179417768,
+    "igd_plus": 0.002424779344782497,
+    "outside_hv_box": 0,
+    "reference_overlap": 226
+   },
+   {
+    "seed": 7,
+    "archive": 290,
+    "hypervolume": 1.185379354554766,
+    "igd_plus": 0.004010700118044557,
+    "outside_hv_box": 0,
+    "reference_overlap": 135
+   },
+   {
+    "seed": 8,
+    "archive": 295,
+    "hypervolume": 1.1961379371801146,
+    "igd_plus": 0.002436163957497935,
+    "outside_hv_box": 0,
+    "reference_overlap": 189
+   },
+   {
+    "seed": 9,
+    "archive": 272,
+    "hypervolume": 1.1953389534629073,
+    "igd_plus": 0.002494217200578076,
+    "outside_hv_box": 0,
+    "reference_overlap": 188
+   }
+  ],
+  "nsga2_median": {
+   "archive_size": 301.0,
+   "exact_recovered": 198.5,
+   "exact_recovery_rate": 0.2980480480480481,
+   "hypervolume": 1.1930542974883585,
+   "hv_fraction_of_exact": 0.9931164601596764,
+   "igd_plus": 0.00259972750993006
+  }
+ },
+ "flatly-8": {
+  "exact_front_vectors": 1680,
+  "exact_front_source": "research_finalization/r4/state/flatly-8.r4.json",
+  "exact_front_hv": 1.0024518000781664,
+  "exact_outside_hv_box": 0,
+  "stored_reference_type": "matched_pooled_empirical",
+  "stored_reference_count": 1456,
+  "stored_pooled_reference_vs_exact_front": {
+   "pooled_vectors": 1456,
+   "in_exact_front": 1341,
+   "strictly_dominated_by_exact_front": 115,
+   "neither": 0
+  },
+  "final_archives_checked": 30,
+  "final_archive_vectors_not_weakly_dominated_by_exact_front": 0,
+  "nsga2_runs": [
+   {
+    "seed": 0,
+    "archive": 291,
+    "hypervolume": 0.9177106038576479,
+    "igd_plus": 0.013809422903823084,
+    "outside_hv_box": 0,
+    "reference_overlap": 67
+   },
+   {
+    "seed": 1,
+    "archive": 290,
+    "hypervolume": 0.9087531632831768,
+    "igd_plus": 0.018365180765190108,
+    "outside_hv_box": 0,
+    "reference_overlap": 42
+   },
+   {
+    "seed": 2,
+    "archive": 281,
+    "hypervolume": 0.9330504299554736,
+    "igd_plus": 0.009422709120344763,
+    "outside_hv_box": 0,
+    "reference_overlap": 74
+   },
+   {
+    "seed": 3,
+    "archive": 287,
+    "hypervolume": 0.9268182852040605,
+    "igd_plus": 0.01185797324286773,
+    "outside_hv_box": 0,
+    "reference_overlap": 39
+   },
+   {
+    "seed": 4,
+    "archive": 315,
+    "hypervolume": 0.9307442436842447,
+    "igd_plus": 0.010304023827098595,
+    "outside_hv_box": 0,
+    "reference_overlap": 113
+   },
+   {
+    "seed": 5,
+    "archive": 258,
+    "hypervolume": 0.9108435960780247,
+    "igd_plus": 0.023199849454184025,
+    "outside_hv_box": 0,
+    "reference_overlap": 38
+   },
+   {
+    "seed": 6,
+    "archive": 266,
+    "hypervolume": 0.8907730742739348,
+    "igd_plus": 0.02206630365330837,
+    "outside_hv_box": 0,
+    "reference_overlap": 1
+   },
+   {
+    "seed": 7,
+    "archive": 263,
+    "hypervolume": 0.9109292354762196,
+    "igd_plus": 0.01674408583138986,
+    "outside_hv_box": 0,
+    "reference_overlap": 51
+   },
+   {
+    "seed": 8,
+    "archive": 291,
+    "hypervolume": 0.9220300930808316,
+    "igd_plus": 0.013195859257029366,
+    "outside_hv_box": 0,
+    "reference_overlap": 42
+   },
+   {
+    "seed": 9,
+    "archive": 290,
+    "hypervolume": 0.9060191138198979,
+    "igd_plus": 0.01909502425354344,
+    "outside_hv_box": 0,
+    "reference_overlap": 13
+   }
+  ],
+  "nsga2_median": {
+   "archive_size": 288.5,
+   "exact_recovered": 42.0,
+   "exact_recovery_rate": 0.025,
+   "hypervolume": 0.9143199196669338,
+   "hv_fraction_of_exact": 0.9120836728465543,
+   "igd_plus": 0.015276754367606471
+  }
+ },
+ "lux-8": {
+  "exact_front_vectors": 1050,
+  "exact_front_source": "research_finalization/r4/state/lux-8.r4.json",
+  "exact_front_hv": 0.9709994459440944,
+  "exact_outside_hv_box": 0,
+  "stored_reference_type": "matched_pooled_empirical",
+  "stored_reference_count": 942,
+  "stored_pooled_reference_vs_exact_front": {
+   "pooled_vectors": 942,
+   "in_exact_front": 841,
+   "strictly_dominated_by_exact_front": 101,
+   "neither": 0
+  },
+  "final_archives_checked": 30,
+  "final_archive_vectors_not_weakly_dominated_by_exact_front": 0,
+  "nsga2_runs": [
+   {
+    "seed": 0,
+    "archive": 269,
+    "hypervolume": 0.86309348139225,
+    "igd_plus": 0.016864571827871235,
+    "outside_hv_box": 0,
+    "reference_overlap": 51
+   },
+   {
+    "seed": 1,
+    "archive": 251,
+    "hypervolume": 0.867628786590534,
+    "igd_plus": 0.014855290560174872,
+    "outside_hv_box": 0,
+    "reference_overlap": 27
+   },
+   {
+    "seed": 2,
+    "archive": 252,
+    "hypervolume": 0.8612869807473784,
+    "igd_plus": 0.013859294033696908,
+    "outside_hv_box": 0,
+    "reference_overlap": 64
+   },
+   {
+    "seed": 3,
+    "archive": 282,
+    "hypervolume": 0.8630925384960648,
+    "igd_plus": 0.015821121627404525,
+    "outside_hv_box": 0,
+    "reference_overlap": 82
+   },
+   {
+    "seed": 4,
+    "archive": 279,
+    "hypervolume": 0.8630110946637577,
+    "igd_plus": 0.01712339961981011,
+    "outside_hv_box": 0,
+    "reference_overlap": 58
+   },
+   {
+    "seed": 5,
+    "archive": 274,
+    "hypervolume": 0.8564841910676008,
+    "igd_plus": 0.023412106523845403,
+    "outside_hv_box": 0,
+    "reference_overlap": 34
+   },
+   {
+    "seed": 6,
+    "archive": 196,
+    "hypervolume": 0.8552878668667874,
+    "igd_plus": 0.018205950736628573,
+    "outside_hv_box": 0,
+    "reference_overlap": 42
+   },
+   {
+    "seed": 7,
+    "archive": 251,
+    "hypervolume": 0.8619390453403959,
+    "igd_plus": 0.015659908265553298,
+    "outside_hv_box": 0,
+    "reference_overlap": 71
+   },
+   {
+    "seed": 8,
+    "archive": 276,
+    "hypervolume": 0.8397274079532542,
+    "igd_plus": 0.029668504045221943,
+    "outside_hv_box": 0,
+    "reference_overlap": 40
+   },
+   {
+    "seed": 9,
+    "archive": 258,
+    "hypervolume": 0.8620148458305478,
+    "igd_plus": 0.014741737176091467,
+    "outside_hv_box": 0,
+    "reference_overlap": 56
+   }
+  ],
+  "nsga2_median": {
+   "archive_size": 263.5,
+   "exact_recovered": 53.5,
+   "exact_recovery_rate": 0.05095238095238095,
+   "hypervolume": 0.8619769455854718,
+   "hv_fraction_of_exact": 0.8877213567793327,
+   "igd_plus": 0.01634284672763788
+  }
+ }
+}

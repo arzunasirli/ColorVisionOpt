@@ -13,8 +13,9 @@ This summary consolidates the frozen evidence base for the IEEE manuscript. Brac
   All three are model outputs for the historical HTC Nexus One (PowerTutor) at brightness 255. None is a measurement.
 - **Simulated CVD** means ΔE00 between colors transformed by the Machado (protan, deutan; severity 100) and Brettel (tritan) simulations. It is not a human outcome.
 - **Set types.**
-  - *Complete Pareto set*: completeness is certified (only darkly-8).
+  - *Complete Pareto set*: completeness is independently certified in encoded units (darkly-8, and since research phases R4 and R6 also flatly-8 and lux-8; K = 16 is not enumerated).
   - *Partial certified set*: every member is certified, but the set is incomplete.
+  - Three notions are kept apart: *encoded optimality* (an exact optimum or nondominated vector of the integer model), *raw-unit coverage* (additive ε-coverage in unrounded physical units, E02, E03, E07), and *full Pareto completeness* (no feasible vector escapes the set, C03, E08).
   - *Sampled set*: points from an ε-constraint grid.
   - *Additive ε-cover*: a representative set for which coverage of the entire feasible set is certified.
 
@@ -53,7 +54,7 @@ All of these are problem-specific adaptations of established techniques: ε-cons
 
 ## 3. Strongest quantitative results
 
-1. **The complete encoded Pareto set of darkly-8 has 666 vectors.** It is certified twice, by different solvers and different arguments: box enumeration with HiGHS, and a global covering-infeasibility proof with CP-SAT [C03].
+1. **Three complete encoded Pareto sets: darkly-8 (666 vectors), flatly-8 (1,680) and lux-8 (1,050).** darkly-8 is certified twice, by box enumeration with HiGHS and by a global covering-infeasibility proof with CP-SAT [C03]. flatly-8 and lux-8 were completed by a bounded recovery (R4: +505 and +336 vectors over the accepted partial sets, all attained and nondominated) and certified by the same CP-SAT covering query, which returns INFEASIBLE [E08]. Their historical MILP checkpoints still list 2 and 6 unresolved boxes (HiGHS numerical failures) and are not relabelled; the certificate is the global query.
 2. **Thirteen completed additive ε-covers** (all K = 8 instances at three tolerances, darkly-16 at two, and flatly-16 and lux-16 at the coarse tolerance) are independently certified by CP-SAT to cover the entire feasible set. Each is certified in encoded objectives and in unrounded area-approximation objectives at the exact tolerances [E02].
 3. **On darkly-8 these covers are compact.** They use 26.6–133× fewer vectors and 20–109× fewer MILP calls than exact enumeration, and they cover all 666 exact vectors [E01].
 4. **Balanced representative palettes improve on the originals.** They raise worst-case separation from 6.21–6.67 to 23.24–27.28 ΔE00 with no annotated contrast or critical failures, and change modeled full-render power by −33% to −96% [T03].
@@ -69,15 +70,16 @@ OR-Tools CP-SAT 9.15 shares no code with the HiGHS models. Only OPTIMAL, or INFE
 | Agreement with exhaustive enumeration | 626 checks, 0 mismatches [C01] | 29 instances, up to 177,147 assignments |
 | ε-constraint payoff rows and cells | 18/18 payoff rows, 105/105 certified cells and 42/42 infeasible cells equal; 3 HiGHS-uncertified cells certified, values unchanged [C02, T02] | Six main instances |
 | darkly-8 completeness | Covering query INFEASIBLE; 666/666 attained and proven nondominated [C03] | `math7/state/darkly-8.followup.json` |
-| Nondominance of stored members | 3,289/3,289 proven nondominated [C04] (Math 13); plus 296/296 for the members added by recovery [C06] (research phase R1): 3,585 verification records, 3,183 unique instance–vector pairs | C04: partial exact sets for flatly-8 (1,175) and lux-8 (714); darkly-8 (666); the 15 **original** ε-enumeration checkpoints (734 members). C06: the 296 recovered members (38 + 37 coarse, 117 + 104 medium). Individual nondominance and attainability only: not ε-coverage, not completeness |
+| Exact-front completeness (K = 8) | flatly-8 1,680 and lux-8 1,050 vectors: global uncovered-vector query INFEASIBLE, 841/841 added vectors attained and nondominated, negative controls detected [E08]; darkly-8 666 [C03] | R4 (recovery) and R6 (certification); encoded objectives |
+| Nondominance of stored members | 3,289/3,289 proven nondominated [C04] (Math 13); plus 296/296 for the members added by recovery [C06] (research phase R1) and 223 + 841 for R5 and R4 [E07, E08]: 4,649 verification records, 4,046 unique instance–vector pairs | C04: partial exact sets for flatly-8 (1,175) and lux-8 (714); darkly-8 (666); the 15 **original** ε-enumeration checkpoints (734 members). C06: the 296 recovered members (38 + 37 coarse, 117 + 104 medium). Individual nondominance and attainability only: not ε-coverage, not completeness |
 | ε-coverage, encoded and raw exact-ε | 13/13 and 13/13; 5/5 negative controls and 2/2 partial covers give verified counterexamples [E02, E03]. Research phase R5 adds the flatly-16 and lux-16 medium covers, completed and certified [E07]: 15 of 18 covers complete, 0 partial, 3 (K = 16 fine) not attempted | 11 original covers plus the 2 recovered coarse covers; E07: encoded certified for both, raw exact-ε standard for flatly-16 and refined (1 exclusion) for lux-16 |
 
-**Members added by recovery and by completion of the medium covers.** The 296 members added by the Math 10B recovery runs are independently verified as attained and nondominated [C06]: 38 and 37 in the certified coarse covers, 117 and 104 in the medium covers. Completing the two medium covers added 108 and 115 more, verified the same way [E07]. Verification records: 3,289 + 296 + 223 = 3,808, which are 3,363 unique instance–vector pairs. These are individual-vector checks; the coverage statements are separate [E02, E07].
+**Members added by recovery and by completion of the medium covers.** The 296 members added by the Math 10B recovery runs are independently verified as attained and nondominated [C06]: 38 and 37 in the certified coarse covers, 117 and 104 in the medium covers. Completing the two medium covers added 108 and 115 more, verified the same way [E07]. Verification records: 3,289 + 296 + 223 = 3,808 (3,363 unique instance–vector pairs); with the 841 exact-front vectors added in R4 [E08]: 4,649 records, 4,046 unique. These are individual-vector checks; the coverage statements are separate [E02, E07].
 
 **Remaining partial sets:**
-- The exact sets for flatly-8 and lux-8 are partial [P02]. Their ε-covers, however, are complete and certified.
+- The exact sets for flatly-8 and lux-8 were partial in the accepted run [P02] and are independently certified complete in research phases R4 and R6 [E08]; the accepted MILP checkpoints are unchanged.
 - The flatly-16 and lux-16 medium covers were partial in the accepted evidence [E04] and are completed and certified in research phase R5 [E07]. The K = 16 fine covers were not attempted.
-- No exact enumeration was attempted for K = 16.
+- No exact enumeration was attempted for K = 16; the K = 16 fine ε-covers were not attempted.
 
 The consolidated status of every set is in `tables/certification_status.csv`.
 
@@ -103,7 +105,7 @@ These analyses use third-party data. They inform the modeling choices but do not
   - The heuristics cannot prove infeasibility [B02].
 - **Matched 10,000-evaluation budgets:**
   - NSGA-II has the best median hypervolume and IGD+ on all six instances.
-  - On darkly-8 it recovers a median of 29.8% of the exact vectors [B03].
+  - On darkly-8 it recovers a median of 29.8% of the exact vectors [B03]; on the now-complete flatly-8 and lux-8 fronts, 2.5% (42/1,680) and 5.1% (53.5/1,050), with 91.2% and 88.8% of the exact hypervolume [B06].
   - Certified fine ε-covers score better than NSGA-II on flatly-8 and lux-8 [E06], and worse on density metrics on the darkly instances [N03].
 - **Practical recoloring** on five rendered layouts:
   - Certified balanced K = 8 palettes have the highest worst-case separation: 23.24–34.30 ΔE00, against at most 26.96 ΔE00 for any feasible practical palette.
@@ -133,7 +135,7 @@ The full list is in [NEGATIVE_RESULTS.md](NEGATIVE_RESULTS.md). In summary:
 - Several algorithmic ideas gave no benefit: evolutionary warm-start witnesses [N01], dynamic constraint generation [N02] and conflict aggregation [S01].
 - Small ε-covers score poorly on density metrics [N03], and a 5 × 5 grid recovers only 0.75% of the exact darkly-8 front [P03].
 - Graph refinement as frozen showed no held-out gain [N04].
-- Minimum-power palettes can collapse unprotected separation edges [N05], and maximum-separation palettes raise modeled power by up to +343% [T03].
+- Minimum-power palettes can collapse unprotected separation edges [N05], and maximum-separation palettes raise modeled power by up to +343% [T03]. The low minimum-power separation is not a tie-breaking artifact (the accepted palette already has the maximum separation at exactly minimum encoded power), but it is fragile: 6 more encoded units (1.9e-7 mW/pixel, 0.22–0.29%, the encoding's own rounding bound) raise the best separation to 12.6–17.5 ΔE00 in every instance, e.g. lux-16 from 2.14 to 12.62 ΔE00 [T04]. The model cannot resolvably order such power differences (resolution 1.12e-4 mW/pixel).
 - A multi-severity objective rarely helps [N06], and semantic detection has gaps on unseen frameworks [N07].
 
 ## 9. Limitations and defensible contributions
@@ -141,8 +143,8 @@ The full list is in [NEGATIVE_RESULTS.md](NEGATIVE_RESULTS.md). In summary:
 **Limitations:**
 - The CVD evidence is simulated. No human, clinical or usability outcome was obtained for the optimized palettes.
 - Power is a historical single-device model. Nothing was measured on our palettes, and the external agreement concerns rankings on a different device.
-- Only darkly-8 has a complete exact Pareto set. Elsewhere the evidence is certified ε-coverage, partial certified sets or samples.
-- Recovered ε-cover members lack independent nondominance checks.
+- Complete exact Pareto sets exist only for the three K = 8 instances (darkly-8, flatly-8, lux-8), in encoded units. For K = 16 the evidence is certified ε-coverage or samples.
+- Minimum-power conclusions rest on a power model whose resolution (1.12e-4 mW/pixel) is larger than the modeled minimum itself [T04].
 - Contrast results cover annotated contexts in default states, on one viewport and at most three scroll positions. They are not WCAG conformance.
 - The scale is small: three dashboards, two templates from one author, and a few pinned external pages.
 - The approval workflow was exercised only with scripted decisions.
@@ -151,7 +153,7 @@ The full list is in [NEGATIVE_RESULTS.md](NEGATIVE_RESULTS.md). In summary:
 **Defensible contributions:**
 1. A graph-based tri-objective formulation of semantic palette recoloring that combines simulated-CVD separation, fidelity and modeled OLED power under hard contrast and critical-separation constraints.
 2. Exact, certified solution methods:
-   - a complete Pareto set for one instance;
+   - complete Pareto sets for the three K = 8 instances;
    - certified additive ε-covers for 13 instance–tolerance runs;
    - proofs of soundness, coverage and termination.
 3. Independent second-solver certification of optimality, nondominance (for the stated checkpoints), completeness and ε-coverage, with negative controls.

@@ -1,0 +1,156 @@
+{
+ "instance": "flatly-8",
+ "budget_s": 360.0,
+ "wall_s": 187.9,
+ "stop": "unresolved_boxes",
+ "complete": false,
+ "integrity": {
+  "scratch_sha256": "5614020f8fd71280d95752557206c29875479faa4289ef5682e7fa6572c500bf",
+  "accepted_sha256": "10e134c8114b1d5580cdce33a957d4487bb9afd9bcce184e575f76250b142481",
+  "scratch_points": 1229,
+  "scratch_distinct": 1229,
+  "scratch_pending": 116,
+  "scratch_unresolved": 7,
+  "scratch_box_solves": 2102,
+  "matches_r2b_record": true,
+  "accepted_points": 1175,
+  "accepted_pending": 128,
+  "accepted_vectors_preserved": true,
+  "accepted_witnesses_preserved": true,
+  "accepted_finished_box_records_preserved": true,
+  "added_vs_accepted": 54,
+  "removed_vs_accepted": 0,
+  "all_witnesses_pass_project_evaluator": true,
+  "mutually_nondominated": true,
+  "ok": true
+ },
+ "reopened_unresolved": [
+  [
+   29469681,
+   2611
+  ],
+  [
+   26179377,
+   25439
+  ],
+  [
+   23391862,
+   5011
+  ],
+  [
+   20724670,
+   12882
+  ],
+  [
+   19750876,
+   34919
+  ],
+  [
+   16760397,
+   57941
+  ],
+  [
+   16722612,
+   34838
+  ]
+ ],
+ "before": {
+  "points": 1229,
+  "pending": 116,
+  "unresolved": 7,
+  "done_boxes": 21290,
+  "box_solves": 2102
+ },
+ "after": {
+  "points": 1680,
+  "pending": 0,
+  "unresolved": 2,
+  "done_boxes": 28908,
+  "box_solves": 2955
+ },
+ "timeline": [
+  {
+   "t_s": 38.8,
+   "points": 1259,
+   "pending": 122,
+   "unresolved": 2,
+   "done_boxes": 21983,
+   "box_solves": 2168
+  },
+  {
+   "t_s": 71.0,
+   "points": 1310,
+   "pending": 120,
+   "unresolved": 2,
+   "done_boxes": 22872,
+   "box_solves": 2261
+  },
+  {
+   "t_s": 101.2,
+   "points": 1378,
+   "pending": 121,
+   "unresolved": 2,
+   "done_boxes": 24066,
+   "box_solves": 2387
+  },
+  {
+   "t_s": 131.2,
+   "points": 1478,
+   "pending": 134,
+   "unresolved": 2,
+   "done_boxes": 25886,
+   "box_solves": 2575
+  },
+  {
+   "t_s": 161.3,
+   "points": 1570,
+   "pending": 87,
+   "unresolved": 2,
+   "done_boxes": 27452,
+   "box_solves": 2746
+  },
+  {
+   "t_s": 187.8,
+   "points": 1680,
+   "pending": 0,
+   "unresolved": 2,
+   "done_boxes": 28908,
+   "box_solves": 2955
+  }
+ ],
+ "new_vectors_this_run": 451,
+ "box_status_counts_new_or_reopened": {
+  "CERTIFIED/solved": 790,
+  "CERTIFIED/inherited": 6066,
+  "INFEASIBLE/inherited_infeasible": 706,
+  "UNRESOLVED/solved": 2,
+  "INFEASIBLE/solved": 61
+ },
+ "boxes_certified_by_aggregated_fallback": 111,
+ "unresolved_notes": {
+  "stage 1 NUMERICAL_FAILURE": 2
+ },
+ "solver_stats": {
+  "box_solves": 2955,
+  "solver_calls": 32857,
+  "inherited": 23890,
+  "inherited_infeasible": 2070,
+  "duplicate_vectors": 1116,
+  "solve_time_s": 409.03065870705177
+ },
+ "peak_rss_mb": 239.2,
+ "accepted_checkpoint_sha256_unchanged": true,
+ "start_copy_sha256": "5614020f8fd71280d95752557206c29875479faa4289ef5682e7fa6572c500bf",
+ "r4_state_sha256": "97fd4b89b34d8b72dbd22f21f563a6b557f8c400a22c2ed2abc6926482bbce25",
+ "pending_boxes": [],
+ "unresolved_boxes": [
+  [
+   19750876,
+   34919
+  ],
+  [
+   16722612,
+   34838
+  ]
+ ]
+}

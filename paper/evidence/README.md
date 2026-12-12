@@ -64,7 +64,7 @@ The table CSVs preserve input precision. The LaTeX fragments round values for di
 | Effects of floors 3/5/10, area weighting and Brettel/Machado cross-scoring, including Flatly-16 at encoded cap 13,917,423 and 26.08 versus 25.28 ΔE00 under Brettel scoring | Use `variant`, `point`, `encoded_cap`, `brettel_separation_delta_e2000`, `equal_fidelity_delta_e2000`, and `area_fidelity_delta_e2000`. [Point CSV](../../results/generated/phase2b/sensitivity.csv) · [Floor and weights table](tables/sensitivity.csv) · [Tritan table](tables/tritan_sensitivity.csv) |
 | Six presolve-on status-0 vectors, eight one-color equalities with activity zero, presolve-off status 2 and six certified full-budget recoveries | Each case records options, raw statuses, vectors, row residuals and bounds, plus the accepted marginal comparison. [Threshold diagnostics JSON](../../results/generated/phase2b/threshold_diagnostics.json) · [Diagnostic note](DIAGNOSTICS.md) |
 
-## Research finalization (R1, R2, R2B, R5)
+## Research finalization (R1, R2, R2B, R3, R4, R5, R6)
 
 These records post-date the accepted Phase 1A–2B packet. They add evidence and do not change any accepted result or hashed file.
 
@@ -76,7 +76,10 @@ These records post-date the accepted Phase 1A–2B packet. They add evidence and
 | [external_validation/ACQUISITION.md](../../external_validation/ACQUISITION.md) | Where the four third-party archives come from, their hashes, and why they must not be redistributed. |
 | [R5 report](../../research_finalization/R5_REPORT.md) · [certificates](../../research_finalization/r5/certificates/certificates.json) · [table](tables/r5_medium_cover_certification.csv) | The flatly-16 and lux-16 medium ε-covers, completed and independently certified (claim E07): +108 and +115 representatives, each attained and nondominated, with encoded and raw exact-ε coverage certificates. Adopted checkpoints are in `research_finalization/r5/state/`. Records: 3,808 (3,363 unique instance–vector pairs). |
 
-Nondominance of a stored vector (C04, C06) is not ε-coverage of the feasible set (E02, E03, E07) and not completeness of a front (C03). Only darkly-8 has a complete front.
+| [R3 report](../../research_finalization/R3_REPORT.md) · [results](../../research_finalization/r3/results.json) · [table](tables/r3_min_power_sensitivity.csv) | Minimum-power tie-break analysis (claim T04): at exactly minimum encoded power the separation is already maximal (lux-16 2.14 ΔE00); a 6-unit power budget raises it to 12.6–17.5 ΔE00. The 6 units are an arbitrary sensitivity budget (the encoding's rounding bound), not a physical threshold; the power model's resolution is far coarser. |
+| [R4 report](../../research_finalization/R4_REPORT.md) · [R6 report](../../research_finalization/R6_REPORT.md) · [table](tables/r6_exact_front_completeness.csv) · [NSGA-II table](tables/r6_nsga2_exact_reference.csv) | flatly-8 (1,680 vectors) and lux-8 (1,050) exact encoded fronts: +841 independently verified vectors over the accepted sets (R4) and CP-SAT global completeness certificates (R6, claim E08); NSGA-II compared with the complete fronts from stored runs (B06). Checkpoints are in `research_finalization/r4/state/`; the historical MILP checkpoints are unchanged. Records: 4,649 (4,046 unique instance–vector pairs). |
+
+Nondominance of a stored vector (C04, C06, E07, E08) is not ε-coverage of the feasible set (E02, E03, E07) and not completeness of a front (C03, E08). Complete encoded Pareto fronts exist for darkly-8, flatly-8 and lux-8; none for K = 16.
 
 ## Tests, preservation and reproduction
 

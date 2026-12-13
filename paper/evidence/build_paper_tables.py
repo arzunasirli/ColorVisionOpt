@@ -117,7 +117,7 @@ def t3_exact_reference():
     expect(round(exact_mean, 3), 0.201, "exact mean runtime")
     best = {r["method"]: r for r in rows("benchmarks/results/summary_best_of_seeds.csv")}
     body.append("MIDRULE")
-    body.append("\\multicolumn{6}{@{}l}{\\emph{(b) 108 certified $\\varepsilon$-constraint subproblems, K = 8: "
+    body.append("\\multicolumn{6}{@{}l}{\\emph{(b) 108 certified $\\varepsilon$-constraint subproblems over all six instances, $K \\in \\{8, 16\\}$: "
                 "share of runs reaching the certified optimum}}")
     body.append(f"Exact MILP & \\multicolumn{{5}}{{l}}{{108/108 optimal and certified; mean {exact_mean:.3f} s per subproblem}}")
     for method, label in (("local_search", "Local search"), ("random_search", "Random search"), ("greedy", "Greedy")):

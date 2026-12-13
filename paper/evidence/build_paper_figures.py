@@ -343,6 +343,30 @@ def plot():
     for ext in ("pdf", "png"):
         fig.savefig(OUT / f"f3_k16_progress.{ext}", dpi=300)
     plt.close(fig)
+
+    # Column-width variant (3.5 in, stacked panels, >= 7 pt text) for a one-column IEEE figure; same data.
+    fig, axes = plt.subplots(2, 1, figsize=(3.5, 3.0), sharex=True, constrained_layout=True)
+    for cid in colors:
+        steps = [r for r in (*CONTINUATIONS[:3], "r6g" if cid == "darkly-16" else "r6h") if (r, cid) in rows]
+        x = [CONTINUATIONS.index(r) if r in CONTINUATIONS[:3] else 3 for r in steps]
+        status = "complete" if cid == "darkly-16" else "certified partial"
+        for ax, k in zip(axes, (0, 1)):
+            ax.plot(x, [rows[(r, cid)][k] for r in steps], marker=markers[cid], color=colors[cid], lw=1.6, ms=4,
+                    label=f"{cid} ({status})")
+    axes[0].set_ylabel("Pareto vectors found", fontsize=8)
+    axes[1].set_ylabel("pending boxes", fontsize=8)
+    axes[1].set_xticks(range(4), labels)
+    axes[1].set_xlabel("end of bounded continuation run", fontsize=8)
+    for ax in axes:
+        ax.set_ylim(bottom=0)
+        ax.axvline(1.5, color="#888888", lw=0.8, ls="--")
+        ax.tick_params(labelsize=7.5)
+    axes[0].legend(fontsize=7, frameon=False, loc="upper left")
+    axes[1].annotate(f"darkly-16: 0 pending,\n{n_unres} UNRESOLVED", xy=(2, 0), xytext=(2.1, 200), fontsize=7,
+                     arrowprops={"arrowstyle": "->", "color": "#444444", "lw": 0.8})
+    for ext in ("pdf", "png"):
+        fig.savefig(OUT / f"f3_k16_progress_column.{ext}", dpi=300)
+    plt.close(fig)
     return rows
 
 

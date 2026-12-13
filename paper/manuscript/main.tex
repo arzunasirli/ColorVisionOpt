@@ -1,0 +1,425 @@
+\documentclass[conference]{IEEEtran}
+% ColorVisionOpt manuscript draft (R8C). Numbers are taken from
+% paper/FINAL_RESEARCH_FACTS.md and paper/evidence/CLAIM_LEDGER.csv.
+% Lines starting with "% REVIEW:" mark interpretations or wording that the
+% student author must check before submission.
+
+\usepackage[T1]{fontenc}
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts,amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{xcolor}
+\usepackage{url}
+\expandafter\def\expandafter\UrlBreaks\expandafter{\UrlBreaks\do\_\do\-}
+
+\newtheorem{lemma}{Lemma}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\newcommand{\dE}{\Delta E_{00}}
+\newcommand{\uW}{\,$\mu$W/pixel}
+\DeclareMathOperator*{\lexmax}{lex\,max}
+\DeclareMathOperator{\rank}{rank}
+
+\begin{document}
+
+\title{Certified Tri-Objective Pareto Sets for Semantic Interface Palette Recoloring under Simulated Color-Vision Deficiency and Modeled OLED Power}
+
+\author{\IEEEauthorblockN{Arzu Nasirli}
+\IEEEauthorblockA{Department of Computer Engineering\\
+Akdeniz University\\
+Antalya, T\"{u}rkiye\\
+20220808504@ogr.akdeniz.edu.tr}}
+
+\maketitle
+
+\begin{abstract}
+Recoloring a user interface for color-vision deficiency (CVD) must balance distinguishability under several vision models, contrast requirements, fidelity to the original design and, on emissive displays, content power. We state this task as a tri-objective discrete optimization problem on a semantic role graph: maximize worst-case simulated-CVD separation (CIEDE2000), minimize fidelity deviation, and minimize modeled OLED content power, subject to contrast and critical-pair separation constraints. An order-preserving integer encoding makes the max--min objective exactly linearizable by threshold conflict rows. We adapt lexicographic box enumeration to compute exact encoded Pareto sets and additive $\varepsilon$-covers, add an indexed inheritance lookup that preserves the enumerator's decisions, and certify results with a separately written CP-SAT model. On six instances from three dashboards with 8 or 16 candidates per role, four encoded Pareto fronts are complete and certified (666 to 3,990 vectors), two are certified partial fronts (lower bounds of 5,303 and 3,173 vectors), and all 18 $\varepsilon$-covers are coverage-certified; on the complete 3,990-vector front, five representatives cover the front at the coarse tolerance (798$\times$ compression). Over ten NSGA-II runs of 10,000 evaluations, the median exact recovery on that front is 1.1\%, while the median hypervolume, measured inside a fixed reference box, is 97.7\% of the exact value. The indexed lookup gives matched end-to-end speedups of 2.2--6.3$\times$ with zero mismatches over 151,764 replayed decisions. Results concern encoded objectives, simulated CVD and modeled power; no user study or power measurement was performed on the optimized palettes.
+\end{abstract}
+
+\begin{IEEEkeywords}
+multiobjective integer programming, Pareto enumeration, $\varepsilon$-representation, color vision deficiency, OLED power, constraint programming.
+\end{IEEEkeywords}
+
+%======================================================================
+\section{Introduction}
+%======================================================================
+
+Inherited red--green color deficiency is common, and its prevalence differs between populations~\cite{birch2012}. Interface colors carry meaning: status roles such as ``success'' and ``danger'' are often distinguished by hue alone, so recoloring for appearance can remove information for some users. WCAG~2.2~\cite{wcag22} requires minimum luminance contrast, but a palette can pass those checks while two status colors collapse under protan or deutan simulation. Most designer-facing CVD resources simulate deficiencies and check contrast; few help designers explore alternative colors~\cite{geddes2025}.
+
+On OLED panels each pixel emits its own light, so the same color decision also sets content power~\cite{dong2011,dash2021}. A tighter power budget can exclude color choices that improve separation or preserve the original design. When separation, fidelity and power conflict, there is no single best palette. Fixing weights in advance hides how much of one objective is given up for another, and for discrete problems some Pareto-optimal palettes cannot be reached by any weighted sum~\cite{kirlik2014}. A single recolored palette therefore provides limited information about the trade-offs that were available. This paper asks whether the full set of attainable trade-offs can be computed and proven correct for rendered dashboard instances, and, when that set is too large to inspect, whether it can be summarized with a certified guarantee.
+% REVIEW: the motivation paragraphs interpret the literature and the model; confirm they reflect your reasoning.
+
+Fig.~\ref{fig:pipeline} outlines the method. The contributions are:
+\begin{enumerate}
+\item A tri-objective integer formulation of semantic palette recoloring with a max--min worst-case CVD separation objective, a fidelity objective and a modeled power objective, hard contrast and critical-pair constraints, and an integer encoding with stated error bounds (Section~\ref{sec:formulation}).
+\item An adaptation of lexicographic box enumeration~\cite{kirlik2014} and additive $\varepsilon$-covers to this encoding, with proofs of soundness, completeness and interruption behavior, and an indexed inheritance lookup that preserves the enumerator's decisions (Section~\ref{sec:methods}).
+\item Independent certification by a separately written CP-SAT model~\cite{perron2023}, including a single global query that proves a stored set is the complete encoded Pareto set (Section~\ref{sec:certification}).
+\item Complete and certified partial encoded fronts, certified $\varepsilon$-covers, baseline comparisons, robustness checks and negative results (Sections~\ref{sec:results}--\ref{sec:limits}).
+\end{enumerate}
+No new general-purpose algorithm is claimed; each method is a problem-specific adaptation of established techniques.
+
+%======================================================================
+\section{Related Work}
+%======================================================================
+
+\subsection{CVD-aware recoloring and palette design}
+Image recoloring for dichromats is surveyed in~\cite{zhu2021}; Kuhn et al.\ preserve naturalness while enhancing contrast~\cite{kuhn2008}. Closest to interfaces, SPRWeb recolors websites by hill climbing so that colors stay differentiable under CVD while subjective responses such as perceived temperature are preserved, and it was evaluated with participants~\cite{flatla2013}. Yanagida et al.\ adjust color schemes by fuzzy constraint satisfaction, trading CVD discriminability against design preservation~\cite{yanagida2015}. Colorgorical scores categorical palettes by discriminability and preference~\cite{gramazio2017}; cividis is a colormap optimized for CVD~\cite{nunez2018}. Jamil and Denes evaluated interface accessibility with simulated CVD screenshots~\cite{jamil2024}. None of the inspected sources reports a complete trade-off set with a correctness certificate.
+
+\subsection{Power-aware color selection for OLED displays}
+Dong et al.\ transformed GUI colors to save OLED power~\cite{dong2009}, and the Chameleon browser adapted web color schemes using measured device power models~\cite{dong2011}. Lee and Song select colors for multiple GUI objects under a power limit with dynamic programming and a CIELAB preference measure~\cite{lee2020}; this is the closest precedent for combining a design objective with power in palette optimization. Dash and Hu measured that dark-mode savings depend strongly on device and brightness~\cite{dash2021}. Our power objective uses the historical PowerTutor OLED model of an HTC Nexus One~\cite{zhang2010,zhang2013}, so all power results are modeled.
+
+\subsection{Exact and representative multiobjective discrete optimization}
+The $\varepsilon$-constraint method generates Pareto points by bounding all but one objective; Laumanns et al.\ adapted the bounds to the points found~\cite{laumanns2006}, and Kirlik and Say{\i}n enumerate all nondominated points of multiobjective discrete problems by searching rectangles with lexicographic two-stage subproblems~\cite{kirlik2014}. Our box enumeration follows this line. When the full set is too large, representations with a coverage guarantee are used: Kuhn and Ruzika compute coverage-based representations for three objectives with a box algorithm~\cite{kuhnruzika2017}, and Kirlik and Say{\i}n generate representative sets with specified coverage errors~\cite{kirlik2025}. Additive $\varepsilon$-dominance also underlies $\varepsilon$-archives in evolutionary optimization~\cite{laumanns2002}. Our covers use an additive tolerance in physical units with exact rank decoding for the separation objective; we do not claim this definition is identical to the error measures in~\cite{kuhnruzika2017,kirlik2025}.
+
+% REVIEW: the positioning sentence below is limited to the works inspected
+% (see paper/RESEARCH_GAP.md). Confirm the wording before submission.
+Among the works inspected, we did not find these three lines combined in one role-assignment model with independently checked Pareto sets; this is not a claim of global novelty.
+
+%======================================================================
+\section{Problem Formulation}\label{sec:formulation}
+%======================================================================
+
+\subsection{Role graph and candidate domain}
+A rendered interface is reduced to a set $V$ of $n=11$ semantic color roles (background, panel, two text roles, button background and text, four status colors and a chart series). Each role $i$ has an original color $o_i$ and a finite candidate set $C_i$ that contains $o_i$; $K=\max_i |C_i| \in \{8,16\}$. $C_i$ lists $o_i$ first, followed by the first $K-1$ distinct 8-bit colors obtained by setting the HSL lightness of $o_i$ to a fixed sequence of anchors (one sequence for surface and text roles, one for accent roles) while keeping its hue and saturation. The $K=8$ sets are therefore prefixes of the $K=16$ sets. The graph has three edge sets: $E$, the 11 scored separation edges; $E_{\mathrm{cr}}$, six critical pairs of status roles; and $E_W$, eight annotated contrast contexts, each with a WCAG threshold $\theta_{ij}\in\{3, 4.5\}$. Binary variables $x_{ia}$ select color $a\in C_i$ for role $i$:
+\begin{equation}
+\textstyle\sum_{a\in C_i} x_{ia} = 1 \qquad \forall i \in V. \label{eq:assign}
+\end{equation}
+We write $c_i(x)$ for the color assigned to role $i$, and $X$ for the set of feasible assignments.
+
+\subsection{Objectives}
+Let $\mathcal{S}=\{N,P,D,T\}$ be the vision scenarios: normal vision ($\Phi_N$ is the identity), protan and deutan simulated with the Machado model at severity 100~\cite{machado2009}, and tritan simulated as full dichromacy with the Brettel model~\cite{brettel1997}. Simulated sRGB colors are clipped and converted to D65 CIELAB, and distances use CIEDE2000~\cite{sharma2005}. The pairwise worst-case distance is
+\begin{equation}
+d(a,b) = \min_{s\in\mathcal{S}} \dE\big(\Phi_s(a),\Phi_s(b)\big). \label{eq:pairdist}
+\end{equation}
+The three objectives are
+\begin{align}
+f_1(x) &= \min_{(i,j)\in E} d\big(c_i(x),c_j(x)\big) && \text{(maximize)}, \label{eq:f1}\\
+f_2(x) &= \tfrac{1}{n}\textstyle\sum_{i\in V} \dE\big(c_i(x),o_i\big) && \text{(minimize)}, \label{eq:f2}\\
+f_3(x) &= \textstyle\sum_{i\in V} \alpha_i\, s\, u\big(c_i(x)\big) + H && \text{(minimize)}. \label{eq:f3}
+\end{align}
+Here $f_1$ is the worst-case separation over all scored edges and all four scenarios, $f_2$ is the mean deviation from the original palette under normal vision (equal role weights), and $f_3$ is the modeled content power per pixel at brightness $s=255$. For a color with 8-bit codes $(r,g,b)$, the PowerTutor Nexus One model~\cite{zhang2013} gives the per-pixel power per brightness step
+\begin{equation}
+u = C_R\big(\tfrac{r}{255}\big)^2 + C_G\big(\tfrac{g}{255}\big)^2 + C_B\big(\tfrac{b}{255}\big)^2 - M\big(\tfrac{r+g+b}{765}\big)^2 \label{eq:powertutor}
+\end{equation}
+in mW, with $C_R=3.0647$, $C_G=4.4799$, $C_B=6.4045$ and $M=1.7582$ (all $\times10^{-6}$), taken from the pinned PowerTutor source. The model's constant 365\,mW display term does not depend on content and is omitted. Each 960$\times$540 render has 518,400 pixels: 509,095 solid, 9,305 (1.795\%) blended and none unmapped. $\alpha_i$ is the number of solid pixels attributed to role $i$ divided by all 518,400 pixels, so $\sum_i\alpha_i=0.98205$. Blended pixels, including one- and two-role blends, are held at their observed colors, so there are no pairwise power terms. Their contribution is $H = s\,\bar u_{o} - s\sum_i \alpha_i u(o_i)$, where $\bar u_{o}$ is the mean of $u$ over all pixels of the original render. Because $0\le u\le u(\text{white})$ on the RGB cube, holding them changes modeled power by at most $0.01795\, s\, u(\text{white}) = 0.0558$\uW\ per palette, where $s\,u(\text{white}) = 3.1087$\uW.
+
+The max--min form makes $f_1$ a uniform bound: $f_1(x)\ge t$ holds if and only if $d\ge t$ for every scored pair in every scenario. A sum or mean of distances gives no such bound, because one pair at distance zero can be offset by large distances elsewhere. The same property yields the threshold linearization of Section~\ref{sec:threshold}.
+% REVIEW: confirm that this rationale for max-min over a sum matches your own reasoning.
+
+\subsection{Hard constraints}
+For every contrast context $(i,j)\in E_W$ and colors $(a,b)$ whose WCAG contrast ratio $(L_a+0.05)/(L_b+0.05)$ (lighter over darker relative luminance, unrounded) is below $\theta_{ij}$, and for every critical pair $(i,j)\in E_{\mathrm{cr}}$ with $d(a,b)<5$, the pair is forbidden:
+\begin{equation}
+x_{ia} + x_{jb} \le 1. \label{eq:conflict}
+\end{equation}
+The 5\,$\dE$ floor is a design parameter of this study, not a standard threshold, and the contrast rows check annotated contexts only; they are not a WCAG conformance test.
+
+\subsection{Integer encoding}\label{sec:encoding}
+All solvers read the same precomputed integer tables. Let $\Lambda=(\lambda_1<\dots<\lambda_L)$ be the sorted distinct values of $d(a,b)$ over scored edges and candidate pairs. Then
+\begin{align}
+F_1(x) &= \min_{(i,j)\in E} \rank_\Lambda d\big(c_i(x),c_j(x)\big), \label{eq:F1}\\
+F_2(x) &= \textstyle\sum_{i} \operatorname{round}\big(10^6\, \dE(c_i(x),o_i)/n\big), \label{eq:F2}\\
+F_3(x) &= \textstyle\sum_{i} \operatorname{round}\big(Q\alpha_i s\, u(c_i(x))/p_{\mathrm{ref}}\big) + \operatorname{round}\big(QH/p_{\mathrm{ref}}\big), \label{eq:F3}
+\end{align}
+with $Q=10^5$ and $p_{\mathrm{ref}} = s\,u(\text{white}) = 3.1087$\uW. Because the rank encodes the order of the full-precision distances exactly, $F_1$ introduces no additional quantization error, and $f_1=\lambda_{F_1}$. The fidelity error is at most $\delta_2 = 11/(2\cdot 10^6) = 5.5\times10^{-6}$ weighted $\dE$ per palette, and one power unit equals $3.1087\times10^{-5}$\uW, with a per-palette error of at most $\delta_3 = 1.87\times10^{-4}$\uW. Optimality, dominance and budgets are defined on $F=(F_1,F_2,F_3)$.
+
+\subsection{Threshold linearization of the max--min objective}\label{sec:threshold}
+The max--min objective~\eqref{eq:F1} is not linear, but its level sets are. For an integer level $\lambda$,
+\begin{equation}
+F_1(x)\ge\lambda \iff x_{ia}+x_{jb}\le 1\;\; \forall (i,j)\in E,\; \rank_\Lambda d(a,b)<\lambda. \label{eq:threshold}
+\end{equation}
+The maximum of $F_1$ over a region is found by binary search over $\lambda$, each step a feasibility MILP with assignment rows~\eqref{eq:assign}, hard conflicts~\eqref{eq:conflict}, threshold rows~\eqref{eq:threshold}, and budget rows $F_2\le b_2$, $F_3\le b_3$, which are linear in $x$ since~\eqref{eq:F2} and~\eqref{eq:F3} are sums of per-role constants. Pairwise rows can be aggregated per candidate, $x_{ia}+\sum_{b\in N_{ij}(a)} x_{jb}\le 1$, where $N_{ij}(a)$ are the candidates of $j$ that conflict with $a$. Under~\eqref{eq:assign} both forms have the same binary solutions, the aggregated LP relaxation is contained in the pairwise one, and the containment can be strict (two candidates per role with $x=\tfrac12$ everywhere is a separating point). For the generalized problem with arbitrary pairwise coefficients, deciding $F_1\ge1$ encodes graph 3-coloring, so it is NP-hard; this does not establish hardness for coefficients produced by real colors and a specific CVD model.
+
+\subsection{Pareto notions}
+A vector $u$ dominates $v$ if $u_1\ge v_1$, $u_2\le v_2$, $u_3\le v_3$ and $u\neq v$. Let $Y=F(X)$ and $\mathcal{N}\subseteq Y$ be the nondominated set. We keep three notions apart: (i)~\emph{encoded nondominance} of a single vector; (ii)~\emph{encoded Pareto completeness} of a set $P$: every $y\in Y$ is weakly dominated by some $p\in P$; and (iii)~\emph{raw-unit $\varepsilon$-coverage}, an additive statement in unrounded physical units. Encoded completeness is not completeness for the unrounded objectives.
+
+%======================================================================
+\section{Exact Enumeration and $\varepsilon$-Covers}\label{sec:methods}
+%======================================================================
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.92\textwidth]{figures/f1_method_pipeline.pdf}
+\caption{Method pipeline. A rendered dashboard is reduced to a role graph and integer tables; boxes are solved lexicographically by a threshold MILP (HiGHS) or, as an alternative box solver, by CP-SAT; an independently written CP-SAT model certifies attainment, nondominance, global completeness and $\varepsilon$-coverage. Both stacks share the integer tables.}
+\label{fig:pipeline}
+\end{figure*}
+
+\subsection{Lexicographic box subproblem}
+A box is a pair of inclusive integer bounds $b=(b_2,b_3)$, each possibly $+\infty$, with region $X(b)=\{x\in X: F_2(x)\le b_2,\ F_3(x)\le b_3\}$. Its subproblem is
+\begin{equation}
+\mathrm{lex}(b) = \lexmax_{x\in X(b)} \big(F_1(x),\,-F_2(x),\,-F_3(x)\big), \label{eq:lex}
+\end{equation}
+solved in three certified stages: maximize $F_1$ by threshold search, then minimize $F_2$ at that $F_1$, then minimize $F_3$ at both. The result is unique as a vector even when several assignments attain it.
+
+\begin{lemma}\label{lem:nondom}
+If $X(b)\ne\emptyset$, then $\mathrm{lex}(b)\in\mathcal{N}$.
+\end{lemma}
+\begin{proof}
+If $y=F(x')$ dominated $z=\mathrm{lex}(b)$, then $y_2\le z_2\le b_2$ and $y_3\le z_3\le b_3$, so $x'\in X(b)$. Since $y\neq z$ and $y_1\ge z_1$, either $y_1>z_1$, or $y_1=z_1$ and $y_2<z_2$, or $y_1=z_1$, $y_2=z_2$ and $y_3<z_3$; each contradicts one stage of~\eqref{eq:lex}.
+\end{proof}
+
+\begin{lemma}\label{lem:children}
+Let $z=\mathrm{lex}(b)$ and $v\in\mathcal{N}\cap F(X(b))$ with $v\ne z$. Then $v$ lies in $(z_2-1,\,b_3)$ or in $(b_2,\,z_3-1)$.
+\end{lemma}
+\begin{proof}
+By optimality $v_1\le z_1$. If $v_1=z_1$, then $v_2\ge z_2$; $v_2=z_2$ would give $v_3>z_3$ and $z$ would dominate $v$, so $v_2>z_2$ and nondominance forces $v_3\le z_3-1$. If $v_1<z_1$, nondominance forces $v_2<z_2$ or $v_3<z_3$. The other bound holds because $v$ is in $b$.
+\end{proof}
+
+\subsection{Box enumeration}
+Algorithm~\ref{alg:box} starts from $(+\infty,+\infty)$, processes boxes in decreasing lexicographic order of $(b_2,b_3)$ so that every superset of a box is processed before it, and queues the two children of Lemma~\ref{lem:children} for each solved box. A box can also be resolved without a solver call by inheritance from a processed superset $b'\supseteq b$ (componentwise $b'_k\ge b_k$): if $X(b')=\emptyset$ then $X(b)=\emptyset$, and if $z=\mathrm{lex}(b')$ lies inside $b$, then $\mathrm{lex}(b)=z$, since $z$ remains attainable and $X(b)\subseteq X(b')$. A superset whose optimum lies outside $b$ implies nothing.
+
+\begin{algorithm}[t]
+\caption{Certified lexicographic box enumeration}\label{alg:box}
+\begin{algorithmic}[1]
+\State $\mathcal{Q}\gets\{(+\infty,+\infty)\}$; $P\gets\emptyset$; $\mathcal{R}\gets\emptyset$ \Comment{pending, found, records}
+\While{$\mathcal{Q}\neq\emptyset$ and budget remains}
+  \State pop $b$ with the largest $(b_2,b_3)$
+  \If{an inheritance rule applies to $b$ from $\mathcal{R}$} \State take its status and vector
+  \Else \State solve~\eqref{eq:lex}; verify the assignment with an independent evaluator
+    \State retry failed stages with exact variants; else mark $b$ UNRESOLVED
+  \EndIf
+  \If{$b$ has a vector $z$} \State $P\gets P\cup\{z\}$; queue $(z_2-1,b_3)$ and $(b_2,z_3-1)$ if new \EndIf
+  \State $\mathcal{R}\gets\mathcal{R}\cup\{(b,\text{status},z)\}$; checkpoint state
+\EndWhile
+\State \Return $P$; complete only if $\mathcal{Q}=\emptyset$ and no box is UNRESOLVED
+\end{algorithmic}
+\end{algorithm}
+
+\begin{theorem}\label{thm:box}
+Every returned vector is in $\mathcal{N}$. If no box is pending or UNRESOLVED, $P=\mathcal{N}$. At most $(|\mathcal{N}|+1)^2$ distinct boxes are processed.
+\end{theorem}
+\begin{proof}[Proof sketch]
+Soundness follows from Lemma~\ref{lem:nondom} and exactness of inheritance. For completeness, fix $v\in\mathcal{N}$; the root contains $v$. A processed box containing $v$ is feasible and, by assumption, resolved; either its vector is $v$, or by Lemma~\ref{lem:children} $v$ lies in a child with one bound strictly smaller, which was processed because nothing is pending. Bounds stay above $v$'s coordinates, so the chain is finite and ends at $v$. Every bound is $+\infty$ or $z_k-1$ for a returned $z$, which bounds the number of distinct boxes.
+\end{proof}
+
+The same chain argument gives the interruption statement used for partial fronts: at any stopping point, every $v\in\mathcal{N}$ not yet returned lies in a pending or UNRESOLVED box. A run that stops early therefore returns a \emph{certified partial} front, a subset of $\mathcal{N}$ whose size is a lower bound on $|\mathcal{N}|$. A failed stage is retried with aggregated rows and presolve disabled; a box that no variant certifies is UNRESOLVED and is never treated as empty. Before use on the real instances, the enumerator reproduced exhaustive enumeration exactly on 60 synthetic instances and 12 reduced real runs.
+
+\subsection{Additive $\varepsilon$-covers}
+A representative $r$ $\varepsilon$-covers $y$ if $f_1(r)\ge f_1(y)-\varepsilon_1$, $f_2(r)\le f_2(y)+\varepsilon_2$ and $f_3(r)\le f_3(y)+\varepsilon_3$. Three tolerance levels were fixed before the experiments: coarse $(2.0, 0.50, 0.2239)$, medium $(1.0, 0.25, 0.1120)$ and fine $(0.5, 0.10, 0.0558)$, in $\dE$, weighted $\dE$ and \uW. The fine power tolerance equals the held-pixel bound of Section~\ref{sec:formulation}, so it is no tighter than the model's own approximation.
+% REVIEW: the tolerance values are design parameters; add your reasoning for the coarse and medium levels if you have one.
+
+The box machinery is reused with a four-stage representative per box. Stage~1 computes $s^*=\max F_1$ over $X(b)$. Stage~2 sets $\tau$ to the smallest rank whose separation is at least $\lambda_{s^*}-\varepsilon_1$ (with a $10^{-9}$ guard that only tightens it) and computes $r_2=\min F_2$ subject to $F_1\ge\tau$. Stage~3 computes $r_3=\min F_3$ subject to $F_1\ge\tau$, $F_2\le r_2$. Stage~4 maximizes $F_1$ subject to $F_2\le r_2$, $F_3\le r_3$. With integer tolerances $E_2=\lfloor10^6\varepsilon_2\rfloor$ and $E_3=\lfloor\varepsilon_3 Q/p_{\mathrm{ref}}\rfloor$, the children are $(r_2-E_2-1,\,b_3)$ and $(b_2,\,r_3-E_3-1)$.
+
+\begin{theorem}\label{thm:cover}
+Every representative is an exact encoded Pareto vector. If no box is pending or UNRESOLVED, the representatives $\varepsilon$-cover $Y$ in encoded-derived units; after an interruption, every $v\in\mathcal{N}$ is covered or lies in a pending or UNRESOLVED box. In unrounded units, $f_1(r)\ge f_1(v)-\varepsilon_1$ exactly, $f_2(r)\le f_2(v)+\varepsilon_2+2\delta_2$, and $f_3(r)\le f_3(v)+\varepsilon_3+2\delta_3$, where $f_3$ is the area-weighted model~\eqref{eq:f3}.
+\end{theorem}
+\begin{proof}[Proof sketch]
+Stage~4 attains $F_2=r_2$ and $F_3=r_3$ by the stage-2 and stage-3 minima, and any dominator would contradict one of stages 2--4. Stage~2 guarantees coverage in separation for every vector in the box, so a vector that is not covered fails in fidelity or power, i.e.\ $F_2\le r_2-E_2-1$ or $F_3\le r_3-E_3-1$, and lies in a child. The chain argument of Theorem~\ref{thm:box} completes the proof; the unrounded bounds add the encoding errors of Section~\ref{sec:encoding}.
+\end{proof}
+
+The covers are not claimed to have minimum cardinality. On darkly-8, the fine, medium and coarse covers required 560, 145 and 103 MILP calls, against 11,239 for the exact front.
+
+\subsection{Indexed inheritance lookup}
+The original enumerator compared each popped box with all finished boxes by a linear scan to find an inheritance source, and most of its wall time was spent outside the solver (Table~\ref{tab:indexed}). The lookup can be indexed without changing any decision, because only \emph{maximal} records matter: if $b''\subseteq b'$ with the same status and vector, any box that inherits from $b''$ also inherits from $b'$. Maximal infeasible boxes form a staircase (increasing $b_2$, decreasing $b_3$), so the infeasibility rule is one bisection. Maximal certified boxes form one staircase per distinct vector. The distinct vectors are stored in arrays in lexicographic order; a vectorized mask selects the vectors lying inside the query box, and the box inherits if the staircase of one of them contains it. UNRESOLVED records are never indexed.
+
+\subsection{Independent certification with CP-SAT}\label{sec:certification}
+A separate CP-SAT model~\cite{perron2023} shares no model-building or solver code with the HiGHS MILP~\cite{huangfu2018}. It reads the same integer tables, and accepted solutions must also pass a second evaluator that recomputes feasibility and $F$ from the raw instance data. Certification is therefore independent of the optimization model and solver, but not of the encoded tables. Only OPTIMAL, or INFEASIBLE for feasibility questions, counts. Four checks are used: \emph{attainability} (a stored vector is the lexicographic optimum of a bounded subproblem); \emph{nondominance} (a search for a feasible dominator is INFEASIBLE); \emph{$\varepsilon$-coverage} (a search for a feasible assignment not covered by any representative is INFEASIBLE); and a \emph{global completeness query} for a set $P$:
+\begin{equation}
+\begin{split}
+\exists x\in X:\ \bigwedge_{p\in P}\Big(&F_1(x)\ge p_1+1 \,\vee\, F_2(x)\le p_2-1\\
+&\vee\, F_3(x)\le p_3-1\Big).
+\end{split} \label{eq:global}
+\end{equation}
+Each disjunction states that $F(x)$ is not weakly dominated by $p$. If~\eqref{eq:global} is INFEASIBLE, every feasible vector is weakly dominated by a member of $P$; together with attainment and mutual nondominance of the members, $P=\mathcal{N}$. The query does not depend on the enumerator's box history. Each use is paired with negative controls: removing one vector must yield a verified counterexample.
+
+Raw-unit coverage is stated for the unrounded objectives $(f_1,f_2,f_3)$ with the area-weighted power~\eqref{eq:f3}, not for full-render power, which differs from it by at most the held-pixel bound. It is checked in two ways. The \emph{standard} certificate subtracts the worst-case rounding slack, which can produce false counterexamples. The \emph{refined} certificate verifies each returned assignment with two evaluators and recomputes its unrounded objectives in double precision. It excludes the assignment by a no-good clause only if some representative covers it with every coordinate margin below $-\max(10^{-12},\,10^{-9}g)$, where $g$ is the largest magnitude among the compared terms, and then asks CP-SAT again; INFEASIBLE after $k$ exclusions certifies coverage. This is double-precision arithmetic with safety margins, not arbitrary-precision arithmetic.
+
+CP-SAT also recovers boxes the MILP stack left UNRESOLVED (same lexicographic problem, original bounds) and was the box solver in the final continuation runs; neither role implies a solver ranking.
+
+%======================================================================
+\section{Experimental Setup}\label{sec:setup}
+%======================================================================
+
+\textbf{Instances.} Three Bootswatch 5.3.8 dashboards (Flatly and Lux light, Darkly dark) were rendered in Chromium at 960$\times$540, each with 11 live roles. Combined with $K\in\{8,16\}$ they give six instances, named theme-$K$, with assignment spaces of $10^{9.93}$ ($K=8$) to $10^{13.25}$ ($K=16$). The original palettes are infeasible: they fail 4, 3 and 4 of the eight annotated contrast contexts, and their worst-case separations are 6.63, 6.21 and 6.67\,$\dE$ (Flatly, Darkly, Lux).
+
+\textbf{Models and software.} CVD simulation uses the Machado model~\cite{machado2009} and a pinned DaltonLens implementation of the Brettel model~\cite{brettel1997}; the CIEDE2000 code reproduces all 34 reference cases of Sharma et al.~\cite{sharma2005} with maximum error $4.95\times10^{-5}$. Power uses the PowerTutor Nexus One OLED model at a pinned source commit, with coefficients checked against the source~\cite{zhang2010,zhang2013}. Solvers are HiGHS 1.8.0 through SciPy 1.15.3 and OR-Tools CP-SAT 9.15.6755. All runs used one Apple M1 laptop with 8\,GB of memory (macOS 15.1.1, Python 3.13.11).
+
+\textbf{Baselines.} Random search and local search use 10,000 full-assignment evaluations per run and seeds 0--9; greedy construction is deterministic (one run per subproblem); NSGA-II~\cite{deb2002} uses 10,000 evaluations and seeds 0--9. Quality is measured by exact recovery, normalized hypervolume (HV)~\cite{zitzler1999} with a fixed reference point, and IGD$^+$~\cite{ishibuchi2015}. Three practical recoloring baselines (greedy repair, an RGB dark conversion and an Okabe--Ito substitution) were applied to five rendered layouts.
+
+\textbf{Budgets.} Every run had a fixed wall-clock time limit set before it started, and no limit was extended automatically. The $K=16$ fronts were computed in four continuation runs from checkpoints (887.7--1,793.2\,s each); certification runs used 240--900\,s.
+% REVIEW: if your course requires it, add a sentence on why bounded runs were chosen (e.g. available compute time).
+
+\textbf{Reproducibility.} Code, instances, stored checkpoints, certificates and a claim ledger are available at \url{https://github.com/arzunasirli/ColorVisionOpt}. Dependencies are pinned in \path{requirements-phase1a.lock} (project environment) and \path{math13/requirements-math13.lock} (CP-SAT environment). \path{research_finalization/setup_scratch_clone.sh} builds both in a scratch clone; \path{paper/evidence/REPRODUCTION_MATRIX.md} gives each result's command and expected invariants. Rerun from empty state, the renders, the darkly-8 front, the nine $K=8$ covers, the darkly-16 coarse and medium covers and the CP-SAT certifications matched them. The $K=16$ fronts and the flatly-8 and lux-8 completions come from deadline-driven checkpoint continuations: certified, but not reproduced from scratch.
+% REVIEW: the repository URL identifies the author; remove it for double-blind review.
+
+%======================================================================
+\section{Results}\label{sec:results}
+%======================================================================
+
+\begin{table*}[t]
+\centering
+\footnotesize
+\caption{Exact encoded Pareto sets and certified additive $\varepsilon$-covers for the six instances. Every listed vector and representative was individually certified (attainment and nondominance) by CP-SAT.}
+\label{tab:final}
+\begin{tabular}{@{}llrlrcr@{}}
+\toprule
+Theme & $K$ & Exact vectors & Front status & Reps (c / m / f) & Raw cert. & Compression (c / m / f) \\
+\midrule
+Flatly & 8 & 1,680 & complete$^\ddagger$ & 42 / 72 / 137 & S/S/S & 40.0 / 23.3 / 12.3 \\
+Darkly & 8 & 666 & complete & 5 / 7 / 25 & S/S/S & 133.2 / 95.1 / 26.6 \\
+Lux & 8 & 1,050 & complete$^\ddagger$ & 33 / 61 / 124 & S/S/S & 31.8 / 17.2 / 8.5 \\
+Flatly & 16 & $\geq$5,303 & partial (697 pending) & 102 / 291 / 549 & S/S/R & -- / -- / -- \\
+Darkly & 16 & 3,990 & complete & 5 / 7 / 39 & S/S/R & 798.0 / 570.0 / 102.3 \\
+Lux & 16 & $\geq$3,173 & partial (657 pending) & 78 / 264 / 473 & S/R/R & -- / -- / -- \\
+\bottomrule
+\end{tabular}
+\par\smallskip\parbox{0.97\linewidth}{\scriptsize Complete fronts: the global CP-SAT query~\eqref{eq:global} is INFEASIBLE. $^\ddagger$The historical MILP checkpoints of flatly-8 and lux-8 still list 2 and 6 UNRESOLVED boxes; completeness of these fronts rests on the CP-SAT global query. Partial fronts are lower bounds with a preserved feasible counterexample; no compression or recovery ratio is reported for them. All 18 covers have 0 pending and 0 unresolved boxes and certified encoded coverage; raw-unit coverage certificate S = standard, R = refined (double precision with safety margins). Tolerances $(\varepsilon_1,\varepsilon_2,\varepsilon_3)$: coarse (2.0, 0.50, 0.2239), medium (1.0, 0.25, 0.1120), fine (0.5, 0.10, 0.0558) in $\Delta E_{00}$, weighted $\Delta E_{00}$, $\mu$W/pixel. Covers are not claimed to be of minimum cardinality.}
+\end{table*}
+
+\subsection{Exact encoded Pareto fronts}
+For flatly-8, darkly-8, lux-8 and darkly-16 the global query~\eqref{eq:global} is INFEASIBLE (3.36\,s, 1.99\,s and 46.9\,s for flatly-8, lux-8 and darkly-16), every member is attained and the members are mutually nondominated, so these are the complete encoded fronts (Table~\ref{tab:final}). For flatly-8 and lux-8 this holds although their MILP checkpoints still list UNRESOLVED boxes.
+
+For flatly-16 and lux-16 the stored sets of 5,303 and 3,173 vectors are certified partial fronts. CP-SAT preserved a feasible vector that escapes weak domination by each set, for example $F=(130,\ 13{,}896{,}312,\ 31{,}118)$ for flatly-16, with 697 and 657 boxes still pending. In total, 15,862 adopted vectors were individually certified for attainment and nondominance; a further 872 verified Pareto vectors from covers and earlier runs (485 flatly-16, 387 lux-16) are absent from the partial fronts, which independently confirms that those two fronts are incomplete.
+
+Fig.~\ref{fig:progress} shows how the $K=16$ runs evolved. Darkly-16 reached zero pending boxes after its third continuation with six UNRESOLVED boxes (five inconsistent stage-3 INFEASIBLE results, one numerical failure); CP-SAT certified all six, adding one vector, and the global query then certified the front. For flatly-16 and lux-16, pending counts grew across continuations (flatly 372, 444, 692, 697; lux 262, 343, 439, 657) while discovery rates per run fell. One lux-16 box consumed 73.4\,s over 31 MILP calls without a proof; CP-SAT certified it in 0.4\,s. Because the runs differ in start state, box difficulty and duration, these observations are not a solver comparison. On darkly, moving from $K=8$ to $K=16$ multiplied the front size by 5.99. For flatly-16 and lux-16 only lower bounds are known; pending-box counts neither bound nor estimate the number of missing vectors.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/f3_k16_progress_column.pdf}
+\caption{Bounded continuation runs for $K=16$: Pareto vectors found (top) and pending boxes (bottom). Darkly-16 is completed after CP-SAT recovery of its six UNRESOLVED boxes; flatly-16 and lux-16 remain certified partial fronts. Dashed line: indexed lookup introduced. Final runs used CP-SAT as box solver (flatly, lux) or for recovery (darkly).}
+\label{fig:progress}
+\end{figure}
+
+\subsection{Certified $\varepsilon$-covers and compression}
+All 18 covers are complete with certified encoded coverage (Table~\ref{tab:final}). Raw-unit coverage was certified by the standard certificate in 14 cases. In the other four (fine covers of flatly-16, darkly-16 and lux-16, and the medium cover of lux-16) the standard certificate produced counterexamples that were artifacts of its worst-case rounding slack; the refined certificate excluded 26, 2, 19 and 1 such assignments and then certified coverage. Although the flatly-16 and lux-16 fronts are incomplete, their entire feasible sets are covered within the stated tolerances by 102--549 and 78--473 representatives.
+
+Compression ratios are reported only for complete fronts (Fig.~\ref{fig:front}). On darkly-16 the 3,990 vectors are covered by 5, 7 and 39 representatives at the coarse, medium and fine tolerances (798$\times$, 570$\times$ and 102.3$\times$), and all of them lie on the exact front. Compression is a count ratio; it implies neither a minimum cover nor recovery of individual exact vectors.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/f2_exact_front_and_covers.pdf}
+\caption{Complete encoded fronts of darkly-8 (666 vectors) and darkly-16 (3,990 vectors), projected onto worst-case separation and modeled power with fidelity deviation as color, and the coarse, medium and fine $\varepsilon$-cover representatives. Points that appear dominated in the projection are nondominated in three objectives.}
+\label{fig:front}
+\end{figure*}
+
+\subsection{Effect of the indexed lookup}
+
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Indexed inheritance lookup on the three $K=16$ instances: three separate speed statements and validation. Panels are not interchangeable.}
+\label{tab:indexed}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+ & Darkly & Flatly & Lux \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{(a) Matched end-to-end: 50 box solves, identical results}} \\
+Wall time, original (s) & 44.4 & 40.0 & 25.3 \\
+Wall time, indexed (s) & 7.05 & 9.62 & 11.63 \\
+Speedup & 6.3$\times$ & 4.2$\times$ & 2.2$\times$ \\
+Non-solver share, original & 82\% & 76\% & 55\% \\
+Non-solver share, indexed & 0.2\% & 0.1\% & 0.1\% \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{(b) Lookup only: same 600 boxes, no solver}} \\
+Median lookup, linear (ms) & 24.9 & 20.5 & 14.7 \\
+Median lookup, indexed ($\mu$s) & 4.87 & 4.25 & 5.00 \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{(c) Long unmatched continuation runs}} \\
+Non-solver share, 3rd run & 1.7\% & 1.6\% & 0.7\% \\
+Non-solver share, final run & -- & 2.5\% & 1.1\% \\
+\midrule
+Replayed decisions & 62,222 & 52,384 & 37,158 \\
+Index memory (MB) & 0.78 & 0.75 & 0.90 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\parbox{0.97\linewidth}{\scriptsize (a) Short workloads from the heads of the pending queues; not a long-run guarantee. (b) Lookup latency, not end-to-end speed. (c) Different start states; runs are not compared with each other. Replays compare status and vector of every stored decision (0 mismatches).}
+\end{table}
+
+On matched 50-solve workloads with identical outputs, end-to-end time fell by 6.3$\times$, 4.2$\times$ and 2.2$\times$, and the non-solver share fell from 55--82\% to at most 0.2\%; the speedup is largest where the original non-solver share was largest. Correctness was checked by replaying 151,764 stored decisions with zero mismatches in status and vector, by 2,700 sampled decisions against the linear rule, by exhaustive-oracle comparison on 30 reduced instances, and by resuming interrupted runs in every combination of original and indexed code.
+
+\subsection{Comparison with exact references and heuristics}
+
+\begin{table*}[t]
+\centering
+\footnotesize
+\caption{Comparison against exact references. (a) NSGA-II (10,000 evaluations, median of 10 seeds, stored runs) against the four complete encoded fronts. (b) Heuristics against certified scalar optima.}
+\label{tab:reference}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+\multicolumn{6}{@{}l}{\emph{(a) NSGA-II against complete exact fronts}} \\
+Instance & Exact & Recovered & Recovery & HV / exact HV & IGD$^+$ \\
+\midrule
+darkly-8 & 666 & 198.5 & 29.8\% & 1.193 / 1.201 (99.3\%) & 0.0026 \\
+flatly-8 & 1,680 & 42.0 & 2.5\% & 0.914 / 1.002 (91.2\%) & 0.0153 \\
+lux-8 & 1,050 & 53.5 & 5.1\% & 0.862 / 0.971 (88.8\%) & 0.0163 \\
+darkly-16$^\dagger$ & 3,990 & 44.0 & 1.1\% & 1.181 / 1.208 (97.7\%) & 0.0051 \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{(b) 108 certified $\varepsilon$-constraint subproblems over all six instances, $K \in \{8, 16\}$: share of runs reaching the certified optimum}} \\
+Exact MILP & \multicolumn{5}{l}{108/108 optimal and certified; mean 0.201 s per subproblem} \\
+Local search & \multicolumn{5}{l}{optimal 509/1,080 runs (47.1\%), feasible 98.6\%; best of 10 seeds 86/108} \\
+Random search & \multicolumn{5}{l}{optimal 0/1,080 runs (0.0\%), feasible 68.6\%; best of 10 seeds 0/108} \\
+Greedy & \multicolumn{5}{l}{optimal 0/108 runs (0.0\%), feasible 74.1\%} \\
+\bottomrule
+\end{tabular}
+\par\smallskip\parbox{0.97\linewidth}{\scriptsize No final NSGA-II archive vector escapes weak domination by the exact fronts. No row is given for the partial flatly-16 and lux-16 fronts. $^\dagger$95 of the 3,990 darkly-16 exact vectors lie outside the stored hypervolume reference box; both hypervolumes, and the 97.7\% ratio, are measured inside that box only. Heuristics never prove infeasibility (42 infeasible cells, 0 false feasibility claims).}
+\end{table*}
+
+Table~\ref{tab:reference}(a) reports medians over ten NSGA-II runs, computed separately for each metric. On darkly-16 the median recovery is 44 of 3,990 exact vectors (1.1\%) and the median hypervolume is 97.7\% of the exact value inside the fixed reference box; on flatly-8 the medians are 2.5\% and 91.2\%. High hypervolume ratios thus coexist with low exact recovery. Hypervolume measures the objective-space volume dominated by a set relative to a reference point, so near-optimal points can contribute almost as much as exact ones; recovery counts the exact Pareto vectors found. Because every archive vector is weakly dominated by the complete exact front, each archive vector absent from that front is strictly dominated by a certified Pareto vector, whereas the exact vectors NSGA-II missed are themselves nondominated. A designer choosing from the archive may therefore select a palette that can be improved without worsening any of the three encoded objectives. Hypervolume, which also depends on normalization and reference box, does not reveal this; an exact reference does.
+% REVIEW: this interpretation of hypervolume vs recovery needs your approval. No NSGA-II archive vector escapes weak domination by an exact front, and no ratio is computed for flatly-16 or lux-16.
+
+Panel~(b) uses 108 single-objective subproblems drawn from all six instances: maximize separation under fidelity and power budgets, with certified optima as reference. The MILP certified all 108 optima (mean 0.201\,s). Local search reached the optimum in 47.1\% of runs and in 86 of 108 subproblems with the best of ten seeds; random search and greedy construction never did. On the 42 infeasible cells no heuristic claimed feasibility, but none can prove infeasibility. A $5\times5$ $\varepsilon$-constraint grid on darkly-8 recovers 5 of 666 exact vectors (0.75\%) and 83.7\% of the hypervolume.
+
+Under a physical-unit normalization, fine covers score better than NSGA-II on flatly-8 (HV 0.996 vs 0.928, IGD$^+$ 0.009 vs 0.014) and lux-8 (0.951 vs 0.846, 0.006 vs 0.017), but a five-vector coarse cover of darkly-8 scores far worse in IGD$^+$ (0.157 vs 0.003). Hypervolume measures dominated objective-space volume, while IGD$^+$ measures average modified distance from reference points; certified $\varepsilon$-coverage instead guarantees that every feasible vector lies within the stated tolerance of some representative. A small cover can therefore score poorly on these metrics while meeting its guarantee.
+
+\subsection{Representative palettes and practical baselines}
+
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Selected palettes from the certified sets: ranges over the six instances. Power change is modeled full-render content power relative to the original (PowerTutor model, brightness 255).}
+\label{tab:palettes}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrc@{}}
+\toprule
+Palette & Sep. ($\dE$) & Dev. ($\dE$) & $\Delta P$ (\%) & Fails \\
+\midrule
+Original & 6.21--6.67 & 0 & 0 & 3--4 \\
+Min.\ deviation & 6.21--6.67 & 0.52--3.10 & $+$0.76 to $+$1.86 & 0 \\
+Max.\ separation & 25.40--29.59 & 15.54--28.15 & $-$72.30 to $+$343.25 & 0 \\
+Min.\ power & 2.14--6.76 & 26.46--44.37 & $-$98.42 to $-$68.82 & 0 \\
+Balanced & 23.24--27.28 & 5.42--21.61 & $-$95.58 to $-$33.43 & 0 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\parbox{0.97\linewidth}{\scriptsize Fails: annotated contrast and critical-pair failures in the re-rendered page. Sep.\ is worst-case separation over scored edges; the 5\,$\dE$ floor applies only to critical pairs.}
+\end{table}
+
+Table~\ref{tab:palettes} shows certified palettes re-rendered in the browser. Minimum-deviation palettes repair all contrast failures but do not improve separation. Balanced palettes raise worst-case separation from 6.21--6.67 to 23.24--27.28\,$\dE$ with no contrast or critical failures and lower modeled full-render power by 33--96\%. At the extremes, maximum-separation palettes can raise modeled power by up to 343\% (darkly-16), and minimum-power palettes cut it by 69--98\% while separation on edges without a hard floor can drop to 2.14\,$\dE$ (lux-16).
+
+Against three practical recoloring baselines on five rendered layouts, the balanced $K=8$ palettes reach 23.24--34.30\,$\dE$ worst-case separation, whereas no feasible practical palette exceeds 26.96. Each simple baseline is better on one objective: greedy repair deviates less on all five layouts, and dark conversion has lower modeled power on four. Of 28 feasible baseline variants, 14 are strictly dominated by known certified vectors and 10 coincide with one.
+
+%======================================================================
+\section{Robustness and External Evidence}\label{sec:robust}
+%======================================================================
+
+Optimizing for normal vision and scoring the result under the CVD-aware objective loses a median of 13.72\,$\dE$ (54.6\%) of attainable worst-case separation at balanced budgets and 14.00\,$\dE$ (51.1\%) at maximum-separation budgets; at minimum-deviation budgets the loss is zero. Re-optimizing within each palette's own budgets under an alternative model gives a maximum separation regret of 1.13\,$\dE$ (4.2\%) when Machado-100 replaces Brettel for tritan, and up to 4.08\,$\dE$ (13.1\%) for maximum-separation palettes at Machado severity 50. A ten-scenario objective covering several severities rarely changed the optimum (median cost and benefit 0). Perturbing the power coefficients left the palette ranking unchanged (Kendall $\tau=1.00$, 288 cases).
+
+On lux-16 the best separation at exactly minimum encoded power is 2.14\,$\dE$; allowing six more power units, the worst-case rounding error $\delta_3$ of one encoded power value, raises it to 12.62\,$\dE$ (12.6--17.5 across instances). Six units (0.22--0.29\% of the minimum) are about 600 times smaller than $2(0.0558+\delta_3)\approx0.112$\uW, the pairwise difference below which the area-weighted approximation does not guarantee the order of two palettes' full-render power, because each may differ from its full render by up to the held-pixel bound. The strict power minimum therefore has no guaranteed modeled-power advantage over these nearby palettes.
+
+Three third-party datasets were used for analysis only. In a public human dissimilarity dataset~\cite{kawakita2025}, CIEDE2000 distances correlate with ratings of typical observers (median Spearman $\rho=0.641$ [0.627, 0.651], $n=426$). For atypical observers ($n=256$), applying the Machado protan and deutan simulations raised the median per-participant correlation by 0.055 and 0.037, while the Brettel tritan simulation lowered it by 0.125. Simulated confusion directions agreed with published discrimination-ellipse axes~\cite{regan1994} within median errors of 1.06--3.29$^\circ$. In display-rail measurements from a Pixel~8~\cite{androwatts2024}, the PowerTutor content term ranked readings within each brightness level with mean $\rho=0.945$, but pooled across levels brightness alone ($\rho=0.727$) showed a stronger rank correlation with the measurements than content alone (0.629). This is ranking agreement on one human dataset, one ellipse dataset and one modern device; it does not show perceptual benefit or energy savings for our palettes.
+% REVIEW: the tritan result (simulation lowering agreement) is a negative signal for the Brettel tritan choice; decide how strongly to discuss it.
+
+%======================================================================
+\section{Negative Results and Limitations}\label{sec:limits}
+%======================================================================
+
+\textbf{Unsuccessful Optimization Strategies.} Warm-starting certified $\varepsilon$-enumeration with NSGA-II witnesses reduced MILP calls by only 4--10\% and made end-to-end runs slower in six of seven cases. Generating conflict rows dynamically left 11 runs uncertified within 15\,s, while the full pairwise MILP certified all 27 subproblems; its only gain was a 10--20$\times$ smaller peak model. At $K=64$ (about $10^{19.8}$ assignments) aggregated rows tightened the LP gap (median 0.042--0.231 vs 0.693--0.881) but not solve time (median 0.387\,s vs 0.188\,s); both certified all nine subproblems, a marginal formulation three. The standard raw certificate gave false counterexamples on four covers. The semantic role detection missed relations on unseen frameworks, and a graph-refinement step frozen before evaluation did not reduce held-out violations.
+% REVIEW: decide whether the role-detection and graph-refinement results belong in this paper or only in the artifact.
+
+\textbf{Limitations.} All optimization results concern encoded objectives; encoded completeness is not completeness for the unrounded quantities. CVD is simulated, and no human, clinical or usability outcome was measured for the optimized palettes. Power is a historical single-device model, and nothing was measured on our palettes. Contrast checks cover annotated contexts only and are not a WCAG conformance audit. Two of six fronts are partial, with unknown size and unknown completion effort. Continuation-based results are certified but not reproduced from scratch (Section~\ref{sec:setup}). Certification is independent of the solver and model, not of the shared integer tables. The study uses three dashboards from one framework, and the tolerances, the 5\,$\dE$ floor and the equal fidelity weights are design parameters rather than validated thresholds.
+
+%======================================================================
+\section{Conclusion}
+%======================================================================
+
+% REVIEW: the interpretive sentences in this conclusion (value of the global query, of certified covers, of hypervolume vs exact recovery) require the student's approval.
+The experiments show that, once an order-preserving rank encoding turns the max--min separation objective into linear threshold constraints, exact and certified Pareto computation is feasible for the dashboard instances studied. Because completeness was certified by a global query independent of the enumeration, fronts whose enumeration left unresolved boxes could still be accepted, and the fronts that remain partial were identified; correctness does not depend on the enumerator terminating cleanly. When enumeration remains incomplete, certified additive $\varepsilon$-covers still bound the worst-case loss over the entire feasible set, which a heuristic sample does not. Hypervolume and exact recovery measure different properties: a heuristic can dominate nearly the same objective-space volume as the exact front while finding few of its exact trade-offs. All of these statements concern encoded objectives, simulated CVD and modeled power.
+% REVIEW: the future directions are suggestions; keep only those you consider realistic and intend to state.
+Future work includes completing the partial fronts with longer budgets, parallel box processing or tighter box subproblems; profiling measured power of certified palettes on current OLED devices~\cite{dash2021}, since agreement with one modern device was in ranking only; testing simulated separation with CVD observers, as SPRWeb did~\cite{flatla2013}; and more reliable role detection, which is required before the formulation can be applied to other frameworks.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}

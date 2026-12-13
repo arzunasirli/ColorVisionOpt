@@ -12,7 +12,7 @@ This adapts known ideas to this problem: additive ε-dominance and ε-Pareto set
 | D(x): fidelity deviation | weighted CIEDE2000 | F2 = Σ round(10⁶·w·ΔE) | F2 / 10⁶ | \|F2/10⁶ − D_unrounded\| ≤ δ₂ = 11/(2·10⁶) = 5.5·10⁻⁶ |
 | P(x): modeled power | mW per pixel at brightness 255, area-weighted PowerTutor model (historical Nexus One) | F3 | F3 · p_ref / Q with p_ref/Q = 3.10868·10⁻⁸ | ≤ δ₃ = 12·p_ref/(2Q) = 1.865·10⁻⁷ (Math 4C) |
 
-**Minimization coordinates:** g(x) = (−S, D, P). Separation ranks are used **only** as an exact order encoding inside the MILP. Tolerances on S are always applied to the full-precision values S = 10·levels[rank], never to rank differences.
+**Minimization coordinates:** g(x) = (−S, D, P). *Clarification (added at final review; the algorithm and results are unchanged):* in §§2–4, D and P denote the **encoded-derived** values F2/10⁶ and F3·p_ref/Q, so N is the encoded Pareto set; statements about unrounded quantities appear only in the paragraph *Unrounded quantities* after Theorem 2. Separation ranks are used **only** as an exact order encoding inside the MILP. Tolerances on S are always applied to the full-precision values S = 10·levels[rank], never to rank differences.
 
 ## 2. Definitions
 

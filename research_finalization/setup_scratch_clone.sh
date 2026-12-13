@@ -40,6 +40,9 @@ if [ "$OVERLAY" = 1 ]; then
   echo "overlaid uncommitted files from the working tree"
 fi
 cd "$DEST"
+# Mark this clone as scratch: math7/pin_guard.py then allows runners to rewrite its (copied) accepted checkpoints.
+# The marker lives inside .git, so it is never tracked and never copied back by --include-working-tree.
+touch .git/cvo-scratch-clone
 
 if [ "$INSTALL" = 1 ]; then
   "$PY" -m venv .venv

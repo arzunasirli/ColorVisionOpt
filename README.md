@@ -24,6 +24,9 @@ python3 research_finalization/r7_accounting.py --check
 
 Run reproduction experiments in a scratch clone, never in this working tree: several accepted checkpoints are hash-pinned and
 some commands resume from them and rewrite them in place (`math7.run_part_a enumerate`, `math10.run_math10`, `math10b.recover`).
+A write guard (`math7/pin_guard.py`) enforces this: in this repository those commands exit before solving, and every
+enumerator checkpoint save refuses to overwrite a git-tracked or hash-manifest-listed file. Scratch clones made by the script
+below carry the marker `.git/cvo-scratch-clone` and are unaffected; `CVO_ALLOW_PINNED_WRITE=1` is a deliberate override.
 
 ```sh
 research_finalization/setup_scratch_clone.sh "$HOME/cvo-scratch" --with-browser   # finds CPython 3.13 on PATH; add --include-working-tree for uncommitted files

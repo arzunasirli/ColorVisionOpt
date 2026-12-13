@@ -48,7 +48,19 @@ Source: `references/MATHEMATICAL_FORMULATION.md` (specification), `solver_protot
 
 **Hard constraints.** One color per role; WCAG contrast ratios on eight annotated contexts (relative-luminance ratio ≥ 3:1 or 4.5:1 as annotated, unrounded double precision); a 5 ΔE00 floor for critical status pairs in every scenario. Incompatible color pairs are forbidden by clauses x_ia + x_jb ≤ 1.
 
-**Encoding.** All methods read the same precomputed integer tables. Separation: the exact ordinal rank of the full-precision value among all pairwise distances (F1; no rounding error). Fidelity: per-role weighted ΔE00 rounded to 10⁻⁶, giving an error ≤ 5.5 × 10⁻⁶ weighted ΔE00 per palette. Power: integer F3 with Q = 10⁵ levels over the reference per-pixel power, one encoded unit = 3.1087 × 10⁻⁸ mW/pixel, error ≤ 1.87 × 10⁻⁴ µW/pixel per palette. **Optimality, dominance and budgets are defined on (F1, F2, F3).** Pixels that blend three or more roles or are unmapped are held at their observed color (9,305 of 518,400 pixels per theme are blended; 0 unmapped).
+**Encoding.** All methods read the same precomputed integer tables. Separation: the exact ordinal rank of the full-precision value among all pairwise distances (F1; no rounding error). Fidelity: per-role weighted ΔE00 rounded to 10⁻⁶, giving an error ≤ 5.5 × 10⁻⁶ weighted ΔE00 per palette. Power: integer F3 with Q = 10⁵ levels over the reference per-pixel power, one encoded unit = 3.1087 × 10⁻⁸ mW/pixel, error ≤ 1.87 × 10⁻⁴ µW/pixel per palette. **Optimality, dominance and budgets are defined on (F1, F2, F3).** **All** blended pixels (9,305 of 518,400 per theme, 1.795%; 0 unmapped) are held at their observed color, including one- and two-role blends; this is a stronger simplification than the specification's recomposition of one- and two-role blends (`references/MATHEMATICAL_FORMULATION.md` §3.2). Its effect on modeled power is bounded by 0.01795 × p(white) = 0.0558 µW/pixel per palette (`oled_model/powertutor_model.py::held_pixel_bound`), which is why the fine ε3 equals this value and why encoded (area-weighted) and full-render power are reported in separate columns.
+
+**Implemented model (use these equations in the manuscript; they describe the final code, not the initial specification).** Sources: `triobjective/run_math5.py` (`theme_power_inputs`, `build_model`), `solver_prototype/milp_prototype.py`, `math7/pareto_boxes.py`, `math13/cpsat_model.py`.
+
+- Assignment: x_ia ∈ {0, 1}, Σ_{a ∈ C_i} x_ia = 1 for every role i (n = 11).
+- Pairwise separation: d(a, b) = min_{s ∈ {N, P, D, T}} ΔE00(Φ_s(a), Φ_s(b)). Λ is the sorted list of distinct d-values over scored edges and candidate pairs. **F1(x) = min_{(i,j) ∈ E} rank_Λ d(c_i, c_j)** (maximize); f1 = Λ[F1] in ΔE00. The specification's edge normalization r_ij equals 10 on every edge, so it does not change ranks or the ΔE00 values reported.
+- Fidelity: **F2(x) = Σ_i round(10⁶ · ΔE00(c_i, o_i) / 11)** (minimize); f2 = Σ_i ΔE00(c_i, o_i) / 11.
+- Power: **F3(x) = Σ_i round(Q α_i s u(c_i) / p_ref) + round(Q H / p_ref)** (minimize), with Q = 10⁵, s = 255, u the PowerTutor per-pixel unit power, p_ref = s · u(white), α_i the solid-pixel fraction of role i, and H = s · ū(original render) − Σ_i α_i s u(o_i), the held blended-pixel term. There are **no pairwise (two-role) power terms**.
+- Hard constraints: x_ia + x_jb ≤ 1 for every annotated contrast context (i, j) whose WCAG ratio for (a, b) is below 3:1 or 4.5:1, and for every critical pair with d(a, b) < 5 ΔE00.
+- Threshold form: F1(x) ≥ λ ⟺ x_ia + x_jb ≤ 1 for every scored edge (i, j) and pair (a, b) with rank_Λ d(a, b) < λ.
+- Box subproblem P(b2, b3): lexicographic max F1, then min F2, then min F3, subject to F2 ≤ b2 and F3 ≤ b3 (three certified stages; CP-SAT `lex_order((1, 2, 3), eps2=b2, eps3=b3)` solves the same problem).
+
+Departures from `references/MATHEMATICAL_FORMULATION.md`: F1 is an exact rank, not ⌊Q·δ⌋; fidelity uses 10⁶ and power Q = 10⁵, not Q = 10⁴; blended pixels are held (no q_ij terms, see above); the exact enumeration and ε-covers use the three-stage lexicographic order, not the specification's weighted stage-2 objective G = R3·F2 + R2·F3.
 
 **Pareto notions kept distinct.**
 - *Encoded optimality / nondominance* of a vector: exact for the integer model.
@@ -61,7 +73,7 @@ Source: `references/MATHEMATICAL_FORMULATION.md` (specification), `solver_protot
 Threshold-feasibility MILP: for each distinct pairwise level λ add pairwise conflict rows x_ia + x_jb ≤ 1 for pairs whose minimum scenario distance is below λ; F1 ≥ λ if and only if they hold; binary search over λ. Fidelity and power enter as integer budget rows. A marginal-variable formulation is retained as an agreeing alternative; aggregated conflict rows tighten the LP bound without reducing solve time [S01]. HiGHS 1.8.0 via SciPy 1.15.3. A solution is accepted only after an independent evaluator recomputes all constraints and (F1, F2, F3) exactly [T01, C01, P01].
 
 ### 4.2 CP-SAT certification
-OR-Tools CP-SAT 9.15.6755 shares no code with the HiGHS models. Only OPTIMAL (or INFEASIBLE for feasibility questions) counts as certified. Four checks are used:
+OR-Tools CP-SAT 9.15.6755 is used. The CP-SAT models (`math13/cpsat_model.py`) are written independently of the HiGHS MILP models (`solver_prototype/milp_prototype.py`): no model-building or solver code is shared. Both stacks do share their **inputs and checking utilities**: the same precomputed integer instance tables (F1 ranks, F2 and F3 coefficients, conflict pairs), parsed by `verification/enumeration_oracle.py` (`parse_instance`/`load_instance`), and that module's `evaluate` (and, for CP-SAT, `dominates`). CP-SAT acceptance additionally requires agreement with a second evaluator, `independent_evaluate`, that recomputes feasibility and (F1, F2, F3) from the raw instance JSON. Certification is therefore independent with respect to the optimization model and solver, not with respect to the encoded tables, whose errors would affect both stacks. Only OPTIMAL (or INFEASIBLE for feasibility questions) counts as certified. Four checks are used:
 1. **Attainability** — a stored vector is the exact lexicographic optimum of a bounded subproblem.
 2. **Nondominance** — a dominator search over the full feasible set is INFEASIBLE.
 3. **Global completeness query** (`find_uncovered`) — for every stored vector p it requires F1 ≥ p1 + 1 or F2 ≤ p2 − 1 or F3 ≤ p3 − 1; INFEASIBLE proves that no feasible vector escapes weak domination by the set. It is paired with a leave-one-out negative control.
@@ -209,7 +221,7 @@ NSGA-II, 10,000 evaluations, median of 10 seeds, stored runs (not rerun); recove
 | darkly-16 | 3,990 | 44.0 | **1.1%** | 1.181 / 1.208 (**97.7%**) | **0.0051** |
 
 - No final archive vector of any method escapes weak domination by the exact fronts (0 contradictions).
-- **95 of the 3,990 darkly-16 exact vectors lie outside the stored hypervolume reference box** (normalized value ≥ 1.1 in some objective) and add nothing to the hypervolume; the stored reference point was not changed. The 97.7% ratio therefore understates how much exact structure NSGA-II misses.
+- **95 of the 3,990 darkly-16 exact vectors lie outside the stored hypervolume reference box** (normalized value ≥ 1.1 in some objective) and add nothing to the hypervolume; the stored reference point was not changed. Both hypervolumes, and hence the 97.7% ratio, are measured inside that box only; no conclusion is drawn about the part of the front outside it.
 - Hypervolume normalizations differ between sources; use one normalization per table (H1 in the results-selection note).
 - **No recovery percentage is computed against flatly-16 or lux-16.**
 
@@ -260,7 +272,7 @@ Evolutionary witnesses in certified enumeration save little work [N01]; dynamic 
 7. Small scale: three dashboards, two templates by one author, a few pinned external pages.
 8. ε tolerances, the 5 ΔE00 floor and equal fidelity weights are design parameters, not validated thresholds.
 9. The approval workflow was exercised with scripted decisions only.
-10. The LaTeX tables have not been compiled in the IEEE template (no TeX engine on the host).
+10. The LaTeX tables (T1–T6) are generated and structurally checked but have not been compiled in the IEEE template (no TeX engine on the host); no manuscript text exists yet.
 
 ## 13. Exact evidence paths for major claims
 

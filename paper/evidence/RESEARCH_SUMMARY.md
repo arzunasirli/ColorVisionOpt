@@ -64,7 +64,7 @@ All of these are problem-specific adaptations of established techniques: ε-cons
 
 ## 4. Independent solver and coverage certification
 
-OR-Tools CP-SAT 9.15 shares no code with the HiGHS models. Only OPTIMAL, or INFEASIBLE for a feasibility verdict, counts as certified.
+OR-Tools CP-SAT 9.15 is used. The CP-SAT models (`math13/cpsat_model.py`) are written independently of the HiGHS MILP models (`solver_prototype/milp_prototype.py`): no model-building or solver code is shared. Both stacks do share their **inputs and checking utilities**: the same precomputed integer instance tables (F1 ranks, F2 and F3 coefficients, conflict pairs), parsed by `verification/enumeration_oracle.py` (`parse_instance`/`load_instance`), and that module's `evaluate` (and, for CP-SAT, `dominates`). CP-SAT acceptance additionally requires agreement with a second evaluator, `independent_evaluate`, that recomputes feasibility and (F1, F2, F3) from the raw instance JSON. Certification is therefore independent with respect to the optimization model and solver, not with respect to the encoded tables, whose errors would affect both stacks. Only OPTIMAL, or INFEASIBLE for a feasibility verdict, counts as certified.
 
 | Check | Result | Scope |
 | --- | --- | --- |

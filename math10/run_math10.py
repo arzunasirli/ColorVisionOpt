@@ -261,4 +261,6 @@ def compare_only():
 
 if __name__ == "__main__":
     import sys
+    from math7.pin_guard import require_scratch
+    require_scratch("math10.run_math10")   # resumes from and rewrites math10/state and math10/results
     compare_only() if sys.argv[1:] == ["compare"] else run()

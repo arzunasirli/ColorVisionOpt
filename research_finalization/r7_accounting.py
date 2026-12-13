@@ -39,7 +39,9 @@ def pts(p):
 def state_info(p):
     d = J(p)
     return {"points": len(d["points"]), "distinct": len({tuple(v) for v, _ in d["points"]}),
-            "pending": len(d.get("pending", [])), "unresolved": len(d.get("unresolved", []))}
+            "pending": len(d.get("pending", [])),
+            # unresolved boxes are `done` records with status UNRESOLVED (states have no "unresolved" key; fixed at final review)
+            "unresolved": sum(1 for _, rec in d.get("done", []) if rec.get("status") == "UNRESOLVED")}
 
 
 # --------------------------------------------------------------------------- verification records
@@ -267,7 +269,9 @@ def table(fronts, covers, comp):
     for f in fronts:
         rows.append({"row_type": "exact_front", "instance": f["instance"], "K": f["K"], "set": "exact encoded Pareto set", "size": f["points"],
                      "pending_boxes": f["pending"], "unresolved_boxes": f["unresolved"],
-                     "completeness_or_coverage_status": ("COMPLETE, independently certified (encoded)" if f["independently_complete"] else
+                     "completeness_or_coverage_status": ("COMPLETE, independently certified (encoded)" + (
+                                                          f"; MILP checkpoint keeps {f['unresolved']} historical UNRESOLVED boxes, completeness rests on the CP-SAT global query"
+                                                          if f["unresolved"] else "") if f["independently_complete"] else
                                                           "PARTIAL, certified lower bound (verified counterexample)"),
                      "raw_certificate_kind": "n/a (encoded)", "individually_verified": f"{f['verified_vectors']}/{f['points']}",
                      "compression_exact_over_reps": "", "state_path": f["state"], "state_sha256": f["state_sha256"]})

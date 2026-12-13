@@ -192,6 +192,9 @@ def compare(out=None):
 
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "validate"
+    if cmd in ("validate", "enumerate"):   # both rewrite accepted results/checkpoints in math7/ in place
+        from math7.pin_guard import require_scratch
+        require_scratch(f"math7.run_part_a {cmd}")
     if cmd == "validate":
         validate()
     elif cmd == "enumerate":

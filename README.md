@@ -1,4 +1,121 @@
 # ColorVisionOpt
+<!-- FINAL_PROJECT_OVERVIEW -->
+
+**Certified Tri-Objective Pareto Sets for Semantic Interface Palette
+Recoloring under Simulated Color-Vision Deficiency and Modeled OLED Power**
+
+Optimization Theory and Applications — Term Project
+
+**Author:** Arzu Nasirli  
+**University:** Akdeniz University  
+**Department:** Computer Engineering
+
+![Graphical abstract](paper/manuscript/graphical_abstract.png)
+
+## Project Overview
+
+ColorVisionOpt formulates semantic interface palette recoloring as a
+discrete multi-objective optimization problem with three competing objectives:
+
+- Maximize worst-case color separation across simulated vision scenarios.
+- Minimize deviation from the original interface palette.
+- Minimize modeled OLED content power.
+
+The model incorporates annotated contrast requirements and critical-pair
+separation constraints.
+
+## Research Methodology
+
+- Semantic role graphs and discrete color candidates.
+- Order-preserving integer objective encoding.
+- Threshold-based MILP optimization.
+- Lexicographic Pareto box enumeration.
+- Certified additive epsilon-covers.
+- Indexed inheritance lookup.
+- Independent CP-SAT certification.
+- Baseline and robustness comparisons.
+
+## Main Results
+
+| Metric | Result |
+|---|---:|
+| Dashboard themes | 3 |
+| Optimization instances | 6 |
+| Semantic roles | 11 |
+| Vision scenarios | 4 |
+| Complete encoded Pareto fronts | 4 |
+| Certified partial fronts | 2 |
+| Certified vectors in adopted fronts | 15,862 |
+| Certified epsilon-covers | 18 |
+| Largest complete front | 3,990 |
+| Coarse representatives for that front | 5 |
+| Encoded count compression ratio | 798x |
+| Replayed inheritance decisions | 151,764 |
+| Replay mismatches | 0 |
+| Matched workload speedup | 2.2-6.3x |
+
+### Pareto Front Results
+
+| Theme | K | Stored front size | Status |
+|---|---:|---:|---|
+| Flatly | 8 | 1,680 | Complete |
+| Darkly | 8 | 666 | Complete |
+| Lux | 8 | 1,050 | Complete |
+| Flatly | 16 | 5,303 | Certified partial |
+| Darkly | 16 | 3,990 | Complete |
+| Lux | 16 | 3,173 | Certified partial |
+
+## Research Deliverables
+
+- [Final IEEE Paper](paper/manuscript/ColorVisionOpt_Final_Paper.pdf)
+- [Graphical Abstract (PDF)](paper/manuscript/graphical_abstract.pdf)
+- [Overleaf Source Package](paper/manuscript/ColorVisionOpt_IEEE_Overleaf.zip)
+- [Research Facts](paper/FINAL_RESEARCH_FACTS.md)
+- [Claim Ledger](paper/evidence/CLAIM_LEDGER.csv)
+- [Reproduction Matrix](paper/evidence/REPRODUCTION_MATRIX.md)
+- [Supplementary R13 Analysis](research_finalization/R13_REPORT.md)
+
+## Reproducibility
+
+The reference environment uses Python 3.13.11 on macOS 15.1.1
+with an Apple M1 processor and 8 GB RAM.
+
+The repository provides pinned environments, experiment scripts,
+stored checkpoints, independent certification records and regression tests.
+
+See the [Reproduction Matrix](paper/evidence/REPRODUCTION_MATRIX.md)
+for commands, expected results and reproduction limitations.
+
+Environment setup:
+
+    bash research_finalization/setup_scratch_clone.sh
+
+Full enumeration of the larger instances can be computationally expensive.
+Some results were obtained through certified checkpoint continuations
+rather than complete fresh reruns.
+
+## Scientific Limitations
+
+- Color-vision deficiencies are simulated, not evaluated in a user study.
+- OLED power is modeled, not physically measured on optimized palettes.
+- Contrast checks cover annotated contexts, not full WCAG conformance.
+- Two Pareto fronts remain partial.
+- Exactness applies to encoded objectives and the stated finite model.
+- Independent solver certification relies on shared input tables.
+
+## Supplementary Analysis
+
+R13 reports additional runtime accounting, exact-front-based HV/IGD+
+normalization and stronger partial-front lower bounds derived from
+stored research artifacts. These analyses are reported separately from
+the historical metric scheme used in the manuscript.
+
+## Historical Development and Reproduction Instructions
+
+<details>
+<summary>Expand earlier research phases</summary>
+
+# ColorVisionOpt
 
 Robust Graph-Based Multi-Objective Color Assignment Optimization for Color Vision Deficiency and OLED Energy Efficiency
 
@@ -138,3 +255,6 @@ Machine-readable outputs are in `results/generated/phase2b/`. Vector PDFs and 30
 | `figures/` | Paper figures and graphical abstract |
 | `paper/` | IEEE manuscript sources |
 | `references/` | Verified bibliography and model provenance |
+
+
+</details>

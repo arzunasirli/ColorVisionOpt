@@ -4,7 +4,7 @@
     ... build_paper_figures.py --graphical-abstract    # rebuild only the graphical abstract (F1-F3 untouched)
 
 F2: exact encoded Pareto fronts of darkly-8 (666) and darkly-16 (3,990) projected on worst-case separation
-    against modeled power (colour = fidelity), with the coarse / medium / fine additive epsilon-cover
+    against modeled power (color = fidelity), with the coarse / medium / fine additive epsilon-cover
     representatives overlaid.
 F3: certified vectors and pending boxes at the end of each bounded K = 16 continuation run (R6B, R6C, R6F, then
     R6G CP-SAT recovery for darkly-16 and R6H for flatly-16 / lux-16). darkly-16 has 0 pending boxes after R6F
@@ -107,7 +107,7 @@ def progress():
 F1_STAGES = [  # (title, body); every count is an adopted fact (FINAL_RESEARCH_FACTS.md sections 3-5)
     ("1  Rendered interface", "Bootswatch 5.3.8 dashboards\n(Flatly, Darkly, Lux), Chromium\n960 x 540 = 518,400 pixels\npixel-to-role attribution"),
     ("2  Semantic role graph", "11 roles, 11 separation edges\n6 critical pairs (5 \u0394E00 floor)\n8 annotated contrast contexts\nnormal + protan, deutan, tritan"),
-    ("3  Candidates and integer tables", "K = 8 or 16 colours per role\nmax F1: worst-case separation rank\nmin F2: deviation (1e-6 \u0394E00)\nmin F3: modeled OLED power"),
+    ("3  Candidates and integer tables", "K = 8 or 16 colors per role\nmax F1: worst-case separation rank\nmin F2: deviation (1e-6 \u0394E00)\nmin F3: modeled OLED power"),
     ("4  Box enumeration", "per box: lexmax F1, then min F2, min F3\nbox solver: threshold MILP (HiGHS)\nor CP-SAT (alternative box solver)\nindexed inheritance; fronts or \u03b5-covers"),
     ("5  CP-SAT certification", "independent model: attainability,\nnondominance, global completeness,\n\u03b5-coverage (encoded, raw)\nshared inputs: integer tables"),
     ("6  Outputs and audit", "4 complete + 2 partial fronts\n15,862 certified vectors\n18 certified \u03b5-covers\nre-rendered palette audit"),
@@ -289,7 +289,7 @@ def plot_graphical_abstract(plt):
             fig.add_artist(FancyArrowPatch(((xs - 0.12) / W, 3.0 / H), ((xs + 0.14) / W, 3.0 / H),
                                            transform=fig.transFigure, mutation_scale=14, fc=GA_TEAL, ec="none",
                                            arrowstyle="simple,head_width=0.9,head_length=0.7,tail_width=0.35"))
-        stage_head(0.10, "1", "Problem", "Separable status colours, lower modeled OLED power")
+        stage_head(0.10, "1", "Problem", "Separable status colors, lower modeled OLED power")
         stage_head(5.60, "2", "Method", "Certified tri-objective optimization")
         stage_head(8.86, "3", "Results", "Exact fronts, certified compression")
 
@@ -332,7 +332,7 @@ def plot_graphical_abstract(plt):
             c.annotate("", xy=(5, 66), xytext=(5, 114), annotation_clip=False,
                        arrowprops={"arrowstyle": "<->", "color": GA_ORANGE, "lw": 1.0, "shrinkA": 0, "shrinkB": 0})
             good = name == "balanced"
-            txt(x + colw, y_deu - 0.06, f"danger ↔ warning, deutan sim.: {d['deutan'][name][pair]:.2f} ΔE$_{{00}}$",
+            txt(x + colw, y_deu - 0.06, f"danger ↔ warning pair only, deutan sim.: {d['deutan'][name][pair]:.2f} ΔE$_{{00}}$",
                 ha="right", va="top", fontsize=7.0, color=GA_TEAL if good else GA_ORANGE, weight="bold")
         # stored palettes, role by role
         roles = [n["role"] for n in d["graph"]["nodes"]]
@@ -353,7 +353,7 @@ def plot_graphical_abstract(plt):
         # verified render metrics (typographic, no cards)
         metrics = [
             (0.36, f"{orig['separation_delta_e2000']:.2f} → {bal['separation_delta_e2000']:.2f}", GA_NAVY,
-             "worst-case separation, ΔE$_{00}$\n(normal + 3 simulated CVD types)"),
+             "worst-case separation over all 11 edges\n× (normal + 3 simulated CVD types), ΔE$_{00}$"),
             (2.42, f"−{abs(bal['modeled_percent_change']):.0f}%", GA_TEAL, "modeled OLED\ncontent power"),
             (3.62, f"{bal['wcag_failures'] + bal['critical_failures']}", GA_TEAL,
              f"annotated contrast / critical-pair\nfailures (original: {orig['wcag_failures']} / {orig['critical_failures']})"),
@@ -363,7 +363,7 @@ def plot_graphical_abstract(plt):
             txt(x, 0.66, small, fontsize=6.8, color=GA_MUTED, va="top", linespacing=1.15)
 
         # ---------------- stage 2: actual role graph, objectives, enumeration + certification
-        txt(5.60, 4.26, f"Semantic role graph of the Darkly dashboard ({len(d['graph']['nodes'])} roles, original colours)",
+        txt(5.60, 4.26, f"Semantic role graph of the Darkly dashboard ({len(d['graph']['nodes'])} roles, original colors)",
             fontsize=6.8, color=GA_MUTED, va="center")
         g = ax_in(5.62, 2.70, 2.86, 1.44)
         g.set_xlim(-0.04, 1.02), g.set_ylim(-0.12, 1.06), g.set_axis_off()
@@ -403,7 +403,7 @@ def plot_graphical_abstract(plt):
             txt(5.82, y, f"{sense} {F}", fontsize=8.6, weight="bold", color=GA_NAVY, va="center")
             txt(6.38, y + 0.035, name, fontsize=7.5, weight="bold", color=GA_INK, va="bottom")
             txt(6.38, y + 0.01, note, fontsize=6.0, color=GA_MUTED, va="top")
-        txt(5.64, 1.30, "s.t. annotated contrast, 5 ΔE$_{00}$ critical floor, one colour per role (K = 8 or 16)",
+        txt(5.64, 1.30, "s.t. annotated contrast, 5 ΔE$_{00}$ critical floor, one color per role (K = 8 or 16)",
             fontsize=6.0, color=GA_MUTED, va="center")
         # enumeration -> certification
         boxes = [(5.62, "Box enumeration",
@@ -422,7 +422,7 @@ def plot_graphical_abstract(plt):
 
         # ---------------- stage 3: the stored exact darkly-16 front and the headline results
         front, reps, levels = d["front"], d["reps"], d["levels"]
-        txt(8.86, 4.26, f"darkly-16 exact front, all {len(front):,} vectors (colour = $F_2$)",
+        txt(8.86, 4.26, f"darkly-16 exact front, all {len(front):,} vectors (color = $F_2$)",
             fontsize=6.8, color=GA_MUTED, va="center")
         p = ax_in(9.28, 2.46, 2.30, 1.66)
         p.set_facecolor(GA_PAPER)
@@ -442,7 +442,7 @@ def plot_graphical_abstract(plt):
         p.xaxis.set_major_locator(FixedLocator([0.05, 0.1, 0.2, 0.5, 1.0]))
         p.xaxis.set_minor_locator(NullLocator())
         p.set_xticklabels(["0.05", "0.1", "0.2", "0.5", "1"])
-        p.annotate("balanced palette\nrendered in stage 1", xy=(bx, by), xytext=(0.44, 0.95), textcoords="axes fraction",
+        p.annotate("balanced palette\nrendered in panel 1", xy=(bx, by), xytext=(0.44, 0.95), textcoords="axes fraction",
                    fontsize=6.2, color=GA_TEAL, weight="bold", va="center",
                    arrowprops={"arrowstyle": "-", "color": GA_TEAL, "lw": 0.7, "shrinkB": 4})
         p.annotate(f"{len(cr)} coarse ε-cover\nrepresentatives", xy=(cr[-1, 2] * POWER_UNIT * 1e3, levels[cr[-1, 0]]),
@@ -509,14 +509,16 @@ def plot():
             ax.scatter(r[:, 2] * POWER_UNIT * 1e3, levels[r[:, 0]], marker=m, s=size, facecolors="none",
                        edgecolors=col, linewidths=1.0,
                        label=f"{name}: {len(r)} ({len(front) / len(r):.1f}×)")
-        ax.set_title(f"{cid}: complete encoded front, {len(front):,} vectors", fontsize=8)
-        ax.set_xlabel("modeled power (µW/pixel, PowerTutor model)")
-        ax.set_ylabel("worst-case separation (ΔE00)")
-        ax.legend(title="ε-cover reps (compression)", fontsize=6.5, title_fontsize=6.5, frameon=True,
+        ax.set_title(f"{cid}: complete encoded front, {len(front):,} vectors", fontsize=9)
+        ax.set_xlabel("modeled power (µW/pixel, PowerTutor model)", fontsize=8.5)
+        ax.set_ylabel("worst-case separation (ΔE$_{00}$)", fontsize=8.5)
+        ax.tick_params(labelsize=8)
+        ax.legend(title="ε-cover reps (compression)", fontsize=7.5, title_fontsize=7.5, frameon=True,
                   framealpha=0.9, edgecolor="none", loc="center right")
-    fig.colorbar(sc, ax=list(axes), label="fidelity deviation (weighted ΔE00), shared scale", shrink=0.9)
-    fig.suptitle("2-D projection of the three-objective fronts onto separation and modeled power; deviation by colour (one shared scale).\n"
-                 "Points that look dominated in this projection are nondominated in three dimensions.", fontsize=6.5, color="#333333")
+    # The projection note is in the LaTeX caption; no in-figure title text below 7.5 pt.
+    cb = fig.colorbar(sc, ax=list(axes), shrink=0.9)
+    cb.set_label("fidelity deviation (weighted ΔE$_{00}$)", fontsize=8)
+    cb.ax.tick_params(labelsize=8)
     for ext in ("pdf", "png"):
         fig.savefig(OUT / f"f2_exact_front_and_covers.{ext}", dpi=300)
     plt.close(fig)

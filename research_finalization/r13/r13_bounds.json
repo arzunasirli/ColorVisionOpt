@@ -1,0 +1,509 @@
+{
+ "lower_bounds": {
+  "darkly-8": {
+   "adopted": 666,
+   "extra_verified_records": 0,
+   "extra_first_phase": {},
+   "extra_only_math13_stored_set_convention": 0,
+   "ledger_union": 666,
+   "math13_grid_vectors_not_in_ledger_union": [],
+   "union_including_math13_grid": 666,
+   "union_members_dominated_by_another_member": 0
+  },
+  "flatly-8": {
+   "adopted": 1680,
+   "extra_verified_records": 0,
+   "extra_first_phase": {},
+   "extra_only_math13_stored_set_convention": 0,
+   "ledger_union": 1680,
+   "math13_grid_vectors_not_in_ledger_union": [],
+   "union_including_math13_grid": 1680,
+   "union_members_dominated_by_another_member": 0
+  },
+  "lux-8": {
+   "adopted": 1050,
+   "extra_verified_records": 0,
+   "extra_first_phase": {},
+   "extra_only_math13_stored_set_convention": 0,
+   "ledger_union": 1050,
+   "math13_grid_vectors_not_in_ledger_union": [],
+   "union_including_math13_grid": 1050,
+   "union_members_dominated_by_another_member": 0
+  },
+  "darkly-16": {
+   "adopted": 3990,
+   "extra_verified_records": 0,
+   "extra_first_phase": {},
+   "extra_only_math13_stored_set_convention": 0,
+   "ledger_union": 3990,
+   "math13_grid_vectors_not_in_ledger_union": [],
+   "union_including_math13_grid": 3990,
+   "union_members_dominated_by_another_member": 0
+  },
+  "flatly-16": {
+   "adopted": 5303,
+   "extra_verified_records": 485,
+   "extra_first_phase": {
+    "Math13 (historical)": 36,
+    "R1": 106,
+    "R5": 84,
+    "R6A": 259
+   },
+   "extra_only_math13_stored_set_convention": 5,
+   "ledger_union": 5788,
+   "math13_grid_vectors_not_in_ledger_union": [
+    [
+     549,
+     12544878,
+     44724
+    ],
+    [
+     890,
+     12601220,
+     70113
+    ]
+   ],
+   "union_including_math13_grid": 5790,
+   "union_members_dominated_by_another_member": 0
+  },
+  "lux-16": {
+   "adopted": 3173,
+   "extra_verified_records": 387,
+   "extra_first_phase": {
+    "Math13 (historical)": 26,
+    "R1": 90,
+    "R5": 96,
+    "R6A": 175
+   },
+   "extra_only_math13_stored_set_convention": 4,
+   "ledger_union": 3560,
+   "math13_grid_vectors_not_in_ledger_union": [
+    [
+     160,
+     1390185,
+     94149
+    ]
+   ],
+   "union_including_math13_grid": 3561,
+   "union_members_dominated_by_another_member": 0
+  }
+ },
+ "grid": {
+  "darkly-8": {
+   "feasible_cells": 20,
+   "highs_certified_cells": 20,
+   "distinct_cell_vectors": 4,
+   "sample_points": 5,
+   "sample_on_adopted_front": 5,
+   "sample_in_ledger_union": 5,
+   "sample_math13_proven_nondominated": 5,
+   "math13_cells_agree": "25/25",
+   "selected_palettes": {
+    "balanced": {
+     "vector": [
+      255,
+      6898013,
+      2789
+     ],
+     "on_adopted_front": true,
+     "in_ledger_union": true,
+     "math13_proven_nondominated": true
+    },
+    "maximum_separation": {
+     "vector": [
+      257,
+      15541022,
+      14937
+     ],
+     "on_adopted_front": true,
+     "in_ledger_union": true,
+     "math13_proven_nondominated": true
+    },
+    "minimum_deviation": {
+     "vector": [
+      21,
+      521546,
+      5959
+     ],
+     "on_adopted_front": true,
+     "in_ledger_union": true,
+     "math13_proven_nondominated": true
+    },
+    "minimum_power": {
+     "vector": [
+      24,
+      26463157,
+      2148
+     ],
+     "on_adopted_front": true,
+     "in_ledger_union": true,
+     "math13_proven_nondominated": true
+    }
+   }
+  },
+  "flatly-8": {
+   "feasible_cells": 17,
+   "highs_certified_cells": 17,
+   "distinct_cell_vectors": 6,
+   "sample_points": 7,
+   "sample_on_adopted_front": 7,
+   "sample_in_ledger_union": 7,
+   "sample_math13_proven_nondominated": 7,
+   "math13_cells_agree": "25/25",
+   "selected_palettes": {
+    "balanced": {
+     "vector": [
+      227,
+      21608818,
+      6138
+     ],
+     "on_adopted_front": true,
+     "in_ledger_union": true,
+     "math13_proven_nondominated": true
+    },
+    "maximum_separation": {
+     "vector": [
+      243,
+      24886284,
+      25500
+     ],
+     "on_adopted_front": true,
+     "in_ledger_union": true,
+     "math13_proven_nondominated": true
+    },
+    "minimum_deviation": {
+     "vector": [
+      27,
+      3095214,
+      94280
+     ],
+     "on_adopted_front": true,
+     "in_ledger_union": true,
+     "math13_proven_nondominated": true
+    },
+    "minimum_power": {
+     "vector": [
+      28,
+      43421838,
+      2576
+     ],
+     "on_adopted_front": true,
+     "in_ledger_union": true,
+     "math13_proven_nondominated": true
+    }
+   }
+  },
+  "lux-8": {
+   "feasible_cells": 16,
+   "highs_certified_cells": 16,
+   "distinct_cell_vectors": 6,
+   "sample_points": 7,
+   "sample_on_adopted_front": 7,
+   "sample_in_ledger_union": 7,
+   "sample_math13_proven_nondominated": 7,
+   "math13_cells_agree": "25/25",
+   "selected_palettes": {
+    "balanced": {
+     "vector": [
+      227,
+      19398194,
+      13085
+     ],
+     "on_adopted_front": true,
+     "in_ledger_union": true,
+     "math13_proven_nondominated": true
+    },
+    "maximum_separation": {
+     "vector": [
+      249,
+      23799705,
+      25525
+     ],
+     "on_adopted_front": true,
+     "in_ledger_union": true,
+     "math13_proven_nondominated": true
+    },
+    "minimum_deviation": {
+     "vector": [
+      41,
+      1390185,
+      94149
+     ],
+     "on_adopted_front": true,
+     "in_ledger_union": true,
+     "math13_proven_nondominated": true
+    },
+    "minimum_power": {
+     "vector": [
+      31,
+      39956130,
+      2762
+     ],
+     "on_adopted_front": true,
+     "in_ledger_union": true,
+     "math13_proven_nondominated": true
+    }
+   }
+  },
+  "darkly-16": {
+   "feasible_cells": 21,
+   "highs_certified_cells": 20,
+   "distinct_cell_vectors": 4,
+   "sample_points": 4,
+   "sample_on_adopted_front": 4,
+   "sample_in_ledger_union": 4,
+   "sample_math13_proven_nondominated": 4,
+   "math13_cells_agree": "24/25",
+   "selected_palettes": {
+    "balanced": {
+     "vector": [
+      1073,
+      5416095,
+      4009
+     ],
+     "on_adopted_front": true,
+     "in_ledger_union": true,
+     "math13_proven_nondominated": true
+    },
+    "maximum_separation": {
+     "vector": [
+      1105,
+      28145790,
+      26565
+     ],
+     "on_adopted_front": true,
+     "in_ledger_union": true,
+     "math13_proven_nondominated": true
+    },
+    "minimum_deviation": {
+     "vector": [
+      121,
+      521546,
+      5959
+     ],
+     "on_adopted_front": true,
+     "in_ledger_union": true,
+     "math13_proven_nondominated": true
+    },
+    "minimum_power": {
+     "vector": [
+      140,
+      26638802,
+      2077
+     ],
+     "on_adopted_front": true,
+     "in_ledger_union": true,
+     "math13_proven_nondominated": true
+    }
+   }
+  },
+  "flatly-16": {
+   "feasible_cells": 17,
+   "highs_certified_cells": 17,
+   "distinct_cell_vectors": 8,
+   "sample_points": 9,
+   "sample_on_adopted_front": 5,
+   "sample_in_ledger_union": 7,
+   "sample_math13_proven_nondominated": 9,
+   "math13_cells_agree": "25/25",
+   "selected_palettes": {
+    "balanced": {
+     "vector": [
+      988,
+      21453390,
+      7735
+     ],
+     "on_adopted_front": true,
+     "in_ledger_union": true,
+     "math13_proven_nondominated": true
+    },
+    "maximum_separation": {
+     "vector": [
+      1090,
+      25648997,
+      25504
+     ],
+     "on_adopted_front": true,
+     "in_ledger_union": true,
+     "math13_proven_nondominated": true
+    },
+    "minimum_deviation": {
+     "vector": [
+      130,
+      2185849,
+      94296
+     ],
+     "on_adopted_front": false,
+     "in_ledger_union": true,
+     "math13_proven_nondominated": true
+    },
+    "minimum_power": {
+     "vector": [
+      136,
+      44372764,
+      2503
+     ],
+     "on_adopted_front": true,
+     "in_ledger_union": true,
+     "math13_proven_nondominated": true
+    }
+   }
+  },
+  "lux-16": {
+   "feasible_cells": 17,
+   "highs_certified_cells": 15,
+   "distinct_cell_vectors": 7,
+   "sample_points": 8,
+   "sample_on_adopted_front": 6,
+   "sample_in_ledger_union": 7,
+   "sample_math13_proven_nondominated": 8,
+   "math13_cells_agree": "23/25",
+   "selected_palettes": {
+    "balanced": {
+     "vector": [
+      1053,
+      21468242,
+      4792
+     ],
+     "on_adopted_front": true,
+     "in_ledger_union": true,
+     "math13_proven_nondominated": true
+    },
+    "maximum_separation": {
+     "vector": [
+      1112,
+      19279581,
+      64149
+     ],
+     "on_adopted_front": true,
+     "in_ledger_union": true,
+     "math13_proven_nondominated": true
+    },
+    "minimum_deviation": {
+     "vector": [
+      160,
+      1390185,
+      94149
+     ],
+     "on_adopted_front": false,
+     "in_ledger_union": false,
+     "math13_proven_nondominated": true
+    },
+    "minimum_power": {
+     "vector": [
+      15,
+      43555907,
+      2257
+     ],
+     "on_adopted_front": true,
+     "in_ledger_union": true,
+     "math13_proven_nondominated": true
+    }
+   }
+  }
+ },
+ "math13_stored_sets": {
+  "flatly-8 | math7 partial certified set": [
+   1175,
+   1175,
+   0,
+   0
+  ],
+  "lux-8 | math7 partial certified set": [
+   714,
+   714,
+   0,
+   0
+  ],
+  "darkly-16 | math10 darkly-16-coarse": [
+   5,
+   5,
+   0,
+   0
+  ],
+  "darkly-16 | math10 darkly-16-medium": [
+   7,
+   7,
+   0,
+   0
+  ],
+  "darkly-8 | math10 darkly-8-coarse": [
+   5,
+   5,
+   0,
+   0
+  ],
+  "darkly-8 | math10 darkly-8-fine": [
+   25,
+   25,
+   0,
+   0
+  ],
+  "darkly-8 | math10 darkly-8-medium": [
+   7,
+   7,
+   0,
+   0
+  ],
+  "flatly-16 | math10 flatly-16-coarse": [
+   64,
+   64,
+   0,
+   0
+  ],
+  "flatly-16 | math10 flatly-16-medium": [
+   66,
+   66,
+   0,
+   0
+  ],
+  "flatly-8 | math10 flatly-8-coarse": [
+   42,
+   42,
+   0,
+   0
+  ],
+  "flatly-8 | math10 flatly-8-fine": [
+   137,
+   137,
+   0,
+   0
+  ],
+  "flatly-8 | math10 flatly-8-medium": [
+   72,
+   72,
+   0,
+   0
+  ],
+  "lux-16 | math10 lux-16-coarse": [
+   41,
+   41,
+   0,
+   0
+  ],
+  "lux-16 | math10 lux-16-medium": [
+   45,
+   45,
+   0,
+   0
+  ],
+  "lux-8 | math10 lux-8-coarse": [
+   33,
+   33,
+   0,
+   0
+  ],
+  "lux-8 | math10 lux-8-fine": [
+   124,
+   124,
+   0,
+   0
+  ],
+  "lux-8 | math10 lux-8-medium": [
+   61,
+   61,
+   0,
+   0
+  ]
+ }
+}

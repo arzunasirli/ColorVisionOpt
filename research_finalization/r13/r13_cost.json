@@ -1,0 +1,248 @@
+{
+ "darkly-8": {
+  "final_state": "math7/state/darkly-8.followup.json",
+  "vectors": 666,
+  "processed_boxes": 7784,
+  "box_solves": 1074,
+  "milp_calls": 11239,
+  "inherited": 6711,
+  "solver_time_s_cumulative": 50.8,
+  "wall": {
+   "math7_enumeration": "not recorded per instance (Math 7 run pooled ~1,170 s wall for flatly-8 + darkly-8 + part of lux-8; MATH7_REPORT)",
+   "fresh_rerun_upper_bound_s": {
+    "value": 529.3,
+    "derivation": "R2B row6f: fresh flatly-8 (2000-solve cap) + darkly-8 + follow-up = 767.13 s wall; minus flatly-8 solver time 237.82 s (a lower bound on its wall time)"
+   },
+   "followup_s": 1.4079217499966035,
+   "global_query_s": 1.12,
+   "global_certificate_incl_control_s": 1.89,
+   "attainment_666_s": 9.21,
+   "nondominance_666_s": 6.29
+  }
+ },
+ "flatly-8": {
+  "final_state": "research_finalization/r4/state/flatly-8.r4.json",
+  "vectors": 1680,
+  "processed_boxes": 28908,
+  "box_solves": 2955,
+  "milp_calls": 32857,
+  "inherited": 25960,
+  "solver_time_s_cumulative": 409.0,
+  "wall": {
+   "math7_enumeration": "not recorded per instance; capped at 900 s per instance (2,000 solves or 900 s)",
+   "math7_solver_time_s": 250.8,
+   "r2b_continuation_s": 90.1,
+   "r4_recovery_s": 187.9,
+   "measured_wall_excluding_math7_s": 278.0,
+   "upper_bound_total_s": 1178.0,
+   "r4_certification_pooled_both_s": 29.5,
+   "global_query_s": 3.36,
+   "negative_control_s": 2.7
+  },
+  "unresolved_milp_boxes": 2
+ },
+ "lux-8": {
+  "final_state": "research_finalization/r4/state/lux-8.r4.json",
+  "vectors": 1050,
+  "processed_boxes": 14065,
+  "box_solves": 1838,
+  "milp_calls": 20952,
+  "inherited": 12241,
+  "solver_time_s_cumulative": 479.1,
+  "wall": {
+   "math7_enumeration": "not recorded per instance; capped at 900 s per instance (2,000 solves or 900 s)",
+   "math7_solver_time_s": 325.4,
+   "r2b_continuation_s": 90.7,
+   "r4_recovery_s": 110.0,
+   "measured_wall_excluding_math7_s": 200.7,
+   "upper_bound_total_s": 1100.7,
+   "r4_certification_pooled_both_s": 29.5,
+   "global_query_s": 1.99,
+   "negative_control_s": 1.91
+  },
+  "unresolved_milp_boxes": 6
+ },
+ "darkly-16": {
+  "final_state": "research_finalization/r6g/state/darkly-16.r6g.json",
+  "vectors": 3990,
+  "pending": 0,
+  "processed_boxes": 160306,
+  "box_solves": 5842,
+  "solver_calls_mixed_backends": 73626,
+  "solver_time_s_cumulative": 961.5,
+  "campaigns": [
+   {
+    "campaign": "R6B",
+    "campaign_budget_s": 900.0,
+    "campaign_wall_s": 887.7,
+    "slots": 1,
+    "instance_wall_s": 293.0,
+    "box_solves": 900,
+    "solver_calls": 11839,
+    "solver_time_s": null,
+    "backend": "HiGHS MILP"
+   },
+   {
+    "campaign": "R6C",
+    "campaign_budget_s": 1800.0,
+    "campaign_wall_s": 1785.9,
+    "slots": 5,
+    "instance_wall_s": 663.5,
+    "box_solves": 940,
+    "solver_calls": 11822,
+    "solver_time_s": null,
+    "backend": "HiGHS MILP"
+   },
+   {
+    "campaign": "R6F",
+    "campaign_budget_s": 1800.0,
+    "campaign_wall_s": 1793.2,
+    "slots": 4,
+    "instance_wall_s": 634.8,
+    "box_solves": 3994,
+    "solver_calls": 49941,
+    "solver_time_s": 623.8,
+    "backend": "HiGHS MILP"
+   }
+  ],
+  "enumeration_wall_s_sum_of_slots": 1591.3,
+  "recovery_wall_s": 158.2,
+  "global_query_s_reported": 46.9,
+  "closure_wall_s_pooled_with_flatly16": 103.5,
+  "total_measured_enumeration_plus_recovery_s": 1749.5
+ },
+ "flatly-16": {
+  "final_state": "research_finalization/r6h/state/flatly-16.r6h.json",
+  "vectors": 5303,
+  "pending": 697,
+  "processed_boxes": 208920,
+  "box_solves": 8476,
+  "solver_calls_mixed_backends": 76908,
+  "solver_time_s_cumulative": 2100.0,
+  "campaigns": [
+   {
+    "campaign": "R6B",
+    "campaign_budget_s": 900.0,
+    "campaign_wall_s": 887.7,
+    "slots": 1,
+    "instance_wall_s": 292.0,
+    "box_solves": 1140,
+    "solver_calls": 15001,
+    "solver_time_s": null,
+    "backend": "HiGHS MILP"
+   },
+   {
+    "campaign": "R6C",
+    "campaign_budget_s": 1800.0,
+    "campaign_wall_s": 1785.9,
+    "slots": 4,
+    "instance_wall_s": 561.4,
+    "box_solves": 980,
+    "solver_calls": 12948,
+    "solver_time_s": null,
+    "backend": "HiGHS MILP"
+   },
+   {
+    "campaign": "R6F",
+    "campaign_budget_s": 1800.0,
+    "campaign_wall_s": 1793.2,
+    "slots": 5,
+    "instance_wall_s": 707.8,
+    "box_solves": 3009,
+    "solver_calls": 39042,
+    "solver_time_s": 696.6,
+    "backend": "HiGHS MILP"
+   },
+   {
+    "campaign": "R6H",
+    "campaign_budget_s": 1749.0,
+    "campaign_wall_s": 1746.4,
+    "slots": 6,
+    "instance_wall_s": 1047.6,
+    "box_solves": 3347,
+    "solver_calls": 9917,
+    "solver_time_s": 1021.0,
+    "backend": "CP-SAT"
+   }
+  ],
+  "enumeration_wall_s_sum_of_slots": 2608.8
+ },
+ "lux-16": {
+  "final_state": "research_finalization/r6h/state/lux-16.r6h.json",
+  "vectors": 3173,
+  "pending": 657,
+  "processed_boxes": 85370,
+  "box_solves": 5097,
+  "solver_calls_mixed_backends": 49808,
+  "solver_time_s_cumulative": 1687.2,
+  "campaigns": [
+   {
+    "campaign": "R6B",
+    "campaign_budget_s": 900.0,
+    "campaign_wall_s": 887.7,
+    "slots": 1,
+    "instance_wall_s": 302.5,
+    "box_solves": 1160,
+    "solver_calls": 15096,
+    "solver_time_s": null,
+    "backend": "HiGHS MILP"
+   },
+   {
+    "campaign": "R6C",
+    "campaign_budget_s": 1800.0,
+    "campaign_wall_s": 1785.9,
+    "slots": 4,
+    "instance_wall_s": 560.4,
+    "box_solves": 1480,
+    "solver_calls": 19207,
+    "solver_time_s": null,
+    "backend": "HiGHS MILP"
+   },
+   {
+    "campaign": "R6F",
+    "campaign_budget_s": 1800.0,
+    "campaign_wall_s": 1793.2,
+    "slots": 4,
+    "instance_wall_s": 449.3,
+    "box_solves": 790,
+    "solver_calls": 10568,
+    "solver_time_s": 446.3,
+    "backend": "HiGHS MILP"
+   },
+   {
+    "campaign": "R6H",
+    "campaign_budget_s": 1749.0,
+    "campaign_wall_s": 1746.4,
+    "slots": 6,
+    "instance_wall_s": 697.4,
+    "box_solves": 1667,
+    "solver_calls": 4937,
+    "solver_time_s": 689.4,
+    "backend": "CP-SAT"
+   }
+  ],
+  "enumeration_wall_s_sum_of_slots": 2009.5
+ },
+ "per_vector_certification_records_time_s": {
+  "flatly-8": {
+   "records": 505,
+   "attain_plus_nondom_s": 17.3
+  },
+  "lux-8": {
+   "records": 336,
+   "attain_plus_nondom_s": 11.2
+  },
+  "darkly-16": {
+   "records": 3950,
+   "attain_plus_nondom_s": 454.2
+  },
+  "flatly-16": {
+   "records": 5137,
+   "attain_plus_nondom_s": 1193.6
+  },
+  "lux-16": {
+   "records": 2999,
+   "attain_plus_nondom_s": 596.0
+  }
+ }
+}

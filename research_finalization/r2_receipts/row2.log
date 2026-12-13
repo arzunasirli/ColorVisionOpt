@@ -1,0 +1,29 @@
+$ PYTHONPATH=src:. MPLCONFIGDIR=.cache/phase1a/matplotlib .venv/bin/python -B -m experiments.run_phase1c
+--- stdout ---
+flatly-8 FEASIBLE
+flatly-16 FEASIBLE
+darkly-8 FEASIBLE
+darkly-16 FEASIBLE
+lux-8 FEASIBLE
+lux-16 FEASIBLE
+
+--- stderr ---
+        3.32 real         2.39 user         0.59 sys
+           163414016  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               27503  page reclaims
+                5518  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                2870  voluntary context switches
+                8317  involuntary context switches
+         25619526903  instructions retired
+          8063469431  cycles elapsed
+           136381888  peak memory footprint
+

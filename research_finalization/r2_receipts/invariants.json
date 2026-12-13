@@ -1,0 +1,330 @@
+{
+ "3": [
+  {
+   "invariant": "cells total",
+   "expected": 150,
+   "actual": 150,
+   "pass": true
+  },
+  {
+   "invariant": "OPTIMAL cells",
+   "expected": 105,
+   "actual": 105,
+   "pass": true
+  },
+  {
+   "invariant": "INFEASIBLE cells",
+   "expected": 42,
+   "actual": 42,
+   "pass": true
+  },
+  {
+   "invariant": "uncertified (FEASIBLE) cells",
+   "expected": 3,
+   "actual": 3,
+   "pass": true
+  },
+  {
+   "invariant": "sampled nondominated points",
+   "expected": 40,
+   "actual": 40,
+   "pass": true
+  }
+ ],
+ "4": [
+  {
+   "invariant": "darkly-16 (4,0)",
+   "expected": [
+    true,
+    [
+     140,
+     709706538164
+    ]
+   ],
+   "actual": [
+    true,
+    [
+     140,
+     709706538164
+    ]
+   ],
+   "pass": true
+  },
+  {
+   "invariant": "lux-16 (3,1)",
+   "expected": [
+    true,
+    [
+     1112,
+     3133109856526
+    ]
+   ],
+   "actual": [
+    true,
+    [
+     1112,
+     3133109856526
+    ]
+   ],
+   "pass": true
+  },
+  {
+   "invariant": "lux-16 (4,1)",
+   "expected": [
+    true,
+    [
+     1112,
+     3133109856526
+    ]
+   ],
+   "actual": [
+    true,
+    [
+     1112,
+     3133109856526
+    ]
+   ],
+   "pass": true
+  }
+ ],
+ "8": [
+  {
+   "invariant": "small-instance checks",
+   "expected": 626,
+   "actual": 626,
+   "pass": true
+  },
+  {
+   "invariant": "small-instance mismatches",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "invariant": "small-instance uncertified",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "invariant": "payoff rows agreeing",
+   "expected": 18,
+   "actual": 18,
+   "pass": true
+  },
+  {
+   "invariant": "certified cells equal (z*,g*)",
+   "expected": 105,
+   "actual": 105,
+   "pass": true
+  },
+  {
+   "invariant": "infeasible cells infeasible",
+   "expected": 42,
+   "actual": 42,
+   "pass": true
+  },
+  {
+   "invariant": "HiGHS-uncertified cells certified by CP-SAT",
+   "expected": 3,
+   "actual": 3,
+   "pass": true
+  },
+  {
+   "invariant": "Math 5 front vectors proven nondominated",
+   "expected": 40,
+   "actual": 40,
+   "pass": true
+  },
+  {
+   "invariant": "darkly-8 attained",
+   "expected": 666,
+   "actual": 666,
+   "pass": true
+  },
+  {
+   "invariant": "darkly-8 completeness INFEASIBLE",
+   "expected": "INFEASIBLE",
+   "actual": "INFEASIBLE",
+   "pass": true
+  },
+  {
+   "invariant": "stored vectors proven nondominated",
+   "expected": 3289,
+   "actual": 3289,
+   "pass": true
+  },
+  {
+   "invariant": "dominated or uncertified stored vectors",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  }
+ ],
+ "9": [
+  {
+   "invariant": "encoded covers certified",
+   "expected": 13,
+   "actual": 13,
+   "pass": true
+  },
+  {
+   "invariant": "raw exact-eps covers certified",
+   "expected": 13,
+   "actual": 13,
+   "pass": true
+  },
+  {
+   "invariant": "negative controls with counterexample",
+   "expected": 5,
+   "actual": 5,
+   "pass": true
+  },
+  {
+   "invariant": "partial covers with counterexample (encoded)",
+   "expected": 2,
+   "actual": 2,
+   "pass": true
+  }
+ ],
+ "10": [
+  {
+   "invariant": "K=64 pairwise OPTIMAL",
+   "expected": 9,
+   "actual": 9,
+   "pass": true
+  },
+  {
+   "invariant": "K=64 marginal OPTIMAL",
+   "expected": 3,
+   "actual": 3,
+   "pass": true
+  },
+  {
+   "invariant": "formulations agree on every certified value",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  }
+ ],
+ "11": [
+  {
+   "invariant": "local search optimal runs",
+   "expected": 509,
+   "actual": 509,
+   "pass": true
+  },
+  {
+   "invariant": "local search runs",
+   "expected": 1080,
+   "actual": 1080,
+   "pass": true
+  },
+  {
+   "invariant": "best-of-seed optimal subproblems",
+   "expected": 86,
+   "actual": 86,
+   "pass": true
+  },
+  {
+   "invariant": "random/greedy optimal runs",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "invariant": "infeasible-cell runs / false feasibility claims",
+   "expected": [
+    882,
+    0
+   ],
+   "actual": [
+    882,
+    0
+   ],
+   "pass": true
+  }
+ ],
+ "12": [
+  {
+   "invariant": "NSGA-II best median HV and IGD+ on instances",
+   "expected": 6,
+   "actual": 6,
+   "pass": true
+  },
+  {
+   "invariant": "darkly-8 median exact recovery",
+   "expected": 198.5,
+   "actual": 198.5,
+   "pass": true
+  }
+ ],
+ "14": [
+  {
+   "invariant": "median loss from ignoring CVD (balanced, raw dE00)",
+   "expected": 13.72,
+   "actual": 13.72,
+   "pass": true
+  },
+  {
+   "invariant": "median loss from ignoring CVD (maximum_separation, raw dE00)",
+   "expected": 14.0,
+   "actual": 14.0,
+   "pass": true
+  },
+  {
+   "invariant": "10-scenario objective median cost / benefit (raw dE00)",
+   "expected": [
+    0.0,
+    0.0
+   ],
+   "actual": [
+    0.0,
+    0.0
+   ],
+   "pass": true
+  },
+  {
+   "invariant": "10-scenario objective max cost / max benefit (raw dE00)",
+   "expected": [
+    1.26,
+    1.01
+   ],
+   "actual": [
+    1.26,
+    1.01
+   ],
+   "pass": true
+  },
+  {
+   "invariant": "max regret Brettel vs Machado-100 (raw dE00)",
+   "expected": 1.13,
+   "actual": 1.13,
+   "pass": true
+  },
+  {
+   "invariant": "max regret Machado severity 50 (raw dE00)",
+   "expected": 4.08,
+   "actual": 4.08,
+   "pass": true
+  },
+  {
+   "invariant": "perturbed power-ranking cases with tau = 1.00",
+   "expected": 288,
+   "actual": 288,
+   "pass": true
+  },
+  {
+   "invariant": "perturbed cases total",
+   "expected": 288,
+   "actual": 288,
+   "pass": true
+  },
+  {
+   "invariant": "sign flips vs original",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "phase": "R6I",
+ "instances": {
+  "darkly-16": {
+   "vectors": 3990,
+   "verified": 3990,
+   "unchecked": 0,
+   "global_query": "INFEASIBLE",
+   "leave_one_out_pass": true,
+   "label": "complete independently certified front (encoded Pareto)",
+   "state": "research_finalization/r6g/state/darkly-16.r6g.json",
+   "state_sha256": "a91843cbd535b7f82ef12b529ac5b3e1d0eed7c4baeb5ef6cbc69d05e7d8b8df",
+   "milp_checkpoint": {
+    "complete": true,
+    "pending": 0,
+    "unresolved": 0
+   },
+   "source": "r6g/certificates.json (not rerun)"
+  },
+  "flatly-16": {
+   "vectors": 5303,
+   "verified": 5303,
+   "unchecked": 0,
+   "global_query": {
+    "status": "CERTIFIED",
+    "raw_statuses": [
+     "OPTIMAL"
+    ],
+    "runtime_s": 8.72,
+    "counterexample": [
+     130,
+     13896312,
+     31118
+    ],
+    "counterexample_weakly_dominated_by_a_member": false
+   },
+   "independent_completeness": false,
+   "label": "certified partial front (a verified feasible counterexample shows it is incomplete)",
+   "state": "research_finalization/r6h/state/flatly-16.r6h.json",
+   "state_sha256": "6a47a652b5fe950db7d28e24ee82be781c123224375facbcc27480dea82c1fcc",
+   "milp_checkpoint": {
+    "complete": false,
+    "pending_boxes": 697,
+    "unresolved_boxes": 0
+   },
+   "source": "r6h/certificates.json (global query not rerun) + r6i closure"
+  },
+  "lux-16": {
+   "vectors": 3173,
+   "verified": 3173,
+   "unchecked": 0,
+   "global_query": {
+    "status": "CERTIFIED",
+    "raw_statuses": [
+     "OPTIMAL"
+    ],
+    "runtime_s": 5.57,
+    "counterexample": [
+     279,
+     13743594,
+     59254
+    ],
+    "counterexample_weakly_dominated_by_a_member": false
+   },
+   "independent_completeness": false,
+   "label": "certified partial front (a verified feasible counterexample shows it is incomplete)",
+   "state": "research_finalization/r6h/state/lux-16.r6h.json",
+   "state_sha256": "e1f5e3865ffbbfc1a94f8ffb0ac8e255f44ef7cc8056f3815fc4fbd045bf92a1",
+   "milp_checkpoint": {
+    "complete": false,
+    "pending_boxes": 657,
+    "unresolved_boxes": 0
+   },
+   "source": "r6h/certificates.json (global query not rerun)"
+  }
+ }
+}

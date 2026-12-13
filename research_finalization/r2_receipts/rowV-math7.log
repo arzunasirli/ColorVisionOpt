@@ -1,0 +1,53 @@
+$ PYTHONPATH=src:. .venv/bin/python -B -m pytest -q -p no:cacheprovider math7/math7_tests.py
+--- stdout ---
+..............                                                           [100%]
+=============================== warnings summary ===============================
+math7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified
+  /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/clone/.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:64: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'
+    prop = Group((name + Suppress("=") + comma_separated(value)) | oneOf(_CONSTANTS))
+
+math7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified
+math7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified
+math7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified
+math7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified
+math7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified
+math7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified
+  /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/clone/.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:85: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+    parse = parser.parseString(pattern)
+
+math7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified
+math7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified
+math7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified
+math7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified
+math7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified
+math7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified
+  /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/clone/.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+    parser.resetCache()
+
+math7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified
+  /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/clone/.venv/lib/python3.13/site-packages/matplotlib/_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'
+    ParserElement.enablePackrat()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+14 passed, 14 warnings in 26.94s
+
+--- stderr ---
+       27.39 real        26.41 user         0.93 sys
+           218169344  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               57986  page reclaims
+                5545  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                2114  voluntary context switches
+               17864  involuntary context switches
+        314871266886  instructions retired
+         84233330761  cycles elapsed
+           189679040  peak memory footprint
+

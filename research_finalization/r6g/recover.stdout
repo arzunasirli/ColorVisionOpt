@@ -1,0 +1,11 @@
+[   1.1s] start: 3989 vectors, pending 0, unresolved 6: [(8794787, 2362), (4815789, 4561), (4774660, 4561), (4742019, 4561), (4679645, 4561), (4647004, 4561)]
+[   4.3s] recovery stop: pending 0, unresolved 0, vectors 3990 (+1)
+[   4.3s]   six-box (8794787, 2362): CERTIFIED solved [819, 8702628, 2362]
+[   4.3s]   six-box (4815789, 4561): CERTIFIED solved [1001, 4177283, 4561]
+[   4.3s]   six-box (4774660, 4561): CERTIFIED inherited:(4815789, 4561) [1001, 4177283, 4561]
+[   4.3s]   six-box (4742019, 4561): CERTIFIED inherited:(4815789, 4561) [1001, 4177283, 4561]
+[   4.3s]   six-box (4679645, 4561): CERTIFIED inherited:(4815789, 4561) [1001, 4177283, 4561]
+[   4.3s]   six-box (4647004, 4561): CERTIFIED inherited:(4815789, 4561) [1001, 4177283, 4561]
+[  55.0s] global query on 3990 vectors: INFEASIBLE ['INFEASIBLE'] 46.86s counterexample None
+[ 158.1s] leave-one-out: 4 counterexamples of 4, pass=True
+[ 158.3s] label: complete independently certified front (encoded Pareto); wall 158.2 s; peak RSS 533.0 MB

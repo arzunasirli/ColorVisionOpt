@@ -1,0 +1,30 @@
+$ OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OMP_NUM_THREADS=1 MPLCONFIGDIR=.cache/phase1a/matplotlib PYTHONPATH=src:. .venv/bin/python -B -m experiments.phase4c_fair_benchmark.benchmark --output experiments/phase4c_fair_benchmark/reproduction
+--- stdout ---
+flatly-8: 30 runs, 300,000 evaluations, 10 Phase 4B matches, 9.0 s.
+darkly-8: 30 runs, 300,000 evaluations, 10 Phase 4B matches, 8.4 s.
+lux-8: 30 runs, 300,000 evaluations, 10 Phase 4B matches, 8.8 s.
+flatly-16: 30 runs, 300,000 evaluations, 10 Phase 4B matches, 9.8 s.
+darkly-16: 30 runs, 300,000 evaluations, 10 Phase 4B matches, 10.6 s.
+lux-16: 30 runs, 300,000 evaluations, 10 Phase 4B matches, 9.9 s.
+Completed in 58.39 s.
+
+--- stderr ---
+       58.57 real        56.69 user         0.71 sys
+           184254464  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               44069  page reclaims
+                2030  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                2236  voluntary context switches
+               14444  involuntary context switches
+        832519062130  instructions retired
+        180779894443  cycles elapsed
+           144688960  peak memory footprint
+

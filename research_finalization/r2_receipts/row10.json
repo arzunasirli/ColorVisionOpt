@@ -1,0 +1,46 @@
+{
+ "row": "10",
+ "label": "Formulation scalability K=32/64 (S01)",
+ "command": "PYTHONPATH=src:. .venv/bin/python -B -m math8.instances 32 64 && PYTHONPATH=src:. .venv/bin/python -B -m math8.run_benchmark",
+ "clone_head": "fb51d72c44c99507fec84afaa95055adb5e4230a",
+ "return_code": 0,
+ "timed_out": false,
+ "wall_s": 164.96,
+ "peak_rss_mb": 802.4,
+ "tracked_files_changed": 3,
+ "new_untracked_files": [],
+ "file_comparisons": [
+  {
+   "file": "math8/results/benchmark_meta.json",
+   "accepted_sha256": "a4e8b7c6f9404850016f3e3aa2909d2822ecc43ea9aca099c02b40254cf28432",
+   "new_sha256": "5127b24611201a6bcbe699f417b82f804c7f88f3671e20d53c00f2a6a448c14b",
+   "volatile_fields_differing": 2,
+   "substantive_differences": 0,
+   "first_differences": [],
+   "verdict": "equal_up_to_volatile_fields"
+  },
+  {
+   "file": "math8/results/benchmark_runs.csv",
+   "accepted_sha256": "b5e3798b55fb74e626e6ee51f5be6eb8d7d7061d2e83e35e9f3825efd75bfbe7",
+   "new_sha256": "8f2b8bde3dd83eb16936d2985bce9441521afabd8dc43fb781595e2f462e421f",
+   "volatile_fields_differing": 452,
+   "substantive_differences": 1,
+   "first_differences": [
+    [
+     "[96]/milp_dual_bound",
+     "'4683803.0' vs '4709593.0'"
+    ]
+   ],
+   "verdict": "DIFFERS"
+  },
+  {
+   "file": "math8/results/benchmark_runs.jsonl",
+   "accepted_sha256": "d5e506c97f7f9f0da023f79d1c9695086c6f17a177022232b87551d538b32a38",
+   "new_sha256": "3646ecc6cd54f5c584de1cc3ee135a3ba8fc352313076851194009e30e749488",
+   "verdict": "changed_unparsed"
+  }
+ ],
+ "preexisting_dirty_state": "?? research_finalization/",
+ "log": "row10.log",
+ "stdout_tail": "ginal=OPTIMAL, S3/pairwise=OPTIMAL, S3/aggregated=OPTIMAL\n[  27.8s] flatly-32 done in 15.3s: S1/marginal=OPTIMAL, S1/pairwise=OPTIMAL, S1/aggregated=OPTIMAL, S2/marginal=OPTIMAL, S2/pairwise=OPTIMAL, S2/aggregated=OPTIMAL, S3/marginal=FEASIBLE, S3/pairwise=OPTIMAL, S3/aggregated=OPTIMAL\n[  37.4s] darkly-32 done in 9.6s: S1/marginal=OPTIMAL, S1/pairwise=OPTIMAL, S1/aggregated=OPTIMAL, S2/marginal=OPTIMAL, S2/pairwise=OPTIMAL, S2/aggregated=OPTIMAL, S3/marginal=OPTIMAL, S3/pairwise=OPTIMAL, S3/aggregated=OPTIMAL\n[  61.2s] lux-32 done in 23.8s: S1/marginal=OPTIMAL, S1/pairwise=OPTIMAL, S1/aggregated=OPTIMAL, S2/marginal=FEASIBLE, S2/pairwise=OPTIMAL, S2/aggregated=OPTIMAL, S3/marginal=FEASIBLE, S3/pairwise=OPTIMAL, S3/aggregated=OPTIMAL\n[  93.9s] flatly-64 done in 32.7s: S1/marginal=OPTIMAL, S1/pairwise=OPTIMAL, S1/aggregated=OPTIMAL, S2/marginal=TIMEOUT, S2/pairwise=OPTIMAL, S2/aggregated=OPTIMAL, S3/marginal=TIMEOUT, S3/pairwise=OPTIMAL, S3/aggregated=OPTIMAL\n[ 123.1s] darkly-64 done in 29.2s: S1/marginal=OPTIMAL, S1/pairwise=OPTIMAL, S1/aggregated=OPTIMAL, S2/marginal=TIMEOUT, S2/pairwise=OPTIMAL, S2/aggregated=OPTIMAL, S3/marginal=FEASIBLE, S3/pairwise=OPTIMAL, S3/aggregated=OPTIMAL\n[ 161.3s] lux-64 done in 38.3s: S1/marginal=OPTIMAL, S1/pairwise=OPTIMAL, S1/aggregated=OPTIMAL, S2/marginal=TIMEOUT, S2/pairwise=OPTIMAL, S2/aggregated=OPTIMAL, S3/marginal=TIMEOUT, S3/pairwise=OPTIMAL, S3/aggregated=OPTIMAL\ntotal wall 161.3s of 300.0s; K=64: {'attempted': True, 'reason': None}\n"
+}

@@ -1,0 +1,80 @@
+{
+ "phase": "R2B",
+ "rows": {
+  "1": "PASS (fresh)",
+  "2": "PASS (fresh)",
+  "3": "PASS (fresh)",
+  "4": "PASS (fresh)",
+  "5": "PASS (fresh)",
+  "6": "PASS (fresh), scope stated; lux-8 accepted run not repeatable (manual interruption), verified by load + continuation",
+  "7": "PASS (fresh) for invariants; K=16 partial runs deadline-dependent; math10b.recover from scratch not run",
+  "8": "PASS (fresh)",
+  "9": "PASS (fresh)",
+  "10": "PASS (fresh)",
+  "11": "PASS (fresh)",
+  "12": "PASS (fresh)",
+  "13": "PASS (fresh)",
+  "14": "PASS (fresh)",
+  "15": "PASS (fresh)",
+  "16": "PASS (fresh)",
+  "17": "PASS (fresh)",
+  "18": "PASS (fresh)"
+ },
+ "defects": {
+  "D1 Sharma data missing in fresh clone": {
+   "before": "test fails; matrix silent",
+   "after": "matrix Environments row, README section, setup_scratch_clone.sh fetch + SHA-256 check; test 16/16"
+  },
+  "D2 stale math7 stored-result test": {
+   "before": "KeyError 'darkly-8.followup' (fails at fb51d72)",
+   "after": "instance id from file stem; all assertions kept; math7 tests 14/14"
+  },
+  "D3 math7 compare mislabels darkly-8": {
+   "before": "front_type partial_certified_set",
+   "after": "checkpoint_path prefers followup; complete_encoded_front, 666/0/0, hv_ratio 0.83677; refuses to overwrite hashed accepted outputs; --out DIR"
+  },
+  "D4 run_math10 resumes silently": {
+   "before": "first R2 run was a continuation",
+   "after": "documented in matrix and docstring; fresh runs need state removed in a scratch clone; setup_scratch_clone.sh + continuation_check.py"
+  },
+  "D5 README invalid module command": {
+   "before": "-m experiments.plot_phase2b.py",
+   "after": "-m experiments.plot_phase2b (runs, rc 0)"
+  },
+  "D6 hard-coded Homebrew python": {
+   "before": "/opt/homebrew/bin/python3.13 in math13/README.md and matrix",
+   "after": "python3.13 / portable discovery in setup_scratch_clone.sh"
+  },
+  "D7 browser rows' PYTHONPATH omitted experiments": {
+   "before": "ModuleNotFoundError acquire_themes",
+   "after": "matrix commands use PYTHONPATH=src:experiments:."
+  },
+  "D8 row 16 acquire fails TLS in Python urllib": {
+   "before": "CERTIFICATE_VERIFY_FAILED / HTTP 403",
+   "after": "fetch_pinned_curl.py (curl + SHA-256), then acquire verifies"
+  },
+  "D9 external archives acquisition undocumented": {
+   "before": "URLs only in inventory",
+   "after": "fetch_raw.py + ACQUISITION.md with hashes and redistribution limits"
+  },
+  "D10 repro_runner crash on binary files": {
+   "before": "UnicodeDecodeError, skipped restore",
+   "after": "errors=replace"
+  }
+ },
+ "manifests": {
+  "MAIN_CLAIMS_ARTIFACTS": "77/77 OK",
+  "accepted_inputs": "70/70 OK",
+  "hashed_files_changed_vs_fb51d72": 0
+ },
+ "additional_experiment_wall_s": 1535,
+ "focused_tests": {
+  "math7 (incl. 2 new)": "14/14",
+  "oracle": "32/32",
+  "test_color_metrics (after fetch)": "16/16",
+  "phase tests rows 3/5/13/16/17": "41/41",
+  "plot_phase2b command": "rc 0"
+ },
+ "continuation_check": "results/continuation_check.json",
+ "unique_vectors": "results/unique_vectors.json"
+}

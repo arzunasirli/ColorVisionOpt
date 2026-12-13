@@ -1,0 +1,19 @@
+{
+ "group": "pytest_project",
+ "wall_s": 15.4,
+ "suites": [
+  {
+   "name": "tests/ (formulation, color, CVD, CIEDE2000, phases 1A-2B)",
+   "command": "PYTHONPATH=src MPLCONFIGDIR=.cache/phase1a/matplotlib .venv/bin/python -B -m pytest -q tests -p no:cacheprovider",
+   "status": "PASS",
+   "returncode": 0,
+   "wall_s": 15.4,
+   "peak_rss_mb": 231.2,
+   "tests": 49,
+   "passed": 49,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  }
+ ]
+}

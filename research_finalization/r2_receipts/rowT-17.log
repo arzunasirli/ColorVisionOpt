@@ -1,0 +1,53 @@
+$ export PLAYWRIGHT_BROWSERS_PATH="$PWD/.cache/phase1a/chromium" OPENBLAS_NUM_THREADS=1 MPLCONFIGDIR=.cache/phase1a/matplotlib PYTHONPATH=src:experiments:.; .venv/bin/python -B -m pytest -q -p no:cacheprovider experiments/phase5a7_final_release/test_phase5a7.py experiments/phase5a6_release_gate/test_phase5a6.py experiments/phase5a7_release_patch/test_release_patch.py experiments/phase5c_practical_baselines/test_phase5c.py experiments/phase4d_real_interfaces/test_phase4d.py experiments/phase3a/test_phase3a.py
+--- stdout ---
+.........................................                                [100%]
+=============================== warnings summary ===============================
+.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:64
+  /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/clone/.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:64: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'
+    prop = Group((name + Suppress("=") + comma_separated(value)) | oneOf(_CONSTANTS))
+
+.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:85
+.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:85
+.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:85
+.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:85
+.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:85
+.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:85
+  /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/clone/.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:85: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+    parse = parser.parseString(pattern)
+
+.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89
+.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89
+.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89
+.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89
+.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89
+.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89
+  /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/clone/.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+    parser.resetCache()
+
+.venv/lib/python3.13/site-packages/matplotlib/_mathtext.py:45
+  /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/clone/.venv/lib/python3.13/site-packages/matplotlib/_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'
+    ParserElement.enablePackrat()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+41 passed, 14 warnings in 6.11s
+
+--- stderr ---
+        6.58 real         3.60 user         1.01 sys
+           172163072  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              100809  page reclaims
+               16156  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                 528  messages sent
+                 303  messages received
+                   0  signals received
+                4170  voluntary context switches
+               21263  involuntary context switches
+            26855051  instructions retired
+             8947439  cycles elapsed
+             1049216  peak memory footprint
+

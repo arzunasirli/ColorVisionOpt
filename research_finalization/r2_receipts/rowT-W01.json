@@ -1,0 +1,16 @@
+{
+ "row": "T-W01",
+ "label": "T-W01",
+ "command": "PYTHONPATH=src:. .venv/bin/python -B -m unittest discover -s oled_model -p powertutor_tests.py -v",
+ "clone_head": "fb51d72c44c99507fec84afaa95055adb5e4230a",
+ "return_code": 0,
+ "timed_out": false,
+ "wall_s": 0.6,
+ "peak_rss_mb": 138.0,
+ "tracked_files_changed": 0,
+ "new_untracked_files": [],
+ "file_comparisons": [],
+ "preexisting_dirty_state": "?? research_finalization/",
+ "log": "rowT-W01.log",
+ "stdout_tail": ""
+}

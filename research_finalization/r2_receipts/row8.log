@@ -1,0 +1,77 @@
+$ PYTHONPATH=. math13/.venv/bin/python -B -m math13.run_math13
+--- stdout ---
+[    0.2s] small tie_fixture: 4 assignments, front 3, 24 checks, 0 mismatches, 0 uncertified, 0.15s
+[    0.3s] small synthetic-0: 72 assignments, front 2, 17 checks, 0 mismatches, 0 uncertified, 0.13s
+[    0.5s] small synthetic-1: 24 assignments, front 5, 24 checks, 0 mismatches, 0 uncertified, 0.21s
+[    0.6s] small synthetic-2: 12 assignments, front 4, 24 checks, 0 mismatches, 0 uncertified, 0.15s
+[    0.8s] small synthetic-3: 32 assignments, front 3, 24 checks, 0 mismatches, 0 uncertified, 0.17s
+[    1.0s] small synthetic-4: 24 assignments, front 6, 24 checks, 0 mismatches, 0 uncertified, 0.19s
+[    1.0s] small synthetic-5: 576 assignments, front 0, 9 checks, 0 mismatches, 0 uncertified, 0.04s
+[    1.2s] small synthetic-6: 72 assignments, front 2, 21 checks, 0 mismatches, 0 uncertified, 0.15s
+[    1.4s] small synthetic-7: 48 assignments, front 5, 24 checks, 0 mismatches, 0 uncertified, 0.20s
+[    1.5s] small synthetic-8: 18 assignments, front 3, 24 checks, 0 mismatches, 0 uncertified, 0.16s
+[    1.7s] small synthetic-9: 72 assignments, front 4, 24 checks, 0 mismatches, 0 uncertified, 0.20s
+[    1.9s] small synthetic-10: 144 assignments, front 1, 15 checks, 0 mismatches, 0 uncertified, 0.11s
+[    2.1s] small synthetic-11: 144 assignments, front 3, 24 checks, 0 mismatches, 0 uncertified, 0.23s
+[    2.3s] small synthetic-12: 192 assignments, front 3, 24 checks, 0 mismatches, 0 uncertified, 0.19s
+[    2.3s] small synthetic-13: 96 assignments, front 0, 9 checks, 0 mismatches, 0 uncertified, 0.01s
+[    2.5s] small synthetic-14: 64 assignments, front 6, 24 checks, 0 mismatches, 0 uncertified, 0.24s
+[    2.7s] small synthetic-15: 32 assignments, front 3, 24 checks, 0 mismatches, 0 uncertified, 0.15s
+[    2.9s] small synthetic-16: 81 assignments, front 8, 24 checks, 0 mismatches, 0 uncertified, 0.26s
+[    3.2s] small synthetic-17: 162 assignments, front 6, 24 checks, 0 mismatches, 0 uncertified, 0.27s
+[    3.3s] small synthetic-18: 24 assignments, front 2, 21 checks, 0 mismatches, 0 uncertified, 0.12s
+[    3.6s] small synthetic-19: 128 assignments, front 4, 24 checks, 0 mismatches, 0 uncertified, 0.22s
+[    3.9s] small synthetic-20: 384 assignments, front 5, 24 checks, 0 mismatches, 0 uncertified, 0.33s
+[    3.9s] small synthetic-21: 36 assignments, front 0, 9 checks, 0 mismatches, 0 uncertified, 0.01s
+[    4.0s] small synthetic-22: 16 assignments, front 3, 24 checks, 0 mismatches, 0 uncertified, 0.14s
+[    4.2s] small synthetic-23: 48 assignments, front 2, 21 checks, 0 mismatches, 0 uncertified, 0.14s
+[    4.8s] small darkly-8-reduced-k2: 2048 assignments, front 14, 24 checks, 0 mismatches, 0 uncertified, 0.63s
+[    5.5s] small flatly-8-reduced-k2: 2048 assignments, front 18, 24 checks, 0 mismatches, 0 uncertified, 0.69s
+[    6.1s] small lux-8-reduced-k2: 2048 assignments, front 16, 24 checks, 0 mismatches, 0 uncertified, 0.65s
+[   68.5s] small darkly-8-reduced-k3: 177147 assignments, front 36, 24 checks, 0 mismatches, 0 uncertified, 62.35s
+[   69.8s] main flatly-8: payoff agree 3/3, cells agree 25/25, front nondominated 7/7, 1.3s
+[   77.2s] main flatly-16: payoff agree 3/3, cells agree 25/25, front nondominated 9/9, 7.4s
+[   78.4s] main darkly-8: payoff agree 3/3, cells agree 25/25, front nondominated 5/5, 1.1s
+[   83.9s] main darkly-16: payoff agree 3/3, cells agree 24/24, front nondominated 4/4, 5.6s
+[   85.6s] main lux-8: payoff agree 3/3, cells agree 25/25, front nondominated 7/7, 1.6s
+[   93.7s] main lux-16: payoff agree 3/3, cells agree 23/23, front nondominated 8/8, 8.1s
+[  170.9s] darkly-8: attained 666/666, nondominated 666, completeness INFEASIBLE, self-enumeration UNCERTIFIED 230
+[  187.3s] math7 flatly-8: 1175/1175 proven nondominated
+[  202.6s] math7 lux-8: 714/714 proven nondominated
+[  202.8s] math10 darkly-16-coarse: 5/5 proven nondominated
+[  203.0s] math10 darkly-16-medium: 7/7 proven nondominated
+[  203.1s] math10 darkly-8-coarse: 5/5 proven nondominated
+[  203.3s] math10 darkly-8-fine: 25/25 proven nondominated
+[  203.3s] math10 darkly-8-medium: 7/7 proven nondominated
+[  211.8s] math10 flatly-16-coarse: 64/64 proven nondominated
+[  219.5s] math10 flatly-16-medium: 66/66 proven nondominated
+[  220.1s] math10 flatly-8-coarse: 42/42 proven nondominated
+[  221.9s] math10 flatly-8-fine: 137/137 proven nondominated
+[  223.0s] math10 flatly-8-medium: 72/72 proven nondominated
+[  230.3s] math10 lux-16-coarse: 41/41 proven nondominated
+[  235.6s] math10 lux-16-medium: 45/45 proven nondominated
+[  236.3s] math10 lux-8-coarse: 33/33 proven nondominated
+[  238.4s] math10 lux-8-fine: 124/124 proven nondominated
+[  239.4s] math10 lux-8-medium: 61/61 proven nondominated
+[  239.4s] total 239.4s, peak RSS 169 MB
+
+--- stderr ---
+      240.05 real       510.53 user         9.02 sys
+           176832512  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              212368  page reclaims
+                2286  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 954  voluntary context switches
+              476936  involuntary context switches
+       5508621352518  instructions retired
+       1433194064689  cycles elapsed
+           146835520  peak memory footprint
+

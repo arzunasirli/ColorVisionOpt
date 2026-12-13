@@ -1,0 +1,25 @@
+$ PYTHONPATH=src:. .venv/bin/python -B -m pytest -q -p no:cacheprovider verification/oracle_tests.py
+--- stdout ---
+................................                                         [100%]
+32 passed in 0.55s
+
+--- stderr ---
+        0.78 real         0.55 user         0.07 sys
+            35667968  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                7970  page reclaims
+                 420  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 413  voluntary context switches
+                1172  involuntary context switches
+          5768961296  instructions retired
+          1640498457  cycles elapsed
+            29639808  peak memory footprint
+

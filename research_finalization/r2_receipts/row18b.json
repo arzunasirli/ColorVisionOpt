@@ -1,0 +1,74 @@
+{
+ "row": "18b",
+ "label": "math12 dynamic constraint generation (N02)",
+ "command": "PYTHONPATH=src:. .venv/bin/python -B -m math12.run_benchmark",
+ "clone_head": "fb51d72c44c99507fec84afaa95055adb5e4230a",
+ "return_code": 0,
+ "timed_out": false,
+ "wall_s": 241.4,
+ "peak_rss_mb": 308.0,
+ "tracked_files_changed": 3,
+ "new_untracked_files": [],
+ "file_comparisons": [
+  {
+   "file": "math12/results/meta.json",
+   "accepted_sha256": "edd67dbcb26d4d36be50def8c97fc25413a8553a3ce6b7d3abe2cfcc88184a55",
+   "new_sha256": "85fc24145ccb40e216010b76da5ea0f4e35567d2d750ff8ef9848f81ea871b4f",
+   "volatile_fields_differing": 1,
+   "substantive_differences": 0,
+   "first_differences": [],
+   "verdict": "equal_up_to_volatile_fields"
+  },
+  {
+   "file": "math12/results/runs.csv",
+   "accepted_sha256": "5e6364c2f78398dde1fc28c8ac79405b0d0f83d2fd9a289396a86e37d5687f7a",
+   "new_sha256": "b477bd8f73727a312682fc2dc7974aae1abfcb45c4fcd9ec7eb3598cc3e51bc4",
+   "volatile_fields_differing": 378,
+   "substantive_differences": 61,
+   "first_differences": [
+    [
+     "[10]/bound",
+     "'7770320.0' vs '7894712.999997125'"
+    ],
+    [
+     "[10]/final_rows",
+     "'616' vs '654'"
+    ],
+    [
+     "[10]/iterations",
+     "'103' vs '111'"
+    ],
+    [
+     "[10]/milp_calls",
+     "'103' vs '111'"
+    ],
+    [
+     "[10]/peak_nonzeros",
+     "'1906' vs '1982'"
+    ],
+    [
+     "[10]/rows_added",
+     "'609' vs '646'"
+    ],
+    [
+     "[30]/bound",
+     "'5053286.999999946' vs '5097883.999999994'"
+    ],
+    [
+     "[30]/final_rows",
+     "'717' vs '729'"
+    ]
+   ],
+   "verdict": "DIFFERS"
+  },
+  {
+   "file": "math12/results/runs.jsonl",
+   "accepted_sha256": "007b18b0be41fbc9e50d2981dc4b095b0a41d9d81c160bf1b0ecd5d02b5f43da",
+   "new_sha256": "b533dac05183aaa9f840b131068f96b33ea3ceaffbf413664d32775c594fe665",
+   "verdict": "changed_unparsed"
+  }
+ ],
+ "preexisting_dirty_state": "?? research_finalization/",
+ "log": "row18b.log",
+ "stdout_tail": "PTIMAL(1.72s,1it), S3/full_aggregated=OPTIMAL(3.42s,1it), S3/dynamic_A=UNKNOWN(15.02s,88it), S3/dynamic_B=UNKNOWN(15.01s,35it)\n[ 213.6s] flatly-16: S1/full_pairwise=OPTIMAL(0.02s,1it), S1/full_aggregated=OPTIMAL(0.02s,1it), S1/dynamic_A=OPTIMAL(0.06s,26it), S1/dynamic_B=OPTIMAL(0.02s,4it), S2/full_pairwise=OPTIMAL(0.02s,1it), S2/full_aggregated=OPTIMAL(0.03s,1it), S2/dynamic_A=OPTIMAL(0.33s,46it), S2/dynamic_B=OPTIMAL(0.05s,8it), S3/full_pairwise=OPTIMAL(0.03s,1it), S3/full_aggregated=OPTIMAL(0.03s,1it), S3/dynamic_A=UNKNOWN(14.95s,134it), S3/dynamic_B=OPTIMAL(0.46s,17it)\n[ 214.2s] darkly-16: S1/full_pairwise=OPTIMAL(0.02s,1it), S1/full_aggregated=OPTIMAL(0.02s,1it), S1/dynamic_A=OPTIMAL(0.02s,5it), S1/dynamic_B=OPTIMAL(0.01s,3it), S2/full_pairwise=OPTIMAL(0.02s,1it), S2/full_aggregated=OPTIMAL(0.02s,1it), S2/dynamic_A=OPTIMAL(0.15s,29it), S2/dynamic_B=OPTIMAL(0.04s,5it), S3/full_pairwise=OPTIMAL(0.02s,1it), S3/full_aggregated=OPTIMAL(0.02s,1it), S3/dynamic_A=OPTIMAL(0.21s,29it), S3/dynamic_B=OPTIMAL(0.04s,5it)\n[ 240.0s] lux-16: S1/full_pairwise=OPTIMAL(0.02s,1it), S1/full_aggregated=OPTIMAL(0.02s,1it), S1/dynamic_A=OPTIMAL(0.03s,10it), S1/dynamic_B=OPTIMAL(0.02s,4it), S2/full_pairwise=OPTIMAL(0.04s,1it), S2/full_aggregated=OPTIMAL(0.04s,1it), S2/dynamic_A=OPTIMAL(9.02s,113it), S2/dynamic_B=OPTIMAL(0.27s,17it), S3/full_pairwise=OPTIMAL(0.03s,1it), S3/full_aggregated=OPTIMAL(0.04s,1it), S3/dynamic_A=UNKNOWN(15.00s,99it), S3/dynamic_B=OPTIMAL(1.29s,19it)\ntotal 240.0s of 300.0s\n"
+}

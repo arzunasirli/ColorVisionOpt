@@ -1,0 +1,127 @@
+{
+ "phase": "R6A",
+ "fine_tolerance": {
+  "eps1": 0.5,
+  "eps2": 0.1,
+  "eps3_mW_per_pixel": 5.579911795428242e-05,
+  "eps3_uW_per_pixel": 0.05579911795428242,
+  "E2": 100000,
+  "E3": 1794
+ },
+ "expected_fine_definition": {
+  "eps1": 0.5,
+  "eps2": 0.1,
+  "eps3_uW_per_pixel": 0.0558,
+  "E2": 100000,
+  "E3": 1794
+ },
+ "budget_s": 900.0,
+ "call_limit_s": 10.0,
+ "start_margin_s": 15.0,
+ "wall_s": 727.7,
+ "peak_rss_mb": 222.2,
+ "instances": {
+  "darkly-16": {
+   "state": "research_finalization/r6a/state/darkly-16-fine.json",
+   "stop": "complete",
+   "complete": true,
+   "summary": {
+    "complete": true,
+    "points": 39,
+    "pending_boxes": 0,
+    "unresolved_boxes": 0,
+    "distinct_boxes_processed": 121,
+    "box_solves": 49,
+    "solver_calls": 1030,
+    "inherited": 31,
+    "inherited_infeasible": 41,
+    "duplicate_vectors": 4,
+    "solve_time_s": 9.896481545903953
+   },
+   "slots": [
+    {
+     "allotted_s": 299.9,
+     "used_s": 9.9,
+     "stop": "complete",
+     "points": 39,
+     "pending": 0,
+     "unresolved": 0,
+     "new_points": 39,
+     "box_solves": 49,
+     "solver_calls": 1030
+    }
+   ],
+   "pending_boxes": [],
+   "unresolved_boxes": [],
+   "solve_time_s": 9.896481545903953
+  },
+  "flatly-16": {
+   "state": "research_finalization/r6a/state/flatly-16-fine.json",
+   "stop": "complete",
+   "complete": true,
+   "summary": {
+    "complete": true,
+    "points": 549,
+    "pending_boxes": 0,
+    "unresolved_boxes": 0,
+    "distinct_boxes_processed": 5087,
+    "box_solves": 818,
+    "solver_calls": 17824,
+    "inherited": 3518,
+    "inherited_infeasible": 751,
+    "duplicate_vectors": 221,
+    "solve_time_s": 348.6925531839079
+   },
+   "slots": [
+    {
+     "allotted_s": 444.9,
+     "used_s": 354.5,
+     "stop": "complete",
+     "points": 549,
+     "pending": 0,
+     "unresolved": 0,
+     "new_points": 549,
+     "box_solves": 818,
+     "solver_calls": 17824
+    }
+   ],
+   "pending_boxes": [],
+   "unresolved_boxes": [],
+   "solve_time_s": 348.6925531839079
+  },
+  "lux-16": {
+   "state": "research_finalization/r6a/state/lux-16-fine.json",
+   "stop": "complete",
+   "complete": true,
+   "summary": {
+    "complete": true,
+    "points": 473,
+    "pending_boxes": 0,
+    "unresolved_boxes": 0,
+    "distinct_boxes_processed": 3837,
+    "box_solves": 698,
+    "solver_calls": 15064,
+    "inherited": 2502,
+    "inherited_infeasible": 637,
+    "duplicate_vectors": 183,
+    "solve_time_s": 359.71246252636774
+   },
+   "slots": [
+    {
+     "allotted_s": 535.4,
+     "used_s": 363.1,
+     "stop": "complete",
+     "points": 473,
+     "pending": 0,
+     "unresolved": 0,
+     "new_points": 473,
+     "box_solves": 698,
+     "solver_calls": 15064
+    }
+   ],
+   "pending_boxes": [],
+   "unresolved_boxes": [],
+   "solve_time_s": 359.71246252636774
+  }
+ }
+}

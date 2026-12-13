@@ -7,7 +7,8 @@ This phase checks the accepted finite models (Math 5, Math 7 and Math 10) with O
 The phase uses its own environment. The project `.venv` and its dependencies are not touched, and `math13/.venv` is ignored by git through the root `.venv/` rule.
 
 ```sh
-/opt/homebrew/bin/python3.13 -m venv math13/.venv
+# any CPython 3.13 on PATH (reference 3.13.11); no Homebrew-specific path is required
+python3.13 -m venv math13/.venv
 math13/.venv/bin/pip install -r math13/requirements-math13.lock   # ortools==9.15.6755
 ```
 

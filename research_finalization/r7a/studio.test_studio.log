@@ -1,0 +1,71 @@
+PASS all 108 stored renders served byte-identical
+PASS server refuses renders/../../README.md (404)
+PASS server refuses renders/nope.png (404)
+PASS server refuses api/optimize (501)
+PASS server refuses ../PROJECT_SPEC.md (404)
+PASS overview heading
+PASS overview is concise: four evidence stats, no long findings list
+PASS primary navigation has exactly four sections
+PASS research evidence keeps the 12 ledger findings
+PASS sidebar marks current route
+PASS selectors drive the URL
+PASS selected renders match the selection
+PASS both renders decoded at 960 px
+PASS comparison metrics equal stored render records
+PASS optimized swatches equal stored assignment
+PASS all 96 comparison combinations show two stored renders
+PASS darkly-8 plot holds exact + coarse cover + sampled + representatives from checkpoints
+PASS tolerance selector switches cover (fine)
+PASS axis selector changes horizontal objective
+PASS clicking a point fills the inspector
+PASS clicked point is the maximum-separation representative
+PASS inspector objectives equal source values
+PASS inspector palette equals stored render assignment
+PASS inspector reports full-render power for rendered point
+PASS zoom in narrows and reset restores the view
+PASS hover shows a tooltip
+PASS non-rendered point states that no render is stored
+PASS unavailable tolerance is disabled (darkly-16 fine)
+PASS not-attempted sets are listed
+PASS partial cover labelled partial
+PASS heuristic table shows best-of-seeds optimum from source
+PASS heuristic per-run optimal rate 47.1%
+PASS results render three plots
+PASS negative findings preserved
+PASS certificates show 626 / 0
+PASS certificates show complete darkly-8 set
+PASS certificates show 13 / 13 covers
+PASS member nondominance shown separately from coverage
+PASS no console errors or warnings in normal use
+PASS no failed requests in normal use
+PASS missing data file shows an error message
+PASS unknown instance handled
+PASS unknown candidate size handled
+PASS unloadable render replaced by an explicit notice
+PASS no uncaught page errors during missing-data tests
+PASS mobile overview: no horizontal page overflow
+PASS mobile compare: no horizontal page overflow
+PASS mobile pareto: no horizontal page overflow
+PASS mobile results: no horizontal page overflow
+PASS mobile certificates: no horizontal page overflow
+PASS no page errors on mobile
+
+51/51 checks passed
+        4.26 real         2.67 user         0.89 sys
+           270303232  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               59986  page reclaims
+               12034  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                6578  messages sent
+                3587  messages received
+                   0  signals received
+                2743  voluntary context switches
+               55467  involuntary context switches
+          2347211420  instructions retired
+          1162880794  cycles elapsed
+            47629952  peak memory footprint

@@ -1,0 +1,52 @@
+{
+ "instance": "flatly-16",
+ "tolerance": "medium",
+ "state": "math10b/state/flatly-16-medium.recovery.json",
+ "verdict": "GENUINE_RAW_COUNTEREXAMPLE",
+ "exclusions": 0,
+ "standard_raw_certificate": "fails when exclusions > 0 (conservative slack); this refinement is separate",
+ "iterations": [
+  {
+   "iteration": 0,
+   "vector": [
+    124,
+    8798788,
+    79897
+   ],
+   "assignment": [
+    "c00",
+    "c13",
+    "c00",
+    "c09",
+    "c00",
+    "c00",
+    "c11",
+    "c00",
+    "c00",
+    "c12",
+    "c08"
+   ],
+   "runtime_s": 0.7233109170047101,
+   "encoded_covered_by_set": false,
+   "raw": [
+    6.49821153988471,
+    8.798787700962514,
+    0.002483754272798768
+   ],
+   "best_covering_representative": [
+    864,
+    8758395,
+    84913
+   ],
+   "margins_raw_units": [
+    -19.171466038236996,
+    -0.2903935511092044,
+    4.3978852005098924e-05
+   ],
+   "raw_covered_strictly": false
+  }
+ ],
+ "wall_s": 3.123318041994935,
+ "strict_margin": -1e-12,
+ "note": "every exclusion is an assignment verified by two evaluators and by exact unrounded evaluation to be raw-covered"
+}

@@ -1,0 +1,30 @@
+{"darkly-16": {"state": "research_finalization/r6b/state/darkly-16.json", "sha256": "65c0c4529917fcaed10eaef574ee365a5ddbff7e04ed9c35e0a7ce0f0a33b677", "recorded_sha256": "65c0c4529917fcaed10eaef574ee365a5ddbff7e04ed9c35e0a7ce0f0a33b677", "sha256_matches_r6b_certificate": true, "points": 724, "pending": 284, "unresolved": 0, "r6b_vectors_certified": 724, "counts_match_r6b_certificate": true}}
+{"flatly-16": {"state": "research_finalization/r6b/state/flatly-16.json", "sha256": "d767b0d46b8364efb7ee51c778d899080a97c7bf5e5a31abd9f52db07f13b833", "recorded_sha256": "d767b0d46b8364efb7ee51c778d899080a97c7bf5e5a31abd9f52db07f13b833", "sha256_matches_r6b_certificate": true, "points": 754, "pending": 372, "unresolved": 0, "r6b_vectors_certified": 754, "counts_match_r6b_certificate": true}}
+{"lux-16": {"state": "research_finalization/r6b/state/lux-16.json", "sha256": "6385669a9ba54f3b48972188d80ee345a5bd77a26af7d21be223e3de8faa72df", "recorded_sha256": "6385669a9ba54f3b48972188d80ee345a5bd77a26af7d21be223e3de8faa72df", "sha256_matches_r6b_certificate": true, "points": 788, "pending": 262, "unresolved": 0, "r6b_vectors_certified": 788, "counts_match_r6b_certificate": true}}
+[    0.6s] round 1: darkly-16 slice 150s (weight 1.00, previous pending-closed rate None)
+[  137.0s] darkly-16: {"allotted_s": 150.0, "used_s": 136.5, "stop": "time_limit", "points": 902, "pending": 288, "unresolved": 0, "new_points": 178, "pending_closed_net": -4, "box_solves": 240, "solver_calls": 3039, "points_per_s": 1.304, "pending_closed_per_s": -0.029}
+[  137.0s] round 1: flatly-16 slice 150s (weight 1.00, previous pending-closed rate None)
+[  278.8s] flatly-16: {"allotted_s": 150.0, "used_s": 141.7, "stop": "time_limit", "points": 937, "pending": 398, "unresolved": 0, "new_points": 183, "pending_closed_net": -26, "box_solves": 300, "solver_calls": 4094, "points_per_s": 1.291, "pending_closed_per_s": -0.183}
+[  278.8s] round 1: lux-16 slice 150s (weight 1.00, previous pending-closed rate None)
+[  415.0s] lux-16: {"allotted_s": 150.0, "used_s": 136.3, "stop": "time_limit", "points": 1084, "pending": 293, "unresolved": 0, "new_points": 296, "pending_closed_net": -31, "box_solves": 500, "solver_calls": 6433, "points_per_s": 2.172, "pending_closed_per_s": -0.227}
+[  415.1s] round 2: darkly-16 slice 150s (weight 1.00, previous pending-closed rate -0.029)
+[  552.9s] darkly-16: {"allotted_s": 150.0, "used_s": 137.9, "stop": "time_limit", "points": 1049, "pending": 293, "unresolved": 0, "new_points": 147, "pending_closed_net": -5, "box_solves": 200, "solver_calls": 2542, "points_per_s": 1.066, "pending_closed_per_s": -0.036}
+[  552.9s] round 2: flatly-16 slice 150s (weight 1.00, previous pending-closed rate -0.183)
+[  696.9s] flatly-16: {"allotted_s": 150.0, "used_s": 144.0, "stop": "time_limit", "points": 1102, "pending": 418, "unresolved": 0, "new_points": 165, "pending_closed_net": -20, "box_solves": 260, "solver_calls": 3408, "points_per_s": 1.146, "pending_closed_per_s": -0.139}
+[  696.9s] round 2: lux-16 slice 150s (weight 1.00, previous pending-closed rate -0.227)
+[  835.6s] lux-16: {"allotted_s": 150.0, "used_s": 138.7, "stop": "time_limit", "points": 1309, "pending": 316, "unresolved": 0, "new_points": 225, "pending_closed_net": -23, "box_solves": 380, "solver_calls": 4946, "points_per_s": 1.623, "pending_closed_per_s": -0.166}
+[  835.6s] round 3: darkly-16 slice 150s (weight 1.00, previous pending-closed rate -0.036)
+[  983.0s] darkly-16: {"allotted_s": 150.0, "used_s": 147.4, "stop": "time_limit", "points": 1191, "pending": 293, "unresolved": 0, "new_points": 142, "pending_closed_net": 0, "box_solves": 200, "solver_calls": 2512, "points_per_s": 0.963, "pending_closed_per_s": 0.0}
+[  983.0s] round 3: flatly-16 slice 150s (weight 1.00, previous pending-closed rate -0.139)
+[ 1121.4s] flatly-16: {"allotted_s": 150.0, "used_s": 138.3, "stop": "time_limit", "points": 1245, "pending": 435, "unresolved": 0, "new_points": 143, "pending_closed_net": -17, "box_solves": 220, "solver_calls": 2858, "points_per_s": 1.034, "pending_closed_per_s": -0.123}
+[ 1121.4s] round 3: lux-16 slice 150s (weight 1.00, previous pending-closed rate -0.166)
+[ 1261.0s] lux-16: {"allotted_s": 150.0, "used_s": 139.7, "stop": "time_limit", "points": 1496, "pending": 321, "unresolved": 0, "new_points": 187, "pending_closed_net": -5, "box_solves": 320, "solver_calls": 4177, "points_per_s": 1.339, "pending_closed_per_s": -0.036}
+[ 1261.0s] round 4: darkly-16 slice 150s (weight 1.00, previous pending-closed rate 0.0)
+[ 1399.1s] darkly-16: {"allotted_s": 150.0, "used_s": 138.0, "stop": "time_limit", "points": 1322, "pending": 297, "unresolved": 0, "new_points": 131, "pending_closed_net": -4, "box_solves": 180, "solver_calls": 2257, "points_per_s": 0.949, "pending_closed_per_s": -0.029}
+[ 1399.1s] round 4: flatly-16 slice 150s (weight 1.00, previous pending-closed rate -0.123)
+[ 1536.5s] flatly-16: {"allotted_s": 150.0, "used_s": 137.4, "stop": "time_limit", "points": 1368, "pending": 444, "unresolved": 0, "new_points": 123, "pending_closed_net": -9, "box_solves": 200, "solver_calls": 2588, "points_per_s": 0.895, "pending_closed_per_s": -0.065}
+[ 1536.5s] round 4: lux-16 slice 150s (weight 1.00, previous pending-closed rate -0.036)
+[ 1682.2s] lux-16: {"allotted_s": 150.0, "used_s": 145.7, "stop": "time_limit", "points": 1664, "pending": 343, "unresolved": 0, "new_points": 168, "pending_closed_net": -22, "box_solves": 280, "solver_calls": 3651, "points_per_s": 1.153, "pending_closed_per_s": -0.151}
+[ 1682.2s] round 5: darkly-16 slice 118s (weight 1.00, previous pending-closed rate -0.029)
+[ 1785.9s] darkly-16: {"allotted_s": 117.8, "used_s": 103.7, "stop": "time_limit", "points": 1413, "pending": 294, "unresolved": 0, "new_points": 91, "pending_closed_net": 3, "box_solves": 120, "solver_calls": 1472, "points_per_s": 0.878, "pending_closed_per_s": 0.029}
+[ 1786.1s] done; wall 1785.9 s; peak RSS 295.0 MB

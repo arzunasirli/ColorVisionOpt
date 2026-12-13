@@ -1,0 +1,26 @@
+{"integrity": {"scratch_sha256": "049d109d08d0647db097268bf092bf5518ac28ca57703dd9748a022d6429363b", "accepted_sha256": "5ea708b4228fb841cd22acf8fd1a64cb9a2f3603a4ca36d2131f9028f39a5347", "scratch_points": 778, "scratch_distinct": 778, "scratch_pending": 143, "scratch_unresolved": 14, "scratch_box_solves": 1314, "matches_r2b_record": true, "accepted_points": 714, "accepted_pending": 133, "accepted_vectors_preserved": true, "accepted_witnesses_preserved": true, "accepted_finished_box_records_preserved": true, "added_vs_accepted": 64, "removed_vs_accepted": 0, "all_witnesses_pass_project_evaluator": true, "mutually_nondominated": true, "ok": true}}
+{"t_s": 38.4, "points": 778, "pending": 150, "unresolved": 4, "done_boxes": 9820, "box_solves": 1324}
+{"t_s": 68.4, "points": 841, "pending": 127, "unresolved": 6, "done_boxes": 11310, "box_solves": 1458}
+{"t_s": 98.5, "points": 954, "pending": 75, "unresolved": 6, "done_boxes": 13019, "box_solves": 1665}
+{"t_s": 109.9, "points": 1050, "pending": 0, "unresolved": 6, "done_boxes": 14065, "box_solves": 1838}
+{
+ "instance": "lux-8",
+ "wall_s": 110.0,
+ "stop": "unresolved_boxes",
+ "complete": false,
+ "before": {
+  "points": 778,
+  "pending": 143,
+  "unresolved": 14,
+  "done_boxes": 9757,
+  "box_solves": 1314
+ },
+ "after": {
+  "points": 1050,
+  "pending": 0,
+  "unresolved": 6,
+  "done_boxes": 14065,
+  "box_solves": 1838
+ },
+ "new_vectors_this_run": 272
+}

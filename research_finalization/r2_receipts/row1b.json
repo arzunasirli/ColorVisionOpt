@@ -1,0 +1,16 @@
+{
+ "row": "1b",
+ "label": "Dashboard rendering (row 1)",
+ "command": "PLAYWRIGHT_BROWSERS_PATH=\"$PWD/.cache/phase1a/chromium\" PYTHONPATH=src:. MPLCONFIGDIR=.cache/phase1a/matplotlib .venv/bin/python experiments/render_themes.py",
+ "clone_head": "fb51d72c44c99507fec84afaa95055adb5e4230a",
+ "return_code": 0,
+ "timed_out": false,
+ "wall_s": 4.35,
+ "peak_rss_mb": 126.4,
+ "tracked_files_changed": 0,
+ "new_untracked_files": [],
+ "file_comparisons": [],
+ "preexisting_dirty_state": "?? research_finalization/",
+ "log": "row1b.log",
+ "stdout_tail": "/private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/clone/data/derived/phase1a\n"
+}

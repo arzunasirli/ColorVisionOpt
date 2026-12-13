@@ -1,0 +1,714 @@
+{
+ "phase": "R7A",
+ "overall_status": "PASS_WITH_LIMITATIONS",
+ "branch": "research-finalization",
+ "head": "8183097",
+ "active_wall_clock_s": 1090,
+ "budget_s": 1200,
+ "environments": {
+  "system_python3": "3.10.5 (stdlib-only scripts, r7_accounting.py)",
+  "project_env": ".venv CPython 3.13.11",
+  "cpsat_env": "math13/.venv CPython 3.13.11 ortools 9.15.6755"
+ },
+ "repository_integrity": {
+  "manifests": {
+   "accepted_inputs.sha256": "70/70 OK",
+   "MAIN_CLAIMS_ARTIFACTS.sha256": "77/77 OK"
+  },
+  "r7_accounting_check": "PASS",
+  "broken_relative_markdown_links": 0,
+  "link_targets_not_tracked": 3,
+  "declared_dependencies": "all third-party imports covered by the two lock files",
+  "credentials_or_private_data_tracked": 0,
+  "venvs_caches_tracked": 0,
+  "raw_third_party_datasets_tracked": 0,
+  "machine_specific_absolute_paths": "none in tracked source or docs; present only inside stored historical result artifacts under research_finalization/r*/ (P3)"
+ },
+ "fresh_installation": {
+  "type": "genuine: git clone --local of HEAD + new venvs via research_finalization/setup_scratch_clone.sh --with-browser (hash-locked wheels, ortools lock, pinned Chromium, Sharma reference, both manifests)",
+  "wall_s": 64,
+  "result": "installed; both manifests OK",
+  "checks_in_fresh_clone": {
+   "pytest tests": "48 passed, 1 failed before experiments/acquire_themes.py; 49 passed after it",
+   "solver_prototype discover": "36 passed",
+   "math7+r6e unittest": "27 passed",
+   "math13+math13b+r6h+r6i": "29 passed",
+   "smoke_milp": "PASS",
+   "smoke_cpsat": "PASS",
+   "r7_accounting --check (python3.13)": "PASS",
+   "studio test_studio after fix": "51/51"
+  }
+ },
+ "tests": {
+  "phase": "R7A",
+  "unit_and_pytest_groups": {
+   "unit_project": {
+    "group": "unit_project",
+    "wall_s": 127.4,
+    "suites": [
+     {
+      "name": "verification (exhaustive oracle)",
+      "command": "PYTHONPATH=src:experiments:. .venv/bin/python -B -m unittest discover -s verification -p oracle_tests.py",
+      "status": "PASS",
+      "returncode": 0,
+      "wall_s": 0.6,
+      "peak_rss_mb": 20.9,
+      "tests": 32,
+      "passed": 32,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+     },
+     {
+      "name": "solver_prototype (MILP, evaluator)",
+      "command": "PYTHONPATH=src:experiments:. .venv/bin/python -B -m unittest discover -s solver_prototype -p prototype_tests.py",
+      "status": "PASS",
+      "returncode": 0,
+      "wall_s": 12.4,
+      "peak_rss_mb": 164.3,
+      "tests": 36,
+      "passed": 36,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+     },
+     {
+      "name": "oled_model (power model)",
+      "command": "PYTHONPATH=src:experiments:. .venv/bin/python -B -m unittest discover -s oled_model -p oled_tests.py",
+      "status": "PASS",
+      "returncode": 0,
+      "wall_s": 0.5,
+      "peak_rss_mb": 67.6,
+      "tests": 19,
+      "passed": 19,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+     },
+     {
+      "name": "oled_model (PowerTutor)",
+      "command": "PYTHONPATH=src:experiments:. .venv/bin/python -B -m unittest discover -s oled_model -p powertutor_tests.py",
+      "status": "PASS",
+      "returncode": 0,
+      "wall_s": 0.7,
+      "peak_rss_mb": 158.3,
+      "tests": 14,
+      "passed": 14,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+     },
+     {
+      "name": "triobjective (epsilon-constraint)",
+      "command": "PYTHONPATH=src:experiments:. .venv/bin/python -B -m unittest triobjective.math5_tests",
+      "status": "PASS",
+      "returncode": 0,
+      "wall_s": 13.9,
+      "peak_rss_mb": 226.2,
+      "tests": 11,
+      "passed": 11,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+     },
+     {
+      "name": "benchmarks",
+      "command": "PYTHONPATH=src:experiments:. .venv/bin/python -B -m unittest benchmarks.benchmark_tests",
+      "status": "PASS",
+      "returncode": 0,
+      "wall_s": 2.9,
+      "peak_rss_mb": 231.5,
+      "tests": 10,
+      "passed": 10,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+     },
+     {
+      "name": "math7 (exact box enumeration)",
+      "command": "PYTHONPATH=src:experiments:. .venv/bin/python -B -m unittest math7.math7_tests",
+      "status": "PASS",
+      "returncode": 0,
+      "wall_s": 26.7,
+      "peak_rss_mb": 186.3,
+      "tests": 14,
+      "passed": 14,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+     },
+     {
+      "name": "math8 (formulations)",
+      "command": "PYTHONPATH=src:experiments:. .venv/bin/python -B -m unittest math8.math8_tests",
+      "status": "PASS",
+      "returncode": 0,
+      "wall_s": 3.4,
+      "peak_rss_mb": 222.3,
+      "tests": 4,
+      "passed": 4,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+     },
+     {
+      "name": "math9 (robustness)",
+      "command": "PYTHONPATH=src:experiments:. .venv/bin/python -B -m unittest math9.math9_tests",
+      "status": "PASS",
+      "returncode": 0,
+      "wall_s": 3.5,
+      "peak_rss_mb": 226.5,
+      "tests": 8,
+      "passed": 8,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+     },
+     {
+      "name": "math9b (robustness)",
+      "command": "PYTHONPATH=src:experiments:. .venv/bin/python -B -m unittest math9b.math9b_tests",
+      "status": "PASS",
+      "returncode": 0,
+      "wall_s": 3.1,
+      "peak_rss_mb": 157.3,
+      "tests": 7,
+      "passed": 7,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+     },
+     {
+      "name": "math10 (epsilon-cover)",
+      "command": "PYTHONPATH=src:experiments:. .venv/bin/python -B -m unittest math10.math10_tests",
+      "status": "PASS",
+      "returncode": 0,
+      "wall_s": 7.3,
+      "peak_rss_mb": 164.3,
+      "tests": 9,
+      "passed": 9,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+     },
+     {
+      "name": "math10b (recovery)",
+      "command": "PYTHONPATH=src:experiments:. .venv/bin/python -B -m unittest math10b.math10b_tests",
+      "status": "PASS",
+      "returncode": 0,
+      "wall_s": 4.8,
+      "peak_rss_mb": 205.0,
+      "tests": 5,
+      "passed": 5,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+     },
+     {
+      "name": "math11 (hybrid)",
+      "command": "PYTHONPATH=src:experiments:. .venv/bin/python -B -m unittest math11.math11_tests",
+      "status": "PASS",
+      "returncode": 0,
+      "wall_s": 6.7,
+      "peak_rss_mb": 151.9,
+      "tests": 6,
+      "passed": 6,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+     },
+     {
+      "name": "math12 (constraint generation)",
+      "command": "PYTHONPATH=src:experiments:. .venv/bin/python -B -m unittest math12.math12_tests",
+      "status": "PASS",
+      "returncode": 0,
+      "wall_s": 35.3,
+      "peak_rss_mb": 149.6,
+      "tests": 6,
+      "passed": 6,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+     },
+     {
+      "name": "r6e (indexed inheritance)",
+      "command": "PYTHONPATH=src:experiments:. .venv/bin/python -B -m unittest research_finalization.r6e_tests",
+      "status": "PASS",
+      "returncode": 0,
+      "wall_s": 5.7,
+      "peak_rss_mb": 70.8,
+      "tests": 13,
+      "passed": 13,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+     }
+    ]
+   },
+   "unit_cpsat": {
+    "group": "unit_cpsat",
+    "wall_s": 15.3,
+    "suites": [
+     {
+      "name": "math13 (CP-SAT certification)",
+      "command": "PYTHONPATH=. math13/.venv/bin/python -B -m unittest math13.math13_tests",
+      "status": "PASS",
+      "returncode": 0,
+      "wall_s": 1.6,
+      "peak_rss_mb": 103.3,
+      "tests": 13,
+      "passed": 13,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+     },
+     {
+      "name": "math13b (coverage certification)",
+      "command": "PYTHONPATH=. math13/.venv/bin/python -B -m unittest math13b.math13b_tests",
+      "status": "PASS",
+      "returncode": 0,
+      "wall_s": 0.7,
+      "peak_rss_mb": 100.6,
+      "tests": 7,
+      "passed": 7,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+     },
+     {
+      "name": "finalization",
+      "command": "PYTHONPATH=. math13/.venv/bin/python -B -m unittest research_finalization.finalization_tests",
+      "status": "PASS",
+      "returncode": 0,
+      "wall_s": 0.3,
+      "peak_rss_mb": 101.8,
+      "tests": 9,
+      "passed": 9,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+     },
+     {
+      "name": "r3",
+      "command": "PYTHONPATH=. math13/.venv/bin/python -B -m unittest research_finalization.r3_tests",
+      "status": "PASS",
+      "returncode": 0,
+      "wall_s": 0.1,
+      "peak_rss_mb": 22.1,
+      "tests": 7,
+      "passed": 7,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+     },
+     {
+      "name": "r4",
+      "command": "PYTHONPATH=. math13/.venv/bin/python -B -m unittest research_finalization.r4_tests",
+      "status": "PASS",
+      "returncode": 0,
+      "wall_s": 0.3,
+      "peak_rss_mb": 104.1,
+      "tests": 5,
+      "passed": 5,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+     },
+     {
+      "name": "r5",
+      "command": "PYTHONPATH=. math13/.venv/bin/python -B -m unittest research_finalization.r5_tests",
+      "status": "PASS",
+      "returncode": 0,
+      "wall_s": 2.0,
+      "peak_rss_mb": 103.2,
+      "tests": 18,
+      "passed": 18,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+     },
+     {
+      "name": "r6",
+      "command": "PYTHONPATH=. math13/.venv/bin/python -B -m unittest research_finalization.r6_tests",
+      "status": "PASS",
+      "returncode": 0,
+      "wall_s": 4.2,
+      "peak_rss_mb": 100.7,
+      "tests": 5,
+      "passed": 5,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+     },
+     {
+      "name": "r6a",
+      "command": "PYTHONPATH=. math13/.venv/bin/python -B -m unittest research_finalization.r6a_tests",
+      "status": "PASS",
+      "returncode": 0,
+      "wall_s": 0.1,
+      "peak_rss_mb": 39.4,
+      "tests": 12,
+      "passed": 12,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+     },
+     {
+      "name": "r6b",
+      "command": "PYTHONPATH=. math13/.venv/bin/python -B -m unittest research_finalization.r6b_tests",
+      "status": "PASS",
+      "returncode": 0,
+      "wall_s": 0.5,
+      "peak_rss_mb": 183.3,
+      "tests": 8,
+      "passed": 8,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+     },
+     {
+      "name": "r6c",
+      "command": "PYTHONPATH=. math13/.venv/bin/python -B -m unittest research_finalization.r6c_tests",
+      "status": "PASS",
+      "returncode": 0,
+      "wall_s": 0.5,
+      "peak_rss_mb": 137.9,
+      "tests": 6,
+      "passed": 6,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+     },
+     {
+      "name": "r6f",
+      "command": "PYTHONPATH=. math13/.venv/bin/python -B -m unittest research_finalization.r6f_tests",
+      "status": "PASS",
+      "returncode": 0,
+      "wall_s": 2.5,
+      "peak_rss_mb": 278.3,
+      "tests": 7,
+      "passed": 7,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+     },
+     {
+      "name": "r6g",
+      "command": "PYTHONPATH=. math13/.venv/bin/python -B -m unittest research_finalization.r6g_tests",
+      "status": "PASS",
+      "returncode": 0,
+      "wall_s": 0.8,
+      "peak_rss_mb": 229.9,
+      "tests": 6,
+      "passed": 6,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+     },
+     {
+      "name": "r6h",
+      "command": "PYTHONPATH=. math13/.venv/bin/python -B -m unittest research_finalization.r6h_tests",
+      "status": "PASS",
+      "returncode": 0,
+      "wall_s": 1.5,
+      "peak_rss_mb": 233.2,
+      "tests": 6,
+      "passed": 6,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+     },
+     {
+      "name": "r6i",
+      "command": "PYTHONPATH=. math13/.venv/bin/python -B -m unittest research_finalization.r6i_tests",
+      "status": "PASS",
+      "returncode": 0,
+      "wall_s": 0.1,
+      "peak_rss_mb": 66.9,
+      "tests": 3,
+      "passed": 3,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+     }
+    ]
+   },
+   "pytest_project": {
+    "group": "pytest_project",
+    "wall_s": 15.4,
+    "suites": [
+     {
+      "name": "tests/ (formulation, color, CVD, CIEDE2000, phases 1A-2B)",
+      "command": "PYTHONPATH=src MPLCONFIGDIR=.cache/phase1a/matplotlib .venv/bin/python -B -m pytest -q tests -p no:cacheprovider",
+      "status": "PASS",
+      "returncode": 0,
+      "wall_s": 15.4,
+      "peak_rss_mb": 231.2,
+      "tests": 49,
+      "passed": 49,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+     }
+    ]
+   }
+  },
+  "totals_unittest_and_pytest": {
+   "suites": 30,
+   "tests": 355,
+   "passed": 355,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0,
+   "not_run_suites": 0
+  },
+  "smoke": {
+   "milp": {
+    "stage": "milp",
+    "instance": "darkly-8 reduced (first 3 candidates per role)",
+    "checks": [
+     {
+      "check": "load reduced real instance",
+      "pass": true,
+      "detail": "roles=11 assignments=177147 conflicts=41 edges=11"
+     },
+     {
+      "check": "exhaustive oracle front",
+      "pass": true,
+      "detail": "36 nondominated vectors, hard-feasible=216"
+     },
+     {
+      "check": "MILP lexicographic optimum order (1, 2, 3) certified and equals oracle",
+      "pass": true,
+      "detail": "OPTIMAL (134, 9337287, 3990)"
+     },
+     {
+      "check": "  independent re-evaluation order (1, 2, 3) (feasible, same vector)",
+      "pass": true,
+      "detail": ""
+     },
+     {
+      "check": "MILP lexicographic optimum order (3, 1, 2) certified and equals oracle",
+      "pass": true,
+      "detail": "OPTIMAL (24, 20669960, 3753)"
+     },
+     {
+      "check": "  independent re-evaluation order (3, 1, 2) (feasible, same vector)",
+      "pass": true,
+      "detail": ""
+     },
+     {
+      "check": "MILP lexicographic optimum order (2, 1, 3) certified and equals oracle",
+      "pass": true,
+      "detail": "OPTIMAL (21, 1659745, 4002)"
+     },
+     {
+      "check": "  independent re-evaluation order (2, 1, 3) (feasible, same vector)",
+      "pass": true,
+      "detail": ""
+     },
+     {
+      "check": "exact box enumeration (MILP) equals oracle front, complete",
+      "pass": true,
+      "detail": "36 vectors, box solves=70"
+     },
+     {
+      "check": "epsilon-cover enumeration completes",
+      "pass": true,
+      "detail": "19 representatives"
+     },
+     {
+      "check": "every oracle front vector epsilon-covered (coverage_report)",
+      "pass": true,
+      "detail": ""
+     },
+     {
+      "check": "representatives are exact Pareto vectors (soundness)",
+      "pass": true,
+      "detail": ""
+     }
+    ],
+    "all_pass": true,
+    "wall_s": 12.0
+   },
+   "cpsat": {
+    "stage": "cpsat",
+    "instance": "darkly-8 reduced (first 3 candidates per role)",
+    "checks": [
+     {
+      "check": "load reduced real instance",
+      "pass": true,
+      "detail": "roles=11 assignments=177147 conflicts=41 edges=11"
+     },
+     {
+      "check": "exhaustive oracle front",
+      "pass": true,
+      "detail": "36 nondominated vectors, hard-feasible=216"
+     },
+     {
+      "check": "CP-SAT lexicographic optimum order (1, 2, 3) equals oracle",
+      "pass": true,
+      "detail": "CERTIFIED (134, 9337287, 3990)"
+     },
+     {
+      "check": "CP-SAT lexicographic optimum order (3, 1, 2) equals oracle",
+      "pass": true,
+      "detail": "CERTIFIED (24, 20669960, 3753)"
+     },
+     {
+      "check": "CP-SAT lexicographic optimum order (2, 1, 3) equals oracle",
+      "pass": true,
+      "detail": "CERTIFIED (21, 1659745, 4002)"
+     },
+     {
+      "check": "global completeness query on the true front is INFEASIBLE (complete)",
+      "pass": true,
+      "detail": "INFEASIBLE"
+     },
+     {
+      "check": "negative control: dropping one vector gives a verified counterexample",
+      "pass": true,
+      "detail": "CERTIFIED (84, 5434015, 3994)"
+     },
+     {
+      "check": "partial set is labeled incomplete (not INFEASIBLE)",
+      "pass": true,
+      "detail": ""
+     }
+    ],
+    "all_pass": true,
+    "wall_s": 9.5
+   }
+  },
+  "studio_browser_suites": [
+   {
+    "suite": "test_studio",
+    "status": "PASS",
+    "returncode": 0,
+    "wall_s": 5,
+    "checks_passed": 51,
+    "checks_failed": 0,
+    "peak_rss_mb": null
+   },
+   {
+    "suite": "test_live",
+    "status": "PASS",
+    "returncode": 0,
+    "wall_s": 112,
+    "checks_passed": 72,
+    "checks_failed": 0,
+    "peak_rss_mb": null
+   },
+   {
+    "suite": "test_review",
+    "status": "TIMEOUT_PARTIAL",
+    "returncode": 124,
+    "wall_s": 240,
+    "checks_passed": 63,
+    "checks_failed": 0,
+    "peak_rss_mb": null
+   },
+   {
+    "suite": "test_final",
+    "status": "PASS",
+    "returncode": 0,
+    "wall_s": 46,
+    "checks_passed": 61,
+    "checks_failed": 0,
+    "peak_rss_mb": null
+   },
+   {
+    "suite": "test_analyze_regression",
+    "status": "PASS",
+    "returncode": 0,
+    "wall_s": 18,
+    "checks_passed": 15,
+    "checks_failed": 0,
+    "peak_rss_mb": null
+   },
+   {
+    "suite": "test_categorical",
+    "status": "PASS",
+    "returncode": 0,
+    "wall_s": 56,
+    "checks_passed": 18,
+    "checks_failed": 0,
+    "peak_rss_mb": null
+   },
+   {
+    "suite": "test_categorical_ui",
+    "status": "PASS",
+    "returncode": 0,
+    "wall_s": 86,
+    "checks_passed": 71,
+    "checks_failed": 0,
+    "peak_rss_mb": null
+   }
+  ],
+  "studio_checks_total": {
+   "passed": 351,
+   "failed": 0
+  }
+ },
+ "defects": [
+  {
+   "id": "D1",
+   "priority": "P1",
+   "title": "Studio pages state that no K=16 exact enumeration or K=16 fine covers were attempted and that only Darkly K=8 is complete (stale vs final evidence)",
+   "status": "fixed (label, not replacement)",
+   "files": [
+    "studio/web/js/views/certificates.js",
+    "studio/web/js/views/pareto.js",
+    "studio/web/js/views/overview.js"
+   ]
+  },
+  {
+   "id": "D2",
+   "priority": "P2",
+   "title": "Clean-clone instructions omit experiments/acquire_themes.py; tests/test_phase1a.py renderer test fails (48/49) until the git-ignored Bootswatch sources are fetched",
+   "status": "fixed (README)",
+   "files": [
+    "README.md"
+   ]
+  },
+  {
+   "id": "D3",
+   "priority": "P2",
+   "title": "Studio test_review exceeded the 240 s per-suite cap used by this run; 63 of about 69 checks ran, 0 failed",
+   "status": "not a defect found; unexecuted remainder listed as a limitation"
+  },
+  {
+   "id": "D4",
+   "priority": "P3",
+   "title": "3 report links point to untracked local renders (experiments/phase4d_real_interfaces/results/figures/shop_*.pdf, phase5c .../shop_visuals.pdf)",
+   "status": "not changed"
+  },
+  {
+   "id": "D5",
+   "priority": "P3",
+   "title": "Absolute developer paths inside stored historical result JSON under research_finalization/r*/",
+   "status": "not changed (historical artifacts)"
+  },
+  {
+   "id": "D6",
+   "priority": "P2",
+   "title": "System python3 is 3.10 while pyproject requires >=3.13; stdlib-only scripts ran on 3.10 and 3.13, MILP and CP-SAT code requires the 3.13 environments",
+   "status": "documented"
+  }
+ ],
+ "mathematical_smoke": {
+  "instance": "darkly-8 reduced to first 3 candidates per role (11 roles, 177,147 assignments, 216 hard-feasible, 36 Pareto vectors)",
+  "milp": true,
+  "cpsat": true
+ },
+ "final_research_consistency": {
+  "studio_data": "stored accepted-phase sets (Phases 1-5); now labeled as such with the final results summarized in the UI",
+  "guardrails": "UI and README keep modeled power, simulated CVD, annotated contrast and partial-front language; no partial front is shown as complete"
+ },
+ "unexecuted_or_limited": [
+  "Studio test_review: 63 of ~69 checks (timeout of this run's 240 s cap)",
+  "No separate manual browser walk-through beyond the established Playwright scripts",
+  "Upload workflow covered by test_live/test_final fixtures only; one bundled-example workflow per script",
+  "External archives (fetch_raw.py, ~350 MB) not downloaded",
+  "Full fresh-clone run of every suite not repeated; a representative subset ran",
+  "Fixed Studio pages re-verified by test_studio (51/51) and a three-route console/request check; the other Studio scripts ran before the fix"
+ ]
+}

@@ -168,15 +168,43 @@ class PartAStoredResults(unittest.TestCase):
         from triobjective import run_math5 as m5
         for path in sorted(STATE.glob("*.json")):
             state = json.loads(path.read_text())
-            case, inst, alpha, held = common.instance(path.stem)
+            cid = path.stem.split(".")[0]      # "darkly-8.followup" is a checkpoint of instance "darkly-8"
+            case, inst, alpha, held = common.instance(cid)
             vecs = [tuple(v) for v, _ in state["points"]]
             for v in vecs:
                 self.assertFalse(any(m5.dominates(u, v) for u in vecs), path.stem)
             for v, ids in state["points"]:
                 self.assertEqual(m5.vec(m5.verify(case, inst, alpha, held, tuple(ids), tuple(v))), tuple(v))
             if not state["pending"] and not any(r["status"] == pb.UNRESOLVED for _, r in state["done"]):
-                sampled = {m5.vec(p) for p in common.math5_record(path.stem)["front"]}
+                sampled = {m5.vec(p) for p in common.math5_record(cid)["front"]}
                 self.assertTrue(sampled <= set(vecs), path.stem)
+
+
+class CheckpointSelection(unittest.TestCase):
+    """compare() must use the accepted complete darkly-8 follow-up checkpoint and must not touch accepted outputs."""
+
+    def test_followup_checkpoint_supersedes_original(self):
+        from math7 import run_part_a as A
+        self.assertEqual(A.checkpoint_path("darkly-8").name, "darkly-8.followup.json")
+        self.assertEqual(A.checkpoint_path("flatly-8").name, "flatly-8.json")
+        self.assertEqual(A.checkpoint_path("lux-8").name, "lux-8.json")
+
+    def test_compare_labels_darkly8_complete_and_refuses_to_overwrite_accepted(self):
+        import csv
+        import tempfile
+        from math7 import run_part_a as A
+        before = {n: (A.RES / n).read_bytes() for n in ("part_a_fronts_summary.csv", "part_a_fronts.json")}
+        with tempfile.TemporaryDirectory() as tmp:
+            rows = {r["instance"]: r for r in A.compare(tmp)}
+            self.assertEqual(rows["darkly-8"]["front_type"], "complete_encoded_front")
+            self.assertEqual((rows["darkly-8"]["certified_points"], rows["darkly-8"]["pending_boxes"],
+                              rows["darkly-8"]["unresolved_boxes"]), (666, 0, 0))
+            self.assertEqual(rows["flatly-8"]["front_type"], "partial_certified_set")
+            self.assertEqual(rows["lux-8"]["front_type"], "partial_certified_set")
+            self.assertEqual(len(list(csv.DictReader(open(Path(tmp) / "part_a_fronts_summary.csv")))), 3)
+        with self.assertRaises(SystemExit):
+            A.compare()                                   # default target is the accepted, hash-pinned directory
+        self.assertEqual(before, {n: (A.RES / n).read_bytes() for n in before})
 
 
 class PartB(unittest.TestCase):

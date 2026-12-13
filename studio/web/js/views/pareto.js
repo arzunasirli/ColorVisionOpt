@@ -103,7 +103,8 @@ export default async function pareto(host, params) {
     { label: "Member nondominance check", render: (s) => esc(s.cpsat_members) },
     { label: "Checkpoint", render: (s) => `<code>${esc(s.source)}</code>` },
   ], d.sets)}
-  ${d.not_attempted.length ? notice(`Not attempted for this instance: ${d.not_attempted.map(esc).join("; ")}.`) : ""}
+  ${d.not_attempted.length ? notice(`Not attempted in the stored accepted-phase data for this instance: ${d.not_attempted.map(esc).join("; ")}.`) : ""}
+  ${notice("Stored accepted-phase results (Phases 1–5). Later research phases extended them: flatly-8 (1,680 vectors), lux-8 (1,050) and darkly-16 (3,990) are complete encoded Pareto fronts, flatly-16 (5,303) and lux-16 (3,173) are certified partial fronts, and all 18 ε-covers are complete and coverage-certified. Those larger sets are not loaded here; the final table is the repository file paper/evidence/tables/final_results.csv (not served by the Studio).")}
   ${tolInfo ? `<p class="small">Tolerance <strong>${esc(tol)}</strong>: a representative ε-covers a vector when it is within ${fmt(tolInfo.separation_dE00, 1)} ΔE00 separation,
     ${fmt(tolInfo.fidelity_dE00, 2)} weighted ΔE00 fidelity and ${fmt(tolInfo.power_uW, 4)} µW/pixel modeled power of it. These are computational tolerances, not perceptual thresholds.</p>` : ""}
   <p class="muted small">Power on this page is derived from the integer objective (F3 · p<sub>ref</sub> / Q), the encoded area approximation used by the solvers.

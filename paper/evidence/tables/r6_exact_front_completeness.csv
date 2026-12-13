@@ -1,0 +1,4 @@
+instance,accepted_points,accepted_pending,accepted_unresolved,r4_points,r4_pending,r4_unresolved_boxes_milp,added_vs_accepted,added_attained_nondominated,vectors_witness_verified_two_evaluators,mutually_nondominated,global_uncovered_query,negative_control_dropped_vector,front_status,state_sha256
+darkly-8,666,0,0,666,0,0,0,666/666 (Math 13),666,yes,INFEASIBLE (Math 13),pass (Math 13),complete independently certified (Math 7 + Math 13),n/a (math7/state/darkly-8.followup.json; hashed)
+flatly-8,1175,128,5,1680,0,2,505,505/505,1680/1680,yes,INFEASIBLE (3.36 s),pass,complete independently certified (R6); MILP checkpoint still lists unresolved boxes,97fd4b89b34d8b72dbd22f21f563a6b557f8c400a22c2ed2abc6926482bbce25
+lux-8,714,133,11,1050,0,6,336,336/336,1050/1050,yes,INFEASIBLE (1.99 s),pass,complete independently certified (R6); MILP checkpoint still lists unresolved boxes,f349670dee4e7372704ea1a5b6b2c8e16fa9a8e3f33564b2351e29217e4d1b75

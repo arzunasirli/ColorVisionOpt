@@ -1,0 +1,16 @@
+{
+ "row": "17b",
+ "label": "Release patch approval gate (I04)",
+ "command": "export PLAYWRIGHT_BROWSERS_PATH=\"$PWD/.cache/phase1a/chromium\" OPENBLAS_NUM_THREADS=1 MPLCONFIGDIR=.cache/phase1a/matplotlib PYTHONPATH=src:experiments:.; .venv/bin/python -B -m experiments.phase5a7_release_patch.run /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/out17b",
+ "clone_head": "fb51d72c44c99507fec84afaa95055adb5e4230a",
+ "return_code": 0,
+ "timed_out": false,
+ "wall_s": 122.95,
+ "peak_rss_mb": 338.8,
+ "tracked_files_changed": 0,
+ "new_untracked_files": [],
+ "file_comparisons": [],
+ "preexisting_dirty_state": "?? research_finalization/",
+ "log": "row17b.log",
+ "stdout_tail": "   5.5s queue up_semanticui_bootstrap\n   7.3s queue up_spectre_labels\n   9.1s queue up_spectre_pagination\n  11.9s queue admin\n  13.6s queue ext_python_docs_marshal\n  57.8s flow ext_coveragepy_index ready=True\n  90.9s flow admin ready=True\n 113.7s stale checks\n 121.4s darkly\nelapsed 121.4 error None\n"
+}

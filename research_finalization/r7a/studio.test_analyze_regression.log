@@ -1,0 +1,35 @@
+PASS precondition: analysis present while the job is still running
+PASS running job, direct URL: no error message
+PASS running job, direct URL: all 45 extracted roles are drawn
+PASS running job, direct URL: role, relation and context counts shown
+PASS finished job, direct reload: no error message
+PASS finished job, direct reload: all 45 extracted roles are drawn
+PASS finished job, direct reload: role, relation and context counts shown
+PASS Upload -> Analyze: no error message
+PASS Upload -> Analyze: all 36 extracted roles are drawn
+PASS Upload -> Analyze: role, relation and context counts shown
+PASS Analyze -> Configure works
+PASS Back to Analyze: no error message
+PASS Back to Analyze: all 36 extracted roles are drawn
+PASS Back to Analyze: role, relation and context counts shown
+PASS no uncaught page errors
+
+15/15 checks passed
+       18.11 real        11.53 user         2.76 sys
+           270565376  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              332304  page reclaims
+                9468  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                3905  messages sent
+                2060  messages received
+                   0  signals received
+                5399  voluntary context switches
+               67921  involuntary context switches
+          1196283146  instructions retired
+           561895964  cycles elapsed
+            30295360  peak memory footprint

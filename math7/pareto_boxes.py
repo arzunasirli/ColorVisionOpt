@@ -161,6 +161,8 @@ class Enumerator:
                 "stats": self.stats}
 
     def save(self, path: Path):
+        from math7.pin_guard import check_write   # refuse to overwrite accepted, hash-pinned checkpoints
+        check_write(path)
         tmp = Path(str(path) + ".tmp")
         tmp.write_text(json.dumps(self.to_state()))
         tmp.replace(path)

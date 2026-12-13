@@ -1,0 +1,16 @@
+{
+ "row": "6-7c",
+ "label": "Bounded continuation checks on copies (rows 6 and 7)",
+ "command": "PYTHONPATH=src:. .venv/bin/python -B -m research_finalization.continuation_check --scratch /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/contscratch --out /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/regen/continuation_check.json",
+ "clone_head": "fb51d72c44c99507fec84afaa95055adb5e4230a",
+ "return_code": 0,
+ "timed_out": false,
+ "wall_s": 309.09,
+ "peak_rss_mb": 243.9,
+ "tracked_files_changed": 0,
+ "new_untracked_files": [],
+ "file_comparisons": [],
+ "preexisting_dirty_state": "?? research_finalization/",
+ "log": "row6-7c.log",
+ "stdout_tail": "onds\": 90}, \"after\": {\"points\": 778, \"pending_boxes\": 143, \"unresolved_boxes\": 14, \"box_solves\": 1314}, \"new_box_solves\": 118, \"complete\": false, \"accepted_points_and_witnesses_retained\": true, \"accepted_box_records_unchanged\": true, \"accepted_witne\n{\"instance\": \"flatly-16\", \"tolerance\": \"medium\", \"kind\": \"continuation_on_copy\", \"loaded_summary_matches_accepted\": true, \"accepted\": {\"points\": 183, \"pending\": 49, \"unresolved\": 0}, \"before\": {\"points\": 183, \"pending_boxes\": 49, \"unresolved_boxes\": 0}, \"after\": {\"points\": 291, \"pending_boxes\": 0, \"unresolved_boxes\": 0}, \"stop\": \"complete\", \"wall_s\": 55.3, \"complete_cover\": true, \"residual_before\": {\"known_vectors\": 1043, \"known_uncovered\": 152, \"uncovered_outside_open_boxes\": 0, \"open_boxes\": 49}, \"residual_after_theorem4\": {\"known_vectors\": 1043, \"known_uncovered\": 0, \"uncovered_outside_open\n{\"instance\": \"lux-16\", \"tolerance\": \"medium\", \"kind\": \"continuation_on_copy\", \"loaded_summary_matches_accepted\": true, \"accepted\": {\"points\": 149, \"pending\": 53, \"unresolved\": 0}, \"before\": {\"points\": 149, \"pending_boxes\": 53, \"unresolved_boxes\": 0}, \"after\": {\"points\": 264, \"pending_boxes\": 0, \"unresolved_boxes\": 0}, \"stop\": \"complete\", \"wall_s\": 55.8, \"complete_cover\": true, \"residual_before\": {\"known_vectors\": 933, \"known_uncovered\": 193, \"uncovered_outside_open_boxes\": 0, \"open_boxes\": 53}, \"residual_after_theorem4\": {\"known_vectors\": 933, \"known_uncovered\": 0, \"uncovered_outside_open_boxe\nALL CHECKS PASS wall 307.7 s, peak RSS 243.9 MB\n"
+}

@@ -1,0 +1,16 @@
+{
+ "row": "T-17",
+ "label": "Row 17 focused tests",
+ "command": "export PLAYWRIGHT_BROWSERS_PATH=\"$PWD/.cache/phase1a/chromium\" OPENBLAS_NUM_THREADS=1 MPLCONFIGDIR=.cache/phase1a/matplotlib PYTHONPATH=src:experiments:.; .venv/bin/python -B -m pytest -q -p no:cacheprovider experiments/phase5a7_final_release/test_phase5a7.py experiments/phase5a6_release_gate/test_phase5a6.py experiments/phase5a7_release_patch/test_release_patch.py experiments/phase5c_practical_baselines/test_phase5c.py experiments/phase4d_real_interfaces/test_phase4d.py experiments/phase3a/test_phase3a.py",
+ "clone_head": "fb51d72c44c99507fec84afaa95055adb5e4230a",
+ "return_code": 0,
+ "timed_out": false,
+ "wall_s": 6.59,
+ "peak_rss_mb": 164.2,
+ "tracked_files_changed": 0,
+ "new_untracked_files": [],
+ "file_comparisons": [],
+ "preexisting_dirty_state": "?? research_finalization/",
+ "log": "rowT-17.log",
+ "stdout_tail": "ckages/matplotlib/_fontconfig_pattern.py:85\n  /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/clone/.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:85: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'\n    parse = parser.parseString(pattern)\n\n.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89\n.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89\n.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89\n.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89\n.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89\n.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89\n  /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/clone/.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'\n    parser.resetCache()\n\n.venv/lib/python3.13/site-packages/matplotlib/_mathtext.py:45\n  /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/clone/.venv/lib/python3.13/site-packages/matplotlib/_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'\n    ParserElement.enablePackrat()\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n41 passed, 14 warnings in 6.11s\n"
+}

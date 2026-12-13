@@ -1,0 +1,10 @@
+[   0.5s] darkly-16: 724 vectors, witnesses failing 0, mutually nondominated True, pending 284
+[   2.8s] darkly-16: global query CERTIFIED ['OPTIMAL'] 2.33s
+[   3.4s] flatly-16: 754 vectors, witnesses failing 0, mutually nondominated True, pending 372
+[   5.3s] flatly-16: global query CERTIFIED ['OPTIMAL'] 1.86s
+[   5.8s] lux-16: 788 vectors, witnesses failing 0, mutually nondominated True, pending 262
+[   7.9s] lux-16: global query CERTIFIED ['OPTIMAL'] 2.13s
+[ 239.9s] darkly-16: individual {'vectors': 724, 'reused_by_identity': 2, 'newly_checked': 722, 'newly_verified': 722, 'dominated': 0, 'unresolved_checks': 0, 'verified_total': 724, 'unchecked': 0} -> certified partial front (a verified feasible counterexample shows it is incomplete)
+[ 239.9s] flatly-16: individual {'vectors': 754, 'reused_by_identity': 10, 'newly_checked': 744, 'newly_verified': 744, 'dominated': 0, 'unresolved_checks': 0, 'verified_total': 754, 'unchecked': 0} -> certified partial front (a verified feasible counterexample shows it is incomplete)
+[ 239.9s] lux-16: individual {'vectors': 788, 'reused_by_identity': 10, 'newly_checked': 778, 'newly_verified': 778, 'dominated': 0, 'unresolved_checks': 0, 'verified_total': 788, 'unchecked': 0} -> certified partial front (a verified feasible counterexample shows it is incomplete)
+[ 240.0s] wall 239.9 s; peak RSS 227.2 MB

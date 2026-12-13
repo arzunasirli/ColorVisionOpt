@@ -1,0 +1,18 @@
+{
+ "row": "16b",
+ "label": "Real templates benchmark (fresh)",
+ "command": "export PLAYWRIGHT_BROWSERS_PATH=\"$PWD/.cache/phase1a/chromium\" PYTHONPATH=src:experiments:. MPLCONFIGDIR=.cache/phase1a/matplotlib OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1; .venv/bin/python -B -m experiments.phase4d_real_interfaces.benchmark --output experiments/phase4d_real_interfaces/reproduction",
+ "clone_head": "fb51d72c44c99507fec84afaa95055adb5e4230a",
+ "return_code": 0,
+ "timed_out": false,
+ "wall_s": 65.01,
+ "peak_rss_mb": 340.6,
+ "tracked_files_changed": 0,
+ "new_untracked_files": [
+  "experiments/phase4d_real_interfaces/reproduction/"
+ ],
+ "file_comparisons": [],
+ "preexisting_dirty_state": "?? research_finalization/",
+ "log": "row16b.log",
+ "stdout_tail": "shop: 10 measured roles, 5 separation edges.\nadmin: 13 measured roles, 11 separation edges.\nshop-8: complete; 4 representatives, 1.19 s.\nadmin-8: complete; 4 representatives, 2.88 s.\nshop-16: complete; 4 representatives, 9.52 s.\nadmin-16: complete; 4 representatives, 17.90 s.\n"
+}

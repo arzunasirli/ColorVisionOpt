@@ -1,0 +1,292 @@
+{
+ "row": "7",
+ "label": "math10 additive eps-covers (E01,E04,E05), original run only",
+ "command": "PYTHONPATH=src:. .venv/bin/python -B -m math10.run_math10",
+ "clone_head": "fb51d72c44c99507fec84afaa95055adb5e4230a",
+ "return_code": 0,
+ "timed_out": false,
+ "wall_s": 128.69,
+ "peak_rss_mb": 216.8,
+ "tracked_files_changed": 8,
+ "new_untracked_files": [],
+ "file_comparisons": [
+  {
+   "file": "math10/results/comparison.csv",
+   "accepted_sha256": "6496a6fea999e8b2562ad994d1a66a692b2156a342e916f69d1d8a8ac25771fe",
+   "new_sha256": "836ab5819726ff70468938b68d2e5e850185c6313188e5c485d141ce669b97db",
+   "volatile_fields_differing": 0,
+   "substantive_differences": 40,
+   "first_differences": [
+    [
+     "[19]/hypervolume",
+     "'0.9560135120907319' vs '0.9902047051950585'"
+    ],
+    [
+     "[19]/igd_plus",
+     "'0.017819902372143273' vs '0.009664827377319742'"
+    ],
+    [
+     "[19]/known_max_norm_error_at_coarse",
+     "'12.12621' vs '0.9016094936388882'"
+    ],
+    [
+     "[19]/known_max_norm_error_at_fine",
+     "'60.63105' vs '3.6184932831810848'"
+    ],
+    [
+     "[19]/known_max_norm_error_at_medium",
+     "'24.25242' vs '1.8032189872777764'"
+    ],
+    [
+     "[19]/known_uncovered_at_coarse",
+     "'137' vs '0'"
+    ],
+    [
+     "[19]/known_uncovered_at_fine",
+     "'339' vs '195'"
+    ],
+    [
+     "[19]/known_uncovered_at_medium",
+     "'233' vs '72'"
+    ]
+   ],
+   "verdict": "DIFFERS"
+  },
+  {
+   "file": "math10/results/meta.json",
+   "accepted_sha256": "47e987c31951b7d20acdf36acc792113fa9d2c4ef2118ba4fbe707805c334552",
+   "new_sha256": "760356b5051881bcd9d8f1eb84e2c8d6aa72332ebe1a12620f23429ef04fe58c",
+   "volatile_fields_differing": 2,
+   "substantive_differences": 1,
+   "first_differences": [
+    [
+     "/comparison_note",
+     "missing in new"
+    ]
+   ],
+   "verdict": "DIFFERS"
+  },
+  {
+   "file": "math10/results/runs.csv",
+   "accepted_sha256": "377f60bd9345875cec3260439230a2ebd431a75a819b9e4ee0a7b7226cd945a4",
+   "new_sha256": "3aa437ba29aa75a03bef2b61be8e915a7f1ca0e817132a0ee97a3cbae7c0717c",
+   "volatile_fields_differing": 19,
+   "substantive_differences": 32,
+   "first_differences": [
+    [
+     "[5]/box_solves",
+     "'83' vs '143'"
+    ],
+    [
+     "[5]/duplicate_vectors",
+     "'8' vs '15'"
+    ],
+    [
+     "[5]/inherited",
+     "'59' vs '89'"
+    ],
+    [
+     "[5]/milp_calls",
+     "'1714' vs '2790'"
+    ],
+    [
+     "[5]/pending_boxes",
+     "'15' vs '0'"
+    ],
+    [
+     "[5]/representative_vectors",
+     "'[[130, 11457336, 35654], [130, 12537330, 31373], [130, 14078' vs '[[130, 2185849, 94296], [130, 2656606, 84921], [130, 5421971'"
+    ],
+    [
+     "[5]/representatives",
+     "'64' vs '102'"
+    ],
+    [
+     "[5]/stop",
+     "'time_limit' vs 'unresolved_boxes'"
+    ]
+   ],
+   "verdict": "DIFFERS"
+  },
+  {
+   "file": "math10/results/validation_reduced.csv",
+   "accepted_sha256": "e3beb87f3c866835d20a5430bbfd694dbe3f125169c4db28388477ce7c1468d2",
+   "new_sha256": "3a5bc56bc92d45036c75b747437b548712bd5b15ed145e7456649a2bb6093b26",
+   "volatile_fields_differing": 18,
+   "substantive_differences": 0,
+   "first_differences": [],
+   "verdict": "equal_up_to_volatile_fields"
+  },
+  {
+   "file": "math10/state/flatly-16-coarse.json",
+   "accepted_sha256": "699d3d7e417c8bfc859c3a5e284b29be813f3d4187ff86e1a0af74e37e4a2ad1",
+   "new_sha256": "b6db978d94d03ef7c5cbdd247172edf9390cd1677666ce1db6a09d58a9ff6e21",
+   "volatile_fields_differing": 1,
+   "substantive_differences": 8,
+   "first_differences": [
+    [
+     "/done",
+     "length 200 vs 339"
+    ],
+    [
+     "/pending",
+     "length 15 vs 0"
+    ],
+    [
+     "/points",
+     "length 64 vs 102"
+    ],
+    [
+     "/stats/box_solves",
+     "83 vs 143"
+    ],
+    [
+     "/stats/duplicate_vectors",
+     "8 vs 15"
+    ],
+    [
+     "/stats/inherited",
+     "59 vs 89"
+    ],
+    [
+     "/stats/inherited_infeasible",
+     "58 vs 107"
+    ],
+    [
+     "/stats/solver_calls",
+     "1714 vs 2790"
+    ]
+   ],
+   "verdict": "DIFFERS"
+  },
+  {
+   "file": "math10/state/flatly-16-medium.json",
+   "accepted_sha256": "3577b6f391072009e864d5fc4f149ac134d30abd7a269309a71bbf0a397ca713",
+   "new_sha256": "4659f6864d0518cb9f2a0601ccf4eb5415bd4257a5d70964ae2d14505682e9b8",
+   "volatile_fields_differing": 1,
+   "substantive_differences": 94,
+   "first_differences": [
+    [
+     "/done",
+     "length 205 vs 525"
+    ],
+    [
+     "/pending",
+     "length 43 vs 47"
+    ],
+    [
+     "/pending[0][0]",
+     "18467147 vs 15055232"
+    ],
+    [
+     "/pending[0][1]",
+     "7365 vs 45049"
+    ],
+    [
+     "/pending[1][0]",
+     "18467147 vs 15055232"
+    ],
+    [
+     "/pending[1][1]",
+     "7364 vs 45048"
+    ],
+    [
+     "/pending[2][0]",
+     "18467147 vs 14913288"
+    ],
+    [
+     "/pending[2][1]",
+     "7362 vs 38506"
+    ]
+   ],
+   "verdict": "DIFFERS"
+  },
+  {
+   "file": "math10/state/lux-16-coarse.json",
+   "accepted_sha256": "0a0a06758f352df03f51b0632a1387e496e1db554372e1e5649493c2479613ee",
+   "new_sha256": "f473a83ee06dee7225191c5588b454d5a4962be17816128cea343329f266b545",
+   "volatile_fields_differing": 1,
+   "substantive_differences": 8,
+   "first_differences": [
+    [
+     "/done",
+     "length 126 vs 262"
+    ],
+    [
+     "/pending",
+     "length 12 vs 0"
+    ],
+    [
+     "/points",
+     "length 41 vs 72"
+    ],
+    [
+     "/stats/box_solves",
+     "57 vs 106"
+    ],
+    [
+     "/stats/duplicate_vectors",
+     "6 vs 10"
+    ],
+    [
+     "/stats/inherited",
+     "35 vs 79"
+    ],
+    [
+     "/stats/inherited_infeasible",
+     "34 vs 77"
+    ],
+    [
+     "/stats/solver_calls",
+     "1128 vs 1953"
+    ]
+   ],
+   "verdict": "DIFFERS"
+  },
+  {
+   "file": "math10/state/lux-16-medium.json",
+   "accepted_sha256": "cae5109b47f8564aa76c88317466cb21b4218bc4443eb3d6ef0b920d8faeaa87",
+   "new_sha256": "5ca2606db9912d14e788dbc143096fc96086426293ade5b49c0b913812be82d3",
+   "volatile_fields_differing": 1,
+   "substantive_differences": 64,
+   "first_differences": [
+    [
+     "/done",
+     "length 139 vs 350"
+    ],
+    [
+     "/pending",
+     "length 30 vs 51"
+    ],
+    [
+     "/pending[0][0]",
+     "18064807 vs 15334390"
+    ],
+    [
+     "/pending[0][1]",
+     "54792 vs 27761"
+    ],
+    [
+     "/pending[1][0]",
+     "18003137 vs 15334390"
+    ],
+    [
+     "/pending[1][1]",
+     "14063 vs 24361"
+    ],
+    [
+     "/pending[2][0]",
+     "17956170 vs 15334390"
+    ],
+    [
+     "/pending[2][1]",
+     "42465 vs 18646"
+    ]
+   ],
+   "verdict": "DIFFERS"
+  }
+ ],
+ "preexisting_dirty_state": "?? research_finalization/",
+ "log": "row7.log",
+ "stdout_tail": "[   4.4s] V flatly-8 validated\n[   8.5s] V darkly-8 validated\n[  12.1s] V lux-8 validated\n[  12.1s] darkly-8 coarse: complete, 5 reps, pending=0 unresolved=0, solves=8\n[  12.1s] darkly-8 medium: complete, 7 reps, pending=0 unresolved=0, solves=11\n[  12.1s] darkly-8 fine: complete, 25 reps, pending=0 unresolved=0, solves=33\n[  12.1s] flatly-8 medium: complete, 72 reps, pending=0 unresolved=0, solves=105\n[  12.1s] lux-8 medium: complete, 61 reps, pending=0 unresolved=0, solves=84\n[  32.6s] flatly-16 coarse: unresolved_boxes, 102 reps, pending=0 unresolved=1, solves=143\n[  32.6s] darkly-16 coarse: complete, 5 reps, pending=0 unresolved=0, solves=9\n[  43.6s] lux-16 coarse: unresolved_boxes, 72 reps, pending=0 unresolved=1, solves=106\n[  43.6s] flatly-8 coarse: complete, 42 reps, pending=0 unresolved=0, solves=64\n[  43.6s] lux-8 coarse: complete, 33 reps, pending=0 unresolved=0, solves=55\n[  73.6s] flatly-16 medium: time_limit, 117 reps, pending=47 unresolved=2, solves=159\n[  73.6s] darkly-16 medium: complete, 7 reps, pending=0 unresolved=0, solves=10\n[ 103.6s] lux-16 medium: time_limit, 95 reps, pending=51 unresolved=2, solves=126\n[ 103.6s] flatly-8 fine: complete, 137 reps, pending=0 unresolved=0, solves=200\n[ 103.6s] lux-8 fine: complete, 124 reps, pending=0 unresolved=0, solves=174\nexperiments 103.6s of 300.0s (+24.0s post-processing)\n"
+}

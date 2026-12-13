@@ -1,0 +1,38 @@
+{
+ "phase": "R5",
+ "adopted": {
+  "flatly-16-medium": {
+   "state": "r5/state/flatly-16-medium.recovery.json",
+   "sha256": "1744464b1a8bf1ca652a207084fde1d42c0dabf04b93e3052337b5530a0a7e6f",
+   "representatives": 291,
+   "coverage": "encoded CERTIFIED_COVERED; raw exact-eps CERTIFIED_COVERED (standard Math 13B)"
+  },
+  "lux-16-medium": {
+   "state": "r5/state/lux-16-medium.recovery.json",
+   "sha256": "49b7e1db4e95511d98666649311e40c4a700c624cc28db9dfcfe335743f2db02",
+   "representatives": 264,
+   "coverage": "encoded CERTIFIED_COVERED; raw exact-eps standard query COUNTEREXAMPLE (conservative slack); refined raw certificate CERTIFIED_COVERED_WITH_EXCLUSIONS (1 exclusion)"
+  }
+ },
+ "cover_status": {
+  "complete": 15,
+  "partial": 0,
+  "not_attempted": 3,
+  "total": 18
+ },
+ "verification_records": {
+  "historical_math13": 3289,
+  "r1": 296,
+  "r5": 223,
+  "total": 3808,
+  "unique_instance_vectors": 3363
+ },
+ "certificates": {
+  "certificates.json": "039c51e72a16f8d5c38a37b05fe2837c160cfc5e3ae71c88630faea60f997c2a",
+  "flatly-16_raw_refinement_CONTROL_accepted_partial.json": "a76da396d7e6426bbf7d0d3decff57f6253b24de5a7921170ec4db66f1926df7",
+  "lux-16_raw_refinement.json": "0b1dfff25c0877555e45b9b6293dbc444c2652ef6379b4dc4a3093f96cb1bb3e",
+  "lux-16_raw_refinement_CONTROL_accepted_partial.json": "a83b81b9d39c695e726d2e1f253abf43f9968c92e84d4ac0134e8f8b311c9c1c",
+  "run_log.txt": "874fe11bf5ed2ace250b7c6edca60c4a06c2ded3999ced86d7b9502889c45885"
+ },
+ "accepted_artifacts_changed": 0
+}

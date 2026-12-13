@@ -1,0 +1,16 @@
+{
+ "row": "T-math9",
+ "label": "T-math9",
+ "command": "PYTHONPATH=src:. .venv/bin/python -B -m pytest -q -p no:cacheprovider math9/math9_tests.py math9b/math9b_tests.py",
+ "clone_head": "fb51d72c44c99507fec84afaa95055adb5e4230a",
+ "return_code": 0,
+ "timed_out": false,
+ "wall_s": 5.08,
+ "peak_rss_mb": 224.2,
+ "tracked_files_changed": 0,
+ "new_untracked_files": [],
+ "file_comparisons": [],
+ "preexisting_dirty_state": "?? research_finalization/",
+ "log": "rowT-math9.log",
+ "stdout_tail": "ckages/matplotlib/_fontconfig_pattern.py:85\n  /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/clone/.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:85: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'\n    parse = parser.parseString(pattern)\n\n.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89\n.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89\n.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89\n.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89\n.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89\n.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89\n  /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/clone/.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'\n    parser.resetCache()\n\n.venv/lib/python3.13/site-packages/matplotlib/_mathtext.py:45\n  /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/clone/.venv/lib/python3.13/site-packages/matplotlib/_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'\n    ParserElement.enablePackrat()\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n15 passed, 14 warnings in 4.67s\n"
+}

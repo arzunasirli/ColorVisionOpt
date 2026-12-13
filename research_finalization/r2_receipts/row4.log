@@ -1,0 +1,26 @@
+$ PYTHONPATH=src:. .venv/bin/python -B -m benchmarks.resolve_uncertified
+--- stdout ---
+darkly-16 cell (4,0): RESOLVED by threshold/presolve=False/reduce=False, threshold/presolve=False/reduce=True, marginal/presolve=True/reduce=False, marginal/presolve=False/reduce=False, marginal/presolve=True/reduce=True, marginal/presolve=False/reduce=True
+lux-16 cell (3,1): RESOLVED by threshold/presolve=False/reduce=False, threshold/presolve=False/reduce=True, marginal/presolve=False/reduce=False, marginal/presolve=False/reduce=True
+lux-16 cell (4,1): RESOLVED by threshold/presolve=False/reduce=False, threshold/presolve=False/reduce=True, marginal/presolve=False/reduce=False, marginal/presolve=False/reduce=True
+
+--- stderr ---
+       69.91 real        69.62 user         2.88 sys
+           356712448  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              146390  page reclaims
+                3525  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                2316  voluntary context switches
+               19561  involuntary context switches
+        763999410125  instructions retired
+        228783998754  cycles elapsed
+           225020928  peak memory footprint
+

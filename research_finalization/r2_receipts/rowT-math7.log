@@ -1,0 +1,90 @@
+$ PYTHONPATH=src:. .venv/bin/python -B -m pytest -q -p no:cacheprovider math7/math7_tests.py
+--- stdout ---
+.......F....                                                             [100%]
+=================================== FAILURES ===================================
+_ PartAStoredResults.test_full_run_points_are_mutually_nondominated_and_reverified _
+
+self = <math7_tests.PartAStoredResults testMethod=test_full_run_points_are_mutually_nondominated_and_reverified>
+
+    def test_full_run_points_are_mutually_nondominated_and_reverified(self):
+        from benchmarks import common
+        from triobjective import run_math5 as m5
+        for path in sorted(STATE.glob("*.json")):
+            state = json.loads(path.read_text())
+>           case, inst, alpha, held = common.instance(path.stem)
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+math7/math7_tests.py:171: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+cid = 'darkly-8.followup'
+
+    @lru_cache(maxsize=None)
+    def instance(cid):
+        """(case, oracle Instance, alpha, held) exactly as built by Math 5."""
+>       case = cases()[cid]
+               ^^^^^^^^^^^^
+E       KeyError: 'darkly-8.followup'
+
+benchmarks/common.py:31: KeyError
+------------------------------ Captured log call -------------------------------
+WARNING  matplotlib.style.core:core.py:205 In /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/clone/.venv/lib/python3.13/site-packages/matplotlib/mpl-data/stylelib/classic.mplstyle: 'parseString' deprecated - use 'parse_string'
+WARNING  matplotlib.style.core:core.py:205 In /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/clone/.venv/lib/python3.13/site-packages/matplotlib/mpl-data/stylelib/classic.mplstyle: 'resetCache' deprecated - use 'reset_cache'
+WARNING  matplotlib.style.core:core.py:205 In /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/clone/.venv/lib/python3.13/site-packages/matplotlib/mpl-data/stylelib/classic.mplstyle: 'parseString' deprecated - use 'parse_string'
+WARNING  matplotlib.style.core:core.py:205 In /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/clone/.venv/lib/python3.13/site-packages/matplotlib/mpl-data/stylelib/classic.mplstyle: 'resetCache' deprecated - use 'reset_cache'
+WARNING  matplotlib.style.core:core.py:205 In /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/clone/.venv/lib/python3.13/site-packages/matplotlib/mpl-data/stylelib/classic.mplstyle: 'parseString' deprecated - use 'parse_string'
+WARNING  matplotlib.style.core:core.py:205 In /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/clone/.venv/lib/python3.13/site-packages/matplotlib/mpl-data/stylelib/classic.mplstyle: 'resetCache' deprecated - use 'reset_cache'
+WARNING  matplotlib.style.core:core.py:205 In /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/clone/.venv/lib/python3.13/site-packages/matplotlib/mpl-data/stylelib/classic.mplstyle: 'parseString' deprecated - use 'parse_string'
+WARNING  matplotlib.style.core:core.py:205 In /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/clone/.venv/lib/python3.13/site-packages/matplotlib/mpl-data/stylelib/classic.mplstyle: 'resetCache' deprecated - use 'reset_cache'
+=============================== warnings summary ===============================
+math7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified
+  /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/clone/.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:64: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'
+    prop = Group((name + Suppress("=") + comma_separated(value)) | oneOf(_CONSTANTS))
+
+math7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified
+math7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified
+math7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified
+math7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified
+math7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified
+math7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified
+  /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/clone/.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:85: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+    parse = parser.parseString(pattern)
+
+math7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified
+math7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified
+math7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified
+math7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified
+math7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified
+math7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified
+  /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/clone/.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+    parser.resetCache()
+
+math7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified
+  /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/clone/.venv/lib/python3.13/site-packages/matplotlib/_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'
+    ParserElement.enablePackrat()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED math7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified
+1 failed, 11 passed, 14 warnings in 5.01s
+
+--- stderr ---
+        5.41 real         5.37 user         0.47 sys
+           170082304  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               25588  page reclaims
+                2061  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                1620  voluntary context switches
+                5141  involuntary context switches
+         63994920326  instructions retired
+         18263707501  cycles elapsed
+           141821504  peak memory footprint
+

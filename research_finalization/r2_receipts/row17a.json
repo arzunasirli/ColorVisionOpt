@@ -1,0 +1,16 @@
+{
+ "row": "17a",
+ "label": "Final repair pipeline (I03, I04, N07)",
+ "command": "export PLAYWRIGHT_BROWSERS_PATH=\"$PWD/.cache/phase1a/chromium\" OPENBLAS_NUM_THREADS=1 MPLCONFIGDIR=.cache/phase1a/matplotlib PYTHONPATH=src:experiments:.; .venv/bin/python -B -m experiments.phase5a7_final_release.run /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/out17a",
+ "clone_head": "fb51d72c44c99507fec84afaa95055adb5e4230a",
+ "return_code": 0,
+ "timed_out": false,
+ "wall_s": 212.11,
+ "peak_rss_mb": 287.3,
+ "tracked_files_changed": 0,
+ "new_untracked_files": [],
+ "file_comparisons": [],
+ "preexisting_dirty_state": "?? research_finalization/",
+ "log": "row17a.log",
+ "stdout_tail": "p    original                       None             corr=2 det=11 new=0 crit=0 unc=0 refcrit=1 ready=None\n  78.2s up_semanticui_bootstrap    5A6_default                    CONVERGED_NO_DET corr=0 det=0 new=0 crit=0 unc=0 refcrit=1 ready=None\n  94.0s up_semanticui_bootstrap    5A7_default                    CONVERGED_NO_DET corr=0 det=0 new=0 crit=0 unc=0 refcrit=1 ready=False\n 104.4s heldout_darkly_ops         5A7_default                    CONVERGED_NO_DET corr=0 det=0 new=0 crit=0 unc=0 refcrit=0 ready=False\n 114.7s heldout_darkly_ops         5A6_separation_first           CONVERGED_NO_DET corr=1 det=0 new=0 crit=0 unc=0 refcrit=0 ready=None\n 125.4s heldout_darkly_ops         5A7_separation_first           CONVERGED_NO_DET corr=1 det=0 new=0 crit=0 unc=0 refcrit=0 ready=False\n 137.6s ext_python_docs_marshal    5A7_default                    CONVERGED_NO_DET corr=0 det=0 new=0 crit=0 unc=0 refcrit=1 ready=False\n 153.1s admin                      5A7_default                    CONVERGED_NO_DET corr=0 det=0 new=0 crit=0 unc=0 refcrit=0 ready=False\n 172.2s ext_coveragepy_index       5A7_default                    CONVERGED_NO_DET corr=0 det=0 new=0 crit=0 unc=0 refcrit=1 ready=False\n 191.6s ext_coveragepy_index       5A7_review_accept              CONVERGED_NO_DET corr=0 det=0 new=0 crit=0 unc=0 refcrit=0 ready=False\n 210.5s ext_coveragepy_index       5A7_review_reject              CONVERGED_NO_DET corr=0 det=0 new=0 crit=0 unc=0 refcrit=1 ready=False\nelapsed 210.6 error None\n"
+}

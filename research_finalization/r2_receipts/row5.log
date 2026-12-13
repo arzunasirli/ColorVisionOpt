@@ -1,0 +1,28 @@
+$ export PLAYWRIGHT_BROWSERS_PATH="$PWD/.cache/phase1a/chromium" PYTHONPATH=src:experiments:experiments/phase3a:. MPLCONFIGDIR=.cache/phase1a/matplotlib; .venv/bin/python -B experiments/phase3a/evaluate.py && python3 -B paper/evidence/build_consolidated_tables.py
+--- stdout ---
+flatly evaluated
+darkly evaluated
+lux evaluated
+representative rows: 30
+certification rows: 30
+
+--- stderr ---
+       25.36 real        22.37 user         1.85 sys
+           340000768  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              127485  page reclaims
+               14216  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                1052  messages sent
+                 705  messages received
+                   0  signals received
+                3508  voluntary context switches
+               26045  involuntary context switches
+            27422719  instructions retired
+            10019801  cycles elapsed
+             1081984  peak memory footprint
+

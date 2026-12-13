@@ -1,0 +1,7 @@
+darkly-16 lookup median us 24928.75 -> 4.87 speedup 5118.8 mismatches 0
+flatly-16 lookup median us 20453.65 -> 4.25 speedup 4812.6 mismatches 0
+lux-16 lookup median us 14725.1 -> 5.0 speedup 2945.0 mismatches 0
+darkly-16 end-to-end {"identical_points": true, "identical_done_status": true, "throughput_ratio_indexed_over_original": 6.29}
+flatly-16 end-to-end {"identical_points": true, "identical_done_status": true, "throughput_ratio_indexed_over_original": 4.16}
+lux-16 end-to-end {"identical_points": true, "identical_done_status": true, "throughput_ratio_indexed_over_original": 2.18}
+end-to-end wall 138.0 total 172.1 peak RSS MB 247.3

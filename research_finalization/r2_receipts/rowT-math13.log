@@ -1,0 +1,28 @@
+$ PYTHONPATH=. math13/.venv/bin/python -B -m unittest math13.math13_tests math13b.math13b_tests research_finalization.finalization_tests
+--- stdout ---
+
+--- stderr ---
+.............................
+----------------------------------------------------------------------
+Ran 29 tests in 0.944s
+
+OK
+        1.68 real         0.96 user         0.16 sys
+           110297088  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               10563  page reclaims
+                2076  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 709  voluntary context switches
+                4262  involuntary context switches
+         10006632412  instructions retired
+          3161880018  cycles elapsed
+            67520000  peak memory footprint
+

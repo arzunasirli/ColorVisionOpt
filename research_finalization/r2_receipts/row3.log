@@ -1,0 +1,30 @@
+$ PYTHONPATH=src:. .venv/bin/python -B -m triobjective.run_math5
+--- stdout ---
+flatly-8: 7 nondominated points, 17/25 cells certified, 2.2s
+flatly-16: 9 nondominated points, 17/25 cells certified, 12.0s
+darkly-8: 5 nondominated points, 20/25 cells certified, 1.6s
+darkly-16: 4 nondominated points, 20/25 cells certified, 8.4s
+lux-8: 7 nondominated points, 16/25 cells certified, 1.8s
+lux-16: 8 nondominated points, 15/25 cells certified, 12.9s
+total 40.2s
+
+--- stderr ---
+       57.76 real        45.10 user         3.01 sys
+           272367616  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               92364  page reclaims
+                4793  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                3326  voluntary context switches
+               25412  involuntary context switches
+        487146983057  instructions retired
+        148689726856  cycles elapsed
+           202589952  peak memory footprint
+

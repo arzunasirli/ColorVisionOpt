@@ -199,4 +199,6 @@ def comparison(rows):
 
 
 if __name__ == "__main__":
+    from math7.pin_guard import require_scratch
+    require_scratch("math10b.recover")   # rewrites math10b/state recovery checkpoints and math10b/results
     run()

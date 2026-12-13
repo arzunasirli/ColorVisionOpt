@@ -1,0 +1,43 @@
+{
+ "row": "V-math7",
+ "label": "Final validation: math7 tests incl. new checkpoint tests",
+ "command": "PYTHONPATH=src:. .venv/bin/python -B -m pytest -q -p no:cacheprovider math7/math7_tests.py",
+ "clone_head": "fb51d72c44c99507fec84afaa95055adb5e4230a",
+ "return_code": 0,
+ "timed_out": false,
+ "wall_s": 27.41,
+ "peak_rss_mb": 208.1,
+ "tracked_files_changed": 4,
+ "new_untracked_files": [
+  "external_validation/fetch_raw.py"
+ ],
+ "file_comparisons": [
+  {
+   "file": "README.md",
+   "accepted_sha256": "f7d517d8b76bb4958264fe321ce706570a5e3c35869c65588308cffdbc37fced",
+   "new_sha256": "73680d4954b3260d54d411f934037be1777134c8e8518e58ed6503fb42814136",
+   "verdict": "changed_unparsed"
+  },
+  {
+   "file": "math13/README.md",
+   "accepted_sha256": "88ef1ff3c43c210f4fec310fe5a35e7dcb514e928f3813b060b0e7ad40a45380",
+   "new_sha256": "521fbb0096c2f7b949cabe6a0277842241fd07deea4184e26494b9fbe7ab3165",
+   "verdict": "changed_unparsed"
+  },
+  {
+   "file": "math7/math7_tests.py",
+   "accepted_sha256": "051d729ff6e5660c6702711e149b0b710428a9061fda21642fb2c825f57bdeb2",
+   "new_sha256": "423fc99b53dda3c90f8932c5bad190efd6455e6033890de0e1e3f0fdd98040e2",
+   "verdict": "changed_unparsed"
+  },
+  {
+   "file": "math7/run_part_a.py",
+   "accepted_sha256": "0d078f8c87c644c136dd8f9f207fe119bfa7c8acf181bbb8689aad8a6387269f",
+   "new_sha256": "6efac482822b0a7ac0479076576028fe2e698bf3e763a4bc475e3989b6181f1c",
+   "verdict": "changed_unparsed"
+  }
+ ],
+ "preexisting_dirty_state": "M README.md\n M math13/README.md\n M math7/math7_tests.py\n M math7/run_part_a.py\n?? external_validation/fetch_raw.py\n?? research_finalization/",
+ "log": "rowV-math7.log",
+ "stdout_tail": "precationWarning: 'parseString' deprecated - use 'parse_string'\n    parse = parser.parseString(pattern)\n\nmath7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified\nmath7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified\nmath7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified\nmath7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified\nmath7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified\nmath7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified\n  /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/clone/.venv/lib/python3.13/site-packages/matplotlib/_fontconfig_pattern.py:89: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'\n    parser.resetCache()\n\nmath7/math7_tests.py::PartAStoredResults::test_full_run_points_are_mutually_nondominated_and_reverified\n  /private/tmp/claude-501/-Users-arzu-ColorVisionOpt/72d0678e-f774-483d-a04e-ec77e5ab0847/scratchpad/clone/.venv/lib/python3.13/site-packages/matplotlib/_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'\n    ParserElement.enablePackrat()\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n14 passed, 14 warnings in 26.94s\n"
+}

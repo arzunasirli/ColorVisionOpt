@@ -1,0 +1,98 @@
+PASS step 1 blocked: engine not ready, application not ready
+PASS review groups with evidence, constraints and roles come from the engine
+PASS CSS export refused (409) for a blocked result, with reasons
+PASS direct request cannot bypass readiness: export/css?ready_to_apply=true&force=1
+PASS direct request cannot bypass readiness: export/CSS
+PASS direct request cannot bypass readiness: export/css/
+PASS direct request cannot bypass readiness: files/override.css
+PASS direct request cannot bypass readiness: files/..%2Fout%2Fengine%2Foverride.css
+PASS direct request cannot bypass readiness: export/css
+PASS direct request cannot bypass readiness: export/css
+PASS diagnostic report available for a blocked result, labelled not application-ready
+PASS report carries objectives, configuration, solver status and verification scope
+PASS review request refused: Unknown parent
+PASS review request refused: Design approvals refer
+PASS review request refused: Unknown review fields
+PASS review request refused: must be an object
+PASS review request refused: true or false
+PASS review request refused: mode 'optimize'
+PASS accept / reject / defer resolved by precedence (group beats category, item beats category)
+PASS decision conflicts are reported with the winning level
+PASS accepted enforceable decisions become actual optimization constraints
+PASS rejected and deferred items add no constraint
+PASS deferred item stays pending and blocks readiness
+PASS decisions-only job is bound to source and groups, not to a result
+PASS the re-optimized solve is certified
+PASS unknown review id rejected as stale and blocks readiness
+PASS invalid decision value rejected and blocks readiness
+PASS accepting every item re-optimizes with all constraints enforced and no pending items
+PASS before approvals the result still needs the unsupported-context acknowledgement
+PASS no acknowledgement submitted -> still blocked
+PASS approvals bound to the reviewed result: engine reports ready_to_apply with independent verification
+PASS decisions were inherited unchanged and result fingerprint is reproducible
+PASS application-ready recorded (engine + verification + CSS hash + configuration binding)
+PASS verified CSS exported (200) as an attachment
+PASS exported CSS is byte-identical to the engine's verified file and its recorded hash
+PASS every changed palette colour of the approved result appears in the exported CSS
+PASS exported CSS reproduces the engine's approved optimized render pixel for pixel
+PASS tampered CSS is refused (hash no longer matches the verified result)
+PASS server enforces the engine's readiness, not the stored UI flag
+PASS export works again after restoring the verified files
+PASS export of a running job is refused
+PASS approvals made under another configuration are not application-ready
+PASS CSS export refused for the configuration mismatch
+PASS changed policy is also detected and blocked
+PASS billing: opacity changes need approval and block readiness
+PASS billing: accepted items enforced, rejected item removed
+PASS partial design approval leaves the remaining changes pending
+PASS partial approval: CSS export refused
+PASS design approvals without the unsupported-context acknowledgement stay blocked
+PASS billing: all approvals bound -> ready_to_apply with passed verification
+PASS billing: exported CSS equals the approved result's file
+PASS billing: CSS carries the approved opacity changes
+PASS report of a ready result is labelled application-ready and lists approvals
+PASS crowded fixture: solvable and flagged for review before any decision
+PASS accepting every below-floor pair is genuinely INFEASIBLE (66 hard relations, nothing relaxed)
+PASS infeasible result has no palette, no CSS and is never ready
+PASS CSS export refused for the infeasible result
+PASS diagnostic report explains the infeasible result
+PASS relaxing by rejecting most items (explicit user decision) restores feasibility with only the accepted constraints
+PASS UI lists review groups with category, evidence, roles and proposed constraint
+PASS UI review: nothing is pre-selected
+PASS UI approvals: acknowledgement unchecked by default
+PASS UI export disabled with reasons while blocked
+PASS UI re-optimization shows the accepted decisions as enforced
+PASS UI-submitted decisions reached the engine
+PASS UI: CSS still disabled before approvals
+PASS UI: approvals without acknowledgement remain blocked
+PASS UI: explicit acknowledgement reaches application readiness
+PASS UI: export link points at the server-gated endpoint
+PASS UI download equals the verified CSS file
+PASS UI report download is the ready report
+PASS UI shows the infeasible outcome explicitly, with no relaxation
+PASS UI states that no optimized palette or render exists for the infeasible result
+PASS UI export stays disabled for the infeasible result
+PASS no unexpected console errors in the review workflow
+PASS mobile review step: no horizontal page overflow
+PASS job folders (uploads, generated CSS, renders) are git-ignored
+PASS no job artefacts appear as untracked files
+
+78/78 checks passed
+      367.49 real       194.12 user        48.20 sys
+           302497792  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             4692311  page reclaims
+              264054  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+               33338  messages sent
+               21038  messages received
+                   0  signals received
+               93229  voluntary context switches
+             1221744  involuntary context switches
+         11002359165  instructions retired
+          5452888891  cycles elapsed
+           153175872  peak memory footprint

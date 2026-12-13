@@ -1,0 +1,16 @@
+{
+ "row": "1a",
+ "label": "Bootswatch acquisition (row 1)",
+ "command": "PLAYWRIGHT_BROWSERS_PATH=\"$PWD/.cache/phase1a/chromium\" PYTHONPATH=src:. MPLCONFIGDIR=.cache/phase1a/matplotlib .venv/bin/python experiments/acquire_themes.py",
+ "clone_head": "fb51d72c44c99507fec84afaa95055adb5e4230a",
+ "return_code": 0,
+ "timed_out": false,
+ "wall_s": 1.33,
+ "peak_rss_mb": 34.7,
+ "tracked_files_changed": 0,
+ "new_untracked_files": [],
+ "file_comparisons": [],
+ "preexisting_dirty_state": "?? research_finalization/",
+ "log": "row1a.log",
+ "stdout_tail": "data/raw/bootswatch-5.3.8\n"
+}

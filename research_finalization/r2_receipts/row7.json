@@ -1,0 +1,391 @@
+{
+ "row": "7",
+ "label": "math10 additive eps-covers from scratch (state removed in clone)",
+ "command": "rm -f math10/state/*.json && PYTHONPATH=src:. .venv/bin/python -B -m math10.run_math10",
+ "clone_head": "fb51d72c44c99507fec84afaa95055adb5e4230a",
+ "return_code": 0,
+ "timed_out": false,
+ "wall_s": 222.11,
+ "peak_rss_mb": 203.3,
+ "tracked_files_changed": 19,
+ "new_untracked_files": [],
+ "file_comparisons": [
+  {
+   "file": "math10/results/comparison.csv",
+   "accepted_sha256": "6496a6fea999e8b2562ad994d1a66a692b2156a342e916f69d1d8a8ac25771fe",
+   "new_sha256": "e3250c465111354e3776bcea73574d6123756e52fccf109037872485a1489d4e",
+   "volatile_fields_differing": 0,
+   "substantive_differences": 25,
+   "first_differences": [
+    [
+     "[19]/open_boxes",
+     "'16' vs '13'"
+    ],
+    [
+     "[20]/hypervolume",
+     "'0.8623798592328223' vs '0.8766420826232122'"
+    ],
+    [
+     "[20]/igd_plus",
+     "'0.06194045534723371' vs '0.05483484615843583'"
+    ],
+    [
+     "[20]/known_max_norm_error_at_coarse",
+     "'27.956568' vs '25.784614'"
+    ],
+    [
+     "[20]/known_max_norm_error_at_fine",
+     "'139.78284' vs '128.92307'"
+    ],
+    [
+     "[20]/known_max_norm_error_at_medium",
+     "'55.913136' vs '51.569228'"
+    ],
+    [
+     "[20]/known_uncovered_at_coarse",
+     "'400' vs '393'"
+    ],
+    [
+     "[20]/known_uncovered_at_fine",
+     "'440' vs '433'"
+    ]
+   ],
+   "verdict": "DIFFERS"
+  },
+  {
+   "file": "math10/results/meta.json",
+   "accepted_sha256": "47e987c31951b7d20acdf36acc792113fa9d2c4ef2118ba4fbe707805c334552",
+   "new_sha256": "e18be331f2fcfd4fb1e3a75d0f3260312575faa92c72d30b03ec631bb4a0d28e",
+   "volatile_fields_differing": 2,
+   "substantive_differences": 1,
+   "first_differences": [
+    [
+     "/comparison_note",
+     "missing in new"
+    ]
+   ],
+   "verdict": "DIFFERS"
+  },
+  {
+   "file": "math10/results/runs.csv",
+   "accepted_sha256": "377f60bd9345875cec3260439230a2ebd431a75a819b9e4ee0a7b7226cd945a4",
+   "new_sha256": "d41284cb8585cb7732428ad952b430b16e85d0f4a2d1b37c2587a184747f78cc",
+   "volatile_fields_differing": 30,
+   "substantive_differences": 24,
+   "first_differences": [
+    [
+     "[5]/box_solves",
+     "'83' vs '85'"
+    ],
+    [
+     "[5]/duplicate_vectors",
+     "'8' vs '9'"
+    ],
+    [
+     "[5]/milp_calls",
+     "'1714' vs '1735'"
+    ],
+    [
+     "[5]/pending_boxes",
+     "'15' vs '12'"
+    ],
+    [
+     "[7]/box_solves",
+     "'57' vs '59'"
+    ],
+    [
+     "[7]/inherited",
+     "'35' vs '36'"
+    ],
+    [
+     "[7]/milp_calls",
+     "'1128' vs '1184'"
+    ],
+    [
+     "[7]/pending_boxes",
+     "'12' vs '14'"
+    ]
+   ],
+   "verdict": "DIFFERS"
+  },
+  {
+   "file": "math10/results/validation_reduced.csv",
+   "accepted_sha256": "e3beb87f3c866835d20a5430bbfd694dbe3f125169c4db28388477ce7c1468d2",
+   "new_sha256": "3b0accf2697022bf940121c562b09889d01d3617600c2316579a3693d564b7dd",
+   "volatile_fields_differing": 18,
+   "substantive_differences": 0,
+   "first_differences": [],
+   "verdict": "equal_up_to_volatile_fields"
+  },
+  {
+   "file": "math10/state/darkly-16-coarse.json",
+   "accepted_sha256": "f54c11f0e1de57b9a53d7ae8fd9cb26b5c7b616a52fa6545ad9f7cc59b76eaa1",
+   "new_sha256": "8a0ef54671a76e274c042cacc96d14946ce8cc5585c4499a16def8fd87dafadc",
+   "volatile_fields_differing": 10,
+   "substantive_differences": 0,
+   "first_differences": [],
+   "verdict": "equal_up_to_volatile_fields"
+  },
+  {
+   "file": "math10/state/darkly-16-medium.json",
+   "accepted_sha256": "2dc77b36bc5be57cb1faf132957c50a7c65abbd22ff896b57a9b2a5fa80f2d5c",
+   "new_sha256": "9dda322fa9ae98a377ad4ec13aeb781cdad776b1d8f0f6b3f116969040dfcf73",
+   "volatile_fields_differing": 11,
+   "substantive_differences": 0,
+   "first_differences": [],
+   "verdict": "equal_up_to_volatile_fields"
+  },
+  {
+   "file": "math10/state/darkly-8-coarse.json",
+   "accepted_sha256": "9496370637cfd99af71b3641b886e137eeac47cf34f2b6900aac2ffac7c71f23",
+   "new_sha256": "e1868fe50608e3bce0d2f8baa74c98f79ade00319db7e8e28d3c82027bc91f71",
+   "volatile_fields_differing": 9,
+   "substantive_differences": 0,
+   "first_differences": [],
+   "verdict": "equal_up_to_volatile_fields"
+  },
+  {
+   "file": "math10/state/darkly-8-fine.json",
+   "accepted_sha256": "7fc6f0decaff26426b30121ed8d723597d1f8ca242fdf9f4952a0fd9b2c61bc3",
+   "new_sha256": "48acfea81e16d66f77275211d2bbbb726f99904069b805e1e8399d012ae9bb6f",
+   "volatile_fields_differing": 34,
+   "substantive_differences": 0,
+   "first_differences": [],
+   "verdict": "equal_up_to_volatile_fields"
+  },
+  {
+   "file": "math10/state/darkly-8-medium.json",
+   "accepted_sha256": "63b79b8412c4f8da3824606915a793c22bd76e63773818637115a5158bb68fa6",
+   "new_sha256": "9731251d14210cea26578c2d0b09bec32af21d32d914530085f221d234e9d0ac",
+   "volatile_fields_differing": 12,
+   "substantive_differences": 0,
+   "first_differences": [],
+   "verdict": "equal_up_to_volatile_fields"
+  },
+  {
+   "file": "math10/state/flatly-16-coarse.json",
+   "accepted_sha256": "699d3d7e417c8bfc859c3a5e284b29be813f3d4187ff86e1a0af74e37e4a2ad1",
+   "new_sha256": "9cd67a6f32280a402b203ae70629396f93a0b8091e4b392eb8da1ce9bae32f35",
+   "volatile_fields_differing": 84,
+   "substantive_differences": 34,
+   "first_differences": [
+    [
+     "/done",
+     "length 200 vs 205"
+    ],
+    [
+     "/done[199][1]/calls",
+     "7 vs 21"
+    ],
+    [
+     "/done[199][1]/notes",
+     "length 4 vs 0"
+    ],
+    [
+     "/done[199][1]/status",
+     "'UNRESOLVED' vs 'CERTIFIED'"
+    ],
+    [
+     "/done[199][1]/vector",
+     "missing in accepted"
+    ],
+    [
+     "/pending",
+     "length 15 vs 12"
+    ],
+    [
+     "/pending[0][0]",
+     "10277562 vs 9819595"
+    ],
+    [
+     "/pending[0][1]",
+     "42820 vs 59924"
+    ]
+   ],
+   "verdict": "DIFFERS"
+  },
+  {
+   "file": "math10/state/flatly-16-medium.json",
+   "accepted_sha256": "3577b6f391072009e864d5fc4f149ac134d30abd7a269309a71bbf0a397ca713",
+   "new_sha256": "34784a0802c0734cd0b88f56932bb26f99b6b8d292d5ae53b7440e5531bf8be3",
+   "volatile_fields_differing": 85,
+   "substantive_differences": 90,
+   "first_differences": [
+    [
+     "/done",
+     "length 205 vs 235"
+    ],
+    [
+     "/done[204][1]/calls",
+     "13 vs 24"
+    ],
+    [
+     "/done[204][1]/notes",
+     "length 4 vs 0"
+    ],
+    [
+     "/done[204][1]/status",
+     "'UNRESOLVED' vs 'CERTIFIED'"
+    ],
+    [
+     "/done[204][1]/vector",
+     "missing in accepted"
+    ],
+    [
+     "/pending",
+     "length 43 vs 40"
+    ],
+    [
+     "/pending[0][0]",
+     "18467147 vs 18121034"
+    ],
+    [
+     "/pending[0][1]",
+     "7365 vs 5568"
+    ]
+   ],
+   "verdict": "DIFFERS"
+  },
+  {
+   "file": "math10/state/flatly-8-coarse.json",
+   "accepted_sha256": "d386605f4372a6c6e4e7d568830e1db1c2b0cfe44c2e85d4aacdc6a4ff2be453",
+   "new_sha256": "53497361608c7719849d8d7f266e024283a0efe5a28e24ffcc805b73b228cd79",
+   "volatile_fields_differing": 65,
+   "substantive_differences": 0,
+   "first_differences": [],
+   "verdict": "equal_up_to_volatile_fields"
+  },
+  {
+   "file": "math10/state/flatly-8-fine.json",
+   "accepted_sha256": "a443f1719be2ba6cdc8f89f6a08713da7a1f282fecede145fc9a2f1c739b6410",
+   "new_sha256": "7a5283b6bcc238f51dc21ecf0d52de88ed9c32b3c2f6e621d627c0aa0b3bd978",
+   "volatile_fields_differing": 201,
+   "substantive_differences": 0,
+   "first_differences": [],
+   "verdict": "equal_up_to_volatile_fields"
+  },
+  {
+   "file": "math10/state/flatly-8-medium.json",
+   "accepted_sha256": "72ba6613ab81f3639e11e46fe43337657b65fb80efd9fe94858ae59272e05101",
+   "new_sha256": "f3c497b8f852c48c5acdbb91daa9cc8f26657f576054a2c951247f8692435387",
+   "volatile_fields_differing": 106,
+   "substantive_differences": 0,
+   "first_differences": [],
+   "verdict": "equal_up_to_volatile_fields"
+  },
+  {
+   "file": "math10/state/lux-16-coarse.json",
+   "accepted_sha256": "0a0a06758f352df03f51b0632a1387e496e1db554372e1e5649493c2479613ee",
+   "new_sha256": "f114688aa869c544b0ab3eca93b65100751ae3395bad2b97ef69ff82a1cfaef0",
+   "volatile_fields_differing": 58,
+   "substantive_differences": 29,
+   "first_differences": [
+    [
+     "/done",
+     "length 126 vs 130"
+    ],
+    [
+     "/done[125][1]/calls",
+     "15 vs 23"
+    ],
+    [
+     "/done[125][1]/notes",
+     "length 3 vs 0"
+    ],
+    [
+     "/done[125][1]/status",
+     "'UNRESOLVED' vs 'CERTIFIED'"
+    ],
+    [
+     "/done[125][1]/vector",
+     "missing in accepted"
+    ],
+    [
+     "/pending",
+     "length 12 vs 14"
+    ],
+    [
+     "/pending[0][1]",
+     "46962 vs 46874"
+    ],
+    [
+     "/pending[1][1]",
+     "46874 vs 46871"
+    ]
+   ],
+   "verdict": "DIFFERS"
+  },
+  {
+   "file": "math10/state/lux-16-medium.json",
+   "accepted_sha256": "cae5109b47f8564aa76c88317466cb21b4218bc4443eb3d6ef0b920d8faeaa87",
+   "new_sha256": "1f1f6c092fbcf963a9e256e118c718c7a683dd79406a659aa351aefbfe2db31f",
+   "volatile_fields_differing": 61,
+   "substantive_differences": 53,
+   "first_differences": [
+    [
+     "/done",
+     "length 139 vs 149"
+    ],
+    [
+     "/done[138][1]/calls",
+     "17 vs 23"
+    ],
+    [
+     "/done[138][1]/notes",
+     "length 4 vs 0"
+    ],
+    [
+     "/done[138][1]/status",
+     "'UNRESOLVED' vs 'CERTIFIED'"
+    ],
+    [
+     "/done[138][1]/vector",
+     "missing in accepted"
+    ],
+    [
+     "/pending",
+     "length 30 vs 32"
+    ],
+    [
+     "/pending[0][0]",
+     "18064807 vs 17956170"
+    ],
+    [
+     "/pending[0][1]",
+     "54792 vs 41354"
+    ]
+   ],
+   "verdict": "DIFFERS"
+  },
+  {
+   "file": "math10/state/lux-8-coarse.json",
+   "accepted_sha256": "a862ae6ea44fd99432428f5025f92c4e58ef28574b24771f9f233ae972e67a7f",
+   "new_sha256": "e3e4af608b6b1cb221720d2ef2791815ce27feb58f9d129fd9c8db2857ed19aa",
+   "volatile_fields_differing": 56,
+   "substantive_differences": 0,
+   "first_differences": [],
+   "verdict": "equal_up_to_volatile_fields"
+  },
+  {
+   "file": "math10/state/lux-8-fine.json",
+   "accepted_sha256": "97999337c375b9dd40a10d1ddcdf7a73b050dced99e3bb4740af086a989ca979",
+   "new_sha256": "7876f64a70a4807eed64784783e267ac74c528f500657176811d4c2f08ca700f",
+   "volatile_fields_differing": 175,
+   "substantive_differences": 0,
+   "first_differences": [],
+   "verdict": "equal_up_to_volatile_fields"
+  },
+  {
+   "file": "math10/state/lux-8-medium.json",
+   "accepted_sha256": "834d24909d9541d49f23b8aec85fcb8a0b1dd8a1174ca1cce3ff48fddea72280",
+   "new_sha256": "ec339274bc596975b0300e847b32e7b5e431c2764b7e4cef21afe8062c7d1b63",
+   "volatile_fields_differing": 85,
+   "substantive_differences": 0,
+   "first_differences": [],
+   "verdict": "equal_up_to_volatile_fields"
+  }
+ ],
+ "preexisting_dirty_state": "?? research_finalization/",
+ "log": "row7.log",
+ "stdout_tail": "[   4.6s] V flatly-8 validated\n[   8.6s] V darkly-8 validated\n[  12.2s] V lux-8 validated\n[  12.5s] darkly-8 coarse: complete, 5 reps, pending=0 unresolved=0, solves=8\n[  12.9s] darkly-8 medium: complete, 7 reps, pending=0 unresolved=0, solves=11\n[  14.6s] darkly-8 fine: complete, 25 reps, pending=0 unresolved=0, solves=33\n[  25.1s] flatly-8 medium: complete, 72 reps, pending=0 unresolved=0, solves=105\n[  31.6s] lux-8 medium: complete, 61 reps, pending=0 unresolved=0, solves=84\n[  61.6s] flatly-16 coarse: time_limit, 64 reps, pending=12 unresolved=1, solves=85\n[  62.6s] darkly-16 coarse: complete, 5 reps, pending=0 unresolved=0, solves=9\n[  92.6s] lux-16 coarse: time_limit, 43 reps, pending=14 unresolved=1, solves=59\n[  98.4s] flatly-8 coarse: complete, 42 reps, pending=0 unresolved=0, solves=64\n[ 102.4s] lux-8 coarse: complete, 33 reps, pending=0 unresolved=0, solves=55\n[ 132.4s] flatly-16 medium: time_limit, 69 reps, pending=40 unresolved=1, solves=89\n[ 133.7s] darkly-16 medium: complete, 7 reps, pending=0 unresolved=0, solves=10\n[ 163.7s] lux-16 medium: time_limit, 46 reps, pending=32 unresolved=1, solves=63\n[ 183.4s] flatly-8 fine: complete, 137 reps, pending=0 unresolved=0, solves=200\n[ 197.4s] lux-8 fine: complete, 124 reps, pending=0 unresolved=0, solves=174\nexperiments 197.4s of 300.0s (+23.4s post-processing)\n"
+}

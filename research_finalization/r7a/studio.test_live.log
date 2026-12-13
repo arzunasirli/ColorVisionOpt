@@ -1,0 +1,99 @@
+PASS invalid input refused: Archives are not accepted
+PASS invalid input refused: Rejected file name
+PASS invalid input refused: Exactly one HTML file
+PASS invalid input refused: Unsupported file type
+PASS invalid input refused: exceeds
+PASS invalid input refused: Unsupported semantic policy
+PASS invalid input refused: Role budget
+PASS invalid input refused: Unknown example
+PASS invalid input refused: mode must be
+PASS cross-origin POST refused (403)
+PASS non-JSON POST refused (415)
+PASS artifact path refused: api/jobs/000000000000/files/..%2F..%2Fparams.json
+PASS artifact path refused: api/jobs/../../README.md
+PASS artifact path refused: api/jobs/zzz/files/original.png
+PASS approval mutation endpoint not available (501)
+PASS export endpoint not available
+PASS second job refused while one is active (409 BUSY)
+PASS API analysis job finishes
+PASS uploaded/example HTML is not served
+PASS analyzer shows engine role / relation / context counts
+PASS graph visualises every extracted role
+PASS blocked external font request is reported
+PASS unsupported elements listed (collapsed section)
+PASS analyzer tritan view loads
+PASS operations-dashboard: job state shown while running
+PASS operations-dashboard: engine status displayed (technical details)
+PASS operations-dashboard: fidelity and CVD separation equal engine output
+PASS operations-dashboard: encoded objectives equal engine output
+PASS operations-dashboard: optimized full-render power equals engine output
+PASS operations-dashboard: worker recomputation of optimized power identical
+PASS operations-dashboard: engine readiness false and shown as not ready
+PASS operations-dashboard: every blocking reason displayed
+PASS operations-dashboard: pending review items listed
+PASS operations-dashboard: structure verification shown
+PASS operations-dashboard: original and optimized renders load in all four views
+PASS incident-board: job state shown while running
+PASS incident-board: engine status displayed (technical details)
+PASS incident-board: fidelity and CVD separation equal engine output
+PASS incident-board: encoded objectives equal engine output
+PASS incident-board: optimized full-render power equals engine output
+PASS incident-board: worker recomputation of optimized power identical
+PASS incident-board: engine readiness false and shown as not ready
+PASS incident-board: every blocking reason displayed
+PASS incident-board: pending review items listed
+PASS incident-board: structure verification shown
+PASS incident-board: original and optimized renders load in all four views
+PASS billing-overview: job state shown while running
+PASS billing-overview: engine status displayed (technical details)
+PASS billing-overview: fidelity and CVD separation equal engine output
+PASS billing-overview: encoded objectives equal engine output
+PASS billing-overview: optimized full-render power equals engine output
+PASS billing-overview: worker recomputation of optimized power identical
+PASS billing-overview: engine readiness false and shown as not ready
+PASS billing-overview: every blocking reason displayed
+PASS billing-overview: pending review items listed
+PASS billing-overview: structure verification shown
+PASS billing-overview: original and optimized renders load in all four views
+PASS role budget 8: engine abstains and the UI says so
+PASS role budget 8: not ready
+PASS billing F5: review-required outcome displayed with its regression reason
+PASS billing F5: pending design approvals listed as pending
+PASS UI shows invalid-input error for an archive
+PASS missing local CSS reported as incomplete load
+PASS external request blocked and reported
+PASS valid HTML + CSS upload analysed
+PASS Stop job cancels a running job explicitly
+PASS no unexpected console errors
+PASS only the deliberate invalid submission returned 4xx
+PASS mobile live lab: no horizontal overflow
+PASS mobile live analyzer: no horizontal overflow
+ENGINE OUTCOMES: {
+ "operations-dashboard minimum_deviation F5": "CONVERGED_NO_DETECTED_VIOLATIONS",
+ "incident-board separation_first F5": "CONVERGED_NO_DETECTED_VIOLATIONS",
+ "billing-overview minimum_deviation P": "CONVERGED_NO_DETECTED_VIOLATIONS",
+ "billing-overview budget 8": "ABSTAINED",
+ "billing-overview minimum_deviation F5": "REVIEW_REQUIRED"
+}
+PASS wall-clock limit stops the job explicitly (TIMEOUT)
+PASS timed-out worker process group is gone
+
+72/72 checks passed
+      112.19 real        66.13 user        16.05 sys
+           287752192  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             1985244  page reclaims
+               56048  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+               22285  messages sent
+               12360  messages received
+                   0  signals received
+               24929  voluntary context switches
+              364600  involuntary context switches
+          2056335250  instructions retired
+          1262271049  cycles elapsed
+            38848128  peak memory footprint

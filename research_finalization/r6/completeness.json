@@ -1,0 +1,122 @@
+{
+ "phase": "R6",
+ "environment": {
+  "python": "3.13.11",
+  "ortools": "9.15.6755",
+  "budget_s": 560.0,
+  "query_limit_s": 200.0,
+  "control_limit_s": 60.0
+ },
+ "instances": {
+  "flatly-8": {
+   "instance": "flatly-8",
+   "state": "research_finalization/r4/state/flatly-8.r4.json",
+   "state_sha256": "97fd4b89b34d8b72dbd22f21f563a6b557f8c400a22c2ed2abc6926482bbce25",
+   "vectors": 1680,
+   "witnesses_failing_two_evaluators": 0,
+   "mutually_nondominated": true,
+   "model_budget_constraints": "none (full feasible domain)",
+   "global_query": {
+    "status": "INFEASIBLE",
+    "raw_statuses": [
+     "INFEASIBLE"
+    ],
+    "runtime_s": 3.36,
+    "note": "",
+    "counterexample": null,
+    "counterexample_assignment": null
+   },
+   "negative_control": {
+    "status": "CERTIFIED",
+    "raw_statuses": [
+     "OPTIMAL"
+    ],
+    "runtime_s": 2.7,
+    "note": "",
+    "counterexample": [
+     137,
+     20795849,
+     5786
+    ],
+    "counterexample_assignment": [
+     "c02",
+     "c02",
+     "c05",
+     "c05",
+     "c02",
+     "c00",
+     "c04",
+     "c04",
+     "c00",
+     "c04",
+     "c04"
+    ],
+    "counterexample_weakly_dominated_by_any_member": false,
+    "dropped": [
+     137,
+     20795849,
+     5786
+    ],
+    "pass": true
+   },
+   "independent_encoded_pareto_completeness": true,
+   "counterexample_verified": false
+  },
+  "lux-8": {
+   "instance": "lux-8",
+   "state": "research_finalization/r4/state/lux-8.r4.json",
+   "state_sha256": "f349670dee4e7372704ea1a5b6b2c8e16fa9a8e3f33564b2351e29217e4d1b75",
+   "vectors": 1050,
+   "witnesses_failing_two_evaluators": 0,
+   "mutually_nondominated": true,
+   "model_budget_constraints": "none (full feasible domain)",
+   "global_query": {
+    "status": "INFEASIBLE",
+    "raw_statuses": [
+     "INFEASIBLE"
+    ],
+    "runtime_s": 1.99,
+    "note": "",
+    "counterexample": null,
+    "counterexample_assignment": null
+   },
+   "negative_control": {
+    "status": "CERTIFIED",
+    "raw_statuses": [
+     "OPTIMAL"
+    ],
+    "runtime_s": 1.91,
+    "note": "",
+    "counterexample": [
+     135,
+     15797957,
+     35358
+    ],
+    "counterexample_assignment": [
+     "c05",
+     "c05",
+     "c02",
+     "c07",
+     "c01",
+     "c00",
+     "c06",
+     "c00",
+     "c05",
+     "c03",
+     "c02"
+    ],
+    "counterexample_weakly_dominated_by_any_member": false,
+    "dropped": [
+     135,
+     15542685,
+     35357
+    ],
+    "pass": true
+   },
+   "independent_encoded_pareto_completeness": true,
+   "counterexample_verified": false
+  }
+ },
+ "wall_s": 10.9,
+ "peak_rss_mb": 219.5
+}

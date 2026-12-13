@@ -1,0 +1,168 @@
+{
+ "phase": "R6E",
+ "environment": {
+  "python": "3.13.11",
+  "numpy": "2.2.6"
+ },
+ "note": "The pop order is reconstructible: `done` is in insertion order and each pop inserts its own record, so done[:p] is the exact finished-box set visible to pop p. The stored decisions compared are status and vector, not the source box.",
+ "instances": {
+  "darkly-16": {
+   "state": "research_finalization/r6c/state/darkly-16.r6c.json",
+   "state_sha256": "ae64f74fbbdd5985230adbb577666d30c0d91842135d033b44d2f3920535c0d9",
+   "done_boxes": 62222,
+   "pending_boxes": 294,
+   "stored_decisions": {
+    "solved": 1840,
+    "inherited_or_infeasible": 60382
+   },
+   "replay_all_pops_indexed_vs_stored": {
+    "pops": 62222,
+    "inherited_checked": 59153,
+    "infeasible_checked": 1229,
+    "solved_checked": 1840,
+    "mismatches": 0,
+    "mismatch_examples": [],
+    "wall_s": 12.6
+   },
+   "replay_linear_sample": {
+    "sampled_inherited": 600,
+    "sampled_solved": 300,
+    "mismatches": 0,
+    "linear_vs_stored_mismatches": 0,
+    "mismatch_examples": [],
+    "linear_scan_s_total": 12.2,
+    "sampled_total": 900
+   },
+   "final_state_differential": {
+    "queries": 1294,
+    "mismatches": 0,
+    "hits_infeasible": 49,
+    "hits_certified": 951,
+    "misses": 294,
+    "mismatch_examples": [],
+    "indexed_source_invalid": 0
+   },
+   "reload_roundtrip": {
+    "reload_s": 0.05,
+    "saved_state_identical_to_stored_and_to_original_class": true,
+    "mismatches": 0,
+    "index_size_reload": {
+     "infeasible_maximal": 35,
+     "distinct_vectors": 1413,
+     "certified_maximal": 1805
+    },
+    "index_size_incremental": {
+     "infeasible_maximal": 35,
+     "distinct_vectors": 1413,
+     "certified_maximal": 1805
+    }
+   }
+  },
+  "flatly-16": {
+   "state": "research_finalization/r6c/state/flatly-16.r6c.json",
+   "state_sha256": "1654e6c9395795dccfecd4809c2b130d8dac1a2dfa5974279b6436e946413c7b",
+   "done_boxes": 52384,
+   "pending_boxes": 444,
+   "stored_decisions": {
+    "solved": 2120,
+    "inherited_or_infeasible": 50264
+   },
+   "replay_all_pops_indexed_vs_stored": {
+    "pops": 52384,
+    "inherited_checked": 49050,
+    "infeasible_checked": 1214,
+    "solved_checked": 2120,
+    "mismatches": 0,
+    "mismatch_examples": [],
+    "wall_s": 8.9
+   },
+   "replay_linear_sample": {
+    "sampled_inherited": 600,
+    "sampled_solved": 300,
+    "mismatches": 0,
+    "linear_vs_stored_mismatches": 0,
+    "mismatch_examples": [],
+    "linear_scan_s_total": 8.6,
+    "sampled_total": 900
+   },
+   "final_state_differential": {
+    "queries": 1444,
+    "mismatches": 0,
+    "hits_infeasible": 38,
+    "hits_certified": 962,
+    "misses": 444,
+    "mismatch_examples": [],
+    "indexed_source_invalid": 0
+   },
+   "reload_roundtrip": {
+    "reload_s": 0.05,
+    "saved_state_identical_to_stored_and_to_original_class": true,
+    "mismatches": 0,
+    "index_size_reload": {
+     "infeasible_maximal": 32,
+     "distinct_vectors": 1368,
+     "certified_maximal": 2088
+    },
+    "index_size_incremental": {
+     "infeasible_maximal": 32,
+     "distinct_vectors": 1368,
+     "certified_maximal": 2088
+    }
+   }
+  },
+  "lux-16": {
+   "state": "research_finalization/r6c/state/lux-16.r6c.json",
+   "state_sha256": "649037583d4c3bab690fabf2a959dda79726e09d38f5fc4d6d1191ef5c1ad43a",
+   "done_boxes": 37158,
+   "pending_boxes": 343,
+   "stored_decisions": {
+    "solved": 2640,
+    "inherited_or_infeasible": 34518
+   },
+   "replay_all_pops_indexed_vs_stored": {
+    "pops": 37158,
+    "inherited_checked": 32882,
+    "infeasible_checked": 1636,
+    "solved_checked": 2640,
+    "mismatches": 0,
+    "mismatch_examples": [],
+    "wall_s": 7.4
+   },
+   "replay_linear_sample": {
+    "sampled_inherited": 600,
+    "sampled_solved": 300,
+    "mismatches": 0,
+    "linear_vs_stored_mismatches": 0,
+    "mismatch_examples": [],
+    "linear_scan_s_total": 7.1,
+    "sampled_total": 900
+   },
+   "final_state_differential": {
+    "queries": 1343,
+    "mismatches": 0,
+    "hits_infeasible": 114,
+    "hits_certified": 888,
+    "misses": 341,
+    "mismatch_examples": [],
+    "indexed_source_invalid": 0
+   },
+   "reload_roundtrip": {
+    "reload_s": 0.04,
+    "saved_state_identical_to_stored_and_to_original_class": true,
+    "mismatches": 0,
+    "index_size_reload": {
+     "infeasible_maximal": 59,
+     "distinct_vectors": 1664,
+     "certified_maximal": 2581
+    },
+    "index_size_incremental": {
+     "infeasible_maximal": 59,
+     "distinct_vectors": 1664,
+     "certified_maximal": 2581
+    }
+   }
+  }
+ },
+ "mismatches_total": 0,
+ "wall_s": 75.6
+}

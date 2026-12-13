@@ -1,0 +1,42 @@
+$ rm -f math10/state/*.json && PYTHONPATH=src:. .venv/bin/python -B -m math10.run_math10
+--- stdout ---
+[   4.6s] V flatly-8 validated
+[   8.6s] V darkly-8 validated
+[  12.2s] V lux-8 validated
+[  12.5s] darkly-8 coarse: complete, 5 reps, pending=0 unresolved=0, solves=8
+[  12.9s] darkly-8 medium: complete, 7 reps, pending=0 unresolved=0, solves=11
+[  14.6s] darkly-8 fine: complete, 25 reps, pending=0 unresolved=0, solves=33
+[  25.1s] flatly-8 medium: complete, 72 reps, pending=0 unresolved=0, solves=105
+[  31.6s] lux-8 medium: complete, 61 reps, pending=0 unresolved=0, solves=84
+[  61.6s] flatly-16 coarse: time_limit, 64 reps, pending=12 unresolved=1, solves=85
+[  62.6s] darkly-16 coarse: complete, 5 reps, pending=0 unresolved=0, solves=9
+[  92.6s] lux-16 coarse: time_limit, 43 reps, pending=14 unresolved=1, solves=59
+[  98.4s] flatly-8 coarse: complete, 42 reps, pending=0 unresolved=0, solves=64
+[ 102.4s] lux-8 coarse: complete, 33 reps, pending=0 unresolved=0, solves=55
+[ 132.4s] flatly-16 medium: time_limit, 69 reps, pending=40 unresolved=1, solves=89
+[ 133.7s] darkly-16 medium: complete, 7 reps, pending=0 unresolved=0, solves=10
+[ 163.7s] lux-16 medium: time_limit, 46 reps, pending=32 unresolved=1, solves=63
+[ 183.4s] flatly-8 fine: complete, 137 reps, pending=0 unresolved=0, solves=200
+[ 197.4s] lux-8 fine: complete, 124 reps, pending=0 unresolved=0, solves=174
+experiments 197.4s of 300.0s (+23.4s post-processing)
+
+--- stderr ---
+      222.09 real       281.94 user        19.68 sys
+           213188608  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              120672  page reclaims
+                5580  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                2445  voluntary context switches
+              178765  involuntary context switches
+            28065457  instructions retired
+            10404758  cycles elapsed
+             1098368  peak memory footprint
+

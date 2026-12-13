@@ -1,0 +1,15 @@
+PASS    verification (exhaustive oracle)                        tests=32 passed=32 failed=0 err=0 skip=0 0.6s
+PASS    solver_prototype (MILP, evaluator)                      tests=36 passed=36 failed=0 err=0 skip=0 12.4s
+PASS    oled_model (power model)                                tests=19 passed=19 failed=0 err=0 skip=0 0.5s
+PASS    oled_model (PowerTutor)                                 tests=14 passed=14 failed=0 err=0 skip=0 0.7s
+PASS    triobjective (epsilon-constraint)                       tests=11 passed=11 failed=0 err=0 skip=0 13.9s
+PASS    benchmarks                                              tests=10 passed=10 failed=0 err=0 skip=0 2.9s
+PASS    math7 (exact box enumeration)                           tests=14 passed=14 failed=0 err=0 skip=0 26.7s
+PASS    math8 (formulations)                                    tests=4 passed=4 failed=0 err=0 skip=0 3.4s
+PASS    math9 (robustness)                                      tests=8 passed=8 failed=0 err=0 skip=0 3.5s
+PASS    math9b (robustness)                                     tests=7 passed=7 failed=0 err=0 skip=0 3.1s
+PASS    math10 (epsilon-cover)                                  tests=9 passed=9 failed=0 err=0 skip=0 7.3s
+PASS    math10b (recovery)                                      tests=5 passed=5 failed=0 err=0 skip=0 4.8s
+PASS    math11 (hybrid)                                         tests=6 passed=6 failed=0 err=0 skip=0 6.7s
+PASS    math12 (constraint generation)                          tests=6 passed=6 failed=0 err=0 skip=0 35.3s
+PASS    r6e (indexed inheritance)                               tests=13 passed=13 failed=0 err=0 skip=0 5.7s

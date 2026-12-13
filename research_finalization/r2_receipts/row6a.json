@@ -1,0 +1,26 @@
+{
+ "row": "6a",
+ "label": "math7 validate vs exhaustive oracle",
+ "command": "PYTHONPATH=src:. .venv/bin/python -B -m math7.run_part_a validate",
+ "clone_head": "fb51d72c44c99507fec84afaa95055adb5e4230a",
+ "return_code": 0,
+ "timed_out": false,
+ "wall_s": 34.72,
+ "peak_rss_mb": 192.7,
+ "tracked_files_changed": 1,
+ "new_untracked_files": [],
+ "file_comparisons": [
+  {
+   "file": "math7/results/part_a_validation.json",
+   "accepted_sha256": "dd51fff0918972ccd516e7b0a9692428ce6894cd775b102e49be0febffdd666a",
+   "new_sha256": "f88b70f0d5c837ecef8c1f245d8094f2f5267b49e0fce1972219a4a362a9969b",
+   "volatile_fields_differing": 36,
+   "substantive_differences": 0,
+   "first_differences": [],
+   "verdict": "equal_up_to_volatile_fields"
+  }
+ ],
+ "preexisting_dirty_state": "?? research_finalization/",
+ "log": "row6a.log",
+ "stdout_tail": "flatly-8 keep=2: |N|=18 equal=True complete=True solves=37 inherited=18\nflatly-8 keep=3: |N|=76 equal=True complete=True solves=144 inherited=230\ndarkly-8 keep=2: |N|=14 equal=True complete=True solves=29 inherited=2\ndarkly-8 keep=3: |N|=36 equal=True complete=True solves=70 inherited=32\nlux-8 keep=2: |N|=16 equal=True complete=True solves=33 inherited=6\nlux-8 keep=3: |N|=73 equal=True complete=True solves=139 inherited=227\nflatly-16 keep=2: |N|=18 equal=True complete=True solves=37 inherited=18\nflatly-16 keep=3: |N|=76 equal=True complete=True solves=144 inherited=230\ndarkly-16 keep=2: |N|=14 equal=True complete=True solves=29 inherited=2\ndarkly-16 keep=3: |N|=36 equal=True complete=True solves=70 inherited=32\nlux-16 keep=2: |N|=16 equal=True complete=True solves=33 inherited=6\nlux-16 keep=3: |N|=73 equal=True complete=True solves=139 inherited=227\n"
+}

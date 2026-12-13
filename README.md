@@ -4,6 +4,45 @@ Robust Graph-Based Multi-Objective Color Assignment Optimization for Color Visio
 
 University Optimization Theory and Applications term project. Submission deadline is **December 13, 2026**. See [PROJECT_SPEC.md](PROJECT_SPEC.md) for the research design and [ROADMAP.md](ROADMAP.md) for phase acceptance criteria.
 
+## Research status (computational phase closed)
+
+Final adopted results, all in encoded objectives, with their evidence in [paper/evidence/](paper/evidence/README.md):
+
+- **Exact Pareto fronts, six instances, 15,862 individually certified vectors.** Complete and independently certified: flatly-8 (1,680), darkly-8 (666), lux-8 (1,050) and darkly-16 (3,990). Certified partial (lower bounds, verified counterexamples preserved): flatly-16 (5,303) and lux-16 (3,173).
+- **18 of 18 additive ε-cover configurations complete and coverage-certified** (14 standard raw certificates, four refined double-precision certificates).
+- **Indexed inheritance lookup** for the exact box enumerator, validated with 0 mismatches over 151,764 replayed decisions, with matched end-to-end speedups of 6.3×, 4.2× and 2.2×.
+
+The authoritative table is [paper/evidence/tables/final_results.csv](paper/evidence/tables/final_results.csv); the manuscript inputs are [paper/FINAL_RESEARCH_FACTS.md](paper/FINAL_RESEARCH_FACTS.md) and [paper/PAPER_FIGURE_TABLE_PLAN.md](paper/PAPER_FIGURE_TABLE_PLAN.md). Modeled OLED power is not measured energy, simulated CVD is not clinical or human perceptual validation, and annotated contrast checks are not full WCAG conformance. Experiments after the accepted Phase 1A–5 set were independently certified but not reproduced from scratch; see the status vocabulary in the reproduction matrix.
+
+Recompute and check every adopted count from the stored artifacts (standard library only, no solver, about a minute):
+
+```sh
+python3 research_finalization/r7_accounting.py --check
+```
+
+## Reproduce from a clean clone
+
+Run reproduction experiments in a scratch clone, never in this working tree: several accepted checkpoints are hash-pinned and
+some commands resume from them and rewrite them in place (`math7.run_part_a enumerate`, `math10.run_math10`, `math10b.recover`).
+A write guard (`math7/pin_guard.py`) enforces this: in this repository those commands exit before solving, and every
+enumerator checkpoint save refuses to overwrite a git-tracked or hash-manifest-listed file. Scratch clones made by the script
+below carry the marker `.git/cvo-scratch-clone` and are unaffected; `CVO_ALLOW_PINNED_WRITE=1` is a deliberate override.
+
+```sh
+research_finalization/setup_scratch_clone.sh "$HOME/cvo-scratch" --with-browser   # finds CPython 3.13 on PATH; add --include-working-tree for uncommitted files
+cd "$HOME/cvo-scratch"
+python3 external_validation/fetch_raw.py                                           # only for the external validation (about 350 MB; see external_validation/ACQUISITION.md)
+```
+
+The CP-SAT environment used for certification is separate from the project environment (`math13/.venv`, ortools 9.15.6755, from `math13/requirements-math13.lock`); `setup_scratch_clone.sh` creates both. The research-finalization drivers write into their own `research_finalization/r*/` directories, so run them only in a scratch clone.
+
+The Bootswatch theme sources are git-ignored and are **not** fetched by the script. Before running `pytest tests` in a clean clone, fetch them once (needs access to the npm registry): `PYTHONPATH=src:experiments:. .venv/bin/python experiments/acquire_themes.py`. Without it the renderer integration test in `tests/test_phase1a.py` fails (48 of 49 tests pass).
+
+The script also fetches the Sharma CIEDE2000 reference file (git-ignored, SHA-256 pinned in `data/phase1b-sources.json`) that
+`tests/test_color_metrics.py` needs, and verifies the accepted hash manifests. Per-experiment commands, expected invariants and
+the reproduction status of every row are in [paper/evidence/REPRODUCTION_MATRIX.md](paper/evidence/REPRODUCTION_MATRIX.md); the
+evidence index is [paper/evidence/README.md](paper/evidence/README.md).
+
 ## Reproduce Phase 1A
 
 Run from the repository root with CPython 3.13 on your `PATH`. The reference host runs CPython 3.13.11 on macOS 15.1.1 arm64. Installation needs access to PyPI, Chromium downloads, and the npm registry. The render and tests run offline after setup.
@@ -75,7 +114,7 @@ Use the accepted Phase 1C and 2A outputs, the existing lock, and the pinned comp
 ```sh
 PYTHONPATH=src MPLCONFIGDIR="$PWD/.cache/phase1a/matplotlib" .venv/bin/python -B -m experiments.diagnose_phase2b
 PYTHONPATH=src MPLCONFIGDIR="$PWD/.cache/phase1a/matplotlib" .venv/bin/python -B -m experiments.run_phase2b
-MPLCONFIGDIR="$PWD/.cache/phase1a/matplotlib" .venv/bin/python -B -m experiments.plot_phase2b.py
+MPLCONFIGDIR="$PWD/.cache/phase1a/matplotlib" .venv/bin/python -B -m experiments.plot_phase2b
 PYTHONPATH=src MPLCONFIGDIR="$PWD/.cache/phase1a/matplotlib" .venv/bin/python -B -m pytest -q tests/test_phase2b.py
 ```
 

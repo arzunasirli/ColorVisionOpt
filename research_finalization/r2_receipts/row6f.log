@@ -1,0 +1,71 @@
+$ rm -f math7/state/flatly-8.json math7/state/darkly-8.json math7/state/darkly-8.followup.json math7/results/part_a_runs.json && PYTHONPATH=src:. .venv/bin/python -B -m math7.run_part_a enumerate flatly-8 darkly-8 && PYTHONPATH=src:. .venv/bin/python -B -m math7.followup_darkly8
+--- stdout ---
+flatly-8: solve_limit {'complete': False, 'points': 1175, 'pending_boxes': 128, 'unresolved_boxes': 5, 'distinct_boxes_processed': 20403, 'box_solves': 2000, 'solver_calls': 22035, 'inherited': 17114, 'inherited_infeasible': 1289, 'duplicate_vectors': 737, 'solve_time_s': 237.82199641354964}
+darkly-8: unresolved_boxes {'complete': False, 'points': 666, 'pending_boxes': 0, 'unresolved_boxes': 1, 'distinct_boxes_processed': 7780, 'box_solves': 1073, 'solver_calls': 11223, 'inherited': 5975, 'inherited_infeasible': 732, 'duplicate_vectors': 325, 'solve_time_s': 48.06841151168919}
+{
+ "instance": "darkly-8",
+ "budget_s": 120.0,
+ "wall_s": 1.2691813750134315,
+ "within_budget": true,
+ "stop": "complete",
+ "target_boxes": [
+  [
+   5213700,
+   3532
+  ]
+ ],
+ "before": {
+  "points": 666,
+  "pending": 0,
+  "unresolved": 1,
+  "box_solves": 1073
+ },
+ "after": {
+  "points": 666,
+  "pending": 0,
+  "unresolved": 0,
+  "box_solves": 1074
+ },
+ "complete": true,
+ "accepted_checkpoint_sha256_unchanged": true,
+ "exact_front": {
+  "front_type": "complete_encoded_front",
+  "points": 666,
+  "sampled_points": 5,
+  "coverage_exact_vectors": 0.0075075075075075074,
+  "hv_exact": 1.2013236567406553,
+  "hv_sampled": 1.005226893815273,
+  "hv_ratio": 0.8367660856214071,
+  "ideal": [
+   257,
+   521546,
+   2148
+  ],
+  "nadir": [
+   16,
+   26463157,
+   14937
+  ]
+ }
+}
+
+--- stderr ---
+      767.11 real       794.28 user        47.15 sys
+           215203840  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              389373  page reclaims
+               11737  page faults
+                   0  swaps
+                   0  block input operations
+                   7  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               31486  voluntary context switches
+              419072  involuntary context switches
+            28781811  instructions retired
+            10762187  cycles elapsed
+             1131200  peak memory footprint
+

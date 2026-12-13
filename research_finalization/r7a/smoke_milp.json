@@ -1,0 +1,68 @@
+{
+ "stage": "milp",
+ "instance": "darkly-8 reduced (first 3 candidates per role)",
+ "checks": [
+  {
+   "check": "load reduced real instance",
+   "pass": true,
+   "detail": "roles=11 assignments=177147 conflicts=41 edges=11"
+  },
+  {
+   "check": "exhaustive oracle front",
+   "pass": true,
+   "detail": "36 nondominated vectors, hard-feasible=216"
+  },
+  {
+   "check": "MILP lexicographic optimum order (1, 2, 3) certified and equals oracle",
+   "pass": true,
+   "detail": "OPTIMAL (134, 9337287, 3990)"
+  },
+  {
+   "check": "  independent re-evaluation order (1, 2, 3) (feasible, same vector)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "MILP lexicographic optimum order (3, 1, 2) certified and equals oracle",
+   "pass": true,
+   "detail": "OPTIMAL (24, 20669960, 3753)"
+  },
+  {
+   "check": "  independent re-evaluation order (3, 1, 2) (feasible, same vector)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "MILP lexicographic optimum order (2, 1, 3) certified and equals oracle",
+   "pass": true,
+   "detail": "OPTIMAL (21, 1659745, 4002)"
+  },
+  {
+   "check": "  independent re-evaluation order (2, 1, 3) (feasible, same vector)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "exact box enumeration (MILP) equals oracle front, complete",
+   "pass": true,
+   "detail": "36 vectors, box solves=70"
+  },
+  {
+   "check": "epsilon-cover enumeration completes",
+   "pass": true,
+   "detail": "19 representatives"
+  },
+  {
+   "check": "every oracle front vector epsilon-covered (coverage_report)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "representatives are exact Pareto vectors (soundness)",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "all_pass": true,
+ "wall_s": 12.0
+}

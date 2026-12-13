@@ -1,0 +1,26 @@
+{
+ "row": "14b",
+ "label": "math9: CVD models and PowerTutor perturbation (R02-R04)",
+ "command": "PYTHONPATH=src:. .venv/bin/python -B -m math9.run_math9",
+ "clone_head": "fb51d72c44c99507fec84afaa95055adb5e4230a",
+ "return_code": 0,
+ "timed_out": false,
+ "wall_s": 27.88,
+ "peak_rss_mb": 235.7,
+ "tracked_files_changed": 1,
+ "new_untracked_files": [],
+ "file_comparisons": [
+  {
+   "file": "math9/results/meta.json",
+   "accepted_sha256": "75417a8da41f24c4e6ab80a740bb7577f44c89d0d7d4f552c6d841c6c4941541",
+   "new_sha256": "35ac532b06503137282d232d434e2f5e25c39fe315439eeb34a1204a74a3cc6a",
+   "volatile_fields_differing": 2,
+   "substantive_differences": 0,
+   "first_differences": [],
+   "verdict": "equal_up_to_volatile_fields"
+  }
+ ],
+ "preexisting_dirty_state": "?? research_finalization/",
+ "log": "row14b.log",
+ "stdout_tail": "[   1.5s] A1 CVD re-evaluation done\n[   1.8s] B1 OLED re-evaluation done\n[  12.3s] B1b OLED front reselection done\n[  18.5s] A2 CVD limited reoptimization done\n[  26.8s] B2 OLED minimum-power reoptimization done\ntotal 26.8s of 180.0s\n"
+}

@@ -1,0 +1,171 @@
+{
+ "instance": "darkly-16",
+ "tolerance": "fine",
+ "state": "/Users/arzu/ColorVisionOpt/research_finalization/r6a/state/darkly-16-fine.json",
+ "verdict": "CERTIFIED_COVERED_WITH_EXCLUSIONS",
+ "exclusions": 2,
+ "excluded_assignments": [
+  {
+   "assignment": [
+    "c01",
+    "c01",
+    "c00",
+    "c11",
+    "c00",
+    "c14",
+    "c14",
+    "c11",
+    "c05",
+    "c04",
+    "c03"
+   ],
+   "vector": [
+    1030,
+    7264712,
+    2782
+   ],
+   "covering_representative": [
+    1072,
+    4742020,
+    4566
+   ],
+   "margins_raw_units": [
+    -1.351154269749081,
+    -2.622691771030987,
+    -3.1603899158796846e-07
+   ],
+   "raw_values": [
+    26.175615009707116,
+    7.26471226957114,
+    8.65167045074405e-05
+   ]
+  },
+  {
+   "assignment": [
+    "c01",
+    "c01",
+    "c00",
+    "c00",
+    "c00",
+    "c14",
+    "c14",
+    "c11",
+    "c05",
+    "c04",
+    "c03"
+   ],
+   "vector": [
+    1030,
+    7232071,
+    2783
+   ],
+   "covering_representative": [
+    1072,
+    4742020,
+    4566
+   ],
+   "margins_raw_units": [
+    -1.351154269749081,
+    -2.59005084845342,
+    -3.492282815540802e-07
+   ],
+   "raw_values": [
+    26.175615009707116,
+    7.232071346993573,
+    8.654989379740661e-05
+   ]
+  }
+ ],
+ "arithmetic": "unrounded IEEE double precision (not exact arithmetic); margins must beat max(1e-12, 1e-9 * magnitude)",
+ "standard_raw_certificate": "fails when exclusions > 0 (conservative slack); this refinement is separate",
+ "iterations": [
+  {
+   "iteration": 0,
+   "vector": [
+    1030,
+    7264712,
+    2782
+   ],
+   "assignment": [
+    "c01",
+    "c01",
+    "c00",
+    "c11",
+    "c00",
+    "c14",
+    "c14",
+    "c11",
+    "c05",
+    "c04",
+    "c03"
+   ],
+   "runtime_s": 0.5353194169874769,
+   "encoded_covered_by_set": true,
+   "raw": [
+    26.175615009707116,
+    7.26471226957114,
+    8.65167045074405e-05
+   ],
+   "best_covering_representative": [
+    1072,
+    4742020,
+    4566
+   ],
+   "margins_raw_units": [
+    -1.351154269749081,
+    -2.622691771030987,
+    -3.1603899158796846e-07
+   ],
+   "raw_covered_strictly": true
+  },
+  {
+   "iteration": 1,
+   "vector": [
+    1030,
+    7232071,
+    2783
+   ],
+   "assignment": [
+    "c01",
+    "c01",
+    "c00",
+    "c00",
+    "c00",
+    "c14",
+    "c14",
+    "c11",
+    "c05",
+    "c04",
+    "c03"
+   ],
+   "runtime_s": 0.5468233749852516,
+   "encoded_covered_by_set": true,
+   "raw": [
+    26.175615009707116,
+    7.232071346993573,
+    8.654989379740661e-05
+   ],
+   "best_covering_representative": [
+    1072,
+    4742020,
+    4566
+   ],
+   "margins_raw_units": [
+    -1.351154269749081,
+    -2.59005084845342,
+    -3.492282815540802e-07
+   ],
+   "raw_covered_strictly": true
+  },
+  {
+   "iteration": 2,
+   "cpsat": [
+    "INFEASIBLE"
+   ],
+   "runtime_s": 0.877594624995254
+  }
+ ],
+ "wall_s": 5.18252183299046,
+ "strict_margin": -1e-12,
+ "note": "every exclusion is ONE assignment verified by two evaluators and by an unrounded double-precision evaluation to be raw-covered with a floating-point safety margin"
+}

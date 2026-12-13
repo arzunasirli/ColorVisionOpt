@@ -1,0 +1,16 @@
+{
+ "row": "13",
+ "label": "Practical baselines (B04, B05)",
+ "command": "export PLAYWRIGHT_BROWSERS_PATH=\"$PWD/.cache/phase1a/chromium\" PYTHONPATH=src:experiments:. MPLCONFIGDIR=.cache/phase1a/matplotlib OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1; .venv/bin/python -B -m experiments.phase5c_practical_baselines.benchmark --output experiments/phase5c_practical_baselines/reproduction",
+ "clone_head": "fb51d72c44c99507fec84afaa95055adb5e4230a",
+ "return_code": 0,
+ "timed_out": false,
+ "wall_s": 26.94,
+ "peak_rss_mb": 341.6,
+ "tracked_files_changed": 0,
+ "new_untracked_files": [],
+ "file_comparisons": [],
+ "preexisting_dirty_state": "?? research_finalization/",
+ "log": "row13.log",
+ "stdout_tail": "flatly 18 audited palettes\ndarkly 18 audited palettes\nlux 18 audited palettes\nshop 18 audited palettes\nadmin 18 audited palettes\n"
+}

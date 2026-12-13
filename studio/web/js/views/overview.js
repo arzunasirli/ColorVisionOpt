@@ -34,7 +34,7 @@ export default async function overview(host) {
       <div class="stat"><b>${int(cert.small.checks)} / ${int(cert.small.mismatches)}</b><span>cross-checks against exhaustive enumeration / mismatches</span></div>
     </div>
     <p class="small muted">Color-vision deficiency is simulated and power is modeled: no human outcome, energy saving or WCAG conformance is claimed.
-      Only Darkly, K = 8 has a complete exact Pareto set; other sets are certified covers, partial sets or samples.
+      In the stored accepted-phase data shown here only Darkly, K = 8 has a complete exact Pareto set; later research phases added complete fronts for flatly-8, lux-8 and darkly-16 and certified partial fronts for flatly-16 and lux-16 (see the repository file paper/evidence/tables/final_results.csv, not served by the Studio).
       Details, negative findings and datasets are in <a href="#/evidence">Research evidence</a>.</p>
   </section>
 

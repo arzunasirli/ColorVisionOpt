@@ -1,6 +1,7 @@
 """Paper figures F1 (method pipeline), F2, F3 and the graphical abstract from stored, accepted states (no solver).
 
     PYTHONPATH=src:. MPLCONFIGDIR="$PWD/.cache/phase1a/matplotlib" .venv/bin/python -B paper/evidence/build_paper_figures.py
+    ... build_paper_figures.py --graphical-abstract    # rebuild only the graphical abstract (F1-F3 untouched)
 
 F2: exact encoded Pareto fronts of darkly-8 (666) and darkly-16 (3,990) projected on worst-case separation
     against modeled power (colour = fidelity), with the coarse / medium / fine additive epsilon-cover
@@ -185,18 +186,38 @@ def _render_record(name):
     return rec
 
 
-def plot_graphical_abstract(plt):
-    """Three panels: (1) actual original and optimized darkly renders under normal vision and simulated deuteranopia,
-    (2) graph-based tri-objective optimization with MILP box enumeration and CP-SAT, (3) headline results.
-    Every number is read from, or asserted against, a stored artifact."""
-    import matplotlib.image as mpimg
-    from matplotlib.patches import FancyBboxPatch
-    blue, orange, ink, muted = "#1f78b4", "#d95f02", "#222222", "#555555"
-    bal = _render_record("darkly-16-balanced.png")
-    orig_sep = {r["instance"]: r for r in rows_csv("paper/evidence/tables/representative_palettes.csv")
-                if r["palette"] == "original"}["darkly-16"]["separation_worst_raw_dE00"]
+GA_SIZE = (12.0, 5.0)                     # inches; 300 dpi PNG = 3600 x 1500 px
+GA_CROP = (66, 208, 202, 384)             # render pixels (x0, y0, x1, y1): the four status dots and service names
+GA_INK, GA_NAVY, GA_TEAL, GA_ORANGE, GA_MUTED, GA_RULE, GA_PAPER = (
+    "#1a2433", "#1b2f55", "#0e7c7b", "#d9731a", "#5d6877", "#d5d9de", "#fbfaf7")
+GA_ROLE_POS = {  # layout of the actual darkly-16 role graph (positions only; nodes and edges come from the instance)
+    "success": (0.08, 0.78), "danger": (0.36, 0.98), "warning": (0.64, 0.78), "info": (0.50, 0.52),
+    "panel": (0.22, 0.30), "chart-series": (0.62, 0.30), "background": (0.03, 0.04), "text-primary": (0.30, 0.04),
+    "text-secondary": (0.50, 0.04), "button-background": (0.88, 0.06), "button-text": (0.88, 0.42),
+}
+GA_ROLE_LABEL = {"background": "background", "panel": "panel", "text-primary": "text", "text-secondary": "text 2",
+                 "button-background": "button", "button-text": "button text", "success": "success",
+                 "danger": "danger", "warning": "warning", "info": "info", "chart-series": "chart"}
+GA_LABEL_OFFSET = {  # (dx, dy, ha) of each node label, in graph-axes units
+    "success": (0.0, 0.11, "center"), "danger": (0.045, 0.0, "left"), "warning": (0.0, 0.11, "center"),
+    "info": (0.045, -0.02, "left"), "panel": (-0.045, 0.0, "right"), "chart-series": (0.0, -0.11, "center"),
+    "background": (-0.01, -0.11, "left"), "text-primary": (0.0, -0.11, "center"), "text-secondary": (0.0, -0.11, "center"),
+    "button-background": (0.0, -0.11, "center"), "button-text": (0.0, 0.11, "center"),
+}
+
+
+def graphical_abstract_data():
+    """Every value drawn in the graphical abstract, read from (and asserted against) stored artifacts."""
+    import math10.run_math10 as rm
+    orig, bal = _render_record("darkly-original.png"), _render_record("darkly-16-balanced.png")
+    pal = {r["palette"]: r for r in rows_csv("paper/evidence/tables/representative_palettes.csv")
+           if r["instance"] == "darkly-16"}
     if (round(bal["separation_delta_e2000"], 2), bal["wcag_failures"], bal["critical_failures"]) != (27.09, 0, 0):
         raise AssertionError("balanced darkly-16 render record changed")
+    if (float(pal["original"]["separation_worst_raw_dE00"]), round(orig["separation_delta_e2000"], 2)) != (6.21, 6.21):
+        raise AssertionError("original darkly separation changed")
+    if round(bal["modeled_percent_change"]) != -33 or float(pal["balanced"]["power_full_render_change_pct"]) != -33.43:
+        raise AssertionError("balanced darkly-16 modeled power change differs from the stored table")
     final = {(r["row_type"], r["instance"], r["set"].split()[0]): r for r in rows_csv("paper/evidence/tables/final_results.csv")}
     fronts = [r for (t, _, _), r in final.items() if t == "exact_front"]
     covers = [r for (t, _, _), r in final.items() if t == "epsilon_cover"]
@@ -206,70 +227,260 @@ def plot_graphical_abstract(plt):
     comp = float(final[("epsilon_cover", "darkly-16", "coarse")]["compression_exact_over_reps"])
     if (d16, comp, n_cert_covers, len(covers), n_complete, len(fronts)) != (3990, 798.0, 18, 18, 4, 6):
         raise AssertionError("headline results differ from final_results.csv")
+    front, reps, levels = check_front_and_covers("darkly-16")     # re-verifies front, nondominance and coverage
+    bal_vec = np.array(bal["accepted"]["encoded"], dtype=np.int64)
+    if not (front == bal_vec).all(axis=1).any():
+        raise AssertionError("balanced palette is not a member of the exact darkly-16 front")
+    if len(front) / len(reps["coarse"]) != comp:
+        raise AssertionError("coarse compression differs between the stored state and final_results.csv")
+    graph = rm.common.cases()["darkly-16"].graph
+    if (len(graph["nodes"]), len(graph["separation_edges"]), len(graph["contrast_contexts"])) != (11, 11, 8):
+        raise AssertionError("darkly-16 role graph changed")
+    deutan = {}
+    for name, rec in (("original", orig), ("balanced", bal)):
+        deutan[name] = {s["edge_id"]: s["delta_e2000"] for s in rec["metrics"]["separation"] if s["scenario"] == "deuteranopia"}
+    return {"orig": orig, "bal": bal, "front": front, "reps": reps, "levels": levels, "bal_vec": bal_vec,
+            "graph": graph, "deutan": deutan, "d16": d16, "comp": comp, "n_cert_covers": n_cert_covers,
+            "n_covers": len(covers), "n_complete": n_complete, "n_fronts": len(fronts)}
 
-    fig = plt.figure(figsize=(10, 4.0))
-    gs = fig.add_gridspec(2, 4, width_ratios=[1, 1, 1.45, 1.35], wspace=0.06, hspace=0.12,
-                          left=0.015, right=0.99, top=0.83, bottom=0.12)
-    heads = [(0.015, "1  Recolour a real dashboard",
-              f"worst-case CVD separation {float(orig_sep):.2f} → {bal['separation_delta_e2000']:.2f} ΔE00"),
-             (0.44, "2  Graph-based optimization", "tri-objective, exact, independently certified"),
-             (0.735, "3  Certified results", "encoded objectives")]
-    for x, h, sub in heads:
-        fig.text(x, 0.935, h, fontsize=10, weight="bold", color=ink)
-        fig.text(x, 0.885, sub, fontsize=7, color=muted)
-    renders = [("darkly-original.png", 0, 0, "original"), ("darkly-original-deuteranopia.png", 1, 0, "original, deutan sim."),
-               ("darkly-16-balanced.png", 0, 1, "optimized (certified)"),
-               ("darkly-16-balanced-deuteranopia.png", 1, 1, "optimized, deutan sim.")]
-    for name, r, c, label in renders:
-        ax = fig.add_subplot(gs[r, c])
-        ax.imshow(mpimg.imread(ROOT / "experiments/phase3a/renders" / name))
-        ax.set_xticks([]), ax.set_yticks([])
-        for sp in ax.spines.values():
-            sp.set_visible(True), sp.set_color("#bbbbbb")
-        ax.set_title(label, fontsize=7, color=ink, pad=2)
-    fig.text(0.26, 0.06, f"darkly-16 balanced palette: 0 contrast / critical failures, modeled power "
-             f"{bal['modeled_percent_change']:+.0f}%", ha="center", fontsize=6.6, color=muted)
 
-    # Panel 2: role graph + objectives + solvers
-    ax = fig.add_subplot(gs[:, 2])
-    ax.set_xlim(0, 1), ax.set_ylim(0, 1), ax.axis("off")
-    ang = np.linspace(0, 2 * np.pi, 7, endpoint=False) + 0.3
-    pts = np.c_[0.5 + 0.28 * np.cos(ang), 0.77 + 0.15 * np.sin(ang)]
-    for i, j in [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 0), (0, 3), (1, 5), (2, 6)]:
-        crit = (i, j) in [(0, 3), (2, 6)]
-        ax.plot(*zip(pts[i], pts[j]), color=orange if crit else "#999999", lw=1.4 if crit else 0.9)
-    ax.scatter(pts[:, 0], pts[:, 1], s=90, c=["#2a9fd6", "#e74c3c", "#f39c12", "#00bc8c", "#375a7f", "#adb5bd", "#3498db"],
-               edgecolors="white", linewidths=1.0, zorder=3)
-    ax.text(0.5, 0.56, "role graph (schematic of 11 roles); orange = critical pairs", ha="center", fontsize=6.6, color=muted)
-    for k, (txt, y) in enumerate([("max F1  worst-case separation (normal + 3 CVD sims)", 0.46),
-                                  ("min F2  deviation from the original palette", 0.39),
-                                  ("min F3  modeled OLED content power", 0.32)]):
-        ax.text(0.02, y, txt, fontsize=6.8, color=ink)
-    ax.text(0.02, 0.25, "s.t. annotated WCAG contrast, 5 ΔE00 critical floor", fontsize=6.4, color=muted)
-    for x, title, body in [(0.0, "MILP (HiGHS)", "lexicographic box\nenumeration"),
-                           (0.52, "CP-SAT", "independent certificates\n+ alternative box solver")]:
-        ax.add_patch(FancyBboxPatch((x, 0.01), 0.46, 0.18, boxstyle="round,pad=0.0,rounding_size=0.03",
-                                    fc="#eef4fb", ec=blue, lw=1.0))
-        ax.text(x + 0.23, 0.145, title, ha="center", fontsize=7.5, weight="bold", color=blue)
-        ax.text(x + 0.23, 0.035, body, ha="center", fontsize=6.3, color=ink, linespacing=1.2)
+def plot_graphical_abstract(plt):
+    """Problem -> method -> results, on one 12 x 5 in canvas.
+    (1) actual original and certified balanced darkly-16 renders under normal vision and simulated deuteranopia, with
+        enlarged crops of the status indicators, the stored palettes and the verified render metrics;
+    (2) the actual darkly-16 semantic role graph, the three objectives, box enumeration and CP-SAT certification;
+    (3) the stored exact darkly-16 front with the five coarse eps-cover representatives and the headline results.
+    Every number is read from, or asserted against, a stored artifact (`graphical_abstract_data`)."""
+    import matplotlib.image as mpimg
+    from matplotlib import patheffects
+    from matplotlib.colors import LinearSegmentedColormap
+    from matplotlib.patches import ConnectionPatch, Ellipse, FancyArrowPatch, FancyBboxPatch, Rectangle
+    from matplotlib.ticker import FixedLocator, NullLocator
 
-    # Panel 3: headline tiles
-    ax = fig.add_subplot(gs[:, 3])
-    ax.set_xlim(0, 1), ax.set_ylim(0, 1), ax.axis("off")
-    tiles = [(f"{d16:,}", "exact Pareto vectors,\ndarkly-16 (complete)"), (f"{comp:.0f}×", "coarse ε-cover\ncompression (5 reps)"),
-             (f"{n_cert_covers}/{len(covers)}", "ε-covers with certified\ncoverage"), (f"{n_complete}/{len(fronts)}", "encoded fronts complete;\n2 certified partial")]
-    for k, (big, small) in enumerate(tiles):
-        x, y = (k % 2) * 0.51, 0.5 - (k // 2) * 0.5
-        ax.add_patch(FancyBboxPatch((x + 0.01, y + 0.02), 0.47, 0.44, boxstyle="round,pad=0.0,rounding_size=0.03",
-                                    fc="#f5f5f5", ec="#cccccc", lw=0.8))
-        ax.text(x + 0.245, y + 0.29, big, ha="center", fontsize=17, weight="bold", color=blue)
-        ax.text(x + 0.245, y + 0.07, small, ha="center", fontsize=6.6, color=ink, linespacing=1.2)
+    d = graphical_abstract_data()
+    orig, bal = d["orig"], d["bal"]
+    W, H = GA_SIZE
+    rc = {"font.family": ["Arial", "Helvetica", "DejaVu Sans"], "mathtext.fontset": "custom",
+          "mathtext.rm": "Arial", "mathtext.it": "Arial:italic", "mathtext.bf": "Arial:bold", "pdf.fonttype": 42,
+          "axes.spines.top": False, "axes.spines.right": False}
+    with plt.rc_context(rc):
+        fig = plt.figure(figsize=GA_SIZE, facecolor=GA_PAPER)
 
-    fig.text(0.5, 0.015, "Limitations: encoded objectives · simulated CVD, no user study · modeled (not measured) OLED power · "
-             "annotated contrast checks, not full WCAG conformance · 3 dashboards", ha="center", fontsize=7, color=muted)
-    for ext in ("pdf", "png"):
-        fig.savefig(OUT / f"graphical_abstract.{ext}", dpi=300)
-    plt.close(fig)
+        def ax_in(x, y, w, h):                 # axes placed in inches from the lower-left corner
+            return fig.add_axes((x / W, y / H, w / W, h / H))
+
+        def txt(x, y, s, **kw):                # text placed in inches
+            kw.setdefault("color", GA_INK)
+            return fig.text(x / W, y / H, s, **kw)
+
+        def hline(x0, x1, y, **kw):
+            fig.add_artist(plt.Line2D([x0 / W, x1 / W], [y / H] * 2, **kw))
+
+        def stage_head(x, num, kicker, title):
+            fig.add_artist(Ellipse(((x + 0.11) / W, 4.80 / H), 0.22 / W, 0.22 / H, transform=fig.transFigure,
+                                   fc=GA_NAVY, ec="none"))
+            txt(x + 0.11, 4.795, num, ha="center", va="center", fontsize=8.5, weight="bold", color="white")
+            txt(x + 0.32, 4.80, kicker.upper(), va="center", fontsize=8, weight="bold", color=GA_TEAL)
+            txt(x, 4.53, title, va="center", fontsize=11.5, weight="bold", color=GA_NAVY)
+
+        # ---------------- stage frame: separators and connecting arrows
+        for xs in (5.42, 8.68):
+            fig.add_artist(plt.Line2D([xs / W] * 2, [0.42 / H, 4.92 / H], color=GA_RULE, lw=0.8))
+            fig.add_artist(FancyArrowPatch(((xs - 0.12) / W, 3.0 / H), ((xs + 0.14) / W, 3.0 / H),
+                                           transform=fig.transFigure, mutation_scale=14, fc=GA_TEAL, ec="none",
+                                           arrowstyle="simple,head_width=0.9,head_length=0.7,tail_width=0.35"))
+        stage_head(0.10, "1", "Problem", "Separable status colours, lower modeled OLED power")
+        stage_head(5.60, "2", "Method", "Certified tri-objective optimization")
+        stage_head(8.86, "3", "Results", "Exact fronts, certified compression")
+
+        # ---------------- stage 1: renders, enlarged status crops, palettes, verified metrics
+        rw = 1.62
+        rh = rw * 540 / 960
+        cx0, cy0, cx1, cy1 = GA_CROP
+        cw = rh * (cx1 - cx0) / (cy1 - cy0)
+        colw = rw + 0.06 + cw
+        cols = [(0.36, "original", "Original Darkly palette", GA_MUTED),
+                (0.36 + colw + 0.14, "16-balanced", "Certified balanced palette (darkly-16)", GA_TEAL)]
+        rows = [(4.12 - rh, "", "Normal vision"), (4.12 - 2 * rh - 0.10, "-deuteranopia", "Deuteranopia (sim.)")]
+        crops = {}
+        for x, key, head, hc in cols:
+            txt(x, 4.20, head, fontsize=8.3, weight="bold", color=hc, va="bottom")
+            for y, suffix, _ in rows:
+                img = mpimg.imread(ROOT / "experiments/phase3a/renders" / f"darkly-{key}{suffix}.png")
+                a = ax_in(x, y, rw, rh)
+                a.imshow(img, interpolation="lanczos")
+                a.set_axis_off()
+                a.add_patch(Rectangle((cx0, cy0), cx1 - cx0, cy1 - cy0, fill=False, ec=GA_ORANGE, lw=0.9))
+                c = ax_in(x + rw + 0.06, y, cw, rh)
+                c.imshow(img[cy0:cy1, cx0:cx1], interpolation="lanczos")
+                c.set_xticks([]), c.set_yticks([])
+                for sp in c.spines.values():
+                    sp.set_visible(True), sp.set_color(GA_ORANGE), sp.set_linewidth(1.0)
+                for corner in ((cx1, cy0), (cx1, cy1)):
+                    fig.add_artist(ConnectionPatch(corner, (0, corner[1] - cy0), coordsA="data", coordsB="data",
+                                                   axesA=a, axesB=c, color=GA_ORANGE, lw=0.5, alpha=0.8))
+                crops[(key, suffix)] = c
+        for y, _, label in rows:
+            txt(0.22, y + rh / 2, label, rotation=90, ha="center", va="center", fontsize=7.3, color=GA_MUTED)
+        # danger <-> warning under simulated deuteranopia: the original's weakest deuteranopia pair
+        pair = "status-danger-warning"
+        if min(d["deutan"]["original"], key=d["deutan"]["original"].get) != pair:
+            raise AssertionError("danger-warning is no longer the original's weakest deuteranopia pair")
+        y_deu = rows[1][0]
+        for (x, key, _, _), name in zip(cols, ("original", "balanced")):
+            c = crops[(key, "-deuteranopia")]
+            c.annotate("", xy=(5, 66), xytext=(5, 114), annotation_clip=False,
+                       arrowprops={"arrowstyle": "<->", "color": GA_ORANGE, "lw": 1.0, "shrinkA": 0, "shrinkB": 0})
+            good = name == "balanced"
+            txt(x + colw, y_deu - 0.06, f"danger ↔ warning, deutan sim.: {d['deutan'][name][pair]:.2f} ΔE$_{{00}}$",
+                ha="right", va="top", fontsize=7.0, color=GA_TEAL if good else GA_ORANGE, weight="bold")
+        # stored palettes, role by role
+        roles = [n["role"] for n in d["graph"]["nodes"]]
+        sw = colw / len(roles)
+        y_sw = 1.42
+        for (x, key, _, _), rec in zip(cols, (orig, bal)):
+            hexes = rec["metrics"]["assignment"]
+            for k, role in enumerate(roles):
+                fig.add_artist(Rectangle(((x + k * sw + 0.012) / W, y_sw / H), (sw - 0.024) / W, 0.24 / H,
+                                         transform=fig.transFigure, fc=hexes[role], ec="#9aa3ad", lw=0.4))
+                if rec is bal and hexes[role] != orig["metrics"]["assignment"][role]:
+                    hline(x + k * sw + 0.03, x + (k + 1) * sw - 0.03, y_sw - 0.05, color=GA_TEAL, lw=1.6,
+                          solid_capstyle="round")
+            for a0, a1, g in [(0, 2, "surfaces"), (2, 4, "text"), (4, 6, "button"), (6, 10, "status"), (10, 11, "chart")]:
+                txt(x + (a0 + a1) / 2 * sw, y_sw + 0.28, g, ha="center", va="bottom", fontsize=6.2, color=GA_MUTED)
+        txt(cols[0][0], y_sw - 0.08, "stored palettes, 11 semantic roles", va="top", fontsize=6.2, color=GA_MUTED)
+        txt(cols[1][0] + colw, y_sw - 0.10, "— changed role", ha="right", va="top", fontsize=6.2, color=GA_TEAL)
+        # verified render metrics (typographic, no cards)
+        metrics = [
+            (0.36, f"{orig['separation_delta_e2000']:.2f} → {bal['separation_delta_e2000']:.2f}", GA_NAVY,
+             "worst-case separation, ΔE$_{00}$\n(normal + 3 simulated CVD types)"),
+            (2.42, f"−{abs(bal['modeled_percent_change']):.0f}%", GA_TEAL, "modeled OLED\ncontent power"),
+            (3.62, f"{bal['wcag_failures'] + bal['critical_failures']}", GA_TEAL,
+             f"annotated contrast / critical-pair\nfailures (original: {orig['wcag_failures']} / {orig['critical_failures']})"),
+        ]
+        for x, big, col, small in metrics:
+            txt(x, 0.76, big, fontsize=19, weight="bold", color=col, va="baseline")
+            txt(x, 0.66, small, fontsize=6.8, color=GA_MUTED, va="top", linespacing=1.15)
+
+        # ---------------- stage 2: actual role graph, objectives, enumeration + certification
+        txt(5.60, 4.26, f"Semantic role graph of the Darkly dashboard ({len(d['graph']['nodes'])} roles, original colours)",
+            fontsize=6.8, color=GA_MUTED, va="center")
+        g = ax_in(5.62, 2.70, 2.86, 1.44)
+        g.set_xlim(-0.04, 1.02), g.set_ylim(-0.12, 1.06), g.set_axis_off()
+        P = GA_ROLE_POS
+        hexes = {n["role"]: n["original_srgb_hex"] for n in d["graph"]["nodes"]}
+        if set(P) != set(hexes):
+            raise AssertionError("role graph layout does not match the instance roles")
+        dashed = ("#8b95a1", 0.8, (0, (2, 1.6)))
+        for cc in d["graph"]["contrast_contexts"]:
+            g.annotate("", xy=P[cc["background"]], xytext=P[cc["foreground"]],
+                       arrowprops={"arrowstyle": "-", "color": dashed[0], "lw": dashed[1], "ls": dashed[2],
+                                   "connectionstyle": "arc3,rad=0.22", "shrinkA": 5, "shrinkB": 5})
+        for e in d["graph"]["separation_edges"]:
+            crit = e["critical_floor_delta_e"] is not None
+            g.annotate("", xy=P[e["right"]], xytext=P[e["left"]],
+                       arrowprops={"arrowstyle": "-", "color": GA_ORANGE if crit else GA_TEAL, "lw": 1.8 if crit else 1.1,
+                                   "shrinkA": 5, "shrinkB": 5})
+        for role, (x, y) in P.items():
+            g.scatter([x], [y], s=90, c=[hexes[role]], edgecolors=GA_INK, linewidths=0.7, zorder=3)
+            dx, dy, ha = GA_LABEL_OFFSET[role]
+            g.text(x + dx, y + dy, GA_ROLE_LABEL[role], ha=ha, va="center", fontsize=6.6, color=GA_INK,
+                   path_effects=[patheffects.withStroke(linewidth=2.4, foreground=GA_PAPER)], zorder=4)
+        n_crit = sum(e["critical_floor_delta_e"] is not None for e in d["graph"]["separation_edges"])
+        legend = [((GA_ORANGE, 1.8, "-"), f"{n_crit} critical status pairs (floor 5 ΔE$_{{00}}$)", 5.64, 2.58),
+                  ((GA_TEAL, 1.1, "-"), f"{len(d['graph']['separation_edges']) - n_crit} mark-on-panel edges", 7.30, 2.58),
+                  (dashed, f"{len(d['graph']['contrast_contexts'])} annotated contrast contexts", 5.64, 2.43)]
+        for (col, lw, ls), label, x, y in legend:
+            hline(x, x + 0.20, y, color=col, lw=lw, ls=ls)
+            txt(x + 0.26, y, label, va="center", fontsize=6.2, color=GA_MUTED)
+        # objectives
+        objs = [("▲", "max", "$F_1$", "worst-case separation", "min ΔE$_{00}$ over edges × {normal, protan, deutan, tritan}"),
+                ("▼", "min", "$F_2$", "deviation from the original palette", "weighted ΔE$_{00}$, normal vision"),
+                ("▼", "min", "$F_3$", "modeled OLED content power", "PowerTutor model, pixel-weighted")]
+        for k, (glyph, sense, F, name, note) in enumerate(objs):
+            y = 2.13 - k * 0.27
+            txt(5.64, y, glyph, fontsize=8, color=GA_TEAL if sense == "max" else GA_ORANGE, va="center")
+            txt(5.82, y, f"{sense} {F}", fontsize=8.6, weight="bold", color=GA_NAVY, va="center")
+            txt(6.38, y + 0.035, name, fontsize=7.5, weight="bold", color=GA_INK, va="bottom")
+            txt(6.38, y + 0.01, note, fontsize=6.0, color=GA_MUTED, va="top")
+        txt(5.64, 1.30, "s.t. annotated contrast, 5 ΔE$_{00}$ critical floor, one colour per role (K = 8 or 16)",
+            fontsize=6.0, color=GA_MUTED, va="center")
+        # enumeration -> certification
+        boxes = [(5.62, "Box enumeration",
+                  "lexicographic per box:\nmax $F_1$ → min $F_2$ → min $F_3$\nMILP (HiGHS) or CP-SAT"),
+                 (7.10, "CP-SAT certification",
+                  "independent model:\nattainability · nondominance\ncompleteness · ε-coverage")]
+        for x, head, body in boxes:
+            fig.add_artist(FancyBboxPatch((x / W, 0.52 / H), 1.36 / W, 0.66 / H, transform=fig.transFigure,
+                                          boxstyle="round,pad=0,rounding_size=0.006", fc="#eef5f5", ec=GA_TEAL, lw=0.8))
+            txt(x + 0.68, 1.06, head, ha="center", va="center", fontsize=7.4, weight="bold", color=GA_NAVY)
+            txt(x + 0.68, 0.77, body, ha="center", va="center", fontsize=6.2, color=GA_INK, linespacing=1.25)
+        fig.add_artist(FancyArrowPatch((6.99 / W, 0.85 / H), (7.09 / W, 0.85 / H), transform=fig.transFigure,
+                                       arrowstyle="-|>", mutation_scale=8, color=GA_NAVY, lw=1.0))
+        txt(7.05, 0.45, "both solver stacks read the same encoded integer tables", ha="center", va="top",
+            fontsize=6.0, color=GA_MUTED, style="italic")
+
+        # ---------------- stage 3: the stored exact darkly-16 front and the headline results
+        front, reps, levels = d["front"], d["reps"], d["levels"]
+        txt(8.86, 4.26, f"darkly-16 exact front, all {len(front):,} vectors (colour = $F_2$)",
+            fontsize=6.8, color=GA_MUTED, va="center")
+        p = ax_in(9.28, 2.46, 2.30, 1.66)
+        p.set_facecolor(GA_PAPER)
+        cmap = LinearSegmentedColormap.from_list("ga_fid", ["#cfe3e6", "#5fa9ad", GA_NAVY])
+        fid = front[:, 1] / FID_SCALE
+        pw = front[:, 2] * POWER_UNIT * 1e3
+        p.scatter(pw, levels[front[:, 0]], c=fid, cmap=cmap, vmin=0, vmax=float(fid.max()),
+                  s=3.0, linewidths=0, rasterized=True, zorder=1)
+        cr = reps["coarse"]
+        p.scatter(cr[:, 2] * POWER_UNIT * 1e3, levels[cr[:, 0]], s=46, facecolors="none", edgecolors=GA_ORANGE,
+                  linewidths=1.5, zorder=3)
+        bv = d["bal_vec"]
+        bx, by = bv[2] * POWER_UNIT * 1e3, levels[bv[0]]
+        p.scatter([bx], [by], marker="*", s=95, c=GA_TEAL, edgecolors="white", linewidths=0.6, zorder=4)
+        p.set_xscale("log")
+        p.set_xlim(0.05, 1.0), p.set_ylim(3, 30)
+        p.xaxis.set_major_locator(FixedLocator([0.05, 0.1, 0.2, 0.5, 1.0]))
+        p.xaxis.set_minor_locator(NullLocator())
+        p.set_xticklabels(["0.05", "0.1", "0.2", "0.5", "1"])
+        p.annotate("balanced palette\nrendered in stage 1", xy=(bx, by), xytext=(0.44, 0.95), textcoords="axes fraction",
+                   fontsize=6.2, color=GA_TEAL, weight="bold", va="center",
+                   arrowprops={"arrowstyle": "-", "color": GA_TEAL, "lw": 0.7, "shrinkB": 4})
+        p.annotate(f"{len(cr)} coarse ε-cover\nrepresentatives", xy=(cr[-1, 2] * POWER_UNIT * 1e3, levels[cr[-1, 0]]),
+                   xytext=(0.52, 0.16), textcoords="axes fraction", fontsize=6.2, color=GA_ORANGE, weight="bold",
+                   va="center", arrowprops={"arrowstyle": "-", "color": GA_ORANGE, "lw": 0.7, "shrinkB": 4})
+        p.set_xlabel("modeled OLED power (µW per pixel, log)", fontsize=6.8, color=GA_INK, labelpad=2)
+        p.set_ylabel("worst-case separation (ΔE$_{00}$)", fontsize=6.8, color=GA_INK, labelpad=2)
+        p.tick_params(labelsize=6.2, length=2.5, colors=GA_MUTED)
+        for sp in ("left", "bottom"):
+            p.spines[sp].set_color("#9aa3ad"), p.spines[sp].set_linewidth(0.6)
+        cb = ax_in(11.66, 2.46, 0.06, 1.66)
+        cb.imshow(np.linspace(1, 0, 256)[:, None], aspect="auto", cmap=cmap, extent=(0, 1, 0, float(fid.max())))
+        cb.set_xticks([]), cb.yaxis.tick_right(), cb.tick_params(labelsize=5.6, length=1.5, colors=GA_MUTED)
+        for sp in cb.spines.values():
+            sp.set_visible(False)
+        txt(11.69, 4.17, "$F_2$ (ΔE$_{00}$)", ha="center", va="bottom", fontsize=5.8, color=GA_MUTED)
+        # headline numbers: typographic 2 x 2 grid with hairline rules
+        heads = [(f"{d['d16']:,}", "exact encoded Pareto vectors\n(darkly-16, complete front)"),
+                 (f"{d['comp']:.0f}×", f"coarse ε-cover compression\n({d['d16']:,} → {len(cr)} palettes)"),
+                 (f"{d['n_cert_covers']}/{d['n_covers']}", "ε-covers with certified\ncoverage"),
+                 (f"{d['n_complete']} + {d['n_fronts'] - d['n_complete']}", "complete + certified partial\nexact fronts")]
+        for k, (big, small) in enumerate(heads):
+            x, y = 8.90 + (k % 2) * 1.58, 1.66 - (k // 2) * 0.78
+            txt(x, y, big, fontsize=20, weight="bold", color=GA_NAVY if k % 2 == 0 else GA_TEAL, va="baseline")
+            txt(x, y - 0.10, small, fontsize=6.8, color=GA_MUTED, va="top", linespacing=1.15)
+        hline(8.90, 11.92, 1.22, color=GA_RULE, lw=0.6)
+        fig.add_artist(plt.Line2D([10.40 / W] * 2, [0.46 / H, 1.98 / H], color=GA_RULE, lw=0.6))
+
+        # ---------------- limitations footer
+        hline(0.10, 11.92, 0.30, color=GA_RULE, lw=0.6)
+        txt(6.0, 0.15, "Scope: encoded objectives  ·  simulated CVD, no user study  ·  modeled, not measured, "
+            "OLED power  ·  annotated contrast checks, not full WCAG conformance  ·  3 Bootswatch dashboards",
+            ha="center", va="center", fontsize=6.6, color=GA_MUTED)
+
+        meta = {"pdf": {"CreationDate": None, "ModDate": None}, "png": {}}
+        for ext in ("pdf", "png"):
+            fig.savefig(OUT / f"graphical_abstract.{ext}", dpi=300, facecolor=GA_PAPER, metadata=meta[ext])
+        plt.close(fig)
     return bal
 
 
@@ -371,6 +582,14 @@ def plot():
 
 
 if __name__ == "__main__":
+    if "--graphical-abstract" in sys.argv:          # rebuild only the graphical abstract (F1-F3 untouched)
+        import matplotlib
+        matplotlib.use("Agg")
+        import matplotlib.pyplot as plt
+        OUT.mkdir(parents=True, exist_ok=True)
+        plot_graphical_abstract(plt)
+        print("graphical abstract written to", OUT.relative_to(ROOT))
+        sys.exit(0)
     rows = plot()
     for (r, cid), (pts, pend) in sorted(rows.items(), key=lambda kv: (kv[0][1], kv[0][0])):
         print(f"{cid:10s} {r}: vectors {pts:5d} pending {pend}")
